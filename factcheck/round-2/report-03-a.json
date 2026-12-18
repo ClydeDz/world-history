@@ -1,0 +1,26 @@
+{
+  "chunk": "03-a",
+  "checked": 58,
+  "findings": [
+    {"id": "03:114", "severity": "imprecise", "field": "desc",
+     "current": "Ottoman guns defeat the Safavid army of Shah Ismail I, which fixes a long frontier between Sunni Ottomans and Shia Iran.",
+     "suggested": "Ottoman guns defeat the Safavid army of Shah Ismail I and start a long rivalry between Sunni Ottomans and Shia Iran.",
+     "confidence": "medium",
+     "reason": "Chaldiran gave the Ottomans eastern Anatolia, but the frontier was fixed only by later treaties (Amasya 1555, Zuhab 1639)."},
+    {"id": "03:115", "severity": "imprecise", "field": "desc",
+     "current": "Selim I defeats the Mamluk Sultanate and takes Egypt, Syria and the Hejaz, with the holy cities of Mecca and Medina.",
+     "suggested": "Selim I takes Egypt after taking Syria in 1516, ends the Mamluk Sultanate and gains the Hejaz with Mecca and Medina.",
+     "confidence": "medium",
+     "reason": "Syria fell after Marj Dabiq in August 1516; Egypt fell after Ridaniya in January 1517, so Syria is not a 1517 conquest."},
+    {"id": "03:28", "severity": "imprecise", "field": "desc",
+     "current": "Pope Gregory XIII's reformed calendar takes effect; Catholic countries skip ten days after 4 October.",
+     "suggested": "Pope Gregory XIII's reformed calendar takes effect; Spain, Portugal, Poland and most Italian states skip ten days after 4 October.",
+     "confidence": "medium",
+     "reason": "Only some Catholic states switched on 15 October 1582; France changed in December 1582 and Catholic German states in 1583 or later."},
+    {"id": "03:116", "severity": "imprecise", "field": "desc",
+     "current": "The Tokugawa shogunate expels the Portuguese and limits foreign trade to the Dutch and Chinese at Nagasaki.",
+     "suggested": "The Tokugawa shogunate expels the Portuguese; by 1641 European trade is limited to the Dutch at Nagasaki, beside Chinese merchants.",
+     "confidence": "low",
+     "reason": "The Dutch moved to Dejima in 1641, not 1639, and Japan also kept trade with Korea, Ryukyu and the Ainu through other domains."}
+  ]
+}

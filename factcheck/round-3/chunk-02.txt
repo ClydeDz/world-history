@@ -1,0 +1,3 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+02:15 | EDITED R2 | Religion & Philosophy | 622 | 622 CE | The Hijra | Muhammad and his followers migrate from Mecca to Medina; the Islamic calendar counts its years from this event.
+02:57 | EDITED R2 | Politics & Empires | 1086 | 1086 | Domesday Book | William I's survey of England's land and wealth, ordered in 1085, is completed.

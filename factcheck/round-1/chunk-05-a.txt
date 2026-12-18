@@ -1,0 +1,88 @@
+ID | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+05:3 | Technology & Engineering | 1946/2/14 | 14 Feb 1946 | ENIAC is unveiled | The first general-purpose electronic digital computer.
+05:4 | Politics & Empires | 1946/3/5 | 5 Mar 1946 | Churchill's "Iron Curtain" speech | Churchill warns of a divide across Europe, in Fulton, Missouri.
+05:5 | Politics & Empires | 1947/3/12 | 12 Mar 1947 | The Truman Doctrine | The US pledges to support countries resisting communism.
+05:7 | Politics & Empires | 1947 to 1991 | 1947 – 1991 | The Cold War | The US and the USSR compete for global influence without direct war between them.
+05:6 | Politics & Empires | 1947/8/15 | 15 Aug 1947 | India and Pakistan become independent | British India is partitioned; millions are displaced and many die in the violence.
+05:8 | Economy & Trade | 1948/4/3 | 3 Apr 1948 | The Marshall Plan | The US funds the rebuilding of Western Europe.
+05:9 | Politics & Empires | 1948/5/14 | 14 May 1948 | Israel is declared a state | The state is proclaimed as the British Mandate ends; the first Arab-Israeli war follows.
+05:11 | Politics & Empires | 1948 to 1994 | 1948 – 1994 | Apartheid in South Africa | A system of legal racial segregation is imposed and later dismantled.
+05:10 | Revolutions & Reform | 1948/12/10 | 10 Dec 1948 | Universal Declaration of Human Rights | The UN General Assembly adopts the first global statement of human rights.
+05:13 | Politics & Empires | 1949/4/4 | 4 Apr 1949 | NATO is founded | Twelve countries form a North Atlantic military alliance.
+05:12 | Religion & Philosophy | 1949 | 1949 | De Beauvoir's The Second Sex | A landmark text of feminist philosophy.
+05:14 | Politics & Empires | 1949/10/1 | 1 Oct 1949 | The People's Republic of China is proclaimed | Mao Zedong declares the new state after the communist victory in the civil war.
+05:15 | Wars & Conflicts | 1950/6/25 to 1953/7/27 | 25 Jun 1950 – 27 Jul 1953 | Korean War | North Korea invades the South; the war ends in an armistice and the peninsula stays divided.
+05:175 | Disasters & Pandemics | 1952/12/5 to 1952/12/9 | 5 Dec 1952 – 9 Dec 1952 | Great Smog of London | Coal smoke and fog kill thousands in London.
+05:16 | Science & Discovery | 1953/4/25 | 25 Apr 1953 | The structure of DNA | Watson, Crick, Franklin and Wilkins reveal the double helix.
+05:17 | Exploration & Geography | 1953/5/29 | 29 May 1953 | First ascent of Everest | Edmund Hillary and Tenzing Norgay reach the summit.
+05:18 | Technology & Engineering | 1954/6/27 | 27 Jun 1954 | First grid-connected nuclear power plant | The Soviet plant at Obninsk supplies electricity to the grid.
+05:19 | Science & Discovery | 1955/4/12 | 12 Apr 1955 | Salk's polio vaccine is announced | The vaccine begins to end a feared childhood disease.
+05:21 | Wars & Conflicts | 1955/11/1 to 1975/4/30 | 1 Nov 1955 – 30 Apr 1975 | Vietnam War | North Vietnam and the communist south fight the US-backed south; Saigon falls in 1975.
+05:20 | Revolutions & Reform | 1955/12/1 to 1956/12/20 | 1 Dec 1955 – 20 Dec 1956 | Montgomery bus boycott | Black residents boycott the buses in Alabama, led by Martin Luther King Jr. and Rosa Parks' stand.
+05:22 | Economy & Trade | 1956/4/26 | 26 Apr 1956 | First container ship voyage | The Ideal X begins the age of containerised shipping.
+05:23 | Technology & Engineering | 1956 | 1956 | The Dartmouth workshop | The term "artificial intelligence" is coined at the summer workshop.
+05:24 | Wars & Conflicts | 1956/10/29 to 1956/11/7 | 29 Oct 1956 – 7 Nov 1956 | Suez Crisis | Britain, France and Israel invade Egypt; US and Soviet pressure forces them out.
+05:25 | Politics & Empires | 1957/3/6 | 6 Mar 1957 | Ghana becomes independent | The first sub-Saharan colony to gain independence from Britain; the decolonisation of Africa follows.
+05:26 | Politics & Empires | 1957/3/25 | 25 Mar 1957 | Treaty of Rome | Six countries create the European Economic Community.
+05:27 | Exploration & Geography | 1957/10/4 | 4 Oct 1957 | Sputnik 1 | The USSR launches the first artificial satellite and the Space Race begins.
+05:28 | Culture & Arts | 1958 | 1958 | Achebe's Things Fall Apart | A landmark novel of African literature.
+05:30 | Disasters & Pandemics | 1958 to 1962 | 1958 – 1962 | Great Chinese Famine | Policies of the Great Leap Forward lead to famine, with estimates of deaths from 15 to 55 million.
+05:176 | Science & Discovery | 1958 | 1958 | The Keeling Curve begins | Charles Keeling starts measuring atmospheric carbon dioxide at Mauna Loa.
+05:29 | Technology & Engineering | 1958/9/12 | 12 Sep 1958 | The integrated circuit | Jack Kilby demonstrates the first working chip.
+05:31 | Revolutions & Reform | 1959/1/1 | 1 Jan 1959 | Cuban Revolution | Fidel Castro's forces take power in Havana.
+05:32 | Religion & Philosophy | 1959/3/17 | 17 Mar 1959 | The Dalai Lama flees Tibet | The Tibetan leader goes into exile in India after an uprising in Lhasa.
+05:33 | Exploration & Geography | 1959/12/1 | 1 Dec 1959 | The Antarctic Treaty | Twelve countries agree to keep Antarctica for peaceful and scientific use.
+05:36 | Exploration & Geography | 1960/1/23 | 23 Jan 1960 | Trieste dives to Challenger Deep | Two men reach the deepest point of the ocean.
+05:34 | Science & Discovery | 1960/5/9 | 9 May 1960 | The birth control pill is approved | The US FDA approves the first oral contraceptive.
+05:35 | Technology & Engineering | 1960/5/16 | 16 May 1960 | The first laser | Theodore Maiman demonstrates a working laser.
+05:37 | Disasters & Pandemics | 1960/5/22 | 22 May 1960 | Valdivia earthquake | The strongest earthquake ever recorded, magnitude 9.5, strikes Chile.
+05:38 | Revolutions & Reform | 1960 | 1960 | The Year of Africa | Seventeen African countries gain independence.
+05:63 | Technology & Engineering | 1960 to 1970 | 1960 – 1970 | The Green Revolution | High-yield crops, led by Norman Borlaug, help avert famine in Asia and Latin America.
+05:39 | Exploration & Geography | 1961/4/12 | 12 Apr 1961 | Yuri Gagarin orbits Earth | The first human in space.
+05:40 | Politics & Empires | 1961/8/13 | 13 Aug 1961 | The Berlin Wall is built | East Germany seals the border in Berlin.
+05:44 | Religion & Philosophy | 1962 | 1962 | Kuhn's The Structure of Scientific Revolutions | Introduces the idea of paradigm shifts.
+05:45 | Culture & Arts | 1962 | 1962 | Warhol's Campbell's Soup Cans | A landmark of pop art.
+05:42 | Revolutions & Reform | 1962/9/27 | 27 Sep 1962 | Silent Spring | Rachel Carson's book helps launch the environmental movement.
+05:43 | Religion & Philosophy | 1962/10/11 to 1965/12/8 | 11 Oct 1962 – 8 Dec 1965 | Second Vatican Council | The Catholic Church modernises its liturgy and its relations with other faiths.
+05:41 | Politics & Empires | 1962/10/16 to 1962/10/28 | 16 Oct 1962 – 28 Oct 1962 | Cuban Missile Crisis | The US and USSR come close to nuclear war over Soviet missiles in Cuba.
+05:46 | Revolutions & Reform | 1963/8/28 | 28 Aug 1963 | March on Washington | Martin Luther King Jr. gives his "I have a dream" speech.
+05:48 | Culture & Arts | 1964/2/9 | 9 Feb 1964 | The Beatles on The Ed Sullivan Show | The band begins its American breakthrough before an audience of about 73 million.
+05:47 | Revolutions & Reform | 1964/7/2 | 2 Jul 1964 | US Civil Rights Act | Segregation and employment discrimination are outlawed.
+05:50 | Science & Discovery | ~1965 | c. 1965 | Plate tectonics is accepted | Seafloor spreading evidence shows that the continents move.
+05:51 | Science & Discovery | 1965 | 1965 | Cosmic microwave background | Penzias and Wilson detect the afterglow of the Big Bang.
+05:49 | Revolutions & Reform | 1965/8/6 | 6 Aug 1965 | US Voting Rights Act | Federal law ends barriers to voting for Black Americans.
+05:52 | Revolutions & Reform | 1966 to 1976 | 1966 – 1976 | Cultural Revolution | Mao Zedong's campaign upends Chinese society and politics.
+05:54 | Wars & Conflicts | 1967/6/5 to 1967/6/10 | 5 Jun 1967 – 10 Jun 1967 | Six-Day War | Israel takes Sinai, Gaza, the West Bank and the Golan Heights.
+05:55 | Culture & Arts | 1967 | 1967 | One Hundred Years of Solitude | Gabriel García Márquez's novel is a landmark of magical realism.
+05:53 | Science & Discovery | 1967/12/3 | 3 Dec 1967 | First human heart transplant | Christiaan Barnard operates in Cape Town.
+05:56 | Revolutions & Reform | 1968/5 | May 1968 | May 1968 | Student and worker protests shake France.
+05:59 | Revolutions & Reform | 1969/6/28 | 28 Jun 1969 | The Stonewall uprising | Protests in New York help launch the modern LGBT rights movement.
+05:58 | Exploration & Geography | 1969/7/20 | 20 Jul 1969 | Apollo 11 lands on the Moon | Neil Armstrong and Buzz Aldrin walk on the Moon.
+05:60 | Culture & Arts | 1969/8/15 to 1969/8/18 | 15 Aug 1969 – 18 Aug 1969 | Woodstock | A music festival that becomes a symbol of the counterculture.
+05:57 | Technology & Engineering | 1969/10/29 | 29 Oct 1969 | The first ARPANET message | The forerunner of the internet links two computers.
+05:62 | Revolutions & Reform | 1970/4/22 | 22 Apr 1970 | The first Earth Day | About 20 million Americans take part in environmental demonstrations.
+05:61 | Disasters & Pandemics | 1970/11/12 | 12 Nov 1970 | Bhola cyclone | A storm kills at least 300,000 people in East Pakistan.
+05:66 | Religion & Philosophy | 1971 | 1971 | Rawls's A Theory of Justice | A landmark of political philosophy.
+05:65 | Economy & Trade | 1971/8/15 | 15 Aug 1971 | The Nixon shock | The US ends the convertibility of the dollar to gold.
+05:64 | Technology & Engineering | 1971/11/15 | 15 Nov 1971 | The Intel 4004 | The first commercial microprocessor.
+05:67 | Politics & Empires | 1972/2/21 | 21 Feb 1972 | Nixon visits China | The visit opens relations between the US and China.
+05:70 | Technology & Engineering | 1973/4/3 | 3 Apr 1973 | First mobile phone call | Martin Cooper calls from a handheld Motorola prototype.
+05:71 | Culture & Arts | 1973/8/11 | 11 Aug 1973 | Hip hop is born | DJ Kool Herc's party in the Bronx is often cited as the start.
+05:69 | Wars & Conflicts | 1973/10/6 to 1973/10/25 | 6 Oct 1973 – 25 Oct 1973 | Yom Kippur War | Egypt and Syria attack Israel.
+05:68 | Economy & Trade | 1973/10/17 | 17 Oct 1973 | The OPEC oil embargo | Arab oil producers cut supply and quadruple prices; a global energy crisis follows.
+05:72 | Exploration & Geography | 1974 | 1974 | World population reaches 4 billion | UN estimates put the milestone in 1974.
+05:74 | Exploration & Geography | 1976/7/20 | 20 Jul 1976 | Viking 1 lands on Mars | The first successful US Mars lander.
+05:73 | Disasters & Pandemics | 1976/7/28 | 28 Jul 1976 | Tangshan earthquake | The quake kills at least 240,000 people in northern China.
+05:76 | Culture & Arts | 1977/5/25 | 25 May 1977 | Star Wars | The film launches a global pop-culture franchise.
+05:75 | Exploration & Geography | 1977/8/20 | 20 Aug 1977 | Voyager probes launch | Voyager 2 and Voyager 1 explore the outer planets and leave the heliosphere.
+05:80 | Revolutions & Reform | 1978 to 1979 | 1978 – 1979 | Iranian Revolution | The Shah is overthrown and an Islamic Republic is founded under Ayatollah Khomeini.
+05:77 | Science & Discovery | 1978/7/25 | 25 Jul 1978 | First IVF baby | Louise Brown is born in England.
+05:78 | Religion & Philosophy | 1978/10/16 | 16 Oct 1978 | John Paul II is elected Pope | The first non-Italian pope in 455 years.
+05:79 | Economy & Trade | 1978/12 | Dec 1978 | China's reform and opening-up | Deng Xiaoping's policies begin the shift to a market economy.
+05:81 | Wars & Conflicts | 1979/12/24 to 1989/2/15 | 24 Dec 1979 – 15 Feb 1989 | Soviet-Afghan War | The USSR invades Afghanistan and fights mujahideen rebels.
+05:82 | Science & Discovery | 1980/5/8 | 8 May 1980 | Smallpox is eradicated | The WHO declares the first human disease wiped out by vaccination.
+05:83 | Revolutions & Reform | 1980/8/14 | 14 Aug 1980 | Solidarity in Poland | Strikes at Gdańsk lead to the first independent trade union in the Eastern bloc.
+05:84 | Wars & Conflicts | 1980/9/22 to 1988/8/20 | 22 Sep 1980 – 20 Aug 1988 | Iran-Iraq War | A long war of attrition with about a million casualties.
+05:86 | Exploration & Geography | 1981/4/12 | 12 Apr 1981 | First Space Shuttle flight | Columbia is the first reusable crewed spacecraft to reach orbit.
+05:87 | Disasters & Pandemics | 1981/6/5 | 5 Jun 1981 | AIDS pandemic is recognised | US health officials report the first cases of the disease later known as AIDS.
+05:85 | Technology & Engineering | 1981/8/12 | 12 Aug 1981 | The IBM PC | The personal computer reaches the mass market.

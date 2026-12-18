@@ -1,0 +1,112 @@
+# FORMAT: LANE|DATE|END|IMPORTANCE|TITLE|DESCRIPTION  (see 01 file for the key)
+# --- Age of Reconnaissance and Reformation (1500-1650) ---
+X|1500/4/22||2|Cabral reaches Brazil|A Portuguese fleet lands on the coast of Brazil and claims it for Portugal.
+X|1507||3|Waldseemüller map names America|The German map is the first to label the New World as America.
+X|1513||3|Balboa sights the Pacific|Vasco Núñez de Balboa crosses Panama and becomes the first European to see the Pacific from the Americas.
+C|~1503|~1519|2|Leonardo paints the Mona Lisa|Leonardo da Vinci works on the portrait now in the Louvre.
+C|1508|1512|1|Michelangelo paints the Sistine Chapel ceiling|The fresco cycle includes The Creation of Adam.
+F|1517/10/31||1|Luther's Ninety-five Theses|Martin Luther's challenge to the Church starts the Protestant Reformation.
+P|1520|1566|2|Suleiman the Magnificent|The Ottoman sultan rules at the height of imperial power, expanding into Hungary and North Africa.
+W|1519|1521|1|Cortés conquers the Aztec Empire|Spanish forces and Indigenous allies take Tenochtitlan in August 1521.
+D|1520|1600|1|Old World diseases devastate the Americas|Smallpox, measles and other diseases kill a large share of Indigenous peoples.
+X|1519/9/20|1522/9/6|1|Magellan-Elcano circumnavigation|The first voyage around the world; Magellan dies in the Philippines and Elcano completes it.
+W|1532|1533|1|Pizarro conquers the Inca Empire|Spanish troops capture Atahualpa at Cajamarca in November 1532.
+E|~1500|1867|1|Transatlantic slave trade|About 12.5 million Africans are shipped to the Americas; roughly 10.7 million survive the voyage.
+E|~1493||1|The Columbian Exchange|Crops, animals, people and diseases move between the Americas and the Old World.
+F|1534||2|English Reformation|The Act of Supremacy makes Henry VIII head of the Church of England.
+F|1536||3|Calvin's Institutes|John Calvin publishes his systematic Protestant theology in Basel.
+F|1540||3|Jesuits approved|Pope Paul III approves the Society of Jesus, a key force of the Catholic Counter-Reformation.
+S|1543||1|Copernicus's Sun-centred model|On the Revolutions of the Heavenly Spheres puts the Sun, not Earth, at the centre.
+S|1543||1|Vesalius's anatomy|De humani corporis fabrica corrects ancient errors using human dissection.
+E|1545||2|Silver is found at Potosí|Bolivia's silver mountain funds Spain's empire and feeds the global economy.
+D|1556/1/23||1|Shaanxi earthquake|Believed to be the deadliest earthquake in history, it kills an estimated 830,000 people in China.
+E|1565||2|Manila galleons link Asia and the Americas|Silver flows across the Pacific to buy Chinese goods.
+R|1568|1648|2|Dutch Revolt|The Netherlands rebel against Spanish rule and found the Dutch Republic.
+S|1569||2|Mercator projection|The Flemish cartographer's map helps sailors steer by constant compass bearings.
+W|1571/10/7||2|Battle of Lepanto|A Holy League fleet defeats the Ottoman navy.
+S|1572||3|Tycho Brahe's supernova|A new star shows that the heavens are not unchanging.
+T|1582/10/4||2|The Gregorian calendar|Pope Gregory XIII corrects the Julian calendar; Catholic countries skip ten days.
+W|1588||2|The Spanish Armada is defeated|English and Dutch ships and storms defeat Philip II's invasion fleet.
+X|~1582||3|Russia begins to conquer Siberia|Yermak's campaign opens the way for Russian expansion to the Pacific.
+C|~1590|~1613|1|Shakespeare's plays|England's greatest dramatist writes Hamlet, Macbeth, King Lear and some three dozen other plays.
+W|1592|1598|3|Imjin War|Japan invades Korea twice; Admiral Yi Sun-sin's ships defeat Japanese fleets.
+W|1600/10/21||2|Battle of Sekigahara|Tokugawa Ieyasu wins control of Japan.
+P|1603|1868|1|Tokugawa shogunate|About 250 years of peace in Edo-period Japan under strict control of foreign contact.
+E|1600/12/31||1|British East India Company chartered|The merchant company later rules large parts of India.
+E|1602||1|Dutch East India Company (VOC)|One of the first companies to issue publicly tradable shares, on the Amsterdam exchange.
+C|~1588|~1672|2|Dutch Golden Age|The Dutch Republic leads Europe in trade, science and art, from Rembrandt to Vermeer.
+X|1607||2|Jamestown is founded|The first permanent English colony in North America, in Virginia.
+X|1608||3|Quebec is founded|Samuel de Champlain establishes the base of New France.
+T|1608||2|The telescope is invented|Dutch spectacle-maker Hans Lippershey applies for a patent; Galileo builds his own in 1609.
+S|1609|1619|1|Kepler's laws of planetary motion|The planets move in ellipses with the Sun at one focus.
+S|1610||1|Galileo's telescope discoveries|He sees the moons of Jupiter, the phases of Venus and mountains on the Moon.
+C|1605||2|Don Quixote|Cervantes publishes the novel often called the first modern European novel.
+F|1611||3|King James Bible|The English translation shapes the language and religion for centuries.
+C|~1600||3|Opera is born|Jacopo Peri's Euridice of 1600 is among the earliest surviving operas.
+X|1620||3|Mayflower Pilgrims reach New England|English Separatists found Plymouth Colony.
+S|1620||2|Bacon's Novum Organum|Francis Bacon argues for knowledge built on observation and experiment.
+W|1618|1648|1|Thirty Years' War|A religious and political war devastates Central Europe and kills millions.
+S|1628||1|Harvey explains blood circulation|William Harvey shows that the heart pumps blood around the body.
+E|1637||2|Tulip mania|Dutch speculation drives tulip bulb prices to extreme highs before a crash in February 1637.
+F|1637||2|Descartes's Discourse on the Method|René Descartes argues for reason and doubt as the basis of knowledge: "I think, therefore I am."
+X|1642||3|Abel Tasman sights Tasmania and New Zealand|The Dutch navigator's voyage shows the outline of the southern lands.
+W|1642|1651|2|English Civil Wars|Parliament defeats the king; England briefly becomes a republic.
+R|1649/1/30||2|Charles I is executed|England's king is tried and beheaded by Parliament.
+P|1644|1912|1|Qing dynasty|Manchu rulers expand China to its largest extent; the last imperial dynasty.
+C|1632|1653|1|The Taj Mahal|Shah Jahan builds a white marble tomb for his wife Mumtaz Mahal at Agra.
+P|1648/10/24||1|Peace of Westphalia|Treaties end the Thirty Years' War and set out the idea of sovereign states.
+# --- Scientific Revolution and Enlightenment (1650-1800) ---
+T|1656||3|Huygens builds the pendulum clock|Christiaan Huygens makes the first accurate pendulum clock.
+S|1660||2|The Royal Society is founded|A London society for experimental science with the motto "Nullius in verba".
+D|1665|1666|3|Great Plague of London|Plague kills roughly a fifth of London's people.
+D|1666/9/2||2|Great Fire of London|A fire destroys much of the medieval city.
+S|1676||1|Leeuwenhoek sees microbes|Using handmade microscopes, he describes bacteria and protozoa.
+R|1680||3|Pueblo Revolt|Pueblo peoples drive Spanish colonists out of New Mexico.
+S|1687||1|Newton's Principia|Newton sets out the laws of motion and universal gravitation.
+W|1683/9/12||2|Battle of Vienna|A Polish-Habsburg force relieves the city, halting the Ottoman advance into Europe.
+R|1688|1689|1|The Glorious Revolution|William of Orange replaces James II, and the English Bill of Rights limits the crown.
+F|1689||2|Locke's Two Treatises of Government|John Locke argues for natural rights and government by consent.
+E|1694||2|The Bank of England is founded|A central bank that helps Britain finance its wars and empire.
+P|~1526|1857|1|Mughal Empire|Babur founds the empire; Akbar, Shah Jahan and Aurangzeb rule at its height.
+P|1501|1736|2|Safavid Empire|The Persian dynasty makes Twelver Shia Islam Iran's state religion.
+C|1685|1750|2|Johann Sebastian Bach|The German composer perfects Baroque counterpoint; his lifetime is shown.
+W|1700|1721|3|Great Northern War|Russia displaces Sweden as the leading Baltic power.
+W|1701|1714|2|War of the Spanish Succession|Europe's powers fight over the Spanish crown.
+P|1707/5/1||3|Acts of Union|England and Scotland unite as Great Britain.
+S|~1705||3|Halley predicts the return of a comet|Edmond Halley uses Newton's laws to predict the comet's return in 1758.
+T|1712||1|Newcomen's steam engine|The first practical steam engine pumps water out of mines.
+E|1720||2|South Sea and Mississippi bubbles|Speculative crashes hit Britain and France.
+P|1721|1917|1|Russian Empire|Peter the Great takes the title of emperor; the empire grows across northern Eurasia.
+S|1735||2|Linnaeus classifies life|Systema Naturae begins the system of ranking and naming organisms.
+T|1735|1761|2|Harrison's marine chronometers|John Harrison builds clocks that solve the problem of finding longitude at sea.
+D|1755/11/1||1|Lisbon earthquake|An earthquake and tsunami destroy the city and shake Enlightenment thought.
+W|1756|1763|1|Seven Years' War|Fought across several continents; Britain gains Canada and much of India.
+W|1757/6/23||2|Battle of Plassey|The East India Company defeats the Nawab of Bengal, a step toward British rule in India.
+C|1751|1772|2|The Encyclopédie|Diderot and d'Alembert compile the Enlightenment's great reference work.
+C|1756|1791|2|Wolfgang Amadeus Mozart|The Austrian composer's lifetime is shown.
+F|1762||2|Rousseau's The Social Contract|Argues that legitimate government rests on the will of the people.
+T|1764||2|The spinning jenny|James Hargreaves' machine multiplies the output of cotton spinners.
+T|1769||1|Watt's improved steam engine|A separate condenser makes steam engines efficient and drives the Industrial Revolution.
+E|1760|1840|1|The Industrial Revolution|Mechanised factories, coal and steam transform Britain and then the world.
+D|1769|1770|2|Great Bengal famine|Famine kills perhaps a third of Bengal's population.
+X|1768|1779|1|Cook's Pacific voyages|James Cook maps Pacific coasts, lands at Botany Bay in 1770 and is killed in Hawaii in 1779.
+P|1772|1795|2|Partitions of Poland|Russia, Prussia and Austria divide Poland between them until it vanishes from the map.
+R|1773/12/16||3|Boston Tea Party|Colonists dump British tea into Boston Harbor to protest taxes.
+S|1774||2|Oxygen is isolated|Joseph Priestley and Carl Scheele isolate the gas; Lavoisier later names it and explains combustion.
+W|1775|1783|1|American Revolutionary War|The thirteen colonies defeat Britain with French help.
+R|1776/7/4||1|American Declaration of Independence|The thirteen colonies proclaim their independence from Britain.
+E|1776||1|Adam Smith's The Wealth of Nations|The book lays out the principles of free markets and the division of labour.
+R|1780|1781|3|Túpac Amaru II rebellion|An Indigenous uprising against Spanish rule in Peru.
+S|1781||2|Herschel discovers Uranus|The first planet found with a telescope.
+F|1781||2|Kant's Critique of Pure Reason|Immanuel Kant examines the limits and structure of human knowledge.
+T|1783/11/21||2|First human flight|A Montgolfier hot-air balloon carries two men over Paris.
+D|1783||2|Laki eruption|An Icelandic fissure eruption poisons livestock, causes famine and sends a haze over Europe.
+T|1752||3|The lightning rod|Benjamin Franklin's experiments lead to the lightning conductor.
+X|1788/1/26||2|The First Fleet reaches Sydney Cove|British ships land convicts to found the colony in Australia.
+R|1789/7/14||1|French Revolution begins|The storming of the Bastille becomes the symbol of the Revolution.
+R|1789/8/26||1|Declaration of the Rights of Man and of the Citizen|The French Assembly proclaims liberty and equality before the law.
+R|1791|1804|1|Haitian Revolution|Enslaved people rebel, defeat French forces and found Haiti, the first republic led by former slaves.
+R|1792||2|Wollstonecraft's Vindication of the Rights of Woman|An early landmark of feminist thought.
+R|1793/9/5|1794/7/27|2|Reign of Terror|Revolutionary France executes thousands, including the king and queen.
+T|1793||2|The cotton gin|Eli Whitney's machine speeds the cleaning of cotton and fuels the expansion of slavery in the US.
+S|1796/5/14||1|Jenner's smallpox vaccine|Edward Jenner shows that cowpox inoculation protects against smallpox.

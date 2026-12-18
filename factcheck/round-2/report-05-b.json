@@ -1,0 +1,9 @@
+{
+  "chunk": "05-b",
+  "checked": 92,
+  "findings": [
+    {"id": "05:95", "severity": "imprecise", "field": "desc", "current": "A reactor explodes in Ukraine, the worst nuclear accident in history.", "suggested": "A reactor explodes in Soviet Ukraine, the worst nuclear accident in history by most measures.", "confidence": "medium", "reason": "In 1986 Ukraine was the Ukrainian SSR, part of the Soviet Union. Fukushima (2011) also has the maximum INES Level 7 rating, so 'worst' is usually qualified."},
+    {"id": "05:130", "severity": "imprecise", "field": "desc", "current": "An essentially complete sequence of human DNA is published; the last gaps are closed only in 2022.", "suggested": "An essentially complete sequence of human DNA is published; almost all remaining gaps are closed in 2022, and the Y chromosome follows in 2023.", "confidence": "medium", "reason": "The T2T-CHM13 assembly published in 2022 did not include a Y chromosome. The complete Y chromosome sequence was published in August 2023."},
+    {"id": "05:145", "severity": "imprecise", "field": "desc", "current": "CERN announces a particle linked to the Higgs field, which gives elementary particles their mass.", "suggested": "CERN announces a particle linked to the Higgs field, which gives many elementary particles their mass.", "confidence": "low", "reason": "The Higgs field gives mass to the W and Z bosons and to charged fermions. Photons and gluons are massless, and the source of neutrino mass is still unknown."}
+  ]
+}

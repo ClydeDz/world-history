@@ -1,0 +1,182 @@
+# FORMAT: LANE|DATE|END|IMPORTANCE|TITLE|DESCRIPTION
+# LANE: P=Politics&Empires W=Wars&Conflicts R=Revolutions&Reform S=Science T=Technology X=Exploration&Geography D=Disasters&Pandemics C=Culture&Arts F=Religion&Philosophy E=Economy&Trade
+# DATE: [~]YEAR[/MONTH[/DAY]]. Negative year = BCE. ~ = approximate. END: same format, "now", or blank.
+# IMPORTANCE: 1 = landmark, 2 = major, 3 = notable. Do not use the pipe character inside text.
+# --- Prehistory ---
+T|~-3300000||2|Earliest known stone tools|Crude flaked tools from Lomekwi 3 in Kenya are about 3.3 million years old, older than the genus Homo.
+T|~-2600000||2|Oldowan toolmaking|Simple stone choppers and flakes appear in East Africa, for example at Gona in Ethiopia.
+X|~-1800000||2|Homo erectus spreads beyond Africa|Fossils at Dmanisi in Georgia show early humans in Eurasia about 1.8 million years ago.
+T|~-1000000||1|Humans begin using fire|Burnt remains at Wonderwerk Cave in South Africa are about 1 million years old; regular hearths come later.
+X|~-300000||1|Homo sapiens appears|Fossils from Jebel Irhoud in Morocco, about 300,000 years old, are the oldest known Homo sapiens.
+D|~-72000||2|Toba supervolcano erupts|One of the largest eruptions of the last 2 million years, in Sumatra, about 74,000 years ago.
+X|~-60000||1|Modern humans spread across Eurasia|The main dispersal of Homo sapiens out of Africa, about 70,000 to 50,000 years ago; the timing is debated.
+X|~-50000||2|Humans reach Australia|People cross to Sahul (Australia and New Guinea); some sites suggest arrival up to 65,000 years ago.
+C|~-49000||2|Earliest known figurative art|A scene of a pig and human-like figures in Leang Karampuang cave, Sulawesi, is at least 51,200 years old.
+C|~-40000||3|Earliest known musical instruments|Bone and ivory flutes from caves in the Swabian Jura, Germany, are about 40,000 years old.
+C|~-33000||2|Chauvet Cave paintings|Animal paintings in a French cave, made in two phases between about 37,000 and 28,000 years ago.
+X|~-21000||2|Last Glacial Maximum|Ice sheets reach their greatest extent about 26,000 to 20,000 years ago; sea level is about 120 m lower.
+T|~-18000||2|Earliest pottery|Fired clay vessels from Xianrendong Cave in China are about 20,000 years old.
+C|~-15000||2|Lascaux cave paintings|A painted cave in France, about 17,000 years old, famed for its bulls and horses.
+X|~-16000||1|People settle the Americas|Humans spread into the Americas; footprints at White Sands, New Mexico, may be 21,000 to 23,000 years old.
+T|~-12000||3|Dogs are domesticated|The first domesticated animal; the oldest clear dog burials are about 14,000 years old, and genetics may point earlier.
+X|~-9700||1|The Ice Age ends and the Holocene begins|The current warm epoch starts about 11,700 years ago; glaciers retreat and seas rise.
+F|~-9500||1|Göbekli Tepe is built|Hunter-gatherers raise carved stone pillar enclosures in southeast Turkey, the oldest known monumental architecture.
+T|~-9500||1|Agriculture begins|Farming starts in the Fertile Crescent with wheat, barley and pulses, the start of the Neolithic Revolution.
+P|~-8000||3|Jericho becomes a walled town|One of the oldest continuously settled places on Earth, with a stone wall and tower.
+T|~-7000||2|Maize is domesticated|Farmers in southern Mexico breed maize from the wild grass teosinte.
+T|~-7000||3|Rice is domesticated|Rice cultivation develops in the Yangtze River valley in China.
+P|~-7100|~-5700|3|Çatalhöyük|A large Neolithic town in Anatolia; its houses are entered by roof hatches and share walls.
+X|~-6200||3|Doggerland is drowned|Rising seas flood the land that linked Britain to Europe; the Storegga tsunami strikes about the same time.
+T|~-5000||2|Copper smelting begins|Metallurgy appears in the Balkans and the Near East.
+X|~-3500||2|The Green Sahara ends|The African Humid Period ends and grassland gives way to the world's largest hot desert.
+# --- Bronze Age and early civilisations ---
+T|~-3500||1|The wheel is invented|Wheeled vehicles appear around Mesopotamia, the Caucasus and Europe; the Ljubljana Marshes wheel dates to about 3150 BCE.
+P|~-3500||1|First cities arise in Sumer|Uruk and other city-states rise in southern Mesopotamia, the first large urban centres.
+C|~-3300||1|Writing emerges in Sumer|Proto-cuneiform tablets from Uruk record goods and rations; with early Egyptian signs, among the earliest known writing.
+T|~-3300||1|The Bronze Age begins|Copper alloyed with arsenic and later tin makes bronze, which spreads widely in the Near East.
+P|~-3300|~-1300|1|Indus Valley Civilisation|Harappa and Mohenjo-daro: planned cities with drains; the mature phase is about 2600 to 1900 BCE.
+C|~-3200||2|Egyptian hieroglyphs|The earliest hieroglyphic writing appears in Egypt, for example on tomb labels at Abydos.
+P|~-3100||1|Egypt is unified|Narmer (Menes) joins Upper and Lower Egypt, starting the pharaonic state.
+T|~-3000||2|Stonehenge begins|The first earthwork enclosure is dug in England; the large sarsen stones are raised about 2500 BCE.
+P|~-3000|~-1800|2|Norte Chico (Caral) civilisation|A complex society on the coast of Peru with monumental platform mounds, among the oldest in the Americas.
+P|~-2700|~-1450|2|Minoan civilisation|A palace culture on Crete centred on Knossos; Europe's first advanced Bronze Age society.
+P|-2686|-2181|2|Old Kingdom of Egypt|The age of the pyramid builders.
+T|~-2560||1|Great Pyramid of Giza|Pharaoh Khufu's tomb, built about 2600 to 2560 BCE, is the tallest human-made structure for some 3,800 years.
+D|~-2200||3|The 4.2 kiloyear drought|A severe, long drought across Africa and Asia coincides with the collapse of the Akkadian Empire and Egypt's Old Kingdom.
+T|~-2200||3|Modern domestic horses appear|The domestic horse lineage spreads from the Eurasian steppe, enabling chariots and later cavalry.
+P|-2334|-2154|1|Akkadian Empire|Sargon of Akkad unites the city-states of Mesopotamia, creating one of the first empires.
+C|~-2285||3|Enheduanna, the first named author|A priestess of Ur composes hymns to the goddess Inanna.
+P|~-2100||3|Code of Ur-Nammu|The oldest known surviving law code, from the Sumerian city of Ur.
+C|~-2100||2|Epic of Gilgamesh|Sumerian poems about the king of Uruk, the earliest great work of literature.
+P|~-1754||1|Code of Hammurabi|The Babylonian king has 282 laws inscribed on a stone stele.
+D|~-1600||1|Minoan eruption of Thera|A huge volcanic eruption on Santorini devastates the Aegean; its date, about 1600 BCE, is debated.
+P|~-1600|-1046|1|Shang dynasty|China's first dynasty with written records: oracle bones, bronze casting and chariots.
+P|~-1650|~-1180|2|Hittite Empire|An Anatolian kingdom centred on Hattusa that rivals Egypt.
+P|~-1600|~-1100|2|Mycenaean Greece|Palace-based Bronze Age Greece of Mycenae and Pylos, which used the Linear B script.
+P|-1550|-1070|1|New Kingdom of Egypt|Egypt's imperial age under Thutmose III, Hatshepsut, Akhenaten and Ramesses II.
+F|~-1500||2|The Rigveda is composed|Vedic hymns in Sanskrit, a foundational text of Hinduism, composed about 1500 to 1200 BCE.
+F|~-1350||2|Akhenaten promotes the worship of Aten|The pharaoh imposes the cult of the sun disk, often called the first attempt at state monotheism.
+W|-1274||2|Battle of Kadesh|Ramesses II of Egypt fights the Hittites in one of the largest chariot battles ever recorded.
+P|~-1259||2|Egyptian-Hittite peace treaty|One of the earliest known surviving international peace treaties, with texts in Egyptian and Akkadian.
+P|~-1200||1|Late Bronze Age collapse|Many Mediterranean and Near Eastern states fall within decades, amid invasions, drought and unrest.
+T|~-1200||1|The Iron Age begins|Ironworking spreads across the Near East and Mediterranean, replacing bronze for tools and weapons.
+P|~-1200|~-400|2|Olmec civilisation|Mesoamerica's earliest major culture, known for colossal stone heads.
+C|~-1050||1|The Phoenician alphabet|Phoenician scribes use a 22-letter consonant alphabet, the ancestor of the Greek and Latin alphabets.
+X|~-900||2|Polynesian ancestors reach Tonga and Samoa|Lapita seafarers, who reached Vanuatu and Fiji by about 1000 BCE, settle Tonga and Samoa.
+X|~-3000|~1000|3|Bantu expansion|Bantu-speaking peoples spread from West-Central Africa across central, eastern and southern Africa over thousands of years.
+# --- Classical antiquity ---
+P|-1046|-256|1|Zhou dynasty|China's longest-lasting dynasty; it develops the idea of the Mandate of Heaven.
+P|-911|-609|1|Neo-Assyrian Empire|A militarised empire ruled from Assur, Nimrud and later Nineveh that dominates the Near East and briefly takes Egypt.
+P|-814||3|Carthage is founded|Phoenician settlers from Tyre found the city in North Africa (traditional date).
+C|-776||1|First recorded Olympic Games|Held at Olympia in Greece; the traditional start of Greek chronology.
+P|-753||2|Rome is founded|The traditional date for the founding of Rome by Romulus.
+C|~-750||1|Homer's Iliad and Odyssey|Epic poems of the Trojan War and Odysseus' voyage, composed or written down about the 8th century BCE.
+P|~-744|-656|2|Kushite pharaohs rule Egypt|The Nubian 25th Dynasty rules Egypt; King Piye conquers the country about 727 BCE.
+P|-626|-539|2|Neo-Babylonian Empire|Nebuchadnezzar II rebuilds Babylon and conquers Jerusalem.
+W|-612||2|Fall of Nineveh|Babylonians and Medes destroy the Assyrian capital, effectively ending the Neo-Assyrian Empire.
+E|~-600||1|First coins|Lydia in modern Turkey issues stamped electrum coins, the earliest known coinage.
+X|~-600||3|Phoenicians sail around Africa|Herodotus reports a voyage ordered by Pharaoh Necho II; historians debate whether it happened.
+F|~-586||2|Babylonian exile of the Judeans|Nebuchadnezzar destroys Solomon's Temple and deports Jerusalem's elite to Babylon.
+S|-585/5/28||3|Thales and the eclipse|The Greek philosopher is said to have predicted a solar eclipse and sought natural causes for events.
+F|~-563|~-483|1|The Buddha|Siddhartha Gautama founds Buddhism in northern India; these are traditional dates, and some scholars date him later.
+F|-551|-479|1|Confucius|The Chinese thinker's teachings on ethics and government shape East Asian society for 2,500 years.
+F|~-599|~-527|3|Mahavira|The Jain tradition's 24th Tirthankara teaches non-violence (traditional dates).
+S|~-530||3|Pythagoras and the Pythagoreans|Greek school that studies number, music and geometry, including the theorem named for him.
+P|-550|-330|1|Achaemenid Persian Empire|Cyrus the Great founds an empire that his successors extend from Egypt to the Indus, the largest yet seen.
+W|-539||2|Persia takes Babylon|Cyrus the Great conquers Babylon and lets exiled peoples, including the Judeans, return home.
+P|-509|-27|1|Roman Republic|Rome overthrows its kings and is governed by elected magistrates and the Senate.
+R|-508||1|Athenian democracy|Cleisthenes' reforms create one of the first democracies, with an assembly of citizens.
+W|-499|-449|1|Greco-Persian Wars|Greek city-states resist Persian invasion, including at Marathon, Thermopylae and Salamis.
+W|-490||3|Battle of Marathon|Athenians defeat the first Persian invasion force.
+W|-480||2|Thermopylae and Salamis|A Greek force holds Thermopylae against Persia; the Greek fleet wins at Salamis.
+C|~-500||2|Sun Tzu's The Art of War|The Chinese military treatise, traditionally credited to Sun Tzu, is still widely read.
+C|-472||3|Aeschylus's The Persians|The oldest surviving Greek play, performed in 472 BCE.
+W|-475|-221|2|Warring States period|Seven Chinese states fight for supremacy until Qin unifies China.
+F|-770|-221|2|Hundred Schools of Thought|Confucianism, Daoism, Legalism and Mohism emerge in China.
+C|-447|-432|1|The Parthenon is built|The temple to Athena on the Acropolis, a masterpiece of classical architecture.
+W|-431|-404|1|Peloponnesian War|Athens and Sparta fight for supremacy in Greece; Sparta wins.
+D|-430|-426|2|Plague of Athens|An epidemic kills a large share of Athens' people during the Peloponnesian War.
+C|~-430||2|Herodotus writes the Histories|Often called the first major work of history in the Western tradition.
+S|~-400||2|Hippocrates and rational medicine|Greek physicians treat illness as a natural process, not a divine punishment.
+F|-399||2|Death of Socrates|Athens sentences the philosopher to death; Plato's writings preserve his method of questioning.
+F|~-387||2|Plato founds the Academy|A philosophical school in Athens that lasts for centuries.
+F|-384|-322|1|Aristotle|Tutor of Alexander; his works on logic, biology, ethics and politics dominate thought for centuries.
+X|~-325||2|Pytheas sails to Britain and beyond|The Greek explorer from Massalia describes Britain and a northern land he calls Thule.
+P|-336|-323|1|Alexander the Great|The Macedonian king conquers the Persian Empire and reaches India, spreading Greek culture.
+W|-331||2|Battle of Gaugamela|Alexander defeats Darius III, deciding the fall of the Persian Empire.
+P|-323|-30|2|Hellenistic period|Alexander's successors rule Egypt, Syria and Asia Minor; Greek culture mixes with local traditions.
+T|-312||3|Rome builds its first aqueduct and the Appian Way|Roman roads and aqueducts begin to link and supply the growing city.
+P|~-322|-185|1|Mauryan Empire|Chandragupta Maurya unites northern India; under Ashoka, from about 268 BCE, the empire covers most of the subcontinent.
+S|~-300||1|Euclid's Elements|Geometry set out from axioms and proofs; it remains a textbook for some 2,000 years.
+C|~-285||2|Library of Alexandria|The Ptolemies found a great library and research centre in Egypt.
+S|~-287|-212|1|Archimedes|The Greek mathematician and inventor of Syracuse works on levers, buoyancy and early calculus ideas.
+S|~-270||3|Aristarchus proposes a Sun-centred model|The Greek astronomer argues that Earth orbits the Sun, anticipating Copernicus by 1,800 years.
+P|~-247|224|2|Parthian Empire|An Iranian empire that rivals Rome and controls the Silk Road trade.
+F|~-261||2|Ashoka embraces Buddhism|After the bloody Kalinga war, Ashoka promotes non-violence and sends Buddhist missions abroad.
+W|-264|-146|1|Punic Wars|Rome and Carthage fight three wars; Rome becomes the dominant Mediterranean power.
+W|-218||2|Hannibal crosses the Alps|The Carthaginian general invades Italy with war elephants.
+W|-216||2|Battle of Cannae|Hannibal destroys a much larger Roman army by double envelopment.
+S|~-240||1|Eratosthenes measures the Earth|He calculates Earth's circumference from the Sun's angle at two Egyptian cities.
+P|-221|-206|1|Qin dynasty unifies China|Qin Shi Huang standardises writing, weights and currency, and rules as China's first emperor.
+T|~-214||2|Qin links walls into a Great Wall|Qin links earlier walls into a northern defence; the brick wall seen today is mostly Ming.
+C|-210||2|Terracotta Army|Thousands of life-size clay soldiers guard the tomb of Qin Shi Huang, who died in 210 BCE.
+P|-202|220|1|Han dynasty|Han China expands west, opens the Silk Road and builds a civil service.
+C|-196||2|The Rosetta Stone is inscribed|A decree in hieroglyphic, Demotic and Greek; it later lets scholars decipher Egyptian writing.
+W|-146||2|Destruction of Carthage|Rome razes Carthage and sacks Corinth in the same year.
+T|~-150||2|Antikythera mechanism|A Greek geared device that predicts eclipses and planetary positions.
+T|~-200||2|Roman concrete|Builders mix lime with volcanic ash to make strong, water-resistant concrete.
+S|~-130||2|Hipparchus catalogues the stars|The Greek astronomer compiles a star catalogue and discovers the precession of the equinoxes.
+E|~-130||1|The Silk Road opens|Envoy Zhang Qian's missions west lead to regular trade across Asia.
+C|~-94||3|Sima Qian completes the Shiji|The Records of the Grand Historian, China's first great general history.
+R|-73|-71|2|Spartacus leads a slave revolt|Gladiators and slaves defeat Roman armies before they are crushed.
+W|-58|-50|2|Gallic Wars|Julius Caesar conquers Gaul and extends Rome to the Atlantic and the Rhine.
+W|-49/1/10||2|Caesar crosses the Rubicon|He marches on Rome, starting a civil war that ends the Republic.
+P|-44/3/15||1|Julius Caesar is assassinated|Senators stab Caesar on the Ides of March.
+T|-45/1/1||2|The Julian calendar begins|Caesar reforms the calendar to a 365-day year with a leap day every four years.
+W|-31/9/2||2|Battle of Actium|Octavian defeats Mark Antony and Cleopatra; Egypt falls to Rome the next year.
+P|-27|476|1|Roman Empire|From Augustus to the deposition of Romulus Augustulus in the West; it rules the whole Mediterranean world.
+P|-27|180|2|Pax Romana|About two centuries of relative peace and prosperity inside the Roman Empire.
+F|~30||1|Crucifixion of Jesus|The Romans execute Jesus of Nazareth in Judea; his followers found Christianity.
+P|~30|~375|2|Kushan Empire|Rules Central Asia and northern India, promoting Buddhism and Silk Road trade.
+D|64/7/19||3|Great Fire of Rome|A fire destroys much of the city; Nero is blamed by rumour.
+W|70||2|Destruction of the Second Temple|Rome crushes the Jewish revolt and destroys the Temple in Jerusalem.
+D|79||1|Vesuvius buries Pompeii|The eruption covers Pompeii and Herculaneum in ash and preserves them.
+T|80||2|The Colosseum opens|A huge amphitheatre in Rome that holds tens of thousands of spectators.
+T|~60||3|Hero's steam device|Hero of Alexandria describes the aeolipile, a simple steam-driven device.
+P|~100|~940|2|Kingdom of Aksum|An Ethiopian trading empire on the Red Sea; it adopted Christianity in the 4th century.
+T|105||1|Cai Lun and papermaking|A Han court official reports an improved paper made from bark, rags and fishnets.
+P|117||2|Roman Empire at its greatest extent|Under Trajan, Rome spans from Britain to Mesopotamia.
+T|132||3|Zhang Heng's seismoscope|The Chinese polymath builds a device to detect distant earthquakes.
+S|~150||1|Ptolemy's Almagest|The Greek astronomer's Earth-centred model of the heavens dominates astronomy for some 1,400 years.
+S|~170||2|Galen's medicine|The Greek physician in Rome shapes medical thought for about 1,300 years.
+D|165|180|2|Antonine Plague|An epidemic, perhaps smallpox, spreads through the Roman Empire and kills millions.
+P|~-100|~550|2|Teotihuacan|Mesoamerica's greatest city of its age, with the Pyramids of the Sun and Moon.
+P|220||3|The Han dynasty falls|China splits into the Three Kingdoms of Wei, Shu and Wu.
+W|220|280|3|Three Kingdoms period|Wei, Shu and Wu fight for China; the era is later romanticised in literature.
+P|224|651|1|Sasanian Empire|A Persian empire that rivals Rome and Byzantium until the Arab conquest.
+P|235|284|2|Crisis of the Third Century|Plague, civil war and invasions nearly break the Roman Empire apart.
+P|~250|~900|2|Classic Maya civilisation|City-states such as Tikal and Calakmul build pyramids and refine Maya writing, astronomy and the Long Count calendar.
+P|293||3|Diocletian's Tetrarchy|The Roman Empire is divided among four rulers to improve government.
+F|313||1|Edict of Milan|Constantine and Licinius grant religious toleration, ending the persecution of Christians.
+P|320|~550|1|Gupta Empire|India's classical age of mathematics, astronomy and art.
+F|325||2|Council of Nicaea|The first ecumenical Christian council defines core doctrine in the Nicene Creed.
+P|330||1|Constantinople is founded|Constantine dedicates a new capital on the Bosphorus; it later becomes the Byzantine capital.
+W|378||2|Battle of Adrianople|Goths destroy a Roman army and kill Emperor Valens, a blow to Roman power.
+F|380||2|Christianity becomes the Roman state religion|Theodosius I's Edict of Thessalonica makes Nicene Christianity the empire's faith.
+P|395|1453|1|Byzantine Empire|The eastern Roman Empire outlives the West by nearly a thousand years.
+S|415||3|Hypatia is murdered|The Alexandrian mathematician and philosopher is killed by a mob.
+W|410||1|Visigoths sack Rome|Alaric's army enters the city, a shock to the ancient world.
+W|~434|453|2|Attila and the Huns|Attila leads the Huns, raiding the Eastern Empire, Gaul and Italy until he dies in 453.
+P|476/9/4||1|Fall of the Western Roman Empire|Odoacer deposes Romulus Augustulus; the traditional end of antiquity in the West.
+T|~-7000||3|Farming begins at Mehrgarh|Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle, in one of the earliest known farming villages in South Asia.
+C|~-5000|~-3000|3|Yangshao culture|Neolithic millet farmers along China's Yellow River build villages and make painted pottery.
+X|~-3000||2|Austronesian expansion begins|Austronesian-speaking farmers leave Taiwan and start to spread across the Philippines, Indonesia and later the Pacific and Madagascar.
+P|~-2500|~-1500|3|Kingdom of Kerma|A powerful Nubian kingdom in Sudan, centred on Kerma, trades with and rivals Middle Kingdom Egypt.
+P|~-1900|~-1500|3|Erlitou culture|An early Bronze Age state in China's Yellow River valley with palaces and bronze casting, often linked to the Xia dynasty.
+F|~-900|~-200|3|Chavín de Huántar|A temple centre in the Peruvian Andes spreads a shared religious art style across much of ancient Peru.
+W|-53||3|Battle of Carrhae|Parthian horse archers and cataphracts destroy a Roman army under Crassus, who is killed at a parley after the battle; Roman expansion east of the Euphrates halts.
+P|~-300|~350|2|Kingdom of Kush at Meroe|The Nubian kingdom of Kush rules from Meroe, builds pyramids, smelts iron and develops the Meroitic script.
+W|208||3|Battle of Red Cliffs|Allied southern forces defeat Cao Cao on the Yangtze, preventing reunification and leading to the Three Kingdoms.
+P|9|23|2|Wang Mang's Xin dynasty|Wang Mang seizes the Han throne and attempts radical land reforms before rebels kill him and the Han restore power.
+P|~100|~800|3|Moche civilisation|On Peru's north coast, the Moche build adobe pyramids and irrigation canals and make fine ceramics and metalwork.
+C|~-100|~500|3|Hopewell culture|Peoples of eastern North America build large earthworks and trade copper, shell and obsidian across the continent.

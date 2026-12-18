@@ -1,0 +1,16 @@
+{
+  "chunk": "05-a",
+  "checked": 93,
+  "findings": [
+    {"id": "05:68", "severity": "imprecise", "field": "desc",
+     "current": "Arab oil producers cut supply and quadruple prices; a global energy crisis follows.",
+     "suggested": "Arab oil producers cut output and embargo the US and others; oil prices roughly quadruple by early 1974 and a global energy crisis follows.",
+     "confidence": "medium",
+     "reason": "OAPEC (Arab producers) imposed the cuts and embargo on 17 October 1973, but the price rises were OPEC-wide decisions (including Iran) in October and December 1973, and prices reached about four times their earlier level only by January 1974."},
+    {"id": "05:63", "severity": "imprecise", "field": "date",
+     "current": "1960 to 1970",
+     "suggested": "~1950 to ~1970",
+     "confidence": "low",
+     "reason": "Scholars usually date the Green Revolution from the 1950s (Borlaug's Mexican work started in the 1940s) to the late 1960s; exact endpoints of 1960 and 1970 are not supported."}
+  ]
+}

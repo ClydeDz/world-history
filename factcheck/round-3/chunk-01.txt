@@ -1,0 +1,6 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+01:12 | EDITED R2 | Exploration & Geography | ~-60000 | c. 60,000 BCE | Modern humans spread across Eurasia | The main dispersal of Homo sapiens out of Africa, about 70,000 to 50,000 years ago; the timing is debated.
+01:171 | EDITED R2 | Technology & Engineering | ~-7000 | c. 7,000 BCE | Farming begins at Mehrgarh | Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle, in one of the earliest known farming villages in South Asia.
+01:74 | EDITED R2 | Politics & Empires | ~-744 to -656 | c. 744 – 656 BCE | Kushite pharaohs rule Egypt | The Nubian 25th Dynasty rules Egypt; King Piye conquers the country about 727 BCE.
+01:79 | EDITED R2 | Religion & Philosophy | ~-586 | c. 586 BCE | Babylonian exile of the Judeans | Nebuchadnezzar destroys Solomon's Temple and deports Jerusalem's elite to Babylon.
+01:177 | EDITED R2 | Wars & Conflicts | -53 | 53 BCE | Battle of Carrhae | Parthian horse archers and cataphracts destroy a Roman army under Crassus, who dies in the battle, and halt Roman expansion east of the Euphrates.

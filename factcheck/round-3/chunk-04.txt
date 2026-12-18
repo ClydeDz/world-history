@@ -1,0 +1,7 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+04:55 | EDITED R2 | Science & Discovery | ~1862 | c. 1862 | Germ theory of disease | Louis Pasteur's swan-neck flask experiments disprove spontaneous generation and prepare the way for the germ theory of disease.
+04:74 | EDITED R2 | Technology & Engineering | 1882/9/4 | 4 Sep 1882 | Pearl Street Station | Edison opens a commercial central power station in New York, the first in the United States to supply incandescent electric lighting.
+04:148 | EDITED R2 | Science & Discovery | 1928/9 | Sep 1928 | Fleming discovers penicillin | Alexander Fleming notices that a Penicillium mould kills bacteria; Florey and Chain later develop penicillin, the first widely used antibiotic.
+04:150 | EDITED R2 | Economy & Trade | 1929/10/29 | 29 Oct 1929 | Wall Street Crash | The stock market collapse marks the start of the Great Depression; economists see it as one trigger among several.
+04:156 | EDITED R2 | Disasters & Pandemics | 1931 | 1931 | Central China floods | Floods on the Yangtze, Huai and Yellow rivers kill an estimated several hundred thousand to four million people.
+04:182 | EDITED R2 | Technology & Engineering | 1942/12/2 | 2 Dec 1942 | First controlled nuclear chain reaction | Enrico Fermi's team achieves a controlled reaction in Chicago Pile-1.

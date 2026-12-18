@@ -1,0 +1,9 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+03:114 | EDITED R2 | Wars & Conflicts | 1514/8/23 | 23 Aug 1514 | Battle of Chaldiran | Ottoman guns defeat the Safavid army of Shah Ismail I and start a long rivalry between Sunni Ottomans and Shia Iran.
+03:115 | EDITED R2 | Politics & Empires | 1517 | 1517 | Ottomans conquer Mamluk Egypt | Selim I defeats the Mamluk Sultanate, taking Syria in 1516 and Egypt in 1517, and gains the Hejaz with Mecca and Medina.
+03:28 | EDITED R2 | Technology & Engineering | 1582/10/15 | 15 Oct 1582 | The Gregorian calendar | Pope Gregory XIII's reformed calendar takes effect; Spain, Portugal, Poland and most Italian states skip ten days after 4 October.
+03:116 | EDITED R2 | Politics & Empires | 1639 | 1639 | Japan closes its borders | The Tokugawa shogunate expels the Portuguese; by 1641 the Dutch at Nagasaki are the only European traders, beside Chinese merchants.
+03:119 | EDITED R2 | Politics & Empires | ~1701 | c. 1701 | Asante Empire rises | Osei Tutu unites Akan chiefdoms around Kumasi under the Golden Stool and defeats Denkyira, making Asante a major West African power.
+03:80 | EDITED R2 | Science & Discovery | 1735 | 1735 | Linnaeus classifies life | The first Systema Naturae sets out a ranked classification of nature; consistent two-part species names follow in 1753.
+03:95 | EDITED R2 | Science & Discovery | 1774 | 1774 | Oxygen is isolated | Joseph Priestley isolates the gas in 1774; Carl Scheele had found it earlier, and Lavoisier later names it and explains combustion.
+03:102 | EDITED R2 | Technology & Engineering | 1783/11/21 | 21 Nov 1783 | First free human flight | A Montgolfier hot-air balloon carries two men over Paris.

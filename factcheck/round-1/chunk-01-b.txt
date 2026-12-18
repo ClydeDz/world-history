@@ -1,0 +1,82 @@
+ID | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+01:92 | Culture & Arts | ~-500 | c. 500 BCE | Sun Tzu's The Art of War | The Chinese military treatise, traditionally credited to Sun Tzu, is still widely read.
+01:89 | Wars & Conflicts | -499 to -449 | 499 – 449 BCE | Greco-Persian Wars | Greek city-states resist Persian invasion, including at Marathon, Thermopylae and Salamis.
+01:90 | Wars & Conflicts | -490 | 490 BCE | Battle of Marathon | Athenians defeat the first Persian invasion force.
+01:91 | Wars & Conflicts | -480 | 480 BCE | Thermopylae and Salamis | A Greek force holds Thermopylae against Persia; the Greek fleet wins at Salamis.
+01:94 | Wars & Conflicts | -475 to -221 | 475 – 221 BCE | Warring States period | Seven Chinese states fight for supremacy until Qin unifies China.
+01:93 | Culture & Arts | -472 | 472 BCE | Aeschylus's The Persians | The oldest surviving Greek play, performed in 472 BCE.
+01:96 | Culture & Arts | -447 to -432 | 447 – 432 BCE | The Parthenon is built | The temple to Athena on the Acropolis, a masterpiece of classical architecture.
+01:97 | Wars & Conflicts | -431 to -404 | 431 – 404 BCE | Peloponnesian War | Athens and Sparta fight for supremacy in Greece; Sparta wins.
+01:98 | Disasters & Pandemics | -430 to -426 | 430 – 426 BCE | Plague of Athens | An epidemic kills a large share of Athens' people during the Peloponnesian War.
+01:99 | Culture & Arts | ~-430 | c. 430 BCE | Herodotus writes the Histories | Often called the first major work of history in the Western tradition.
+01:100 | Science & Discovery | ~-400 | c. 400 BCE | Hippocrates and rational medicine | Greek physicians treat illness as a natural process, not a divine punishment.
+01:101 | Religion & Philosophy | -399 | 399 BCE | Death of Socrates | Athens sentences the philosopher to death; Plato's writings preserve his method of questioning.
+01:102 | Religion & Philosophy | ~-387 | c. 387 BCE | Plato founds the Academy | A philosophical school in Athens that lasts for centuries.
+01:103 | Religion & Philosophy | -384 to -322 | 384 – 322 BCE | Aristotle | Tutor of Alexander; his works on logic, biology, ethics and politics dominate thought for centuries.
+01:105 | Politics & Empires | -336 to -323 | 336 – 323 BCE | Alexander the Great | The Macedonian king conquers the Persian Empire and reaches India, spreading Greek culture.
+01:106 | Wars & Conflicts | -331 | 331 BCE | Battle of Gaugamela | Alexander defeats Darius III, deciding the fall of the Persian Empire.
+01:104 | Exploration & Geography | ~-325 | c. 325 BCE | Pytheas sails to Britain and beyond | The Greek explorer from Massalia describes Britain and a northern land he calls Thule.
+01:107 | Politics & Empires | -323 to -30 | 323 – 30 BCE | Hellenistic period | Alexander's successors rule Egypt, Syria and Asia Minor; Greek culture mixes with local traditions.
+01:109 | Politics & Empires | -322 to -185 | 322 – 185 BCE | Mauryan Empire | Chandragupta Maurya unites most of the Indian subcontinent; Ashoka rules from about 268 BCE.
+01:108 | Technology & Engineering | -312 | 312 BCE | Rome builds its first aqueduct and the Appian Way | Roman roads and aqueducts begin to link and supply the growing city.
+01:110 | Science & Discovery | ~-300 | c. 300 BCE | Euclid's Elements | Geometry set out from axioms and proofs; it remains a textbook for some 2,000 years.
+01:112 | Science & Discovery | -287 to -212 | 287 – 212 BCE | Archimedes | The Greek mathematician and inventor of Syracuse works on levers, buoyancy and early calculus ideas.
+01:111 | Culture & Arts | ~-285 | c. 285 BCE | Library of Alexandria | The Ptolemies found a great library and research centre in Egypt.
+01:113 | Science & Discovery | ~-270 | c. 270 BCE | Aristarchus proposes a Sun-centred model | The Greek astronomer argues that Earth orbits the Sun, anticipating Copernicus by 1,800 years.
+01:116 | Wars & Conflicts | -264 to -146 | 264 – 146 BCE | Punic Wars | Rome and Carthage fight three wars; Rome becomes the dominant Mediterranean power.
+01:115 | Religion & Philosophy | -261 | 261 BCE | Ashoka embraces Buddhism | After the bloody Kalinga war, Ashoka promotes non-violence and sends Buddhist missions abroad.
+01:114 | Politics & Empires | ~-247 to 224 | c. 247 BCE – 224 CE | Parthian Empire | An Iranian empire that rivals Rome and controls the Silk Road trade.
+01:119 | Science & Discovery | ~-240 | c. 240 BCE | Eratosthenes measures the Earth | He calculates Earth's circumference from the Sun's angle at two Egyptian cities.
+01:120 | Politics & Empires | -221 to -206 | 221 – 206 BCE | Qin dynasty unifies China | Qin Shi Huang standardises writing, weights and currency, and rules as China's first emperor.
+01:121 | Technology & Engineering | -220 | 220 BCE | Great Wall begun | Qin links earlier walls into a northern defence; the brick wall seen today is mostly Ming.
+01:117 | Wars & Conflicts | -218 | 218 BCE | Hannibal crosses the Alps | The Carthaginian general invades Italy with war elephants.
+01:118 | Wars & Conflicts | -216 | 216 BCE | Battle of Cannae | Hannibal destroys a much larger Roman army by double envelopment.
+01:122 | Culture & Arts | -210 | 210 BCE | Terracotta Army | Thousands of life-size clay soldiers guard the tomb of Qin Shi Huang, who died in 210 BCE.
+01:123 | Politics & Empires | -202 to 220 | 202 BCE – 220 CE | Han dynasty | Han China expands west, opens the Silk Road and builds a civil service.
+01:127 | Technology & Engineering | ~-200 | c. 200 BCE | Roman concrete | Builders mix lime with volcanic ash to make strong, water-resistant concrete.
+01:124 | Culture & Arts | -196 | 196 BCE | The Rosetta Stone is inscribed | A decree in hieroglyphic, Demotic and Greek; it later lets scholars decipher Egyptian writing.
+01:126 | Technology & Engineering | ~-150 | c. 150 BCE | Antikythera mechanism | A Greek geared device that predicts eclipses and planetary positions.
+01:125 | Wars & Conflicts | -146 | 146 BCE | Destruction of Carthage | Rome razes Carthage and sacks Corinth in the same year.
+01:128 | Science & Discovery | ~-130 | c. 130 BCE | Hipparchus catalogues the stars | The Greek astronomer compiles a star catalogue and discovers the precession of the equinoxes.
+01:129 | Economy & Trade | ~-130 | c. 130 BCE | The Silk Road opens | Envoy Zhang Qian's missions west lead to regular trade across Asia.
+01:153 | Politics & Empires | ~-100 to ~550 | c. 100 BCE – c. 550 CE | Teotihuacan | Mesoamerica's greatest city of its age, with the Pyramids of the Sun and Moon.
+01:130 | Culture & Arts | ~-94 | c. 94 BCE | Sima Qian completes the Shiji | The Records of the Grand Historian, China's first great general history.
+01:131 | Revolutions & Reform | -73 to -71 | 73 – 71 BCE | Spartacus leads a slave revolt | Gladiators and slaves defeat Roman armies before they are crushed.
+01:132 | Wars & Conflicts | -58 to -50 | 58 – 50 BCE | Gallic Wars | Julius Caesar conquers Gaul and extends Rome to the Atlantic and the Rhine.
+01:133 | Wars & Conflicts | -49/1/10 | 10 Jan 49 BCE | Caesar crosses the Rubicon | He marches on Rome, starting a civil war that ends the Republic.
+01:135 | Technology & Engineering | -45/1/1 | 1 Jan 45 BCE | The Julian calendar begins | Caesar reforms the calendar to a 365-day year with a leap day every four years.
+01:134 | Politics & Empires | -44/3/15 | 15 Mar 44 BCE | Julius Caesar is assassinated | Senators stab Caesar on the Ides of March.
+01:136 | Wars & Conflicts | -31/9/2 | 2 Sep 31 BCE | Battle of Actium | Octavian defeats Mark Antony and Cleopatra; Egypt falls to Rome the next year.
+01:137 | Politics & Empires | -27 to 476 | 27 BCE – 476 CE | Roman Empire | From Augustus to the deposition of Romulus Augustulus in the West; it rules the whole Mediterranean world.
+01:138 | Politics & Empires | -27 to 180 | 27 BCE – 180 CE | Pax Romana | About two centuries of relative peace and prosperity inside the Roman Empire.
+01:139 | Religion & Philosophy | ~30 | c. 30 CE | Crucifixion of Jesus | The Romans execute Jesus of Nazareth in Judea; his followers found Christianity.
+01:140 | Politics & Empires | ~30 to ~375 | c. 30 – c. 375 CE | Kushan Empire | Rules Central Asia and northern India, promoting Buddhism and Silk Road trade.
+01:145 | Technology & Engineering | ~60 | c. 60 CE | Hero's steam device | Hero of Alexandria describes the aeolipile, a simple steam-driven device.
+01:141 | Disasters & Pandemics | 64/7/19 | 19 Jul 64 CE | Great Fire of Rome | A fire destroys much of the city; Nero is blamed by rumour.
+01:142 | Wars & Conflicts | 70 | 70 CE | Destruction of the Second Temple | Rome crushes the Jewish revolt and destroys the Temple in Jerusalem.
+01:143 | Disasters & Pandemics | 79 | 79 CE | Vesuvius buries Pompeii | The eruption covers Pompeii and Herculaneum in ash and preserves them.
+01:144 | Technology & Engineering | 80 | 80 CE | The Colosseum opens | A huge amphitheatre in Rome that holds tens of thousands of spectators.
+01:146 | Politics & Empires | ~100 to ~940 | c. 100 – c. 940 CE | Kingdom of Aksum | An Ethiopian trading empire on the Red Sea; it adopted Christianity in the 4th century.
+01:147 | Technology & Engineering | 105 | 105 CE | Cai Lun and papermaking | A Han court official reports an improved paper made from bark, rags and fishnets.
+01:148 | Politics & Empires | 117 | 117 CE | Roman Empire at its greatest extent | Under Trajan, Rome spans from Britain to Mesopotamia.
+01:149 | Technology & Engineering | 132 | 132 CE | Zhang Heng's seismoscope | The Chinese polymath builds a device to detect distant earthquakes.
+01:150 | Science & Discovery | ~150 | c. 150 CE | Ptolemy's Almagest | The Greek astronomer's Earth-centred model of the heavens dominates astronomy for some 1,400 years.
+01:152 | Disasters & Pandemics | 165 to 180 | 165 – 180 CE | Antonine Plague | An epidemic, perhaps smallpox, spreads through the Roman Empire and kills millions.
+01:151 | Science & Discovery | ~170 | c. 170 CE | Galen's medicine | The Greek physician in Rome shapes medical thought for about 1,300 years.
+01:154 | Politics & Empires | 220 | 220 CE | The Han dynasty falls | China splits into the Three Kingdoms of Wei, Shu and Wu.
+01:155 | Wars & Conflicts | 220 to 280 | 220 – 280 CE | Three Kingdoms period | Wei, Shu and Wu fight for China; the era is later romanticised in literature.
+01:156 | Politics & Empires | 224 to 651 | 224 – 651 CE | Sasanian Empire | A Persian empire that rivals Rome and Byzantium until the Arab conquest.
+01:157 | Politics & Empires | 235 to 284 | 235 – 284 CE | Crisis of the Third Century | Plague, civil war and invasions nearly break the Roman Empire apart.
+01:158 | Politics & Empires | ~250 to ~900 | c. 250 – c. 900 CE | Classic Maya civilisation | City-states such as Tikal and Calakmul build pyramids and develop writing, astronomy and a calendar.
+01:159 | Politics & Empires | 293 | 293 CE | Diocletian's Tetrarchy | The Roman Empire is divided among four rulers to improve government.
+01:160 | Religion & Philosophy | 313 | 313 CE | Edict of Milan | Constantine and Licinius grant religious toleration, ending the persecution of Christians.
+01:161 | Politics & Empires | 320 to 550 | 320 – 550 CE | Gupta Empire | India's classical age of mathematics, astronomy and art.
+01:162 | Religion & Philosophy | 325 | 325 CE | Council of Nicaea | The first ecumenical Christian council defines core doctrine in the Nicene Creed.
+01:163 | Politics & Empires | 330 | 330 CE | Constantinople is founded | Constantine dedicates a new capital on the Bosphorus; it later becomes the Byzantine capital.
+01:164 | Wars & Conflicts | 378 | 378 CE | Battle of Adrianople | Goths destroy a Roman army and kill Emperor Valens, a blow to Roman power.
+01:165 | Religion & Philosophy | 380 | 380 CE | Christianity becomes the Roman state religion | Theodosius I's Edict of Thessalonica makes Nicene Christianity the empire's faith.
+01:166 | Politics & Empires | 395 to 1453 | 395 CE – 1453 | Byzantine Empire | The eastern Roman Empire outlives the West by nearly a thousand years.
+01:168 | Wars & Conflicts | 410 | 410 CE | Visigoths sack Rome | Alaric's army enters the city, a shock to the ancient world.
+01:167 | Science & Discovery | 415 | 415 CE | Hypatia is murdered | The Alexandrian mathematician and philosopher is killed by a mob.
+01:169 | Wars & Conflicts | ~434 to 453 | c. 434 – 453 CE | Attila and the Huns | Attila leads the Huns, raiding the Eastern Empire, Gaul and Italy until he dies in 453.
+01:170 | Politics & Empires | 476/9/4 | 4 Sep 476 CE | Fall of the Western Roman Empire | Odoacer deposes Romulus Augustulus; the traditional end of antiquity in the West.

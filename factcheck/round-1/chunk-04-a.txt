@@ -1,0 +1,96 @@
+ID | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+04:3 | Technology & Engineering | 1800 | 1800 | Volta's electric battery | Alessandro Volta invents the first chemical battery.
+04:4 | Politics & Empires | 1803 | 1803 | Louisiana Purchase | The United States buys territory from France and doubles in size.
+04:5 | Wars & Conflicts | 1803 to 1815 | 1803 – 1815 | Napoleonic Wars | France under Napoleon fights coalitions of European powers.
+04:7 | Exploration & Geography | 1804 to 1806 | 1804 – 1806 | Lewis and Clark expedition | The first US overland expedition to the Pacific coast and back.
+04:8 | Exploration & Geography | ~1804 | c. 1804 | World population reaches 1 billion | By common estimates, humanity first passes one billion around 1804.
+04:6 | Politics & Empires | 1804/12/2 | 2 Dec 1804 | Napoleon is crowned emperor | Napoleon Bonaparte crowns himself Emperor of the French in Notre-Dame.
+04:9 | Science & Discovery | 1808 | 1808 | Dalton's atomic theory | John Dalton proposes that each element is made of its own kind of atom.
+04:10 | Revolutions & Reform | 1808 to 1826 | 1808 – 1826 | Latin American wars of independence | Bolívar, San Martín and others free most of Spanish America; Brazil separates from Portugal.
+04:14 | Politics & Empires | 1814/9 to 1815/6 | Sep 1814 – Jun 1815 | Congress of Vienna | Europe's great powers redraw the map and aim to restore balance after Napoleon.
+04:11 | Disasters & Pandemics | 1815/4/10 | 10 Apr 1815 | Tambora erupts | The largest eruption in recorded history kills tens of thousands and cools the global climate.
+04:13 | Wars & Conflicts | 1815/6/18 | 18 Jun 1815 | Battle of Waterloo | Wellington and Blücher defeat Napoleon, ending the Napoleonic Wars.
+04:12 | Disasters & Pandemics | 1816 | 1816 | The Year Without a Summer | Cold and crop failures across the Northern Hemisphere follow the Tambora eruption.
+04:16 | Disasters & Pandemics | 1817 to 1824 | 1817 – 1824 | First cholera pandemic | Cholera spreads from the Ganges delta across Asia.
+04:15 | Culture & Arts | 1818 | 1818 | Frankenstein | Mary Shelley publishes a novel often seen as an early work of science fiction.
+04:17 | Exploration & Geography | 1820/1/27 | 27 Jan 1820 | Antarctica is first sighted | A Russian expedition under Bellingshausen and Lazarev sights the Antarctic mainland.
+04:18 | Revolutions & Reform | 1821 to 1832 | 1821 – 1832 | Greek War of Independence | Greeks rebel against Ottoman rule and win independence with the help of European powers.
+04:19 | Economy & Trade | 1821 | 1821 | Britain adopts the gold standard | The pound is again tied to gold, a model for later international systems.
+04:20 | Culture & Arts | 1824/5/7 | 7 May 1824 | Beethoven's Ninth Symphony | The first major symphony to include voices, ending with the "Ode to Joy".
+04:21 | Technology & Engineering | 1825/9/27 | 27 Sep 1825 | The first public steam railway | The Stockton and Darlington Railway opens in England.
+04:22 | Technology & Engineering | 1829 | 1829 | Stephenson's Rocket | The locomotive wins the Rainhill trials and sets the pattern for steam engines.
+04:24 | Religion & Philosophy | 1830/4/6 | 6 Apr 1830 | The Church of Jesus Christ of Latter-day Saints is organised | Joseph Smith founds the church in New York.
+04:23 | Science & Discovery | 1830 | 1830 | Lyell's Principles of Geology | Charles Lyell argues that Earth is shaped by slow processes over vast time.
+04:25 | Science & Discovery | 1831 | 1831 | Faraday discovers electromagnetic induction | The principle behind electric generators and transformers.
+04:26 | Science & Discovery | 1831 to 1836 | 1831 – 1836 | Darwin's voyage on the Beagle | Charles Darwin collects the evidence that leads to his theory of evolution.
+04:27 | Revolutions & Reform | 1833/8/28 | 28 Aug 1833 | Slavery Abolition Act | The British Parliament abolishes slavery across most of the empire from 1834.
+04:29 | Science & Discovery | 1838 to 1839 | 1838 – 1839 | Cell theory | Schleiden and Schwann propose that all living things are made of cells.
+04:28 | Technology & Engineering | 1839 | 1839 | Photography is announced | The daguerreotype process is made public in Paris.
+04:31 | Wars & Conflicts | 1839 to 1842 | 1839 – 1842 | First Opium War | Britain defeats Qing China; the Treaty of Nanking cedes Hong Kong.
+04:30 | Technology & Engineering | 1840/5/1 | 1 May 1840 | The Penny Black | The world's first adhesive postage stamp is issued in Britain.
+04:32 | Technology & Engineering | 1844/5/24 | 24 May 1844 | Morse's telegraph message | "What hath God wrought" travels from Washington to Baltimore.
+04:33 | Disasters & Pandemics | 1845 to 1852 | 1845 – 1852 | The Great Irish Famine | Potato blight kills about a million people and drives another million to emigrate.
+04:34 | Exploration & Geography | 1845 to 1848 | 1845 – 1848 | Franklin's lost expedition | Two British ships vanish while searching for the Northwest Passage.
+04:35 | Science & Discovery | 1846/9/23 | 23 Sep 1846 | Neptune is discovered | Predicted from mathematics, the planet is found at the predicted place.
+04:36 | Science & Discovery | 1846/10/16 | 16 Oct 1846 | Ether anaesthesia is demonstrated | William Morton shows ether can make surgery painless.
+04:38 | Religion & Philosophy | 1848/2 | Feb 1848 | The Communist Manifesto | Karl Marx and Friedrich Engels publish their call for working-class revolution.
+04:37 | Revolutions & Reform | 1848 to 1849 | 1848 – 1849 | Revolutions of 1848 | Liberal and nationalist uprisings sweep across Europe.
+04:40 | Economy & Trade | 1848 to 1855 | 1848 – 1855 | The gold rushes | Gold in California (1848) and Australia (1851) draws migrants from around the world.
+04:39 | Revolutions & Reform | 1848/7/19 | 19 Jul 1848 | Seneca Falls Convention | The first US women's rights convention calls for votes for women.
+04:42 | Wars & Conflicts | 1850 to 1864 | 1850 – 1864 | Taiping Rebellion | A civil war in China among the deadliest in history, with about 20 million dead.
+04:41 | Economy & Trade | 1851 | 1851 | The Great Exhibition | Britain shows its industry in the Crystal Palace in London.
+04:43 | Wars & Conflicts | 1853 to 1856 | 1853 – 1856 | Crimean War | Britain, France and the Ottomans fight Russia; the war highlights modern nursing.
+04:44 | Exploration & Geography | 1855 | 1855 | Livingstone reaches Victoria Falls | The Scottish missionary names the falls for the British queen.
+04:45 | Technology & Engineering | 1856 | 1856 | The Bessemer process | Cheap steel can now be made in large quantities.
+04:46 | Wars & Conflicts | 1856 to 1860 | 1856 – 1860 | Second Opium War | Britain and France force new trade concessions from Qing China.
+04:47 | Revolutions & Reform | 1857 to 1858 | 1857 – 1858 | Indian Rebellion of 1857 | A mutiny of soldiers shakes British rule; the Crown takes over from the East India Company.
+04:48 | Politics & Empires | 1858 to 1947 | 1858 – 1947 | British Raj | Direct British rule over India.
+04:51 | Technology & Engineering | 1858 to 1866 | 1858 – 1866 | The transatlantic telegraph cable | A first cable works briefly in 1858; a lasting link follows in 1866.
+04:50 | Religion & Philosophy | 1859 | 1859 | Mill's On Liberty | John Stuart Mill defends individual freedom of thought and action.
+04:49 | Science & Discovery | 1859/11/24 | 24 Nov 1859 | Darwin's On the Origin of Species | Darwin presents evolution by natural selection.
+04:54 | Revolutions & Reform | 1861/3/3 | 3 Mar 1861 | Emancipation of the Russian serfs | Tsar Alexander II frees about 23 million serfs.
+04:53 | Politics & Empires | 1861/3/17 | 17 Mar 1861 | Kingdom of Italy proclaimed | Italy is unified under Victor Emmanuel II.
+04:52 | Wars & Conflicts | 1861/4/12 to 1865/4/9 | 12 Apr 1861 – 9 Apr 1865 | American Civil War | The Union defeats the Confederacy; slavery is ended.
+04:55 | Science & Discovery | ~1862 | c. 1862 | Germ theory of disease | Louis Pasteur's experiments disprove spontaneous generation and link microbes to disease.
+04:56 | Revolutions & Reform | 1863/1/1 | 1 Jan 1863 | Emancipation Proclamation | Lincoln declares enslaved people in Confederate territory free.
+04:57 | Religion & Philosophy | 1863 | 1863 | Bahá'u'lláh declares his mission | The founder of the Bahá'í Faith makes his announcement in Baghdad.
+04:59 | Science & Discovery | 1865 | 1865 | Maxwell's equations | James Clerk Maxwell unifies electricity, magnetism and light.
+04:58 | Revolutions & Reform | 1865/12/6 | 6 Dec 1865 | The 13th Amendment | The US Constitution is amended to abolish slavery.
+04:60 | Science & Discovery | 1866 | 1866 | Mendel's laws of inheritance | Gregor Mendel's pea experiments reveal the basic rules of heredity.
+04:61 | Science & Discovery | 1867 | 1867 | Lister's antiseptic surgery | Joseph Lister uses carbolic acid to prevent surgical infection.
+04:62 | Religion & Philosophy | 1867 | 1867 | Marx's Das Kapital | Volume I analyses capitalism and shapes socialist movements.
+04:63 | Revolutions & Reform | 1868 to 1912 | 1868 – 1912 | Meiji Restoration | Japan ends the shogunate and modernises rapidly under Emperor Meiji.
+04:65 | Technology & Engineering | 1869/5/10 | 10 May 1869 | US transcontinental railroad | The last spike is driven at Promontory Summit, Utah.
+04:66 | Science & Discovery | 1869 | 1869 | Mendeleev's periodic table | Dmitri Mendeleev arranges the elements by atomic weight and predicts new ones.
+04:64 | Technology & Engineering | 1869/11/17 | 17 Nov 1869 | The Suez Canal opens | A sea route links the Mediterranean to the Red Sea.
+04:67 | Wars & Conflicts | 1870 to 1871 | 1870 – 1871 | Franco-Prussian War | Prussia defeats France and German unification follows.
+04:84 | Economy & Trade | ~1870 to ~1914 | c. 1870 – c. 1914 | Second Industrial Revolution | Steel, electricity, chemicals and mass production transform economies.
+04:68 | Politics & Empires | 1871/1/18 | 18 Jan 1871 | The German Empire is proclaimed | Wilhelm I is declared Kaiser at Versailles.
+04:69 | Revolutions & Reform | 1871 | 1871 | Paris Commune | Radicals briefly rule Paris before the government crushes them.
+04:70 | Disasters & Pandemics | 1871/10/8 | 8 Oct 1871 | Great Chicago Fire | A fire destroys much of the city and leaves 100,000 people homeless.
+04:71 | Culture & Arts | 1874/4/15 | 15 Apr 1874 | First Impressionist exhibition | Monet, Renoir, Degas and others show in Paris.
+04:72 | Technology & Engineering | 1876/3/7 | 7 Mar 1876 | Alexander Graham Bell patents the telephone | Voice is carried over wires.
+04:73 | Technology & Engineering | 1879 | 1879 | Edison's practical light bulb | Thomas Edison and others develop a long-lasting incandescent lamp.
+04:75 | Science & Discovery | 1882/3/24 | 24 Mar 1882 | Koch identifies the tuberculosis bacterium | Robert Koch proves that a microbe causes TB.
+04:74 | Technology & Engineering | 1882/9/4 | 4 Sep 1882 | Pearl Street Station | Edison opens the first commercial central power plant in New York.
+04:76 | Disasters & Pandemics | 1883/8/27 | 27 Aug 1883 | Krakatoa erupts | The eruption and tsunamis kill about 36,000 people; the sound is heard thousands of kilometres away.
+04:78 | Exploration & Geography | 1884/10/13 | 13 Oct 1884 | Prime meridian set at Greenwich | The International Meridian Conference adopts it for time and maps.
+04:77 | Politics & Empires | 1884/11 to 1885/2 | Nov 1884 – Feb 1885 | Berlin Conference | European powers set rules for the colonisation of Africa during the Scramble for Africa.
+04:79 | Revolutions & Reform | 1885/12/28 | 28 Dec 1885 | Indian National Congress founded | The party becomes the main vehicle for Indian independence.
+04:80 | Technology & Engineering | 1886/1/29 | 29 Jan 1886 | Benz Patent-Motorwagen | Karl Benz patents the first practical petrol-powered car.
+04:81 | Revolutions & Reform | 1888/5/13 | 13 May 1888 | Brazil abolishes slavery | The Golden Law ends slavery, the last country in the Americas to do so.
+04:82 | Technology & Engineering | 1889/3/31 | 31 Mar 1889 | The Eiffel Tower | Gustave Eiffel's iron tower opens for the Paris Exposition.
+04:83 | Economy & Trade | 1890/7/2 | 2 Jul 1890 | Sherman Antitrust Act | The US begins to regulate monopolies.
+04:85 | Revolutions & Reform | 1893/9/19 | 19 Sep 1893 | New Zealand grants women the vote | The first self-governing country to give women the right to vote in national elections.
+04:86 | Science & Discovery | 1895/11/8 | 8 Nov 1895 | Röntgen discovers X-rays | The first medical imaging technology.
+04:87 | Culture & Arts | 1895/12/28 | 28 Dec 1895 | The Lumière brothers screen films | The first public paid film screening in Paris.
+04:89 | Culture & Arts | 1896/4/6 | 6 Apr 1896 | First modern Olympic Games | Athens hosts the revived Games.
+04:88 | Science & Discovery | 1896 | 1896 | Becquerel finds radioactivity | Henri Becquerel discovers rays from uranium.
+04:90 | Science & Discovery | 1897 | 1897 | J. J. Thomson discovers the electron | The first subatomic particle is identified.
+04:91 | Religion & Philosophy | 1897/8/29 | 29 Aug 1897 | First Zionist Congress | Held in Basel; it launches the political Zionist movement.
+04:92 | Science & Discovery | 1898 | 1898 | The Curies discover polonium and radium | Marie and Pierre Curie research radioactivity.
+04:93 | Science & Discovery | 1899 | 1899 | Freud's The Interpretation of Dreams | Sigmund Freud's book founds psychoanalysis.
+04:94 | Wars & Conflicts | 1899 to 1902 | 1899 – 1902 | Second Boer War | Britain defeats the Boer republics in southern Africa.
+04:95 | Wars & Conflicts | 1899 to 1901 | 1899 – 1901 | Boxer Rebellion | An anti-foreign uprising in China is crushed by an eight-nation alliance.
+04:96 | Science & Discovery | 1900/12/14 | 14 Dec 1900 | Planck's quantum hypothesis | Max Planck proposes that energy is emitted in discrete packets.
+04:97 | Technology & Engineering | 1901/12/12 | 12 Dec 1901 | Marconi's transatlantic radio signal | The first radio signal sent across the Atlantic.

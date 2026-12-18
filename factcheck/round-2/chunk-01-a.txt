@@ -1,0 +1,89 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+01:6 | original | Technology & Engineering | ~-3300000 | c. 3,300,000 BCE | Earliest known stone tools | Crude flaked tools from Lomekwi 3 in Kenya are about 3.3 million years old, older than the genus Homo.
+01:7 | original | Technology & Engineering | ~-2600000 | c. 2,600,000 BCE | Oldowan toolmaking | Simple stone choppers and flakes appear in East Africa, for example at Gona in Ethiopia.
+01:8 | original | Exploration & Geography | ~-1800000 | c. 1,800,000 BCE | Homo erectus spreads beyond Africa | Fossils at Dmanisi in Georgia show early humans in Eurasia about 1.8 million years ago.
+01:9 | original | Technology & Engineering | ~-1000000 | c. 1,000,000 BCE | Humans begin using fire | Burnt remains at Wonderwerk Cave in South Africa are about 1 million years old; regular hearths come later.
+01:10 | original | Exploration & Geography | ~-300000 | c. 300,000 BCE | Homo sapiens appears | Fossils from Jebel Irhoud in Morocco, about 300,000 years old, are the oldest known Homo sapiens.
+01:11 | original | Disasters & Pandemics | ~-72000 | c. 72,000 BCE | Toba supervolcano erupts | One of the largest eruptions of the last 2 million years, in Sumatra, about 74,000 years ago.
+01:12 | original | Exploration & Geography | ~-65000 | c. 65,000 BCE | Modern humans spread across Eurasia | The main dispersal of Homo sapiens out of Africa, about 70,000 to 60,000 years ago.
+01:13 | original | Exploration & Geography | ~-50000 | c. 50,000 BCE | Humans reach Australia | People cross to Sahul (Australia and New Guinea); some sites suggest arrival up to 65,000 years ago.
+01:14 | EDITED R1 | Culture & Arts | ~-49000 | c. 49,000 BCE | Earliest known figurative art | A scene of a pig and human-like figures in Leang Karampuang cave, Sulawesi, is at least 51,200 years old.
+01:15 | original | Culture & Arts | ~-40000 | c. 40,000 BCE | Earliest known musical instruments | Bone and ivory flutes from caves in the Swabian Jura, Germany, are about 40,000 years old.
+01:16 | original | Culture & Arts | ~-33000 | c. 33,000 BCE | Chauvet Cave paintings | Animal paintings in a French cave, made in two phases between about 37,000 and 28,000 years ago.
+01:17 | original | Exploration & Geography | ~-21000 | c. 21,000 BCE | Last Glacial Maximum | Ice sheets reach their greatest extent about 26,000 to 20,000 years ago; sea level is about 120 m lower.
+01:18 | original | Technology & Engineering | ~-18000 | c. 18,000 BCE | Earliest pottery | Fired clay vessels from Xianrendong Cave in China are about 20,000 years old.
+01:20 | original | Exploration & Geography | ~-16000 | c. 16,000 BCE | People settle the Americas | Humans spread into the Americas; footprints at White Sands, New Mexico, may be 21,000 to 23,000 years old.
+01:19 | original | Culture & Arts | ~-15000 | c. 15,000 BCE | Lascaux cave paintings | A painted cave in France, about 17,000 years old, famed for its bulls and horses.
+01:21 | original | Technology & Engineering | ~-12000 | c. 12,000 BCE | Dogs are domesticated | The first domesticated animal; the oldest clear dog burials are about 14,000 years old, and genetics may point earlier.
+01:22 | original | Exploration & Geography | ~-9700 | c. 9,700 BCE | The Ice Age ends and the Holocene begins | The current warm epoch starts about 11,700 years ago; glaciers retreat and seas rise.
+01:23 | original | Religion & Philosophy | ~-9500 | c. 9,500 BCE | Göbekli Tepe is built | Hunter-gatherers raise carved stone pillar enclosures in southeast Turkey, the oldest known monumental architecture.
+01:24 | original | Technology & Engineering | ~-9500 | c. 9,500 BCE | Agriculture begins | Farming starts in the Fertile Crescent with wheat, barley and pulses, the start of the Neolithic Revolution.
+01:25 | original | Politics & Empires | ~-8000 | c. 8,000 BCE | Jericho becomes a walled town | One of the oldest continuously settled places on Earth, with a stone wall and tower.
+01:28 | original | Politics & Empires | ~-7100 to ~-5700 | c. 7,100 – c. 5,700 BCE | Çatalhöyük | A large Neolithic town in Anatolia; its houses are entered by roof hatches and share walls.
+01:26 | original | Technology & Engineering | ~-7000 | c. 7,000 BCE | Maize is domesticated | Farmers in southern Mexico breed maize from the wild grass teosinte.
+01:27 | original | Technology & Engineering | ~-7000 | c. 7,000 BCE | Rice is domesticated | Rice cultivation develops in the Yangtze River valley in China.
+01:171 | NEW R1 | Technology & Engineering | ~-7000 | c. 7,000 BCE | Farming begins at Mehrgarh | Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle, in the first farming village in South Asia.
+01:29 | original | Exploration & Geography | ~-6200 | c. 6,200 BCE | Doggerland is drowned | Rising seas flood the land that linked Britain to Europe; the Storegga tsunami strikes about the same time.
+01:30 | original | Technology & Engineering | ~-5000 | c. 5,000 BCE | Copper smelting begins | Metallurgy appears in the Balkans and the Near East.
+01:172 | NEW R1 | Culture & Arts | ~-5000 to ~-3000 | c. 5,000 – c. 3,000 BCE | Yangshao culture | Neolithic millet farmers along China's Yellow River build villages and make painted pottery.
+01:31 | original | Exploration & Geography | ~-3500 | c. 3,500 BCE | The Green Sahara ends | The African Humid Period ends and grassland gives way to the world's largest hot desert.
+01:33 | original | Technology & Engineering | ~-3500 | c. 3,500 BCE | The wheel is invented | Wheeled vehicles appear around Mesopotamia, the Caucasus and Europe; the Ljubljana Marshes wheel dates to about 3150 BCE.
+01:34 | original | Politics & Empires | ~-3500 | c. 3,500 BCE | First cities arise in Sumer | Uruk and other city-states rise in southern Mesopotamia, the first large urban centres.
+01:35 | EDITED R1 | Culture & Arts | ~-3300 | c. 3,300 BCE | Writing emerges in Sumer | Proto-cuneiform tablets from Uruk record goods and rations; with early Egyptian signs, among the earliest known writing.
+01:36 | EDITED R1 | Technology & Engineering | ~-3300 | c. 3,300 BCE | The Bronze Age begins | Copper alloyed with arsenic and later tin makes bronze, which spreads widely in the Near East.
+01:37 | original | Politics & Empires | ~-3300 to ~-1300 | c. 3,300 – c. 1,300 BCE | Indus Valley Civilisation | Harappa and Mohenjo-daro: planned cities with drains; the mature phase is about 2600 to 1900 BCE.
+01:38 | original | Culture & Arts | ~-3200 | c. 3,200 BCE | Egyptian hieroglyphs | The earliest hieroglyphic writing appears in Egypt, for example on tomb labels at Abydos.
+01:39 | original | Politics & Empires | ~-3100 | c. 3,100 BCE | Egypt is unified | Narmer (Menes) joins Upper and Lower Egypt, starting the pharaonic state.
+01:40 | original | Technology & Engineering | ~-3000 | c. 3,000 BCE | Stonehenge begins | The first earthwork enclosure is dug in England; the large sarsen stones are raised about 2500 BCE.
+01:41 | original | Politics & Empires | ~-3000 to ~-1800 | c. 3,000 – c. 1,800 BCE | Norte Chico (Caral) civilisation | A complex society on the coast of Peru with monumental platform mounds, among the oldest in the Americas.
+01:66 | EDITED R1 | Exploration & Geography | ~-3000 to ~1000 | c. 3,000 BCE – c. 1000 | Bantu expansion | Bantu-speaking peoples spread from West-Central Africa across central, eastern and southern Africa over thousands of years.
+01:173 | NEW R1 | Exploration & Geography | ~-3000 | c. 3,000 BCE | Austronesian expansion begins | Austronesian-speaking farmers leave Taiwan and start to spread across the Philippines, Indonesia and later the Pacific and Madagascar.
+01:42 | original | Politics & Empires | ~-2700 to ~-1450 | c. 2,700 – c. 1,450 BCE | Minoan civilisation | A palace culture on Crete centred on Knossos; Europe's first advanced Bronze Age society.
+01:43 | original | Politics & Empires | -2686 to -2181 | 2,686 – 2,181 BCE | Old Kingdom of Egypt | The age of the pyramid builders.
+01:44 | original | Technology & Engineering | ~-2560 | c. 2,560 BCE | Great Pyramid of Giza | Pharaoh Khufu's tomb, built about 2600 to 2560 BCE, is the tallest human-made structure for some 3,800 years.
+01:174 | NEW R1 | Politics & Empires | ~-2500 to ~-1500 | c. 2,500 – c. 1,500 BCE | Kingdom of Kerma | A powerful Nubian kingdom in Sudan, centred on Kerma, trades with and rivals Middle Kingdom Egypt.
+01:47 | original | Politics & Empires | -2334 to -2154 | 2,334 – 2,154 BCE | Akkadian Empire | Sargon of Akkad unites the city-states of Mesopotamia, creating one of the first empires.
+01:48 | original | Culture & Arts | ~-2285 | c. 2,285 BCE | Enheduanna, the first named author | A priestess of Ur composes hymns to the goddess Inanna.
+01:45 | original | Disasters & Pandemics | ~-2200 | c. 2,200 BCE | The 4.2 kiloyear drought | A severe, long drought across Africa and Asia coincides with the collapse of the Akkadian Empire and Egypt's Old Kingdom.
+01:46 | original | Technology & Engineering | ~-2200 | c. 2,200 BCE | Modern domestic horses appear | The domestic horse lineage spreads from the Eurasian steppe, enabling chariots and later cavalry.
+01:49 | original | Politics & Empires | ~-2100 | c. 2,100 BCE | Code of Ur-Nammu | The oldest known surviving law code, from the Sumerian city of Ur.
+01:50 | original | Culture & Arts | ~-2100 | c. 2,100 BCE | Epic of Gilgamesh | Sumerian poems about the king of Uruk, the earliest great work of literature.
+01:175 | NEW R1 | Politics & Empires | ~-1900 to ~-1500 | c. 1,900 – c. 1,500 BCE | Erlitou culture | An early Bronze Age state in China's Yellow River valley with palaces and bronze casting, often linked to the Xia dynasty.
+01:51 | original | Politics & Empires | ~-1754 | c. 1,754 BCE | Code of Hammurabi | The Babylonian king has 282 laws inscribed on a stone stele.
+01:54 | original | Politics & Empires | ~-1650 to ~-1180 | c. 1,650 – c. 1,180 BCE | Hittite Empire | An Anatolian kingdom centred on Hattusa that rivals Egypt.
+01:52 | original | Disasters & Pandemics | ~-1600 | c. 1,600 BCE | Minoan eruption of Thera | A huge volcanic eruption on Santorini devastates the Aegean; its date, about 1600 BCE, is debated.
+01:53 | original | Politics & Empires | ~-1600 to -1046 | c. 1,600 – 1,046 BCE | Shang dynasty | China's first dynasty with written records: oracle bones, bronze casting and chariots.
+01:55 | original | Politics & Empires | ~-1600 to ~-1100 | c. 1,600 – c. 1,100 BCE | Mycenaean Greece | Palace-based Bronze Age Greece of Mycenae and Pylos, which used the Linear B script.
+01:56 | original | Politics & Empires | -1550 to -1070 | 1,550 – 1,070 BCE | New Kingdom of Egypt | Egypt's imperial age under Thutmose III, Hatshepsut, Akhenaten and Ramesses II.
+01:57 | original | Religion & Philosophy | ~-1500 | c. 1,500 BCE | The Rigveda is composed | Vedic hymns in Sanskrit, a foundational text of Hinduism, composed about 1500 to 1200 BCE.
+01:58 | original | Religion & Philosophy | ~-1350 | c. 1,350 BCE | Akhenaten promotes the worship of Aten | The pharaoh imposes the cult of the sun disk, often called the first attempt at state monotheism.
+01:59 | original | Wars & Conflicts | -1274 | 1,274 BCE | Battle of Kadesh | Ramesses II of Egypt fights the Hittites in one of the largest chariot battles ever recorded.
+01:60 | EDITED R1 | Politics & Empires | ~-1259 | c. 1,259 BCE | Egyptian-Hittite peace treaty | One of the earliest known surviving international peace treaties, with texts in Egyptian and Akkadian.
+01:61 | original | Politics & Empires | ~-1200 | c. 1,200 BCE | Late Bronze Age collapse | Many Mediterranean and Near Eastern states fall within decades, amid invasions, drought and unrest.
+01:62 | original | Technology & Engineering | ~-1200 | c. 1,200 BCE | The Iron Age begins | Ironworking spreads across the Near East and Mediterranean, replacing bronze for tools and weapons.
+01:63 | original | Politics & Empires | ~-1200 to ~-400 | c. 1,200 – c. 400 BCE | Olmec civilisation | Mesoamerica's earliest major culture, known for colossal stone heads.
+01:64 | original | Culture & Arts | ~-1050 | c. 1,050 BCE | The Phoenician alphabet | Phoenician scribes use a 22-letter consonant alphabet, the ancestor of the Greek and Latin alphabets.
+01:68 | original | Politics & Empires | -1046 to -256 | 1,046 – 256 BCE | Zhou dynasty | China's longest-lasting dynasty; it develops the idea of the Mandate of Heaven.
+01:69 | EDITED R1 | Politics & Empires | -911 to -609 | 911 – 609 BCE | Neo-Assyrian Empire | A militarised empire ruled from Assur, Nimrud and later Nineveh that dominates the Near East and briefly takes Egypt.
+01:65 | EDITED R1 | Exploration & Geography | ~-900 | c. 900 BCE | Polynesian ancestors reach Tonga and Samoa | Lapita seafarers, who reached Vanuatu and Fiji by about 1000 BCE, settle Tonga and Samoa.
+01:176 | NEW R1 | Religion & Philosophy | ~-900 to ~-200 | c. 900 – c. 200 BCE | Chavín de Huántar | A temple centre in the Peruvian Andes spreads a shared religious art style across much of ancient Peru.
+01:70 | original | Politics & Empires | -814 | 814 BCE | Carthage is founded | Phoenician settlers from Tyre found the city in North Africa (traditional date).
+01:71 | original | Culture & Arts | -776 | 776 BCE | First recorded Olympic Games | Held at Olympia in Greece; the traditional start of Greek chronology.
+01:95 | original | Religion & Philosophy | -770 to -221 | 770 – 221 BCE | Hundred Schools of Thought | Confucianism, Daoism, Legalism and Mohism emerge in China.
+01:72 | original | Politics & Empires | -753 | 753 BCE | Rome is founded | The traditional date for the founding of Rome by Romulus.
+01:73 | original | Culture & Arts | ~-750 | c. 750 BCE | Homer's Iliad and Odyssey | Epic poems of the Trojan War and Odysseus' voyage, composed or written down about the 8th century BCE.
+01:74 | original | Politics & Empires | ~-744 to -656 | c. 744 – 656 BCE | Kushite pharaohs rule Egypt | The Nubian 25th Dynasty, begun by King Piye, governs Egypt.
+01:75 | original | Politics & Empires | -626 to -539 | 626 – 539 BCE | Neo-Babylonian Empire | Nebuchadnezzar II rebuilds Babylon and conquers Jerusalem.
+01:76 | original | Wars & Conflicts | -612 | 612 BCE | Fall of Nineveh | Babylonians and Medes destroy the Assyrian capital, effectively ending the Neo-Assyrian Empire.
+01:77 | original | Economy & Trade | ~-600 | c. 600 BCE | First coins | Lydia in modern Turkey issues stamped electrum coins, the earliest known coinage.
+01:78 | original | Exploration & Geography | ~-600 | c. 600 BCE | Phoenicians sail around Africa | Herodotus reports a voyage ordered by Pharaoh Necho II; historians debate whether it happened.
+01:83 | original | Religion & Philosophy | ~-599 to ~-527 | c. 599 – c. 527 BCE | Mahavira | The Jain tradition's 24th Tirthankara teaches non-violence (traditional dates).
+01:79 | original | Religion & Philosophy | -586 | 586 BCE | Babylonian exile of the Judeans | Nebuchadnezzar destroys Solomon's Temple and deports Jerusalem's elite to Babylon.
+01:80 | original | Science & Discovery | -585/5/28 | 28 May 585 BCE | Thales and the eclipse | The Greek philosopher is said to have predicted a solar eclipse and sought natural causes for events.
+01:81 | original | Religion & Philosophy | ~-563 to ~-483 | c. 563 – c. 483 BCE | The Buddha | Siddhartha Gautama founds Buddhism in northern India; these are traditional dates, and some scholars date him later.
+01:82 | original | Religion & Philosophy | -551 to -479 | 551 – 479 BCE | Confucius | The Chinese thinker's teachings on ethics and government shape East Asian society for 2,500 years.
+01:85 | EDITED R1 | Politics & Empires | -550 to -330 | 550 – 330 BCE | Achaemenid Persian Empire | Cyrus the Great founds an empire that his successors extend from Egypt to the Indus, the largest yet seen.
+01:86 | original | Wars & Conflicts | -539 | 539 BCE | Persia takes Babylon | Cyrus the Great conquers Babylon and lets exiled peoples, including the Judeans, return home.
+01:84 | original | Science & Discovery | ~-530 | c. 530 BCE | Pythagoras and the Pythagoreans | Greek school that studies number, music and geometry, including the theorem named for him.
+01:87 | original | Politics & Empires | -509 to -27 | 509 – 27 BCE | Roman Republic | Rome overthrows its kings and is governed by elected magistrates and the Senate.
+01:88 | original | Revolutions & Reform | -508 | 508 BCE | Athenian democracy | Cleisthenes' reforms create one of the first democracies, with an assembly of citizens.

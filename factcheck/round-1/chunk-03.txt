@@ -1,0 +1,110 @@
+ID | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+03:15 | Economy & Trade | ~1493 | c. 1493 | The Columbian Exchange | Crops, animals, people and diseases move between the Americas and the Old World.
+03:3 | Exploration & Geography | 1500/4/22 | 22 Apr 1500 | Cabral reaches Brazil | A Portuguese fleet lands on the coast of Brazil and claims it for Portugal.
+03:14 | Economy & Trade | ~1500 to 1867 | c. 1500 – 1867 | Transatlantic slave trade | About 12.5 million Africans are shipped to the Americas; roughly 10.7 million survive the voyage.
+03:71 | Politics & Empires | 1501 to 1736 | 1501 – 1736 | Safavid Empire | The Persian dynasty makes Twelver Shia Islam Iran's state religion.
+03:6 | Culture & Arts | ~1503 to ~1519 | c. 1503 – c. 1519 | Leonardo paints the Mona Lisa | Leonardo da Vinci works on the portrait now in the Louvre.
+03:4 | Exploration & Geography | 1507 | 1507 | Waldseemüller map names America | The German map is the first to label the New World as America.
+03:7 | Culture & Arts | 1508 to 1512 | 1508 – 1512 | Michelangelo paints the Sistine Chapel ceiling | The fresco cycle includes The Creation of Adam.
+03:5 | Exploration & Geography | 1513 | 1513 | Balboa sights the Pacific | Vasco Núñez de Balboa crosses Panama and becomes the first European to see the Pacific from the Americas.
+03:8 | Religion & Philosophy | 1517/10/31 | 31 Oct 1517 | Luther's Ninety-five Theses | Martin Luther's challenge to the Church starts the Protestant Reformation.
+03:10 | Wars & Conflicts | 1519 to 1521 | 1519 – 1521 | Cortés conquers the Aztec Empire | Spanish forces and Indigenous allies take Tenochtitlan in August 1521.
+03:12 | Exploration & Geography | 1519/9/20 to 1522/9/6 | 20 Sep 1519 – 6 Sep 1522 | Magellan-Elcano circumnavigation | The first voyage around the world; Magellan dies in the Philippines and Elcano completes it.
+03:9 | Politics & Empires | 1520 to 1566 | 1520 – 1566 | Suleiman the Magnificent | The Ottoman sultan rules at the height of imperial power, expanding into Hungary and North Africa.
+03:11 | Disasters & Pandemics | 1520 to 1600 | 1520 – 1600 | Old World diseases devastate the Americas | Smallpox, measles and other diseases kill a large share of Indigenous peoples.
+03:70 | Politics & Empires | ~1526 to 1857 | c. 1526 – 1857 | Mughal Empire | Babur founds the empire; Akbar, Shah Jahan and Aurangzeb rule at its height.
+03:13 | Wars & Conflicts | 1532 to 1533 | 1532 – 1533 | Pizarro conquers the Inca Empire | Spanish troops capture Atahualpa at Cajamarca in November 1532.
+03:16 | Religion & Philosophy | 1534 | 1534 | English Reformation | The Act of Supremacy makes Henry VIII head of the Church of England.
+03:17 | Religion & Philosophy | 1536 | 1536 | Calvin's Institutes | John Calvin publishes his systematic Protestant theology in Basel.
+03:18 | Religion & Philosophy | 1540 | 1540 | Jesuits approved | Pope Paul III approves the Society of Jesus, a key force of the Catholic Counter-Reformation.
+03:19 | Science & Discovery | 1543 | 1543 | Copernicus's Sun-centred model | On the Revolutions of the Heavenly Spheres puts the Sun, not Earth, at the centre.
+03:20 | Science & Discovery | 1543 | 1543 | Vesalius's anatomy | De humani corporis fabrica corrects ancient errors using human dissection.
+03:21 | Economy & Trade | 1545 | 1545 | Silver is found at Potosí | Bolivia's silver mountain funds Spain's empire and feeds the global economy.
+03:22 | Disasters & Pandemics | 1556/1/23 | 23 Jan 1556 | Shaanxi earthquake | Believed to be the deadliest earthquake in history, it kills an estimated 830,000 people in China.
+03:23 | Economy & Trade | 1565 | 1565 | Manila galleons link Asia and the Americas | Silver flows across the Pacific to buy Chinese goods.
+03:24 | Revolutions & Reform | 1568 to 1648 | 1568 – 1648 | Dutch Revolt | The Netherlands rebel against Spanish rule and found the Dutch Republic.
+03:25 | Science & Discovery | 1569 | 1569 | Mercator projection | The Flemish cartographer's map helps sailors steer by constant compass bearings.
+03:26 | Wars & Conflicts | 1571/10/7 | 7 Oct 1571 | Battle of Lepanto | A Holy League fleet defeats the Ottoman navy.
+03:27 | Science & Discovery | 1572 | 1572 | Tycho Brahe's supernova | A new star shows that the heavens are not unchanging.
+03:30 | Exploration & Geography | ~1582 | c. 1582 | Russia begins to conquer Siberia | Yermak's campaign opens the way for Russian expansion to the Pacific.
+03:28 | Technology & Engineering | 1582/10/4 | 4 Oct 1582 | The Gregorian calendar | Pope Gregory XIII corrects the Julian calendar; Catholic countries skip ten days.
+03:29 | Wars & Conflicts | 1588 | 1588 | The Spanish Armada is defeated | English and Dutch ships and storms defeat Philip II's invasion fleet.
+03:37 | Culture & Arts | ~1588 to ~1672 | c. 1588 – c. 1672 | Dutch Golden Age | The Dutch Republic leads Europe in trade, science and art, from Rembrandt to Vermeer.
+03:31 | Culture & Arts | ~1590 to ~1613 | c. 1590 – c. 1613 | Shakespeare's plays | England's greatest dramatist writes Hamlet, Macbeth, King Lear and some three dozen other plays.
+03:32 | Wars & Conflicts | 1592 to 1598 | 1592 – 1598 | Imjin War | Japan invades Korea twice; Admiral Yi Sun-sin's ships defeat Japanese fleets.
+03:45 | Culture & Arts | ~1600 | c. 1600 | Opera is born | Jacopo Peri's Euridice of 1600 is among the earliest surviving operas.
+03:33 | Wars & Conflicts | 1600/10/21 | 21 Oct 1600 | Battle of Sekigahara | Tokugawa Ieyasu wins control of Japan.
+03:35 | Economy & Trade | 1600/12/31 | 31 Dec 1600 | British East India Company chartered | The merchant company later rules large parts of India.
+03:36 | Economy & Trade | 1602 | 1602 | Dutch East India Company (VOC) | One of the first companies to issue publicly tradable shares, on the Amsterdam exchange.
+03:34 | Politics & Empires | 1603 to 1868 | 1603 – 1868 | Tokugawa shogunate | About 250 years of peace in Edo-period Japan under strict control of foreign contact.
+03:43 | Culture & Arts | 1605 | 1605 | Don Quixote | Cervantes publishes the novel often called the first modern European novel.
+03:38 | Exploration & Geography | 1607 | 1607 | Jamestown is founded | The first permanent English colony in North America, in Virginia.
+03:39 | Exploration & Geography | 1608 | 1608 | Quebec is founded | Samuel de Champlain establishes the base of New France.
+03:40 | Technology & Engineering | 1608 | 1608 | The telescope is invented | Dutch spectacle-maker Hans Lippershey applies for a patent; Galileo builds his own in 1609.
+03:41 | Science & Discovery | 1609 to 1619 | 1609 – 1619 | Kepler's laws of planetary motion | The planets move in ellipses with the Sun at one focus.
+03:42 | Science & Discovery | 1610 | 1610 | Galileo's telescope discoveries | He sees the moons of Jupiter, the phases of Venus and mountains on the Moon.
+03:44 | Religion & Philosophy | 1611 | 1611 | King James Bible | The English translation shapes the language and religion for centuries.
+03:48 | Wars & Conflicts | 1618 to 1648 | 1618 – 1648 | Thirty Years' War | A religious and political war devastates Central Europe and kills millions.
+03:46 | Exploration & Geography | 1620 | 1620 | Mayflower Pilgrims reach New England | English Separatists found Plymouth Colony.
+03:47 | Science & Discovery | 1620 | 1620 | Bacon's Novum Organum | Francis Bacon argues for knowledge built on observation and experiment.
+03:49 | Science & Discovery | 1628 | 1628 | Harvey explains blood circulation | William Harvey shows that the heart pumps blood around the body.
+03:56 | Culture & Arts | 1632 to 1653 | 1632 – 1653 | The Taj Mahal | Shah Jahan builds a white marble tomb for his wife Mumtaz Mahal at Agra.
+03:50 | Economy & Trade | 1637 | 1637 | Tulip mania | Dutch speculation drives tulip bulb prices to extreme highs before a crash in February 1637.
+03:51 | Religion & Philosophy | 1637 | 1637 | Descartes's Discourse on the Method | René Descartes argues for reason and doubt as the basis of knowledge: "I think, therefore I am."
+03:52 | Exploration & Geography | 1642 | 1642 | Abel Tasman sights Tasmania and New Zealand | The Dutch navigator's voyage shows the outline of the southern lands.
+03:53 | Wars & Conflicts | 1642 to 1651 | 1642 – 1651 | English Civil Wars | Parliament defeats the king; England briefly becomes a republic.
+03:55 | Politics & Empires | 1644 to 1912 | 1644 – 1912 | Qing dynasty | Manchu rulers expand China to its largest extent; the last imperial dynasty.
+03:57 | Politics & Empires | 1648/10/24 | 24 Oct 1648 | Peace of Westphalia | Treaties end the Thirty Years' War and set out the idea of sovereign states.
+03:54 | Revolutions & Reform | 1649/1/30 | 30 Jan 1649 | Charles I is executed | England's king is tried and beheaded by Parliament.
+03:59 | Technology & Engineering | 1656 | 1656 | Huygens builds the pendulum clock | Christiaan Huygens makes the first accurate pendulum clock.
+03:60 | Science & Discovery | 1660 | 1660 | The Royal Society is founded | A London society for experimental science with the motto "Nullius in verba".
+03:61 | Disasters & Pandemics | 1665 to 1666 | 1665 – 1666 | Great Plague of London | Plague kills roughly a fifth of London's people.
+03:62 | Disasters & Pandemics | 1666/9/2 | 2 Sep 1666 | Great Fire of London | A fire destroys much of the medieval city.
+03:63 | Science & Discovery | 1676 | 1676 | Leeuwenhoek sees microbes | Using handmade microscopes, he describes bacteria and protozoa.
+03:64 | Revolutions & Reform | 1680 | 1680 | Pueblo Revolt | Pueblo peoples drive Spanish colonists out of New Mexico.
+03:66 | Wars & Conflicts | 1683/9/12 | 12 Sep 1683 | Battle of Vienna | A Polish-Habsburg force relieves the city, halting the Ottoman advance into Europe.
+03:72 | Culture & Arts | 1685 to 1750 | 1685 – 1750 | Johann Sebastian Bach | The German composer perfects Baroque counterpoint; his lifetime is shown.
+03:65 | Science & Discovery | 1687 | 1687 | Newton's Principia | Newton sets out the laws of motion and universal gravitation.
+03:67 | Revolutions & Reform | 1688 to 1689 | 1688 – 1689 | The Glorious Revolution | William of Orange replaces James II, and the English Bill of Rights limits the crown.
+03:68 | Religion & Philosophy | 1689 | 1689 | Locke's Two Treatises of Government | John Locke argues for natural rights and government by consent.
+03:69 | Economy & Trade | 1694 | 1694 | The Bank of England is founded | A central bank that helps Britain finance its wars and empire.
+03:73 | Wars & Conflicts | 1700 to 1721 | 1700 – 1721 | Great Northern War | Russia displaces Sweden as the leading Baltic power.
+03:74 | Wars & Conflicts | 1701 to 1714 | 1701 – 1714 | War of the Spanish Succession | Europe's powers fight over the Spanish crown.
+03:76 | Science & Discovery | ~1705 | c. 1705 | Halley predicts the return of a comet | Edmond Halley uses Newton's laws to predict the comet's return in 1758.
+03:75 | Politics & Empires | 1707/5/1 | 1 May 1707 | Acts of Union | England and Scotland unite as Great Britain.
+03:77 | Technology & Engineering | 1712 | 1712 | Newcomen's steam engine | The first practical steam engine pumps water out of mines.
+03:78 | Economy & Trade | 1720 | 1720 | South Sea and Mississippi bubbles | Speculative crashes hit Britain and France.
+03:79 | Politics & Empires | 1721 to 1917 | 1721 – 1917 | Russian Empire | Peter the Great takes the title of emperor; the empire grows across northern Eurasia.
+03:80 | Science & Discovery | 1735 | 1735 | Linnaeus classifies life | Systema Naturae begins the system of ranking and naming organisms.
+03:81 | Technology & Engineering | 1735 to 1761 | 1735 – 1761 | Harrison's marine chronometers | John Harrison builds clocks that solve the problem of finding longitude at sea.
+03:85 | Culture & Arts | 1751 to 1772 | 1751 – 1772 | The Encyclopédie | Diderot and d'Alembert compile the Enlightenment's great reference work.
+03:104 | Technology & Engineering | 1752 | 1752 | The lightning rod | Benjamin Franklin's experiments lead to the lightning conductor.
+03:82 | Disasters & Pandemics | 1755/11/1 | 1 Nov 1755 | Lisbon earthquake | An earthquake and tsunami destroy the city and shake Enlightenment thought.
+03:83 | Wars & Conflicts | 1756 to 1763 | 1756 – 1763 | Seven Years' War | Fought across several continents; Britain gains Canada and much of India.
+03:86 | Culture & Arts | 1756 to 1791 | 1756 – 1791 | Wolfgang Amadeus Mozart | The Austrian composer's lifetime is shown.
+03:84 | Wars & Conflicts | 1757/6/23 | 23 Jun 1757 | Battle of Plassey | The East India Company defeats the Nawab of Bengal, a step toward British rule in India.
+03:90 | Economy & Trade | 1760 to 1840 | 1760 – 1840 | The Industrial Revolution | Mechanised factories, coal and steam transform Britain and then the world.
+03:87 | Religion & Philosophy | 1762 | 1762 | Rousseau's The Social Contract | Argues that legitimate government rests on the will of the people.
+03:88 | Technology & Engineering | 1764 | 1764 | The spinning jenny | James Hargreaves' machine multiplies the output of cotton spinners.
+03:92 | Exploration & Geography | 1768 to 1779 | 1768 – 1779 | Cook's Pacific voyages | James Cook maps Pacific coasts, lands at Botany Bay in 1770 and is killed in Hawaii in 1779.
+03:89 | Technology & Engineering | 1769 | 1769 | Watt's improved steam engine | A separate condenser makes steam engines efficient and drives the Industrial Revolution.
+03:91 | Disasters & Pandemics | 1769 to 1770 | 1769 – 1770 | Great Bengal famine | Famine kills perhaps a third of Bengal's population.
+03:93 | Politics & Empires | 1772 to 1795 | 1772 – 1795 | Partitions of Poland | Russia, Prussia and Austria divide Poland between them until it vanishes from the map.
+03:94 | Revolutions & Reform | 1773/12/16 | 16 Dec 1773 | Boston Tea Party | Colonists dump British tea into Boston Harbor to protest taxes.
+03:95 | Science & Discovery | 1774 | 1774 | Oxygen is isolated | Joseph Priestley and Carl Scheele isolate the gas; Lavoisier later names it and explains combustion.
+03:96 | Wars & Conflicts | 1775 to 1783 | 1775 – 1783 | American Revolutionary War | The thirteen colonies defeat Britain with French help.
+03:98 | Economy & Trade | 1776 | 1776 | Adam Smith's The Wealth of Nations | The book lays out the principles of free markets and the division of labour.
+03:97 | Revolutions & Reform | 1776/7/4 | 4 Jul 1776 | American Declaration of Independence | The thirteen colonies proclaim their independence from Britain.
+03:99 | Revolutions & Reform | 1780 to 1781 | 1780 – 1781 | Túpac Amaru II rebellion | An Indigenous uprising against Spanish rule in Peru.
+03:100 | Science & Discovery | 1781 | 1781 | Herschel discovers Uranus | The first planet found with a telescope.
+03:101 | Religion & Philosophy | 1781 | 1781 | Kant's Critique of Pure Reason | Immanuel Kant examines the limits and structure of human knowledge.
+03:103 | Disasters & Pandemics | 1783 | 1783 | Laki eruption | An Icelandic fissure eruption poisons livestock, causes famine and sends a haze over Europe.
+03:102 | Technology & Engineering | 1783/11/21 | 21 Nov 1783 | First human flight | A Montgolfier hot-air balloon carries two men over Paris.
+03:105 | Exploration & Geography | 1788/1/26 | 26 Jan 1788 | The First Fleet reaches Sydney Cove | British ships land convicts to found the colony in Australia.
+03:106 | Revolutions & Reform | 1789/7/14 | 14 Jul 1789 | French Revolution begins | The storming of the Bastille becomes the symbol of the Revolution.
+03:107 | Revolutions & Reform | 1789/8/26 | 26 Aug 1789 | Declaration of the Rights of Man and of the Citizen | The French Assembly proclaims liberty and equality before the law.
+03:108 | Revolutions & Reform | 1791 to 1804 | 1791 – 1804 | Haitian Revolution | Enslaved people rebel, defeat French forces and found Haiti, the first republic led by former slaves.
+03:109 | Revolutions & Reform | 1792 | 1792 | Wollstonecraft's Vindication of the Rights of Woman | An early landmark of feminist thought.
+03:111 | Technology & Engineering | 1793 | 1793 | The cotton gin | Eli Whitney's machine speeds the cleaning of cotton and fuels the expansion of slavery in the US.
+03:110 | Revolutions & Reform | 1793/9/5 to 1794/7/27 | 5 Sep 1793 – 27 Jul 1794 | Reign of Terror | Revolutionary France executes thousands, including the king and queen.
+03:112 | Science & Discovery | 1796/5/14 | 14 May 1796 | Jenner's smallpox vaccine | Edward Jenner shows that cowpox inoculation protects against smallpox.

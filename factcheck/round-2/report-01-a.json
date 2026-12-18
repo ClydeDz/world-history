@@ -1,0 +1,26 @@
+{
+  "chunk": "01-a",
+  "checked": 88,
+  "findings": [
+    {"id": "01:12", "severity": "imprecise", "field": "desc",
+     "current": "The main dispersal of Homo sapiens out of Africa, about 70,000 to 60,000 years ago.",
+     "suggested": "The main dispersal of Homo sapiens out of Africa, about 70,000 to 50,000 years ago.",
+     "confidence": "medium",
+     "reason": "Recent genetic work (Neanderthal admixture dated to about 47,000 to 45,000 years ago) puts the main dispersal nearer 60,000 to 50,000 years ago; the range is contested."},
+    {"id": "01:171", "severity": "imprecise", "field": "desc",
+     "current": "Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle, in the first farming village in South Asia.",
+     "suggested": "Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle, in one of the earliest known farming villages in South Asia.",
+     "confidence": "medium",
+     "reason": "Mehrgarh is the earliest well-documented farming site in South Asia, but 'the first' overstates what the evidence can show."},
+    {"id": "01:74", "severity": "imprecise", "field": "desc",
+     "current": "The Nubian 25th Dynasty, begun by King Piye, governs Egypt.",
+     "suggested": "The Nubian 25th Dynasty, whose king Piye conquers Egypt about 727 BCE, governs the country.",
+     "confidence": "low",
+     "reason": "King lists differ on the founder: many count Kashta as the first king of the dynasty, and Manetho starts it with Shabaka; Piye is the conqueror."},
+    {"id": "01:79", "severity": "imprecise", "field": "date",
+     "current": "-586",
+     "suggested": "~-586",
+     "confidence": "low",
+     "reason": "Scholars date the fall of Jerusalem and the destruction of the Temple to 587 or 586 BCE, so an exact year is contested."}
+  ]
+}

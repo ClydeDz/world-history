@@ -1,0 +1,15 @@
+{
+  "chunk": "04-a",
+  "checked": 67,
+  "findings": [
+    {
+      "id": "04:55",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "Louis Pasteur's experiments disprove spontaneous generation and link microbes to disease.",
+      "suggested": "Louis Pasteur's swan-neck flask experiments disprove spontaneous generation, which prepares the way for the germ theory of disease.",
+      "confidence": "medium",
+      "reason": "Pasteur's experiments of about 1859 to 1862 disproved spontaneous generation. His work and Koch's work that linked specific microbes to disease came later, from the mid-1860s to the 1870s."
+    }
+  ]
+}

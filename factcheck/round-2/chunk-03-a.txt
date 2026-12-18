@@ -1,0 +1,59 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+03:15 | original | Economy & Trade | ~1493 | c. 1493 | The Columbian Exchange | Crops, animals, people and diseases move between the Americas and the Old World.
+03:3 | original | Exploration & Geography | 1500/4/22 | 22 Apr 1500 | Cabral reaches Brazil | A Portuguese fleet lands on the coast of Brazil and claims it for Portugal.
+03:14 | original | Economy & Trade | ~1500 to 1867 | c. 1500 – 1867 | Transatlantic slave trade | About 12.5 million Africans are shipped to the Americas; roughly 10.7 million survive the voyage.
+03:71 | original | Politics & Empires | 1501 to 1736 | 1501 – 1736 | Safavid Empire | The Persian dynasty makes Twelver Shia Islam Iran's state religion.
+03:6 | original | Culture & Arts | ~1503 to ~1519 | c. 1503 – c. 1519 | Leonardo paints the Mona Lisa | Leonardo da Vinci works on the portrait now in the Louvre.
+03:4 | original | Exploration & Geography | 1507 | 1507 | Waldseemüller map names America | The German map is the first to label the New World as America.
+03:7 | original | Culture & Arts | 1508 to 1512 | 1508 – 1512 | Michelangelo paints the Sistine Chapel ceiling | The fresco cycle includes The Creation of Adam.
+03:113 | NEW R1 | Exploration & Geography | 1511 | 1511 | Portugal captures Malacca | Afonso de Albuquerque takes the Malacca Sultanate, giving Portugal control of the key strait for the Asian spice trade.
+03:5 | original | Exploration & Geography | 1513 | 1513 | Balboa sights the Pacific | Vasco Núñez de Balboa crosses Panama and becomes the first European to see the Pacific from the Americas.
+03:114 | NEW R1 | Wars & Conflicts | 1514/8/23 | 23 Aug 1514 | Battle of Chaldiran | Ottoman guns defeat the Safavid army of Shah Ismail I, which fixes a long frontier between Sunni Ottomans and Shia Iran.
+03:115 | NEW R1 | Politics & Empires | 1517 | 1517 | Ottomans conquer Mamluk Egypt | Selim I defeats the Mamluk Sultanate and takes Egypt, Syria and the Hejaz, with the holy cities of Mecca and Medina.
+03:8 | original | Religion & Philosophy | 1517/10/31 | 31 Oct 1517 | Luther's Ninety-five Theses | Martin Luther's challenge to the Church starts the Protestant Reformation.
+03:10 | original | Wars & Conflicts | 1519 to 1521 | 1519 – 1521 | Cortés conquers the Aztec Empire | Spanish forces and Indigenous allies take Tenochtitlan in August 1521.
+03:12 | original | Exploration & Geography | 1519/9/20 to 1522/9/6 | 20 Sep 1519 – 6 Sep 1522 | Magellan-Elcano circumnavigation | The first voyage around the world; Magellan dies in the Philippines and Elcano completes it.
+03:9 | original | Politics & Empires | 1520 to 1566 | 1520 – 1566 | Suleiman the Magnificent | The Ottoman sultan rules at the height of imperial power, expanding into Hungary and North Africa.
+03:11 | original | Disasters & Pandemics | 1520 to 1600 | 1520 – 1600 | Old World diseases devastate the Americas | Smallpox, measles and other diseases kill a large share of Indigenous peoples.
+03:70 | original | Politics & Empires | ~1526 to 1857 | c. 1526 – 1857 | Mughal Empire | Babur founds the empire; Akbar, Shah Jahan and Aurangzeb rule at its height.
+03:13 | original | Wars & Conflicts | 1532 to 1533 | 1532 – 1533 | Pizarro conquers the Inca Empire | Spanish troops capture Atahualpa at Cajamarca in November 1532.
+03:16 | original | Religion & Philosophy | 1534 | 1534 | English Reformation | The Act of Supremacy makes Henry VIII head of the Church of England.
+03:17 | original | Religion & Philosophy | 1536 | 1536 | Calvin's Institutes | John Calvin publishes his systematic Protestant theology in Basel.
+03:18 | original | Religion & Philosophy | 1540 | 1540 | Jesuits approved | Pope Paul III approves the Society of Jesus, a key force of the Catholic Counter-Reformation.
+03:19 | original | Science & Discovery | 1543 | 1543 | Copernicus's Sun-centred model | On the Revolutions of the Heavenly Spheres puts the Sun, not Earth, at the centre.
+03:20 | original | Science & Discovery | 1543 | 1543 | Vesalius's anatomy | De humani corporis fabrica corrects ancient errors using human dissection.
+03:21 | original | Economy & Trade | 1545 | 1545 | Silver is found at Potosí | Bolivia's silver mountain funds Spain's empire and feeds the global economy.
+03:22 | original | Disasters & Pandemics | 1556/1/23 | 23 Jan 1556 | Shaanxi earthquake | Believed to be the deadliest earthquake in history, it kills an estimated 830,000 people in China.
+03:23 | original | Economy & Trade | 1565 | 1565 | Manila galleons link Asia and the Americas | Silver flows across the Pacific to buy Chinese goods.
+03:24 | original | Revolutions & Reform | 1568 to 1648 | 1568 – 1648 | Dutch Revolt | The Netherlands rebel against Spanish rule and found the Dutch Republic.
+03:25 | original | Science & Discovery | 1569 | 1569 | Mercator projection | The Flemish cartographer's map helps sailors steer by constant compass bearings.
+03:26 | original | Wars & Conflicts | 1571/10/7 | 7 Oct 1571 | Battle of Lepanto | A Holy League fleet defeats the Ottoman navy.
+03:27 | original | Science & Discovery | 1572 | 1572 | Tycho Brahe's supernova | A new star shows that the heavens are not unchanging.
+03:30 | original | Exploration & Geography | ~1582 | c. 1582 | Russia begins to conquer Siberia | Yermak's campaign opens the way for Russian expansion to the Pacific.
+03:28 | EDITED R1 | Technology & Engineering | 1582/10/15 | 15 Oct 1582 | The Gregorian calendar | Pope Gregory XIII's reformed calendar takes effect; Catholic countries skip ten days after 4 October.
+03:29 | original | Wars & Conflicts | 1588 | 1588 | The Spanish Armada is defeated | English and Dutch ships and storms defeat Philip II's invasion fleet.
+03:37 | original | Culture & Arts | ~1588 to ~1672 | c. 1588 – c. 1672 | Dutch Golden Age | The Dutch Republic leads Europe in trade, science and art, from Rembrandt to Vermeer.
+03:31 | original | Culture & Arts | ~1590 to ~1613 | c. 1590 – c. 1613 | Shakespeare's plays | England's greatest dramatist writes Hamlet, Macbeth, King Lear and some three dozen other plays.
+03:32 | original | Wars & Conflicts | 1592 to 1598 | 1592 – 1598 | Imjin War | Japan invades Korea twice; Admiral Yi Sun-sin's ships defeat Japanese fleets.
+03:45 | original | Culture & Arts | ~1600 | c. 1600 | Opera is born | Jacopo Peri's Euridice of 1600 is among the earliest surviving operas.
+03:33 | original | Wars & Conflicts | 1600/10/21 | 21 Oct 1600 | Battle of Sekigahara | Tokugawa Ieyasu wins control of Japan.
+03:35 | EDITED R1 | Economy & Trade | 1600/12/31 | 31 Dec 1600 | English East India Company chartered | The merchant company later rules large parts of India.
+03:36 | original | Economy & Trade | 1602 | 1602 | Dutch East India Company (VOC) | One of the first companies to issue publicly tradable shares, on the Amsterdam exchange.
+03:34 | original | Politics & Empires | 1603 to 1868 | 1603 – 1868 | Tokugawa shogunate | About 250 years of peace in Edo-period Japan under strict control of foreign contact.
+03:43 | original | Culture & Arts | 1605 | 1605 | Don Quixote | Cervantes publishes the novel often called the first modern European novel.
+03:38 | original | Exploration & Geography | 1607 | 1607 | Jamestown is founded | The first permanent English colony in North America, in Virginia.
+03:39 | original | Exploration & Geography | 1608 | 1608 | Quebec is founded | Samuel de Champlain establishes the base of New France.
+03:40 | original | Technology & Engineering | 1608 | 1608 | The telescope is invented | Dutch spectacle-maker Hans Lippershey applies for a patent; Galileo builds his own in 1609.
+03:41 | original | Science & Discovery | 1609 to 1619 | 1609 – 1619 | Kepler's laws of planetary motion | The planets move in ellipses with the Sun at one focus.
+03:42 | original | Science & Discovery | 1610 | 1610 | Galileo's telescope discoveries | He sees the moons of Jupiter, the phases of Venus and mountains on the Moon.
+03:44 | original | Religion & Philosophy | 1611 | 1611 | King James Bible | The English translation shapes the language and religion for centuries.
+03:48 | original | Wars & Conflicts | 1618 to 1648 | 1618 – 1648 | Thirty Years' War | A religious and political war devastates Central Europe and kills millions.
+03:46 | original | Exploration & Geography | 1620 | 1620 | Mayflower Pilgrims reach New England | English Separatists found Plymouth Colony.
+03:47 | original | Science & Discovery | 1620 | 1620 | Bacon's Novum Organum | Francis Bacon argues for knowledge built on observation and experiment.
+03:49 | original | Science & Discovery | 1628 | 1628 | Harvey explains blood circulation | William Harvey shows that the heart pumps blood around the body.
+03:56 | original | Culture & Arts | 1632 to 1653 | 1632 – 1653 | The Taj Mahal | Shah Jahan builds a white marble tomb for his wife Mumtaz Mahal at Agra.
+03:50 | original | Economy & Trade | 1637 | 1637 | Tulip mania | Dutch speculation drives tulip bulb prices to extreme highs before a crash in February 1637.
+03:51 | original | Religion & Philosophy | 1637 | 1637 | Descartes's Discourse on the Method | René Descartes argues for reason and doubt as the basis of knowledge: "I think, therefore I am."
+03:116 | NEW R1 | Politics & Empires | 1639 | 1639 | Japan closes its borders | The Tokugawa shogunate expels the Portuguese and limits foreign trade to the Dutch and Chinese at Nagasaki.
+03:52 | original | Exploration & Geography | 1642 | 1642 | Abel Tasman sights Tasmania and New Zealand | The Dutch navigator's voyage shows the outline of the southern lands.
+03:53 | original | Wars & Conflicts | 1642 to 1651 | 1642 – 1651 | English Civil Wars | Parliament defeats the king; England briefly becomes a republic.

@@ -1,0 +1,15 @@
+{
+  "chunk": "04-b",
+  "checked": 67,
+  "findings": [
+    {
+      "id": "04:74",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "Edison opens an early commercial central power plant in New York, the first in the United States.",
+      "suggested": "Edison opens a commercial central power station in New York, the first in the United States to supply incandescent electric lighting.",
+      "confidence": "medium",
+      "reason": "Earlier US central stations sold arc lighting, for example the California Electric Light Company in San Francisco from 1879. Pearl Street is the first US central station for incandescent lighting, so an unqualified 'first in the United States' overstates the claim."
+    }
+  ]
+}

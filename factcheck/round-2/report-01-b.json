@@ -1,0 +1,15 @@
+{
+  "chunk": "01-b",
+  "checked": 87,
+  "findings": [
+    {
+      "id": "01:177",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "Parthian horse archers destroy a Roman army under Crassus, fixing the Euphrates as the Roman-Parthian frontier.",
+      "suggested": "Parthian horse archers and cataphracts destroy a Roman army under Crassus, who is killed, checking Roman expansion east of the Euphrates.",
+      "confidence": "medium",
+      "reason": "Rome and Parthia had already treated the Euphrates as a boundary in earlier agreements (Sulla c. 96 BCE, Pompey 60s BCE), and the frontier stayed disputed after Carrhae, so the battle did not fix it."
+    }
+  ]
+}

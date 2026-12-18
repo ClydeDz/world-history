@@ -1,0 +1,22 @@
+{
+  "chunk": "01-b",
+  "checked": 81,
+  "findings": [
+    {"id": "01:109", "severity": "imprecise", "field": "date", "current": "-322", "suggested": "~-322", "confidence": "medium", "reason": "The founding of the Mauryan Empire is dated variously to c. 322, 321 or 320 BCE, so the start date is approximate."},
+    {"id": "01:109", "severity": "imprecise", "field": "desc", "current": "Chandragupta Maurya unites most of the Indian subcontinent; Ashoka rules from about 268 BCE.", "suggested": "Chandragupta Maurya unites northern India; under Ashoka, from about 268 BCE, the empire covers most of the subcontinent.", "confidence": "medium", "reason": "Chandragupta controlled mainly northern India and the northwest; the empire reached most of the subcontinent only under Bindusara and Ashoka."},
+    {"id": "01:112", "severity": "imprecise", "field": "date", "current": "-287", "suggested": "~-287", "confidence": "high", "reason": "Archimedes' birth year of 287 BCE is an estimate from a late source (Tzetzes); only his death in 212 BCE is secure."},
+    {"id": "01:115", "severity": "imprecise", "field": "date", "current": "-261", "suggested": "~-261", "confidence": "medium", "reason": "The Kalinga war is dated c. 262 to 260 BCE, and Ashoka's turn to Buddhism was gradual, so an exact year is not secure."},
+    {"id": "01:121", "severity": "imprecise", "field": "date", "current": "-220", "suggested": "~-214", "confidence": "medium", "reason": "Qin wall linking began after Meng Tian's campaign against the Xiongnu in 215 BCE, usually dated from about 214 BCE."},
+    {"id": "01:121", "severity": "imprecise", "field": "title", "current": "Great Wall begun", "suggested": "Qin links walls into a Great Wall", "confidence": "high", "reason": "Chinese states built defensive walls from the 7th century BCE; the Qin joined and extended them rather than beginning the wall."},
+    {"id": "01:158", "severity": "imprecise", "field": "desc", "current": "City-states such as Tikal and Calakmul build pyramids and develop writing, astronomy and a calendar.", "suggested": "City-states such as Tikal and Calakmul build pyramids and refine Maya writing, astronomy and the Long Count calendar.", "confidence": "high", "reason": "Maya writing, the calendar and monumental pyramids already existed in the Preclassic period, before 250 CE."},
+    {"id": "01:161", "severity": "imprecise", "field": "end", "current": "550", "suggested": "~550", "confidence": "medium", "reason": "The Gupta decline is gradual and its end is usually given as c. 543 to 550 CE, so the end date is approximate."}
+  ],
+  "omissions": [
+    {"lane": "Wars & Conflicts", "date": "-53", "end": "", "importance": 2, "title": "Battle of Carrhae", "desc": "Parthian horse archers destroy a Roman army under Crassus, fixing the Euphrates as the Roman-Parthian frontier."},
+    {"lane": "Politics & Empires", "date": "~-300", "end": "~350", "importance": 2, "title": "Kingdom of Kush at Meroe", "desc": "The Nubian kingdom of Kush rules from Meroe, builds pyramids, smelts iron and develops the Meroitic script."},
+    {"lane": "Wars & Conflicts", "date": "208", "end": "", "importance": 2, "title": "Battle of Red Cliffs", "desc": "Allied southern forces defeat Cao Cao on the Yangtze, preventing reunification and leading to the Three Kingdoms."},
+    {"lane": "Politics & Empires", "date": "9", "end": "23", "importance": 1, "title": "Wang Mang's Xin dynasty", "desc": "Wang Mang seizes the Han throne and attempts radical land reforms before rebels kill him and the Han restore power."},
+    {"lane": "Politics & Empires", "date": "~100", "end": "~800", "importance": 2, "title": "Moche civilisation", "desc": "On Peru's north coast, the Moche build adobe pyramids, irrigation canals and make fine ceramics and metalwork."},
+    {"lane": "Culture & Arts", "date": "~-100", "end": "~500", "importance": 1, "title": "Hopewell culture", "desc": "Peoples of eastern North America build large earthworks and trade copper, shell and obsidian across the continent."}
+  ]
+}

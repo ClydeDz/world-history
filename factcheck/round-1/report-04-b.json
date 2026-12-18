@@ -1,0 +1,16 @@
+{
+  "chunk": "04-b",
+  "checked": 94,
+  "findings": [
+    {"id": "04:107", "severity": "imprecise", "field": "desc", "current": "One of the deadliest earthquakes in Europe; about 80,000 people die in Sicily.", "suggested": "One of the deadliest earthquakes in European history; about 80,000 people die in Messina, Sicily, and Reggio Calabria.", "confidence": "medium", "reason": "The quake and tsunami devastated both Messina in Sicily and Reggio on the Calabrian mainland, and a large share of the deaths occurred in Calabria."},
+    {"id": "04:148", "severity": "imprecise", "field": "date", "current": "1928/9/28", "suggested": "1928/9", "confidence": "medium", "reason": "Fleming returned to his lab and noticed the mould on about 3 September 1928; 28 September is the date he later gave, and accounts differ, so the exact day is uncertain."}
+  ],
+  "omissions": [
+    {"lane": "Wars & Conflicts", "date": "1904", "end": "1908", "importance": 2, "title": "Herero and Nama genocide", "desc": "German colonial forces in South West Africa (Namibia) kill tens of thousands of Herero and Nama people."},
+    {"lane": "Revolutions & Reform", "date": "1912/1/8", "end": "", "importance": 2, "title": "African National Congress founded", "desc": "The South African Native National Congress, later the ANC, forms in Bloemfontein to defend Black South Africans' rights."},
+    {"lane": "Revolutions & Reform", "date": "1919/4/13", "end": "", "importance": 2, "title": "Amritsar Massacre", "desc": "British-led troops fire on a crowd at Jallianwala Bagh, killing hundreds and strengthening the Indian independence movement."},
+    {"lane": "Revolutions & Reform", "date": "1919/5/4", "end": "", "importance": 2, "title": "May Fourth Movement", "desc": "Student protests in Beijing against the Versailles terms spark a Chinese nationalist and cultural movement."},
+    {"lane": "Wars & Conflicts", "date": "1931/9/18", "end": "", "importance": 2, "title": "Mukden Incident", "desc": "Japan stages a railway bombing as a pretext to invade Manchuria and later sets up the puppet state Manchukuo."},
+    {"lane": "Wars & Conflicts", "date": "1935/10/3", "end": "1936/5/5", "importance": 2, "title": "Italian invasion of Ethiopia", "desc": "Fascist Italy invades and occupies Ethiopia, exposing the League of Nations' weakness."}
+  ]
+}

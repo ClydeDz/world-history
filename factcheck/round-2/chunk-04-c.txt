@@ -1,0 +1,68 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+04:201 | NEW R1 | Revolutions & Reform | 1919/4/13 | 13 Apr 1919 | Amritsar Massacre | British-led troops fire on a crowd at Jallianwala Bagh, killing hundreds and strengthening the Indian independence movement.
+04:202 | NEW R1 | Revolutions & Reform | 1919/5/4 | 4 May 1919 | May Fourth Movement | Student protests in Beijing against the Versailles terms spark a Chinese nationalist and cultural movement.
+04:130 | original | Politics & Empires | 1919/6/28 | 28 Jun 1919 | Treaty of Versailles | The treaty ends World War I with Germany and sets harsh terms.
+04:131 | original | Culture & Arts | 1919 | 1919 | The Bauhaus is founded | The German design school shapes modern architecture and design.
+04:132 | original | Revolutions & Reform | 1919 to 1921 | 1919 – 1921 | Irish War of Independence | Irish forces fight the British; the Irish Free State follows.
+04:133 | original | Politics & Empires | 1920/1/10 | 10 Jan 1920 | League of Nations | The first worldwide intergovernmental organisation for peace.
+04:142 | original | Culture & Arts | ~1920 to ~1930 | c. 1920 – c. 1930 | Harlem Renaissance and the Jazz Age | African American art, literature and music flourish.
+04:134 | original | Revolutions & Reform | 1920/8/18 | 18 Aug 1920 | 19th Amendment | US women win the right to vote.
+04:135 | original | Science & Discovery | 1921 | 1921 | Insulin is discovered | Banting, Best and colleagues in Toronto find a treatment for diabetes.
+04:138 | original | Culture & Arts | 1922/2/2 | 2 Feb 1922 | Joyce's Ulysses | The modernist novel is published in Paris.
+04:136 | original | Politics & Empires | 1922/10/28 | 28 Oct 1922 | Mussolini's March on Rome | The Fascist leader becomes Italy's prime minister.
+04:137 | original | Politics & Empires | 1922/12/30 | 30 Dec 1922 | The Soviet Union is founded | Russia and three other republics form the USSR.
+04:140 | original | Economy & Trade | 1923 | 1923 | German hyperinflation | The mark collapses and savings are wiped out.
+04:141 | original | Disasters & Pandemics | 1923/9/1 | 1 Sep 1923 | Great Kantō earthquake | It destroys Tokyo and Yokohama and kills more than 100,000 people.
+04:139 | original | Politics & Empires | 1923/10/29 | 29 Oct 1923 | Republic of Turkey proclaimed | Atatürk becomes president and begins sweeping reforms.
+04:143 | original | Exploration & Geography | 1927/5/20 | 20 May 1927 | Lindbergh's solo flight across the Atlantic | The first solo non-stop transatlantic flight from New York to Paris.
+04:146 | original | Science & Discovery | 1927 | 1927 | Heisenberg's uncertainty principle | Position and momentum cannot both be known exactly.
+04:147 | original | Science & Discovery | 1927 | 1927 | Lemaître proposes an expanding universe | The Belgian priest-physicist's idea becomes the Big Bang theory.
+04:145 | original | Technology & Engineering | 1927/9/7 | 7 Sep 1927 | First electronic television image | Philo Farnsworth transmits a television picture.
+04:144 | original | Culture & Arts | 1927/10/6 | 6 Oct 1927 | The Jazz Singer | The first feature film with synchronised dialogue begins the sound era.
+04:148 | EDITED R1 | Science & Discovery | 1928/9 | Sep 1928 | Fleming discovers penicillin | Alexander Fleming notices a mould that kills bacteria; the first antibiotic.
+04:149 | original | Science & Discovery | 1929 | 1929 | Hubble shows the universe is expanding | Edwin Hubble finds that distant galaxies recede faster the farther away they are.
+04:151 | original | Economy & Trade | 1929 to 1939 | 1929 – 1939 | The Great Depression | A worldwide economic slump brings mass unemployment.
+04:150 | original | Economy & Trade | 1929/10/29 | 29 Oct 1929 | Wall Street Crash | The stock market collapse begins the Great Depression.
+04:154 | original | Science & Discovery | 1930/2/18 | 18 Feb 1930 | Pluto is discovered | Clyde Tombaugh finds the ninth planet; it was reclassified as a dwarf planet in 2006.
+04:153 | original | Revolutions & Reform | 1930/3/12 | 12 Mar 1930 | Gandhi's Salt March | A 24-day march to the sea defies the British salt tax.
+04:152 | original | Disasters & Pandemics | 1930 to 1936 | 1930 – 1936 | The Dust Bowl | Drought and poor farming turn the US southern plains into dust storms.
+04:155 | original | Culture & Arts | 1930/7/13 | 13 Jul 1930 | First FIFA World Cup | Uruguay hosts and wins the first tournament.
+04:156 | original | Disasters & Pandemics | 1931 | 1931 | Central China floods | Floods on the Yangtze and Yellow rivers kill an estimated one to four million people.
+04:203 | NEW R1 | Wars & Conflicts | 1931/9/18 | 18 Sep 1931 | Mukden Incident | Japan stages a railway bombing as a pretext to invade Manchuria and later sets up the puppet state Manchukuo.
+04:157 | original | Disasters & Pandemics | 1932 to 1933 | 1932 – 1933 | The Holodomor | Soviet policies cause a famine in Ukraine that kills millions.
+04:158 | original | Science & Discovery | 1932 | 1932 | Chadwick discovers the neutron | The missing piece of the atomic nucleus.
+04:159 | original | Politics & Empires | 1933/1/30 | 30 Jan 1933 | Hitler becomes German chancellor | The Nazi regime begins.
+04:160 | original | Economy & Trade | 1933 to 1939 | 1933 – 1939 | The New Deal | President Franklin Roosevelt's programmes respond to the Depression.
+04:161 | original | Wars & Conflicts | 1934/10/16 to 1935/10/22 | 16 Oct 1934 – 22 Oct 1935 | The Long March | The Chinese Red Army retreats across about 9,000 km.
+04:162 | original | Technology & Engineering | 1935 | 1935 | Radar is demonstrated | Robert Watson-Watt shows radio detection of aircraft.
+04:163 | original | Politics & Empires | 1935/9/15 | 15 Sep 1935 | Nuremberg Laws | Nazi Germany strips Jews of citizenship rights.
+04:204 | NEW R1 | Wars & Conflicts | 1935/10/3 to 1936/5/5 | 3 Oct 1935 – 5 May 1936 | Italian invasion of Ethiopia | Fascist Italy invades and occupies Ethiopia, exposing the weakness of the League of Nations.
+04:164 | original | Science & Discovery | 1936 | 1936 | Turing's paper on computable numbers | Alan Turing describes the idea of a universal computing machine.
+04:165 | original | Wars & Conflicts | 1936/7/17 to 1939/4/1 | 17 Jul 1936 – 1 Apr 1939 | Spanish Civil War | Franco's Nationalists defeat the Republic, with German and Italian help.
+04:168 | original | Culture & Arts | 1937 | 1937 | Picasso's Guernica | The painting protests the bombing of the Spanish town.
+04:166 | original | Wars & Conflicts | 1937/7/7 to 1945/9/2 | 7 Jul 1937 – 2 Sep 1945 | Second Sino-Japanese War | Japan invades China; the war merges into World War II.
+04:167 | original | Wars & Conflicts | 1937/12/13 | 13 Dec 1937 | Nanjing Massacre | Japanese troops kill many civilians and prisoners in the Chinese capital.
+04:169 | original | Politics & Empires | 1938/9/30 | 30 Sep 1938 | Munich Agreement | Britain and France allow Germany to annex the Sudetenland.
+04:170 | original | Wars & Conflicts | 1938/11/9 | 9 Nov 1938 | Kristallnacht | Nazi pogroms destroy Jewish shops and synagogues in Germany.
+04:171 | original | Science & Discovery | 1938/12 | Dec 1938 | Nuclear fission is discovered | Hahn and Strassmann split uranium; Meitner and Frisch explain it.
+04:172 | original | Technology & Engineering | 1939/8/27 | 27 Aug 1939 | First jet aircraft flight | The Heinkel He 178 flies in Germany.
+04:173 | original | Wars & Conflicts | 1939/9/1 to 1945/9/2 | 1 Sep 1939 – 2 Sep 1945 | World War II | The deadliest conflict in history, with an estimated 70 to 85 million dead.
+04:174 | original | Wars & Conflicts | 1940/6/22 | 22 Jun 1940 | Fall of France | France signs an armistice with Germany.
+04:175 | original | Wars & Conflicts | 1940/7/10 to 1940/10/31 | 10 Jul 1940 – 31 Oct 1940 | Battle of Britain | The RAF defeats the German air assault on Britain.
+04:177 | original | Wars & Conflicts | 1941/6/22 | 22 Jun 1941 | Operation Barbarossa | Germany invades the Soviet Union.
+04:176 | original | Technology & Engineering | 1941 | 1941 | Zuse's Z3 | Konrad Zuse builds the first working programmable digital computer.
+04:179 | original | Wars & Conflicts | 1941 to 1945 | 1941 – 1945 | The Holocaust | Nazi Germany and its allies murder about six million Jews and millions of others.
+04:178 | original | Wars & Conflicts | 1941/12/7 | 7 Dec 1941 | Attack on Pearl Harbor | Japan strikes the US Pacific Fleet; the US enters the war.
+04:180 | original | Wars & Conflicts | 1942/6/4 to 1942/6/7 | 4 Jun 1942 – 7 Jun 1942 | Battle of Midway | The US Navy sinks four Japanese carriers.
+04:181 | original | Wars & Conflicts | 1942/8/23 to 1943/2/2 | 23 Aug 1942 – 2 Feb 1943 | Battle of Stalingrad | The Soviet victory turns the tide on the Eastern Front.
+04:182 | original | Technology & Engineering | 1942/12/2 | 2 Dec 1942 | First nuclear chain reaction | Enrico Fermi's team achieves a controlled reaction in Chicago Pile-1.
+04:183 | original | Disasters & Pandemics | 1943 to 1944 | 1943 – 1944 | Bengal famine | A famine kills about two to three million people in British India.
+04:184 | original | Wars & Conflicts | 1944/6/6 | 6 Jun 1944 | D-Day | Allied forces land in Normandy.
+04:185 | original | Technology & Engineering | 1944/6/20 | 20 Jun 1944 | V-2 rocket reaches space | The first human-made object to cross the edge of space.
+04:186 | original | Economy & Trade | 1944/7/1 to 1944/7/22 | 1 Jul 1944 – 22 Jul 1944 | Bretton Woods Conference | Allied nations design the postwar monetary system and found the IMF and World Bank.
+04:187 | original | Politics & Empires | 1945/2/4 to 1945/2/11 | 4 Feb 1945 – 11 Feb 1945 | Yalta Conference | Churchill, Roosevelt and Stalin plan the postwar order.
+04:188 | original | Wars & Conflicts | 1945/5/8 | 8 May 1945 | Victory in Europe Day | Germany's surrender ends the war in Europe.
+04:189 | original | Science & Discovery | 1945/7/16 | 16 Jul 1945 | The Trinity test | The first nuclear weapon is detonated in New Mexico.
+04:190 | original | Wars & Conflicts | 1945/8/6 | 6 Aug 1945 | Atomic bombs on Hiroshima and Nagasaki | The US drops nuclear weapons on 6 and 9 August.
+04:191 | original | Wars & Conflicts | 1945/9/2 | 2 Sep 1945 | Japan formally surrenders | The ceremony aboard USS Missouri ends World War II.
+04:192 | original | Politics & Empires | 1945/10/24 | 24 Oct 1945 | The United Nations is founded | The UN Charter comes into force.

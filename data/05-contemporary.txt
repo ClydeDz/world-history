@@ -1,0 +1,188 @@
+# FORMAT: LANE|DATE|END|IMPORTANCE|TITLE|DESCRIPTION  (see 01 file for the key)
+# --- Cold War era (1946-1991) ---
+T|1946/2/14||1|ENIAC is unveiled|The first general-purpose electronic digital computer.
+P|1946/3/5||3|Churchill's "Iron Curtain" speech|Churchill warns of a divide across Europe, in Fulton, Missouri.
+P|1947/3/12||2|The Truman Doctrine|The US pledges to support countries resisting communism.
+P|1947/8/15||1|India and Pakistan become independent|British India is partitioned; Pakistan becomes independent on 14 August and India on 15 August, and millions are displaced.
+P|1947|1991|1|The Cold War|The US and the USSR compete for global influence without direct war between them.
+E|1948/4/3||2|The Marshall Plan|The US funds the rebuilding of Western Europe.
+P|1948/5/14||1|Israel is declared a state|The state is proclaimed as the British Mandate ends; the first Arab-Israeli war follows.
+R|1948/12/10||1|Universal Declaration of Human Rights|The UN General Assembly adopts the first global statement of human rights.
+P|1948|1994|2|Apartheid in South Africa|A system of legal racial segregation is imposed and later dismantled.
+F|1949||3|De Beauvoir's The Second Sex|A landmark text of feminist philosophy.
+P|1949/4/4||2|NATO is founded|Twelve countries form a North Atlantic military alliance.
+P|1949/10/1||1|The People's Republic of China is proclaimed|Mao Zedong declares the new state after the communist victory in the civil war.
+W|1950/6/25|1953/7/27|1|Korean War|North Korea invades the South; the war ends in an armistice and the peninsula stays divided.
+S|1953/4/25||1|The structure of DNA|Watson, Crick, Franklin and Wilkins reveal the double helix.
+X|1953/5/29||2|First ascent of Everest|Edmund Hillary and Tenzing Norgay reach the summit.
+T|1954/6/27||2|First grid-connected nuclear power plant|The Soviet plant at Obninsk supplies electricity to the grid.
+S|1955/4/12||1|Salk's polio vaccine is announced|The vaccine begins to end a feared childhood disease.
+R|1955/12/5|1956/12/20|2|Montgomery bus boycott|After Rosa Parks' arrest, Black residents of Montgomery, Alabama, boycott the city buses, led by Martin Luther King Jr.
+W|1955/11/1|1975/4/30|1|Vietnam War|North Vietnam and the communist south fight the US-backed south; Saigon falls in 1975.
+E|1956/4/26||2|First container ship voyage|The Ideal X begins the age of containerised shipping.
+T|1956||2|The Dartmouth workshop|The summer workshop founds artificial intelligence as a field; McCarthy coined the term in the 1955 proposal for it.
+W|1956/10/29|1956/11/7|3|Suez Crisis|Britain, France and Israel invade Egypt; US and Soviet pressure forces them out.
+P|1957/3/6||1|Ghana becomes independent|Usually called the first sub-Saharan colony to win independence from European rule; wider African decolonisation follows.
+P|1957/3/25||2|Treaty of Rome|Six countries create the European Economic Community.
+X|1957/10/4||1|Sputnik 1|The USSR launches the first artificial satellite and the Space Race begins.
+C|1958||3|Achebe's Things Fall Apart|A landmark novel of African literature.
+T|1958/9/12||1|The integrated circuit|Jack Kilby demonstrates the first working chip.
+D|1959|1961|1|Great Chinese Famine|Policies of the Great Leap Forward lead to famine, with estimates of deaths from 15 to 55 million.
+R|1959/1/1||2|Cuban Revolution|Batista flees Cuba and Fidel Castro's rebels take power; they enter Havana in the following days.
+F|1959/3/17||3|The Dalai Lama flees Tibet|The Tibetan leader goes into exile in India after an uprising in Lhasa.
+X|1959/12/1||3|The Antarctic Treaty|Twelve countries agree to keep Antarctica for peaceful and scientific use.
+S|1960/5/9||2|The birth control pill is approved|The US FDA approves the first oral contraceptive.
+T|1960/5/16||2|The first laser|Theodore Maiman demonstrates a working laser.
+X|1960/1/23||2|Trieste dives to Challenger Deep|Two men reach the deepest point of the ocean.
+D|1960/5/22||2|Valdivia earthquake|The strongest earthquake ever recorded, magnitude 9.5, strikes Chile.
+R|1960||2|The Year of Africa|Seventeen African countries gain independence.
+X|1961/4/12||1|Yuri Gagarin orbits Earth|The first human in space.
+P|1961/8/13||2|The Berlin Wall is built|East Germany seals the border in Berlin.
+P|1962/10/16|1962/10/28|1|Cuban Missile Crisis|The US and USSR come close to nuclear war over Soviet missiles in Cuba.
+R|1962/9/27||2|Silent Spring|Rachel Carson's book helps launch the environmental movement.
+F|1962/10/11|1965/12/8|2|Second Vatican Council|The Catholic Church modernises its liturgy and its relations with other faiths.
+F|1962||3|Kuhn's The Structure of Scientific Revolutions|Introduces the idea of paradigm shifts.
+C|1962||3|Warhol's Campbell's Soup Cans|A landmark of pop art.
+R|1963/8/28||2|March on Washington|Martin Luther King Jr. gives his "I have a dream" speech.
+R|1964/7/2||1|US Civil Rights Act|Segregation and employment discrimination are outlawed.
+C|1964/2/9||2|The Beatles on The Ed Sullivan Show|The band begins its American breakthrough before an audience of about 73 million.
+R|1965/8/6||3|US Voting Rights Act|Federal law ends barriers to voting for Black Americans.
+S|~1967||1|Plate tectonics is accepted|Seafloor spreading evidence shows that the continents move.
+S|1965||1|Cosmic microwave background|Penzias and Wilson detect the afterglow of the Big Bang.
+R|1966|1976|2|Cultural Revolution|Mao Zedong's campaign upends Chinese society and politics.
+S|1967/12/3||2|First human heart transplant|Christiaan Barnard operates in Cape Town.
+W|1967/6/5|1967/6/10|2|Six-Day War|Israel takes Sinai, Gaza, the West Bank and the Golan Heights.
+C|1967||3|One Hundred Years of Solitude|Gabriel García Márquez's novel is a landmark of magical realism.
+R|1968/5||3|May 1968|Student and worker protests shake France.
+T|1969/10/29||1|The first ARPANET message|The forerunner of the internet links two computers.
+X|1969/7/20||1|Apollo 11 lands on the Moon|Neil Armstrong and Buzz Aldrin walk on the Moon.
+R|1969/6/28||3|The Stonewall uprising|Protests in New York help launch the modern LGBT rights movement.
+C|1969/8/15|1969/8/18|3|Woodstock|A music festival that becomes a symbol of the counterculture.
+D|1970/11/12||2|Bhola cyclone|A storm kills at least 300,000 people in East Pakistan.
+R|1970/4/22||2|The first Earth Day|About 20 million Americans take part in environmental demonstrations.
+T|~1950|~1970|1|The Green Revolution|High-yield crops, led by Norman Borlaug, help avert famine in Asia and Latin America.
+T|1971/11/15||2|The Intel 4004|The first commercial microprocessor.
+E|1971/8/15||2|The Nixon shock|The US ends the convertibility of the dollar to gold.
+F|1971||3|Rawls's A Theory of Justice|A landmark of political philosophy.
+P|1972/2/21||3|Nixon visits China|The visit opens relations between the US and China.
+E|1973/10/17||2|The Arab oil embargo|Arab oil producers cut output and embargo the US and others; OPEC prices roughly quadruple by early 1974 and a global energy crisis follows.
+W|1973/10/6|1973/10/25|3|Yom Kippur War|Egypt and Syria attack Israel.
+T|1973/4/3||3|First mobile phone call|Martin Cooper calls from a handheld Motorola prototype.
+C|1973/8/11||2|Hip hop is born|DJ Kool Herc's party in the Bronx is often cited as the start.
+X|1974||3|World population reaches 4 billion|UN estimates put the milestone in 1974.
+D|1976/7/28||2|Tangshan earthquake|The quake kills at least 240,000 people in northern China.
+X|1976/7/20||3|Viking 1 lands on Mars|The first successful US Mars lander.
+X|1977/8/20||2|Voyager probes launch|Voyager 2 and Voyager 1 explore the outer planets and leave the heliosphere.
+C|1977/5/25||3|Star Wars|The film launches a global pop-culture franchise.
+S|1978/7/25||2|First IVF baby|Louise Brown is born in England.
+F|1978/10/16||3|John Paul II is elected Pope|The first non-Italian pope in 455 years.
+E|1978/12||1|China's reform and opening-up|Deng Xiaoping's policies begin the shift to a market economy.
+R|1978|1979|1|Iranian Revolution|The Shah is overthrown and an Islamic Republic is founded under Ayatollah Khomeini.
+W|1979/12/24|1989/2/15|2|Soviet-Afghan War|The USSR invades Afghanistan and fights mujahideen rebels.
+S|1980/5/8||1|Smallpox is eradicated|The WHO declares the first human disease wiped out by vaccination.
+R|1980/8/14||2|Solidarity in Poland|Strikes at Gdańsk lead to the first independent trade union in the Eastern bloc.
+W|1980/9/22|1988/8/20|2|Iran-Iraq War|A long war of attrition with about a million casualties.
+T|1981/8/12||2|The IBM PC|IBM's personal computer sets the standard for business PCs and for the many compatible clones that follow.
+X|1981/4/12||2|First Space Shuttle flight|Columbia is the first reusable crewed spacecraft to reach orbit.
+D|1981/6/5||1|AIDS pandemic is recognised|US health officials report the first cases of the disease later known as AIDS.
+W|1982/4/2|1982/6/14|3|Falklands War|Britain retakes the islands after Argentina invades.
+S|1983||2|HIV is identified|Françoise Barré-Sinoussi and Luc Montagnier isolate the virus.
+T|1983/1/1||2|The internet adopts TCP/IP|The switch creates the network of networks we use today.
+D|1984/12/3||2|Bhopal disaster|A gas leak at a pesticide plant kills thousands.
+C|1985/7/13||3|Live Aid|A global music event raises money for famine relief in Ethiopia.
+X|1985/9/1||3|The wreck of the Titanic is found|Robert Ballard's team locates it on the Atlantic seabed.
+S|1985||2|The ozone hole is reported|British Antarctic Survey scientists publish evidence of ozone loss.
+D|1986/4/26||1|The Chernobyl disaster|A reactor explodes in Soviet Ukraine, one of the two worst nuclear accidents on record (INES level 7).
+D|1986/1/28||3|Challenger disaster|The space shuttle breaks up 73 seconds after launch.
+P|1987/9/16||2|Montreal Protocol|Countries agree to phase out ozone-depleting chemicals.
+# --- End of the Cold War and the globalised world (1989-2025) ---
+R|1989/6/4||2|Tiananmen Square protests end|The Chinese army clears pro-democracy protesters from the square.
+T|1989/3/12||1|The World Wide Web is proposed|Tim Berners-Lee proposes the system that makes the internet easy to use.
+P|1989/11/9||1|The Berlin Wall falls|East Germany opens its border; the Cold War is nearly over.
+R|1989||1|Revolutions of 1989|Communist governments fall across Eastern Europe.
+R|1990/2/11||1|Nelson Mandela is released|Mandela walks free after 27 years in prison.
+P|1990/10/3||2|German reunification|East and West Germany become one state.
+X|1990/4/24||2|Hubble Space Telescope|Launched into orbit, it transforms astronomy.
+W|1990/8/2|1991/2/28|2|Gulf War|A US-led coalition drives Iraq out of Kuwait.
+P|1991/12/26||1|The Soviet Union is dissolved|Fifteen independent republics emerge.
+W|1991|2001|2|Yugoslav Wars|Yugoslavia breaks apart amid war and ethnic cleansing.
+T|1991||3|Lithium-ion batteries|Sony commercialises the battery used in phones and electric cars.
+P|1993/11/1||1|The European Union is established|The Maastricht Treaty takes effect.
+R|1994/4/27||1|South Africa's first multiracial election|Nelson Mandela becomes president.
+W|1994/4/7|1994/7/15|1|Rwandan genocide|About 800,000 people, mostly Tutsi, are killed in about 100 days.
+E|1995/1/1||2|The World Trade Organization is founded|It replaces the GATT as the body governing world trade.
+T|1995/4/27||2|GPS is fully operational|The satellite navigation system reaches full capability.
+S|1995/10/6||2|First exoplanet around a Sun-like star|51 Pegasi b is announced.
+S|1996/7/5||2|Dolly the sheep is born|The first mammal cloned from an adult cell.
+T|1997/5/11||3|Deep Blue beats Kasparov|A computer defeats the world chess champion.
+P|1997/7/1||3|Hong Kong is handed to China|Britain returns the territory after 156 years.
+C|1997/6/26||3|Harry Potter and the Philosopher's Stone|J. K. Rowling's novel begins a publishing phenomenon.
+P|1998/4/10||3|Good Friday Agreement|It largely ends the Troubles in Northern Ireland and sets up shared government.
+T|1998/9/4||2|Google is founded|The search company is incorporated.
+X|1998/11/20||2|International Space Station begins|The first module is launched; crews live aboard continuously from 2000.
+E|2002/1/1||2|Euro notes and coins enter circulation|Twelve countries replace their national currencies.
+C|2001/1/15||3|Wikipedia is launched|The online encyclopedia grows into one of the most visited websites.
+R|2001/4/1||2|First same-sex marriages|The Netherlands is the first country to legalise them.
+W|2001/9/11||1|The September 11 attacks|Terrorists hijack four airliners and strike the US; nearly 3,000 people die.
+E|2001/12/11||2|China joins the WTO|China's entry speeds its growth as a global manufacturer.
+W|2001/10/7|2021/8/30|2|War in Afghanistan|A US-led force topples the Taliban; the Taliban retake power in 2021.
+W|2003/3/20|2011/12/18|2|Iraq War|A US-led invasion topples Saddam Hussein and is followed by years of conflict.
+S|2003/4/14||1|Human Genome Project completed|An essentially complete sequence of human DNA is announced; the remaining gaps close in 2022, and the Y chromosome follows in 2023.
+T|2004/2/4||3|Facebook launches|The social network reaches billions of users.
+D|2004/12/26||1|Indian Ocean tsunami|A magnitude 9.1 earthquake triggers waves that kill about 230,000 people.
+D|2005/8/29||2|Hurricane Katrina|The storm and flood devastate New Orleans.
+T|2007/1/9||1|The iPhone is unveiled|The smartphone changes how people use the internet.
+D|2008/5/12||3|Wenchuan earthquake|A quake in Sichuan kills about 87,000 people.
+T|2008/9/10||2|Large Hadron Collider starts|The particle accelerator at CERN starts up.
+E|2008/9/15||1|Lehman Brothers collapses|The bank's bankruptcy turns the credit crunch into a full global financial crisis.
+E|2009/1/3||2|Bitcoin begins|The first cryptocurrency network starts.
+D|2010/1/12||2|Haiti earthquake|A quake kills well over 100,000 people.
+D|2010/4/20||3|Deepwater Horizon oil spill|An offshore rig explodes in the Gulf of Mexico and releases an estimated 3 to 5 million barrels of oil.
+R|2010/12/17||1|The Arab Spring begins|A Tunisian street vendor's self-immolation sparks uprisings across the Arab world.
+W|2011/3/15||2|The Syrian civil war begins|Protests turn into a long and deadly war.
+D|2011/3/11||1|Tōhoku earthquake, tsunami and Fukushima|Japan suffers its strongest recorded earthquake and a nuclear accident.
+X|2012/8/25||3|Voyager 1 enters interstellar space|The first human-made object to leave the heliosphere.
+S|2012/7/4||1|The Higgs boson is found|CERN announces a particle linked to the Higgs field, which gives many elementary particles their mass.
+S|2012||1|CRISPR gene editing|Doudna and Charpentier show how to use CRISPR-Cas9 to edit DNA.
+F|2013/3/13||3|Pope Francis is elected|The first pope from the Americas and the first Jesuit.
+D|2014|2016|2|West African Ebola epidemic|The worst Ebola outbreak kills more than 11,000 people.
+P|2014/3/18||3|Russia annexes Crimea|Russia absorbs the peninsula from Ukraine, a move not recognised by most countries.
+P|2015/12/12||2|Paris Agreement|Nearly 200 countries commit to limiting global warming.
+S|2015/9/14||1|Gravitational waves are detected|LIGO detects ripples in spacetime from merging black holes; the finding was announced in February 2016.
+T|2015/12/21||3|A Falcon 9 booster lands|SpaceX lands the first stage of an orbital rocket for the first time, which opens the way to reuse.
+T|2016/3/9||2|AlphaGo beats Lee Sedol|A computer defeats a world-class Go player.
+P|2016/6/23||2|Brexit referendum|The UK votes to leave the European Union.
+T|2017/6||2|The Transformer architecture|The "Attention Is All You Need" paper underpins modern AI language models.
+R|2017/10||3|The #MeToo movement|A global campaign against sexual harassment and assault.
+S|2019/4/10||2|First image of a black hole|The Event Horizon Telescope images the black hole in galaxy M87.
+X|2019/1/3||3|Chang'e-4 lands on the Moon's far side|The first soft landing on the far side.
+D|2019/4/15||3|Notre-Dame fire|The cathedral's roof and spire are destroyed.
+P|2020/1/31||3|The UK leaves the EU|Britain formally exits the European Union.
+D|2020/1/30|2023/5/5|1|COVID-19 pandemic|The WHO declares a global health emergency; millions die; the emergency ends in May 2023.
+C|2020/2/9||3|Parasite wins Best Picture|The first non-English-language film to win the Oscar for best picture.
+R|2020/5/25||3|George Floyd protests|Killed by police in Minneapolis, Floyd sparks worldwide protests.
+S|2020/12/2||1|The first mRNA vaccine is authorised|The UK approves the Pfizer-BioNTech COVID-19 vaccine.
+S|2020/11/30||2|AlphaFold solves protein structure prediction|DeepMind's AI predicts protein shapes with near-experimental accuracy.
+X|2021/12/25||2|James Webb Space Telescope launches|The largest space telescope begins to see the early universe.
+D|2022/1/15||3|Hunga Tonga eruption|An underwater volcano erupts in the Pacific with a blast felt worldwide.
+W|2022/2/24||1|Russia invades Ukraine|The largest war in Europe since 1945 begins.
+S|2022/12/5||2|Fusion ignition at the NIF|A US lab produces more fusion energy than the laser energy that triggers it.
+X|2022/11/15||3|World population reaches 8 billion|UN estimates mark the milestone.
+T|2022/11/30||1|ChatGPT is released|Generative AI reaches a mass audience.
+D|2023/2/6||2|Turkey-Syria earthquakes|Two quakes kill about 59,000 people.
+X|2023/8/23||3|Chandrayaan-3 lands near the Moon's south pole|India becomes the fourth country to soft-land on the Moon.
+W|2023/10/7||2|Attack on Israel and the Gaza war|A Hamas-led attack on Israel starts a major war in Gaza.
+D|1952/12/5|1952/12/9|3|Great Smog of London|Coal smoke and fog kill thousands in London.
+S|1958||3|The Keeling Curve begins|Charles Keeling starts measuring atmospheric carbon dioxide at Mauna Loa.
+S|1988/11||3|IPCC is founded|The UN climate science panel is set up.
+P|1955/4/18|1955/4/24|2|Bandung Conference|Twenty-nine Asian and African states meet in Indonesia and lay the base for the Non-Aligned Movement.
+W|1954/11/1|1962/3/19|2|Algerian War of Independence|The FLN fights French rule in a brutal war; Algeria becomes independent in July 1962.
+P|1963/5/25||2|Organisation of African Unity is founded|Thirty-two independent African states found the OAU in Addis Ababa, the forerunner of the African Union.
+W|1971/3/26|1971/12/16|2|Bangladesh Liberation War|East Pakistan breaks away after mass killings and Indian intervention, and Bangladesh becomes independent.
+W|1975/4/17|1979/1/7|2|Khmer Rouge rule in Cambodia|Pol Pot's regime kills or starves about 1.5 to 2 million people before Vietnam invades.
+R|1960/3/21||3|Sharpeville massacre|South African police kill 69 protesters against pass laws, and the ANC and PAC are banned soon after.
+E|1997/7/2||3|Asian financial crisis begins|Thailand floats the baht, and a currency and debt crisis spreads across East and Southeast Asia.
+W|1998/8/2|2003/7/18|2|Second Congo War|Nine African countries fight in the Congo; millions die, mostly from disease and hunger.
+E|1991/7/24||2|India's economic liberalisation|A balance-of-payments crisis leads India to open its economy, starting decades of fast growth.
+W|1998/5/11||3|India and Pakistan test nuclear weapons|India tests at Pokhran in May 1998, and Pakistan answers with its own tests weeks later.
+P|2002/7/9||3|The African Union is founded|The African Union replaces the Organisation of African Unity at a summit in Durban.

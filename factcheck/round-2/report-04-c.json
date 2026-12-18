@@ -1,0 +1,26 @@
+{
+  "chunk": "04-c",
+  "checked": 67,
+  "findings": [
+    {"id": "04:148", "severity": "imprecise", "field": "desc",
+     "current": "Alexander Fleming notices a mould that kills bacteria; the first antibiotic.",
+     "suggested": "Alexander Fleming notices that a Penicillium mould kills bacteria, leading to penicillin, the first widely used true antibiotic.",
+     "confidence": "medium",
+     "reason": "Earlier antimicrobials existed (pyocyanase in the 1890s, Salvarsan in 1910), so 'the first antibiotic' is contested. Also, Florey and Chain developed penicillin as a drug about 1940, not Fleming in 1928."},
+    {"id": "04:150", "severity": "imprecise", "field": "desc",
+     "current": "The stock market collapse begins the Great Depression.",
+     "suggested": "The stock market collapse marks the start of the Great Depression, though historians debate how much it caused the slump.",
+     "confidence": "low",
+     "reason": "The crash began on 24 October (Black Thursday) and peaked on 29 October. Most economists see it as one trigger among several, not the sole cause."},
+    {"id": "04:156", "severity": "imprecise", "field": "desc",
+     "current": "Floods on the Yangtze and Yellow rivers kill an estimated one to four million people.",
+     "suggested": "Floods on the Yangtze, Huai and Yellow rivers kill an estimated several hundred thousand to four million people.",
+     "confidence": "medium",
+     "reason": "Published death-toll estimates range from about 400,000 (contemporary surveys) up to 3.7 to 4 million, so 'one to four million' omits the low end. The Huai River also flooded."},
+    {"id": "04:182", "severity": "imprecise", "field": "title",
+     "current": "First nuclear chain reaction",
+     "suggested": "First human-made nuclear chain reaction",
+     "confidence": "medium",
+     "reason": "Natural self-sustaining fission reactions occurred at Oklo, Gabon, about 2 billion years ago. Chicago Pile-1 was the first artificial self-sustaining chain reaction."}
+  ]
+}

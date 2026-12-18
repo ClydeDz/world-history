@@ -1,0 +1,116 @@
+ID | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+02:4 | Politics & Empires | 527 to 565 | 527 – 565 CE | Justinian I | The Byzantine emperor reconquers much of the western Mediterranean and codifies Roman law.
+02:5 | Politics & Empires | 529 to 534 | 529 – 534 CE | Corpus Juris Civilis | Justinian's codification of Roman law becomes the basis of civil law in much of Europe.
+02:9 | Religion & Philosophy | ~529 | c. 529 CE | Benedict's Rule | Saint Benedict founds Monte Cassino; his Rule shapes Western monasticism.
+02:6 | Revolutions & Reform | 532/1 | Jan 532 CE | Nika riots | Riots in Constantinople nearly topple Justinian; tens of thousands are killed.
+02:3 | Disasters & Pandemics | 536 | 536 CE | Volcanic winter of 536 | A volcanic dust veil dims the sun across the Northern Hemisphere, causing cold, failed harvests and famine.
+02:7 | Technology & Engineering | 537/12/27 | 27 Dec 537 CE | Hagia Sophia is completed | Justinian's great church in Constantinople, topped by a vast dome.
+02:8 | Disasters & Pandemics | 541 to 549 | 541 – 549 CE | Plague of Justinian | The first major recorded plague pandemic strikes the Mediterranean world and kills millions.
+02:10 | Religion & Philosophy | ~552 | c. 552 CE | Buddhism reaches Japan | Traditional date when the Korean kingdom of Baekje sends Buddhist images to the Japanese court.
+02:11 | Politics & Empires | 581 to 618 | 581 – 618 CE | Sui dynasty | Reunifies China after centuries of division.
+02:12 | Technology & Engineering | 605 | 605 CE | The Grand Canal of China | The Sui begin linking the Yellow and Yangtze rivers; it becomes the world's longest artificial waterway.
+02:13 | Politics & Empires | 618 to 907 | 618 – 907 CE | Tang dynasty | A golden age of Chinese poetry, trade and cosmopolitan culture centred on Chang'an.
+02:15 | Religion & Philosophy | 622 | 622 CE | The Hijra | Muhammad and his followers migrate from Mecca to Medina; the Islamic calendar begins.
+02:14 | Science & Discovery | 628 | 628 CE | Brahmagupta and zero | The Indian mathematician states rules for arithmetic with zero in his Brahmasphutasiddhanta.
+02:16 | Religion & Philosophy | 632/6/8 | 8 Jun 632 CE | Death of Muhammad | The Prophet dies; the Rashidun caliphs begin to lead the Muslim community.
+02:17 | Wars & Conflicts | 632 to 750 | 632 – 750 CE | Early Muslim conquests | Arab armies conquer the Persian Empire, Syria, Egypt, North Africa and most of Iberia.
+02:19 | Religion & Philosophy | ~650 | c. 650 CE | The Quran is compiled | Caliph Uthman has a standard written text of the Quran produced and distributed.
+02:18 | Politics & Empires | 661 to 750 | 661 – 750 CE | Umayyad Caliphate | The first hereditary caliphate, based in Damascus, stretches from Spain to Central Asia.
+02:20 | Religion & Philosophy | 680/10/10 | 10 Oct 680 CE | Battle of Karbala | Husayn ibn Ali is killed, deepening the split between Sunni and Shia Muslims.
+02:21 | Wars & Conflicts | 711 | 711 CE | Muslim armies enter Iberia | Umayyad forces defeat the Visigoths and begin Al-Andalus.
+02:22 | Wars & Conflicts | 717 to 718 | 717 – 718 CE | Arab siege of Constantinople | The Byzantines repel the Umayyad attack on their capital.
+02:113 | Wars & Conflicts | 718 to 1492 | 718 CE – 1492 | Reconquista | Christian kingdoms recapture the Iberian peninsula from Muslim rule over nearly eight centuries.
+02:23 | Wars & Conflicts | 732 | 732 CE | Battle of Tours | Charles Martel stops a Muslim raid into Gaul, boosting Frankish power.
+02:24 | Politics & Empires | 750 to 1258 | 750 CE – 1258 | Abbasid Caliphate | Caliphs rule from Baghdad during the Islamic Golden Age until the Mongols destroy the city.
+02:28 | Culture & Arts | ~750 | c. 750 CE | Golden age of Tang poetry | Li Bai and Du Fu write verse that Chinese readers still know by heart.
+02:25 | Wars & Conflicts | 751 | 751 CE | Battle of Talas | Abbasid and Tang armies clash in Central Asia; papermaking is said to have spread west afterwards.
+02:27 | Wars & Conflicts | 755 to 763 | 755 – 763 CE | An Lushan Rebellion | A general's revolt devastates Tang China and weakens the dynasty for good.
+02:26 | Politics & Empires | 762 | 762 CE | Baghdad is founded | Caliph al-Mansur builds the Round City, which grows into a world centre of learning and trade.
+02:30 | Wars & Conflicts | 793/6/8 | 8 Jun 793 CE | Vikings raid Lindisfarne | The attack on an English monastery marks the start of the Viking Age.
+02:29 | Exploration & Geography | 793 to 1066 | 793 CE – 1066 | The Viking Age | Norse raiders, traders and settlers reach Britain, Russia, Iceland, Greenland and North America.
+02:31 | Politics & Empires | 800/12/25 | 25 Dec 800 CE | Charlemagne is crowned emperor | Pope Leo III crowns the Frankish king in Rome, reviving the imperial title in the West.
+02:32 | Politics & Empires | 802 to 1431 | 802 CE – 1431 | Khmer Empire | Based at Angkor, one of the great states of Southeast Asia.
+02:34 | Science & Discovery | ~820 | c. 820 CE | Al-Khwarizmi and algebra | The Baghdad scholar writes the book from which algebra and the word "algorithm" take their names.
+02:33 | Culture & Arts | ~825 | c. 825 CE | Borobudur | The world's largest Buddhist temple is built in Java, Indonesia.
+02:35 | Science & Discovery | ~830 | c. 830 CE | The House of Wisdom | Under Caliph al-Ma'mun, Baghdad becomes a centre for translating and extending Greek, Persian and Indian science.
+02:38 | Politics & Empires | 843 | 843 CE | Treaty of Verdun | Charlemagne's empire is split among his three grandsons, foreshadowing France and Germany.
+02:36 | Technology & Engineering | ~850 | c. 850 CE | Gunpowder is invented in China | Daoist alchemists find the explosive mixture; the first written formula dates to 1044.
+02:37 | Culture & Arts | 859 | 859 CE | Al-Qarawiyyin is founded in Fez | Fatima al-Fihri founds what is often called the oldest continuously operating university.
+02:39 | Exploration & Geography | 874 | 874 CE | Norse settle Iceland | The first permanent settlers arrive; the Althing, a national assembly, follows in 930.
+02:40 | Politics & Empires | 882 to 1240 | 882 CE – 1240 | Kievan Rus' | A federation of East Slavic principalities led from Kyiv; the Mongols end it in 1240.
+02:41 | Culture & Arts | ~900 | c. 900 CE | The One Thousand and One Nights | Folk tales from Persia, India and Arabia are collected in Arabic over several centuries.
+02:42 | Politics & Empires | 909 to 1171 | 909 CE – 1171 | Fatimid Caliphate | A Shia caliphate based in Egypt; it founds Cairo in 969.
+02:43 | Politics & Empires | 960 to 1279 | 960 CE – 1279 | Song dynasty | China sees great advances in printing, paper money, navigation and urban life.
+02:44 | Politics & Empires | 962/2/2 | 2 Feb 962 CE | Otto I is crowned emperor | The Holy Roman Empire begins; it lasts until 1806.
+02:45 | Religion & Philosophy | 988 | 988 CE | Rus' converts to Christianity | Prince Vladimir of Kyiv is baptised, bringing Orthodox Christianity to the Rus'.
+02:47 | Exploration & Geography | ~1000 | c. 1000 | Norse reach North America | Leif Erikson's voyages to Vinland; the site at L'Anse aux Meadows in Newfoundland was occupied in 1021.
+02:48 | Culture & Arts | ~1010 | c. 1010 | The Tale of Genji | Murasaki Shikibu writes what is often called the world's first novel.
+02:49 | Science & Discovery | 1011 to 1021 | 1011 – 1021 | Ibn al-Haytham's Book of Optics | The scholar working in Cairo uses experiments to explain vision, a forerunner of the scientific method.
+02:50 | Economy & Trade | ~1023 | c. 1023 | First government paper money | Song China issues state-backed jiaozi notes in Sichuan.
+02:51 | Science & Discovery | ~1025 | c. 1025 | Avicenna's Canon of Medicine | The Persian physician's encyclopedia is used in Europe and Asia for some 600 years.
+02:52 | Politics & Empires | 1037 to 1194 | 1037 – 1194 | Seljuk Empire | A Turkic dynasty rules Persia, Iraq and Anatolia and revives Sunni power.
+02:53 | Technology & Engineering | ~1040 | c. 1040 | Movable type | Bi Sheng makes reusable ceramic type in China, four centuries before Gutenberg.
+02:54 | Religion & Philosophy | 1054 | 1054 | East-West Schism | Rome and Constantinople excommunicate each other, splitting Catholic and Orthodox Christianity.
+02:55 | Wars & Conflicts | 1066/10/14 | 14 Oct 1066 | Battle of Hastings | William of Normandy defeats King Harold II; the Norman Conquest of England follows.
+02:56 | Wars & Conflicts | 1071 | 1071 | Battle of Manzikert | Seljuks defeat the Byzantines and open Anatolia to Turkish settlement.
+02:57 | Politics & Empires | 1086 | 1086 | Domesday Book | William I orders a survey of England's land and wealth.
+02:58 | Culture & Arts | 1088 | 1088 | University of Bologna | Generally regarded as the oldest university in continuous operation in Europe.
+02:59 | Technology & Engineering | ~1088 | c. 1088 | Shen Kuo describes the magnetic compass | The Song scholar's Dream Pool Essays records a magnetised needle for finding direction.
+02:60 | Wars & Conflicts | 1096 to 1099 | 1096 – 1099 | First Crusade | Western Christian armies capture Jerusalem in July 1099.
+02:110 | Politics & Empires | ~1100 to ~1450 | c. 1100 – c. 1450 | Great Zimbabwe | The stone-walled capital of a Shona trading state in southern Africa.
+02:61 | Culture & Arts | ~1113 | c. 1113 | Angkor Wat | The Khmer king Suryavarman II begins the vast temple, the largest religious monument in the world.
+02:62 | Culture & Arts | 1163 to 1345 | 1163 – 1345 | Notre-Dame de Paris is built | The Gothic cathedral is begun in 1163 and largely finished by 1345.
+02:63 | Politics & Empires | 1185 | 1185 | Kamakura shogunate begins | The Minamoto clan's victory starts the era of warrior rule in Japan, which lasts until 1868.
+02:64 | Wars & Conflicts | 1187/7/4 | 4 Jul 1187 | Battle of Hattin | Saladin crushes the Crusader army; Jerusalem falls to him in October 1187.
+02:65 | Science & Discovery | 1202 | 1202 | Fibonacci's Liber Abaci | Introduces Hindu-Arabic numerals to Europe's merchants.
+02:66 | Wars & Conflicts | 1204 | 1204 | Fourth Crusade sacks Constantinople | Crusaders loot the Christian city and set up a Latin Empire; Byzantium never fully recovers.
+02:67 | Politics & Empires | 1206 to 1368 | 1206 – 1368 | Mongol Empire | Genghis Khan unites the tribes in 1206; the empire becomes the largest contiguous land empire in history.
+02:68 | Politics & Empires | 1206 to 1526 | 1206 – 1526 | Delhi Sultanate | Successive Muslim dynasties rule much of northern India.
+02:69 | Revolutions & Reform | 1215/6/15 | 15 Jun 1215 | Magna Carta | English barons force King John to accept limits on royal power.
+02:71 | Politics & Empires | ~1235 to ~1670 | c. 1235 – c. 1670 | Mali Empire | A West African empire grown rich on gold and salt, founded by Sundiata Keita.
+02:73 | Culture & Arts | 1238 | 1238 | The Alhambra is begun | The Nasrid dynasty starts its palace and fortress complex at Granada.
+02:72 | Economy & Trade | 1241 | 1241 | Hanseatic League forms | Lübeck and Hamburg ally to protect trade; the Hansa grows to dominate Baltic and North Sea commerce.
+02:70 | Disasters & Pandemics | 1257 | 1257 | Samalas eruption | A massive eruption of Mount Samalas on Lombok, Indonesia, cools the global climate.
+02:74 | Wars & Conflicts | 1258/2/10 | 10 Feb 1258 | Mongols sack Baghdad | Hulagu Khan destroys the Abbasid capital and ends the caliphate there.
+02:75 | Religion & Philosophy | 1265 to 1274 | 1265 – 1274 | Aquinas's Summa Theologica | Thomas Aquinas blends Aristotle and Christian doctrine; the work stays unfinished at his death in 1274.
+02:76 | Politics & Empires | 1271 to 1368 | 1271 – 1368 | Yuan dynasty | Kublai Khan rules China as a Mongol emperor.
+02:80 | Wars & Conflicts | 1274 to 1281 | 1274 – 1281 | Mongol invasions of Japan | Two Yuan fleets fail; storms later called kamikaze help the defenders.
+02:77 | Exploration & Geography | 1275 | 1275 | Marco Polo reaches Kublai Khan's court | The Venetian merchant travels to China; his later account inspires explorers.
+02:78 | Exploration & Geography | ~1280 | c. 1280 | Polynesians settle New Zealand | Voyagers reach Aotearoa, the last major habitable land to be settled.
+02:81 | Politics & Empires | ~1299 to 1922 | c. 1299 – 1922 | Ottoman Empire | Osman I founds a state that becomes a world empire and lasts until 1922.
+02:79 | Technology & Engineering | ~1300 | c. 1300 | Mechanical clocks | Weight-driven clocks appear in the towns of Italy and England.
+02:82 | Disasters & Pandemics | ~1300 to ~1850 | c. 1300 – c. 1850 | Little Ice Age | A cooler period in the Northern Hemisphere; its exact dates and causes are debated.
+02:84 | Disasters & Pandemics | 1315 to 1317 | 1315 – 1317 | Great Famine of 1315 to 1317 | Prolonged cold rain ruins harvests across northern Europe, causing widespread starvation.
+02:85 | Culture & Arts | ~1320 | c. 1320 | Dante's Divine Comedy | Dante completes the Italian epic of hell, purgatory and paradise.
+02:87 | Economy & Trade | 1324 | 1324 | Mansa Musa's pilgrimage | Mali's emperor travels to Mecca with so much gold that he is said to have depressed Cairo's gold price.
+02:86 | Politics & Empires | 1325 | 1325 | Tenochtitlan is founded | The Mexica found their island capital in Lake Texcoco, later the Aztec capital.
+02:88 | Exploration & Geography | 1325 to 1354 | 1325 – 1354 | Ibn Battuta travels | The Moroccan scholar journeys more than 100,000 km across the Islamic world, Asia and Africa.
+02:89 | Wars & Conflicts | 1337 to 1453 | 1337 – 1453 | Hundred Years' War | England and France fight on and off for 116 years; France wins.
+02:90 | Disasters & Pandemics | 1347 to 1351 | 1347 – 1351 | The Black Death | Plague kills perhaps a third to a half of Europe's people, and millions elsewhere.
+02:91 | Revolutions & Reform | 1351 to 1368 | 1351 – 1368 | Red Turban Rebellion | Peasant rebels weaken the Yuan; one leader, Zhu Yuanzhang, founds the Ming.
+02:93 | Politics & Empires | 1368 to 1644 | 1368 – 1644 | Ming dynasty | Han Chinese rule returns; the Great Wall is rebuilt and treasure fleets sail the Indian Ocean.
+02:96 | Politics & Empires | 1370 to 1507 | 1370 – 1507 | Timurid Empire | Timur builds a Central Asian empire and his heirs sponsor arts at Samarkand and Herat.
+02:97 | Wars & Conflicts | 1370 to 1405 | 1370 – 1405 | Conquests of Timur | Timur's campaigns devastate Persia, India and Anatolia.
+02:94 | Science & Discovery | 1377 | 1377 | Ibn Khaldun's Muqaddimah | The Tunisian scholar's introduction to history sets out a theory of the rise and fall of societies.
+02:92 | Revolutions & Reform | 1381 | 1381 | English Peasants' Revolt | Wat Tyler and thousands of rebels march on London against a poll tax and feudal burdens.
+02:95 | Culture & Arts | ~1387 to ~1400 | c. 1387 – c. 1400 | The Canterbury Tales | Chaucer's story collection helps establish English as a literary language.
+02:98 | Economy & Trade | 1397 | 1397 | The Medici Bank is founded | Giovanni de' Medici opens the bank that helps finance Florence's rise.
+02:99 | Exploration & Geography | 1405 to 1433 | 1405 – 1433 | Zheng He's treasure voyages | The Ming admiral leads seven great fleets across the Indian Ocean as far as East Africa.
+02:100 | Wars & Conflicts | 1415/10/25 | 25 Oct 1415 | Battle of Agincourt | English longbowmen defeat a larger French army.
+02:102 | Politics & Empires | 1428 to 1521 | 1428 – 1521 | Aztec Empire | The Triple Alliance of Tenochtitlan, Texcoco and Tlacopan dominates central Mexico.
+02:101 | Wars & Conflicts | 1429/5/8 | 8 May 1429 | Joan of Arc lifts the siege of Orléans | The French teenager's victory turns the tide of the Hundred Years' War.
+02:104 | Exploration & Geography | 1434 | 1434 | Portuguese pass Cape Bojador | Gil Eanes rounds the cape on Africa's west coast, opening Atlantic exploration.
+02:103 | Politics & Empires | 1438 to 1533 | 1438 – 1533 | Inca Empire | The largest pre-Columbian empire in the Americas, ruled from Cusco with a vast road network.
+02:105 | Technology & Engineering | ~1450 | c. 1450 | Gutenberg's printing press | Movable metal type and the press spread knowledge across Europe; the Gutenberg Bible follows about 1455.
+02:106 | Technology & Engineering | ~1450 | c. 1450 | Machu Picchu | The Inca build the mountain estate in Peru.
+02:107 | Wars & Conflicts | 1453/5/29 | 29 May 1453 | Fall of Constantinople | Mehmed II's Ottoman army takes the Byzantine capital, ending the Byzantine Empire.
+02:108 | Wars & Conflicts | 1455 to 1487 | 1455 – 1487 | Wars of the Roses | A dynastic civil war between York and Lancaster ends with Tudor rule.
+02:109 | Politics & Empires | 1464 to 1591 | 1464 – 1591 | Songhai Empire | A West African empire from Gao that takes over Mali's trade routes; Timbuktu flourishes.
+02:111 | Exploration & Geography | 1488 | 1488 | Dias rounds the Cape of Good Hope | Bartolomeu Dias finds the sea route from the Atlantic to the Indian Ocean.
+02:112 | Politics & Empires | 1492/1/2 | 2 Jan 1492 | Fall of Granada | Ferdinand and Isabella take the last Muslim kingdom in Iberia.
+02:114 | Exploration & Geography | 1492/10/12 | 12 Oct 1492 | Columbus reaches the Americas | The Genoese navigator sailing for Spain lands in the Bahamas.
+02:116 | Politics & Empires | 1494/6/7 | 7 Jun 1494 | Treaty of Tordesillas | Spain and Portugal divide the non-European world between them.
+02:115 | Economy & Trade | 1494 | 1494 | Double-entry bookkeeping is published | Luca Pacioli's textbook explains the accounting method used by merchants.
+02:117 | Exploration & Geography | 1497 | 1497 | John Cabot reaches North America | The Italian explorer sailing for England lands in Newfoundland.
+02:118 | Exploration & Geography | 1498/5/20 | 20 May 1498 | Vasco da Gama reaches India | The Portuguese sea route to Asia opens, ending at Calicut.
+02:119 | Religion & Philosophy | ~1499 | c. 1499 | Guru Nanak and Sikhism | Nanak begins preaching in Punjab and founds the Sikh faith.

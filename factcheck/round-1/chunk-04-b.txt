@@ -1,0 +1,95 @@
+ID | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+04:98 | Disasters & Pandemics | 1902/5/8 | 8 May 1902 | Mount Pelée erupts | The eruption destroys the town of Saint-Pierre in Martinique and kills about 28,000 people.
+04:99 | Technology & Engineering | 1903/12/17 | 17 Dec 1903 | The Wright brothers fly | The first controlled, powered, heavier-than-air flight, at Kitty Hawk.
+04:101 | Wars & Conflicts | 1904/2 to 1905/9 | Feb 1904 – Sep 1905 | Russo-Japanese War | Japan defeats Russia, the first modern victory of an Asian power over a European one.
+04:100 | Science & Discovery | 1905 | 1905 | Einstein's miracle year | Papers on special relativity, E=mc², the photoelectric effect and Brownian motion.
+04:102 | Revolutions & Reform | 1905 | 1905 | Russian Revolution of 1905 | Strikes and uprisings force Tsar Nicholas II to concede a parliament.
+04:103 | Disasters & Pandemics | 1906/4/18 | 18 Apr 1906 | San Francisco earthquake | The quake and fires destroy much of the city.
+04:104 | Culture & Arts | 1907 | 1907 | Picasso's Les Demoiselles d'Avignon | The painting is a key step toward Cubism.
+04:106 | Revolutions & Reform | 1908/7/24 | 24 Jul 1908 | Young Turk Revolution | Reformers restore the Ottoman constitution.
+04:105 | Technology & Engineering | 1908/10/1 | 1 Oct 1908 | The Ford Model T | The affordable car begins the age of mass motoring.
+04:107 | Disasters & Pandemics | 1908/12/28 | 28 Dec 1908 | Messina earthquake | One of the deadliest earthquakes in Europe; about 80,000 people die in Sicily.
+04:108 | Technology & Engineering | 1909 to 1913 | 1909 – 1913 | The Haber-Bosch process | Ammonia can now be made from air for fertiliser, feeding billions.
+04:109 | Revolutions & Reform | 1910 to 1920 | 1910 – 1920 | Mexican Revolution | A decade of civil war ends the Díaz dictatorship.
+04:112 | Science & Discovery | 1911 | 1911 | Rutherford discovers the atomic nucleus | He shows atoms have a tiny, dense, positively charged centre.
+04:110 | Revolutions & Reform | 1911/10/10 | 10 Oct 1911 | Xinhai Revolution | The Wuchang uprising leads to the fall of the Qing dynasty in 1912.
+04:111 | Exploration & Geography | 1911/12/14 | 14 Dec 1911 | Amundsen reaches the South Pole | The Norwegian team is first to the pole.
+04:113 | Disasters & Pandemics | 1912/4/15 | 15 Apr 1912 | The Titanic sinks | The liner hits an iceberg on her maiden voyage; about 1,500 people die.
+04:114 | Science & Discovery | 1912 | 1912 | Wegener proposes continental drift | Alfred Wegener argues the continents move; plate tectonics later confirms it.
+04:115 | Wars & Conflicts | 1912 to 1913 | 1912 – 1913 | Balkan Wars | Balkan states drive the Ottomans from most of Europe, then fight each other.
+04:116 | Science & Discovery | 1913 | 1913 | Bohr's atomic model | Niels Bohr applies quantum ideas to the atom.
+04:117 | Technology & Engineering | 1913 | 1913 | Ford's moving assembly line | It cuts the time to build a car to a fraction of the earlier time.
+04:118 | Economy & Trade | 1913/12/23 | 23 Dec 1913 | Federal Reserve Act | The US creates its central banking system.
+04:120 | Wars & Conflicts | 1914/6/28 | 28 Jun 1914 | Assassination of Archduke Franz Ferdinand | The killing in Sarajevo sets off the chain of events that leads to World War I.
+04:121 | Wars & Conflicts | 1914/7/28 to 1918/11/11 | 28 Jul 1914 – 11 Nov 1918 | World War I | The Great War kills about 10 million soldiers and reshapes Europe and the Middle East.
+04:122 | Technology & Engineering | 1914/8/15 | 15 Aug 1914 | The Panama Canal opens | A shortcut links the Atlantic and Pacific oceans.
+04:123 | Wars & Conflicts | 1915 to 1917 | 1915 – 1917 | Armenian genocide | The Ottoman government kills about 1 to 1.5 million Armenians.
+04:124 | Science & Discovery | 1915/11/25 | 25 Nov 1915 | Einstein's general relativity | Gravity is described as the curvature of spacetime.
+04:125 | Revolutions & Reform | 1916/4/24 | 24 Apr 1916 | Easter Rising | Irish republicans rise against British rule in Dublin.
+04:126 | Revolutions & Reform | 1917/3/8 to 1917/11/7 | 8 Mar 1917 – 7 Nov 1917 | Russian Revolution | The tsar falls in March (February in the old calendar) and the Bolsheviks take power in the October Revolution.
+04:127 | Wars & Conflicts | 1918 to 1922 | 1918 – 1922 | Russian Civil War | The Red Army defeats the White forces and their foreign backers.
+04:128 | Disasters & Pandemics | 1918 to 1920 | 1918 – 1920 | The Spanish flu | The influenza pandemic kills an estimated 20 to 50 million people or more.
+04:129 | Wars & Conflicts | 1918/11/11 | 11 Nov 1918 | The Armistice | Fighting ends on the Western Front.
+04:130 | Politics & Empires | 1919/6/28 | 28 Jun 1919 | Treaty of Versailles | The treaty ends World War I with Germany and sets harsh terms.
+04:131 | Culture & Arts | 1919 | 1919 | The Bauhaus is founded | The German design school shapes modern architecture and design.
+04:132 | Revolutions & Reform | 1919 to 1921 | 1919 – 1921 | Irish War of Independence | Irish forces fight the British; the Irish Free State follows.
+04:133 | Politics & Empires | 1920/1/10 | 10 Jan 1920 | League of Nations | The first worldwide intergovernmental organisation for peace.
+04:142 | Culture & Arts | ~1920 to ~1930 | c. 1920 – c. 1930 | Harlem Renaissance and the Jazz Age | African American art, literature and music flourish.
+04:134 | Revolutions & Reform | 1920/8/18 | 18 Aug 1920 | 19th Amendment | US women win the right to vote.
+04:135 | Science & Discovery | 1921 | 1921 | Insulin is discovered | Banting, Best and colleagues in Toronto find a treatment for diabetes.
+04:138 | Culture & Arts | 1922/2/2 | 2 Feb 1922 | Joyce's Ulysses | The modernist novel is published in Paris.
+04:136 | Politics & Empires | 1922/10/28 | 28 Oct 1922 | Mussolini's March on Rome | The Fascist leader becomes Italy's prime minister.
+04:137 | Politics & Empires | 1922/12/30 | 30 Dec 1922 | The Soviet Union is founded | Russia and three other republics form the USSR.
+04:140 | Economy & Trade | 1923 | 1923 | German hyperinflation | The mark collapses and savings are wiped out.
+04:141 | Disasters & Pandemics | 1923/9/1 | 1 Sep 1923 | Great Kantō earthquake | It destroys Tokyo and Yokohama and kills more than 100,000 people.
+04:139 | Politics & Empires | 1923/10/29 | 29 Oct 1923 | Republic of Turkey proclaimed | Atatürk becomes president and begins sweeping reforms.
+04:143 | Exploration & Geography | 1927/5/20 | 20 May 1927 | Lindbergh's solo flight across the Atlantic | The first solo non-stop transatlantic flight from New York to Paris.
+04:146 | Science & Discovery | 1927 | 1927 | Heisenberg's uncertainty principle | Position and momentum cannot both be known exactly.
+04:147 | Science & Discovery | 1927 | 1927 | Lemaître proposes an expanding universe | The Belgian priest-physicist's idea becomes the Big Bang theory.
+04:145 | Technology & Engineering | 1927/9/7 | 7 Sep 1927 | First electronic television image | Philo Farnsworth transmits a television picture.
+04:144 | Culture & Arts | 1927/10/6 | 6 Oct 1927 | The Jazz Singer | The first feature film with synchronised dialogue begins the sound era.
+04:148 | Science & Discovery | 1928/9/28 | 28 Sep 1928 | Fleming discovers penicillin | Alexander Fleming notices a mould that kills bacteria; the first antibiotic.
+04:149 | Science & Discovery | 1929 | 1929 | Hubble shows the universe is expanding | Edwin Hubble finds that distant galaxies recede faster the farther away they are.
+04:151 | Economy & Trade | 1929 to 1939 | 1929 – 1939 | The Great Depression | A worldwide economic slump brings mass unemployment.
+04:150 | Economy & Trade | 1929/10/29 | 29 Oct 1929 | Wall Street Crash | The stock market collapse begins the Great Depression.
+04:154 | Science & Discovery | 1930/2/18 | 18 Feb 1930 | Pluto is discovered | Clyde Tombaugh finds the ninth planet; it was reclassified as a dwarf planet in 2006.
+04:153 | Revolutions & Reform | 1930/3/12 | 12 Mar 1930 | Gandhi's Salt March | A 24-day march to the sea defies the British salt tax.
+04:152 | Disasters & Pandemics | 1930 to 1936 | 1930 – 1936 | The Dust Bowl | Drought and poor farming turn the US southern plains into dust storms.
+04:155 | Culture & Arts | 1930/7/13 | 13 Jul 1930 | First FIFA World Cup | Uruguay hosts and wins the first tournament.
+04:156 | Disasters & Pandemics | 1931 | 1931 | Central China floods | Floods on the Yangtze and Yellow rivers kill an estimated one to four million people.
+04:157 | Disasters & Pandemics | 1932 to 1933 | 1932 – 1933 | The Holodomor | Soviet policies cause a famine in Ukraine that kills millions.
+04:158 | Science & Discovery | 1932 | 1932 | Chadwick discovers the neutron | The missing piece of the atomic nucleus.
+04:159 | Politics & Empires | 1933/1/30 | 30 Jan 1933 | Hitler becomes German chancellor | The Nazi regime begins.
+04:160 | Economy & Trade | 1933 to 1939 | 1933 – 1939 | The New Deal | President Franklin Roosevelt's programmes respond to the Depression.
+04:161 | Wars & Conflicts | 1934/10/16 to 1935/10/22 | 16 Oct 1934 – 22 Oct 1935 | The Long March | The Chinese Red Army retreats across about 9,000 km.
+04:162 | Technology & Engineering | 1935 | 1935 | Radar is demonstrated | Robert Watson-Watt shows radio detection of aircraft.
+04:163 | Politics & Empires | 1935/9/15 | 15 Sep 1935 | Nuremberg Laws | Nazi Germany strips Jews of citizenship rights.
+04:164 | Science & Discovery | 1936 | 1936 | Turing's paper on computable numbers | Alan Turing describes the idea of a universal computing machine.
+04:165 | Wars & Conflicts | 1936/7/17 to 1939/4/1 | 17 Jul 1936 – 1 Apr 1939 | Spanish Civil War | Franco's Nationalists defeat the Republic, with German and Italian help.
+04:168 | Culture & Arts | 1937 | 1937 | Picasso's Guernica | The painting protests the bombing of the Spanish town.
+04:166 | Wars & Conflicts | 1937/7/7 to 1945/9/2 | 7 Jul 1937 – 2 Sep 1945 | Second Sino-Japanese War | Japan invades China; the war merges into World War II.
+04:167 | Wars & Conflicts | 1937/12/13 | 13 Dec 1937 | Nanjing Massacre | Japanese troops kill many civilians and prisoners in the Chinese capital.
+04:169 | Politics & Empires | 1938/9/30 | 30 Sep 1938 | Munich Agreement | Britain and France allow Germany to annex the Sudetenland.
+04:170 | Wars & Conflicts | 1938/11/9 | 9 Nov 1938 | Kristallnacht | Nazi pogroms destroy Jewish shops and synagogues in Germany.
+04:171 | Science & Discovery | 1938/12 | Dec 1938 | Nuclear fission is discovered | Hahn and Strassmann split uranium; Meitner and Frisch explain it.
+04:172 | Technology & Engineering | 1939/8/27 | 27 Aug 1939 | First jet aircraft flight | The Heinkel He 178 flies in Germany.
+04:173 | Wars & Conflicts | 1939/9/1 to 1945/9/2 | 1 Sep 1939 – 2 Sep 1945 | World War II | The deadliest conflict in history, with an estimated 70 to 85 million dead.
+04:174 | Wars & Conflicts | 1940/6/22 | 22 Jun 1940 | Fall of France | France signs an armistice with Germany.
+04:175 | Wars & Conflicts | 1940/7/10 to 1940/10/31 | 10 Jul 1940 – 31 Oct 1940 | Battle of Britain | The RAF defeats the German air assault on Britain.
+04:177 | Wars & Conflicts | 1941/6/22 | 22 Jun 1941 | Operation Barbarossa | Germany invades the Soviet Union.
+04:176 | Technology & Engineering | 1941 | 1941 | Zuse's Z3 | Konrad Zuse builds the first working programmable digital computer.
+04:179 | Wars & Conflicts | 1941 to 1945 | 1941 – 1945 | The Holocaust | Nazi Germany and its allies murder about six million Jews and millions of others.
+04:178 | Wars & Conflicts | 1941/12/7 | 7 Dec 1941 | Attack on Pearl Harbor | Japan strikes the US Pacific Fleet; the US enters the war.
+04:180 | Wars & Conflicts | 1942/6/4 to 1942/6/7 | 4 Jun 1942 – 7 Jun 1942 | Battle of Midway | The US Navy sinks four Japanese carriers.
+04:181 | Wars & Conflicts | 1942/8/23 to 1943/2/2 | 23 Aug 1942 – 2 Feb 1943 | Battle of Stalingrad | The Soviet victory turns the tide on the Eastern Front.
+04:182 | Technology & Engineering | 1942/12/2 | 2 Dec 1942 | First nuclear chain reaction | Enrico Fermi's team achieves a controlled reaction in Chicago Pile-1.
+04:183 | Disasters & Pandemics | 1943 to 1944 | 1943 – 1944 | Bengal famine | A famine kills about two to three million people in British India.
+04:184 | Wars & Conflicts | 1944/6/6 | 6 Jun 1944 | D-Day | Allied forces land in Normandy.
+04:185 | Technology & Engineering | 1944/6/20 | 20 Jun 1944 | V-2 rocket reaches space | The first human-made object to cross the edge of space.
+04:186 | Economy & Trade | 1944/7/1 to 1944/7/22 | 1 Jul 1944 – 22 Jul 1944 | Bretton Woods Conference | Allied nations design the postwar monetary system and found the IMF and World Bank.
+04:187 | Politics & Empires | 1945/2/4 to 1945/2/11 | 4 Feb 1945 – 11 Feb 1945 | Yalta Conference | Churchill, Roosevelt and Stalin plan the postwar order.
+04:188 | Wars & Conflicts | 1945/5/8 | 8 May 1945 | Victory in Europe Day | Germany's surrender ends the war in Europe.
+04:189 | Science & Discovery | 1945/7/16 | 16 Jul 1945 | The Trinity test | The first nuclear weapon is detonated in New Mexico.
+04:190 | Wars & Conflicts | 1945/8/6 | 6 Aug 1945 | Atomic bombs on Hiroshima and Nagasaki | The US drops nuclear weapons on 6 and 9 August.
+04:191 | Wars & Conflicts | 1945/9/2 | 2 Sep 1945 | Japan formally surrenders | The ceremony aboard USS Missouri ends World War II.
+04:192 | Politics & Empires | 1945/10/24 | 24 Oct 1945 | The United Nations is founded | The UN Charter comes into force.

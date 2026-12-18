@@ -1,0 +1,119 @@
+# FORMAT: LANE|DATE|END|IMPORTANCE|TITLE|DESCRIPTION  (see 01 file for the key)
+# --- Late antiquity and the early Middle Ages (500-1000) ---
+D|536||2|Volcanic winter of 536|A volcanic dust veil dims the sun across the Northern Hemisphere, causing cold, failed harvests and famine.
+P|527|565|2|Justinian I|The Byzantine emperor reconquers much of the western Mediterranean and codifies Roman law.
+P|529|534|2|Corpus Juris Civilis|Justinian's codification of Roman law becomes the basis of civil law in much of Europe.
+R|532/1||3|Nika riots|Riots in Constantinople nearly topple Justinian; tens of thousands are killed.
+T|537/12/27||1|Hagia Sophia is completed|Justinian's great church in Constantinople, topped by a vast dome.
+D|541|549|1|Plague of Justinian|The first major recorded plague pandemic strikes the Mediterranean world and kills millions.
+F|~529||3|Benedict's Rule|Saint Benedict founds Monte Cassino; his Rule shapes Western monasticism.
+F|~552||3|Buddhism reaches Japan|Traditional date when the Korean kingdom of Baekje sends Buddhist images to the Japanese court.
+P|581|618|2|Sui dynasty|Reunifies China after centuries of division.
+T|605||1|The Grand Canal of China|The Sui begin linking the Yellow and Yangtze rivers; it becomes the world's longest artificial waterway.
+P|618|907|1|Tang dynasty|A golden age of Chinese poetry, trade and cosmopolitan culture centred on Chang'an.
+S|628||1|Brahmagupta and zero|The Indian mathematician states rules for arithmetic with zero in his Brahmasphutasiddhanta.
+F|622||1|The Hijra|Muhammad and his followers migrate from Mecca to Medina; the Islamic calendar begins.
+F|632/6/8||1|Death of Muhammad|The Prophet dies; the Rashidun caliphs begin to lead the Muslim community.
+W|632|750|1|Early Muslim conquests|Arab armies conquer the Persian Empire, Syria, Egypt, North Africa and most of Iberia.
+P|661|750|1|Umayyad Caliphate|The first hereditary caliphate, based in Damascus, stretches from Spain to Central Asia.
+F|~650||2|The Quran is compiled|Caliph Uthman has a standard written text of the Quran produced and distributed.
+F|680/10/10||2|Battle of Karbala|Husayn ibn Ali is killed, deepening the split between Sunni and Shia Muslims.
+W|711||2|Muslim armies enter Iberia|Umayyad forces defeat the Visigoths and begin Al-Andalus.
+W|717|718|3|Arab siege of Constantinople|The Byzantines repel the Umayyad attack on their capital.
+W|732||2|Battle of Tours|Charles Martel stops a Muslim raid into Gaul, boosting Frankish power.
+P|750|1258|1|Abbasid Caliphate|Caliphs rule from Baghdad during the Islamic Golden Age until the Mongols destroy the city.
+W|751||3|Battle of Talas|Abbasid and Tang armies clash in Central Asia; papermaking is said to have spread west afterwards.
+P|762||2|Baghdad is founded|Caliph al-Mansur builds the Round City, which grows into a world centre of learning and trade.
+W|755|763|2|An Lushan Rebellion|A general's revolt devastates Tang China and weakens the dynasty for good.
+C|~750||3|Golden age of Tang poetry|Li Bai and Du Fu write verse that Chinese readers still know by heart.
+X|793|1066|1|The Viking Age|Norse raiders, traders and settlers reach Britain, Russia, Iceland, Greenland and North America.
+W|793/6/8||2|Vikings raid Lindisfarne|The attack on an English monastery marks the start of the Viking Age.
+P|800/12/25||1|Charlemagne is crowned emperor|Pope Leo III crowns the Frankish king in Rome, reviving the imperial title in the West.
+P|802|1431|2|Khmer Empire|Based at Angkor, one of the great states of Southeast Asia.
+C|~825||2|Borobudur|The world's largest Buddhist temple is built in Java, Indonesia.
+S|~820||1|Al-Khwarizmi and algebra|The Baghdad scholar writes the book from which algebra and the word "algorithm" take their names.
+S|~830||1|The House of Wisdom|Under Caliph al-Ma'mun, Baghdad becomes a centre for translating and extending Greek, Persian and Indian science.
+T|~850||1|Gunpowder is invented in China|Daoist alchemists find the explosive mixture; the first written formula dates to 1044.
+C|859||2|Al-Qarawiyyin is founded in Fez|Fatima al-Fihri founds what is often called the oldest continuously operating university.
+P|843||2|Treaty of Verdun|Charlemagne's empire is split among his three grandsons, foreshadowing France and Germany.
+X|874||2|Norse settle Iceland|The first permanent settlers arrive; the Althing, a national assembly, follows in 930.
+P|882|1240|2|Kievan Rus'|A federation of East Slavic principalities led from Kyiv; the Mongols end it in 1240.
+C|~900||2|The One Thousand and One Nights|Folk tales from Persia, India and Arabia are collected in Arabic over several centuries.
+P|909|1171|3|Fatimid Caliphate|A Shia caliphate based in Egypt; it founds Cairo in 969.
+P|960|1279|1|Song dynasty|China sees great advances in printing, paper money, navigation and urban life.
+P|962/2/2||2|Otto I is crowned emperor|The Holy Roman Empire begins; it lasts until 1806.
+F|988||2|Rus' converts to Christianity|Prince Vladimir of Kyiv is baptised, bringing Orthodox Christianity to the Rus'.
+# --- High Middle Ages (1000-1300) ---
+X|~1000||1|Norse reach North America|Leif Erikson's voyages to Vinland; the site at L'Anse aux Meadows in Newfoundland was occupied in 1021.
+C|~1010||1|The Tale of Genji|Murasaki Shikibu writes what is often called the world's first novel.
+S|1011|1021|1|Ibn al-Haytham's Book of Optics|The scholar working in Cairo uses experiments to explain vision, a forerunner of the scientific method.
+E|~1023||1|First government paper money|Song China issues state-backed jiaozi notes in Sichuan.
+S|~1025||2|Avicenna's Canon of Medicine|The Persian physician's encyclopedia is used in Europe and Asia for some 600 years.
+P|1037|1194|2|Seljuk Empire|A Turkic dynasty rules Persia, Iraq and Anatolia and revives Sunni power.
+T|~1040||1|Movable type|Bi Sheng makes reusable ceramic type in China, four centuries before Gutenberg.
+F|1054||1|East-West Schism|Rome and Constantinople excommunicate each other, splitting Catholic and Orthodox Christianity.
+W|1066/10/14||1|Battle of Hastings|William of Normandy defeats King Harold II; the Norman Conquest of England follows.
+W|1071||2|Battle of Manzikert|Seljuks defeat the Byzantines and open Anatolia to Turkish settlement.
+P|1086||3|Domesday Book|William I orders a survey of England's land and wealth.
+C|1088||2|University of Bologna|Generally regarded as the oldest university in continuous operation in Europe.
+T|~1088||3|Shen Kuo describes the magnetic compass|The Song scholar's Dream Pool Essays records a magnetised needle for finding direction.
+W|1096|1099|1|First Crusade|Western Christian armies capture Jerusalem in July 1099.
+C|~1113||2|Angkor Wat|The Khmer king Suryavarman II begins the vast temple, the largest religious monument in the world.
+C|1163|1345|3|Notre-Dame de Paris is built|The Gothic cathedral is begun in 1163 and largely finished by 1345.
+P|1185||2|Kamakura shogunate begins|The Minamoto clan's victory starts the era of warrior rule in Japan, which lasts until 1868.
+W|1187/7/4||2|Battle of Hattin|Saladin crushes the Crusader army; Jerusalem falls to him in October 1187.
+S|1202||2|Fibonacci's Liber Abaci|Introduces Hindu-Arabic numerals to Europe's merchants.
+W|1204||2|Fourth Crusade sacks Constantinople|Crusaders loot the Christian city and set up a Latin Empire; Byzantium never fully recovers.
+P|1206|1368|1|Mongol Empire|Genghis Khan unites the tribes in 1206; the empire becomes the largest contiguous land empire in history.
+P|1206|1526|2|Delhi Sultanate|Successive Muslim dynasties rule much of northern India.
+R|1215/6/15||1|Magna Carta|English barons force King John to accept limits on royal power.
+D|1257||2|Samalas eruption|A massive eruption of Mount Samalas on Lombok, Indonesia, cools the global climate.
+P|~1235|~1670|2|Mali Empire|A West African empire grown rich on gold and salt, founded by Sundiata Keita.
+E|1241||2|Hanseatic League forms|Lübeck and Hamburg ally to protect trade; the Hansa grows to dominate Baltic and North Sea commerce.
+C|1238||3|The Alhambra is begun|The Nasrid dynasty starts its palace and fortress complex at Granada.
+W|1258/2/10||1|Mongols sack Baghdad|Hulagu Khan destroys the Abbasid capital and ends the caliphate there.
+F|1265|1274|2|Aquinas's Summa Theologica|Thomas Aquinas blends Aristotle and Christian doctrine; the work stays unfinished at his death in 1274.
+P|1271|1368|1|Yuan dynasty|Kublai Khan rules China as a Mongol emperor.
+X|1275||2|Marco Polo reaches Kublai Khan's court|The Venetian merchant travels to China; his later account inspires explorers.
+X|~1280||2|Polynesians settle New Zealand|Voyagers reach Aotearoa, the last major habitable land to be settled.
+T|~1300||2|Mechanical clocks|Weight-driven clocks appear in the towns of Italy and England.
+W|1274|1281|3|Mongol invasions of Japan|Two Yuan fleets fail; storms later called kamikaze help the defenders.
+P|~1299|1922|1|Ottoman Empire|Osman I founds a state that becomes a world empire and lasts until 1922.
+D|~1300|~1850|2|Little Ice Age|A cooler period in the Northern Hemisphere; its exact dates and causes are debated.
+# --- Late Middle Ages (1300-1500) ---
+D|1315|1317|2|Great Famine of 1315 to 1317|Prolonged cold rain ruins harvests across northern Europe, causing widespread starvation.
+C|~1320||1|Dante's Divine Comedy|Dante completes the Italian epic of hell, purgatory and paradise.
+P|1325||2|Tenochtitlan is founded|The Mexica found their island capital in Lake Texcoco, later the Aztec capital.
+E|1324||1|Mansa Musa's pilgrimage|Mali's emperor travels to Mecca with so much gold that he is said to have depressed Cairo's gold price.
+X|1325|1354|2|Ibn Battuta travels|The Moroccan scholar journeys more than 100,000 km across the Islamic world, Asia and Africa.
+W|1337|1453|1|Hundred Years' War|England and France fight on and off for 116 years; France wins.
+D|1347|1351|1|The Black Death|Plague kills perhaps a third to a half of Europe's people, and millions elsewhere.
+R|1351|1368|2|Red Turban Rebellion|Peasant rebels weaken the Yuan; one leader, Zhu Yuanzhang, founds the Ming.
+R|1381||2|English Peasants' Revolt|Wat Tyler and thousands of rebels march on London against a poll tax and feudal burdens.
+P|1368|1644|1|Ming dynasty|Han Chinese rule returns; the Great Wall is rebuilt and treasure fleets sail the Indian Ocean.
+S|1377||2|Ibn Khaldun's Muqaddimah|The Tunisian scholar's introduction to history sets out a theory of the rise and fall of societies.
+C|~1387|~1400|2|The Canterbury Tales|Chaucer's story collection helps establish English as a literary language.
+P|1370|1507|2|Timurid Empire|Timur builds a Central Asian empire and his heirs sponsor arts at Samarkand and Herat.
+W|1370|1405|2|Conquests of Timur|Timur's campaigns devastate Persia, India and Anatolia.
+E|1397||2|The Medici Bank is founded|Giovanni de' Medici opens the bank that helps finance Florence's rise.
+X|1405|1433|1|Zheng He's treasure voyages|The Ming admiral leads seven great fleets across the Indian Ocean as far as East Africa.
+W|1415/10/25||3|Battle of Agincourt|English longbowmen defeat a larger French army.
+W|1429/5/8||3|Joan of Arc lifts the siege of Orléans|The French teenager's victory turns the tide of the Hundred Years' War.
+P|1428|1521|1|Aztec Empire|The Triple Alliance of Tenochtitlan, Texcoco and Tlacopan dominates central Mexico.
+P|1438|1533|1|Inca Empire|The largest pre-Columbian empire in the Americas, ruled from Cusco with a vast road network.
+X|1434||2|Portuguese pass Cape Bojador|Gil Eanes rounds the cape on Africa's west coast, opening Atlantic exploration.
+T|~1450||1|Gutenberg's printing press|Movable metal type and the press spread knowledge across Europe; the Gutenberg Bible follows about 1455.
+T|~1450||2|Machu Picchu|The Inca build the mountain estate in Peru.
+W|1453/5/29||1|Fall of Constantinople|Mehmed II's Ottoman army takes the Byzantine capital, ending the Byzantine Empire.
+W|1455|1487|3|Wars of the Roses|A dynastic civil war between York and Lancaster ends with Tudor rule.
+P|1464|1591|2|Songhai Empire|A West African empire from Gao that takes over Mali's trade routes; Timbuktu flourishes.
+P|~1100|~1450|3|Great Zimbabwe|The stone-walled capital of a Shona trading state in southern Africa.
+X|1488||1|Dias rounds the Cape of Good Hope|Bartolomeu Dias finds the sea route from the Atlantic to the Indian Ocean.
+P|1492/1/2||2|Fall of Granada|Ferdinand and Isabella take the last Muslim kingdom in Iberia.
+W|718|1492|2|Reconquista|Christian kingdoms recapture the Iberian peninsula from Muslim rule over nearly eight centuries.
+X|1492/10/12||1|Columbus reaches the Americas|The Genoese navigator sailing for Spain lands in the Bahamas.
+E|1494||2|Double-entry bookkeeping is published|Luca Pacioli's textbook explains the accounting method used by merchants.
+P|1494/6/7||2|Treaty of Tordesillas|Spain and Portugal divide the non-European world between them.
+X|1497||2|John Cabot reaches North America|The Italian explorer sailing for England lands in Newfoundland.
+X|1498/5/20||1|Vasco da Gama reaches India|The Portuguese sea route to Asia opens, ending at Calicut.
+F|~1499||2|Guru Nanak and Sikhism|Nanak begins preaching in Punjab and founds the Sikh faith.

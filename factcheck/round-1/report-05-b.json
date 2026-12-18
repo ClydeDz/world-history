@@ -1,0 +1,20 @@
+{
+  "chunk": "05-b",
+  "checked": 87,
+  "findings": [
+    {"id": "05:130", "severity": "imprecise", "field": "desc", "current": "The full sequence of human DNA is published.", "suggested": "An essentially complete sequence of human DNA is published; the last gaps are closed only in 2022.", "confidence": "high", "reason": "The 2003 sequence covered about 92 percent of the genome. The Telomere-to-Telomere consortium published the first gapless sequence in 2022."},
+    {"id": "05:137", "severity": "imprecise", "field": "desc", "current": "The global financial crisis follows.", "suggested": "The bank's bankruptcy turns the credit crunch into a full global financial crisis.", "confidence": "high", "reason": "The financial crisis began in 2007 with the subprime and credit crunch. The Lehman collapse made it much worse but did not start it."},
+    {"id": "05:145", "severity": "imprecise", "field": "desc", "current": "CERN announces a particle that gives mass to other particles.", "suggested": "CERN announces the particle linked to the Higgs field, which gives elementary particles their mass.", "confidence": "high", "reason": "The Higgs field, not the boson itself, gives mass to elementary particles. Most of the mass of ordinary matter comes from the strong force."},
+    {"id": "05:140", "severity": "imprecise", "field": "desc", "current": "An offshore rig explodes in the Gulf of Mexico and releases about 4 million barrels of oil.", "suggested": "An offshore rig explodes in the Gulf of Mexico and releases an estimated 3 to 5 million barrels of oil.", "confidence": "medium", "reason": "The US government estimated 4.9 million barrels. A federal court in 2015 found 3.19 million barrels, so a range fits the evidence better."},
+    {"id": "05:152", "severity": "imprecise", "field": "desc", "current": "SpaceX recovers an orbital-class rocket stage for reuse.", "suggested": "SpaceX lands the first stage of an orbital rocket for the first time, which opens the way to reuse.", "confidence": "medium", "reason": "The booster that landed on 21 December 2015 did not fly again; it went on display. The first reflight of a Falcon 9 booster was in March 2017."},
+    {"id": "05:120", "severity": "imprecise", "field": "desc", "current": "It brings peace to Northern Ireland.", "suggested": "It largely ends the Troubles in Northern Ireland and sets up shared government.", "confidence": "medium", "reason": "The agreement ended most of the violence, but some attacks continued after 1998, for example the Omagh bombing in August 1998."}
+  ],
+  "omissions": [
+    {"lane": "Economy & Trade", "date": "1997/7/2", "end": "", "importance": 2, "title": "Asian financial crisis begins", "desc": "Thailand floats the baht, and a currency and debt crisis spreads across East and Southeast Asia."},
+    {"lane": "Wars & Conflicts", "date": "1998/8/2", "end": "2003/7/18", "importance": 2, "title": "Second Congo War", "desc": "Nine African countries fight in the Congo; millions die, mostly from disease and hunger."},
+    {"lane": "Economy & Trade", "date": "1991/7/24", "end": "", "importance": 2, "title": "India's economic liberalisation", "desc": "A balance-of-payments crisis leads India to open its economy, starting decades of fast growth."},
+    {"lane": "Wars & Conflicts", "date": "1998/5/11", "end": "", "importance": 2, "title": "India and Pakistan test nuclear weapons", "desc": "India tests at Pokhran in May 1998, and Pakistan answers with its own tests weeks later."},
+    {"lane": "Politics & Empires", "date": "2002/7/9", "end": "", "importance": 2, "title": "The African Union is founded", "desc": "The African Union replaces the Organisation of African Unity at a summit in Durban."},
+    {"lane": "Wars & Conflicts", "date": "1988/5/15", "end": "1989/2/15", "importance": 2, "title": "Soviet withdrawal from Afghanistan", "desc": "Soviet forces leave Afghanistan after almost ten years of war, which weakens the Soviet Union."}
+  ]
+}

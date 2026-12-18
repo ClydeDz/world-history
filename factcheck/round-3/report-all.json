@@ -1,0 +1,16 @@
+{
+  "chunk": "round-3",
+  "checked": 26,
+  "findings": [
+    {"id": "01:177", "severity": "error", "field": "desc",
+     "current": "Parthian horse archers and cataphracts destroy a Roman army under Crassus, who dies in the battle, and halt Roman expansion east of the Euphrates.",
+     "suggested": "Parthian horse archers and cataphracts destroy a Roman army under Crassus, who is killed at a parley after the battle; Roman expansion east of the Euphrates halts.",
+     "confidence": "high",
+     "reason": "Crassus survived the battle and retreated; Plutarch and Cassius Dio say he was killed when truce talks with Surena turned violent days later."},
+    {"id": "03:80", "severity": "imprecise", "field": "desc",
+     "current": "The first Systema Naturae sets out a ranked classification of nature; consistent two-part species names follow in 1753.",
+     "suggested": "The first Systema Naturae sets out a ranked classification of nature; consistent two-part names follow for plants in 1753 and animals in 1758.",
+     "confidence": "medium",
+     "reason": "Species Plantarum (1753) applied binomials to plants only; animals received consistent binomials in the 10th edition of Systema Naturae (1758)."}
+  ]
+}

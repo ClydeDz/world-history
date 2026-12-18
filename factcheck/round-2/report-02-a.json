@@ -1,0 +1,16 @@
+{
+  "chunk": "02-a",
+  "checked": 62,
+  "findings": [
+    {"id": "02:15", "severity": "imprecise", "field": "desc",
+     "current": "Muhammad and his followers migrate from Mecca to Medina; the Islamic calendar begins.",
+     "suggested": "Muhammad and his followers migrate from Mecca to Medina; the Islamic calendar, introduced later under Caliph Umar, counts its years from this event.",
+     "confidence": "medium",
+     "reason": "The Hijri calendar was adopted about 638 under Umar, who made 622 its epoch; the calendar did not begin in use in 622."},
+    {"id": "02:57", "severity": "imprecise", "field": "desc",
+     "current": "William I orders a survey of England's land and wealth.",
+     "suggested": "A survey of England's land and wealth, ordered by William I at Christmas 1085, is carried out and recorded.",
+     "confidence": "medium",
+     "reason": "The Anglo-Saxon Chronicle records that William ordered the survey at Gloucester at Christmas 1085; the survey itself was made in 1086."}
+  ]
+}

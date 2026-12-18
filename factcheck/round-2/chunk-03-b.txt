@@ -1,0 +1,59 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+03:55 | original | Politics & Empires | 1644 to 1912 | 1644 – 1912 | Qing dynasty | Manchu rulers expand China to its largest extent; the last imperial dynasty.
+03:57 | EDITED R1 | Politics & Empires | 1648/10/24 | 24 Oct 1648 | Peace of Westphalia | Treaties end the Thirty Years' War and are often seen as a foundation of the modern system of sovereign states.
+03:54 | original | Revolutions & Reform | 1649/1/30 | 30 Jan 1649 | Charles I is executed | England's king is tried and beheaded by Parliament.
+03:117 | NEW R1 | Exploration & Geography | 1652/4/6 | 6 Apr 1652 | Dutch found Cape Town | Jan van Riebeeck sets up a VOC supply station at the Cape, the start of European settlement in South Africa.
+03:59 | original | Technology & Engineering | 1656 | 1656 | Huygens builds the pendulum clock | Christiaan Huygens makes the first accurate pendulum clock.
+03:60 | original | Science & Discovery | 1660 | 1660 | The Royal Society is founded | A London society for experimental science with the motto "Nullius in verba".
+03:61 | original | Disasters & Pandemics | 1665 to 1666 | 1665 – 1666 | Great Plague of London | Plague kills roughly a fifth of London's people.
+03:62 | original | Disasters & Pandemics | 1666/9/2 | 2 Sep 1666 | Great Fire of London | A fire destroys much of the medieval city.
+03:118 | NEW R1 | Politics & Empires | 1674/6/6 | 6 Jun 1674 | Shivaji crowned Maratha king | Shivaji's coronation at Raigad founds the Maratha state, which later becomes the main rival of the Mughals in India.
+03:63 | original | Science & Discovery | 1676 | 1676 | Leeuwenhoek sees microbes | Using handmade microscopes, he describes bacteria and protozoa.
+03:64 | original | Revolutions & Reform | 1680 | 1680 | Pueblo Revolt | Pueblo peoples drive Spanish colonists out of New Mexico.
+03:66 | original | Wars & Conflicts | 1683/9/12 | 12 Sep 1683 | Battle of Vienna | A Polish-Habsburg force relieves the city, halting the Ottoman advance into Europe.
+03:72 | original | Culture & Arts | 1685 to 1750 | 1685 – 1750 | Johann Sebastian Bach | The German composer perfects Baroque counterpoint; his lifetime is shown.
+03:65 | original | Science & Discovery | 1687 | 1687 | Newton's Principia | Newton sets out the laws of motion and universal gravitation.
+03:67 | original | Revolutions & Reform | 1688 to 1689 | 1688 – 1689 | The Glorious Revolution | William of Orange replaces James II, and the English Bill of Rights limits the crown.
+03:68 | original | Religion & Philosophy | 1689 | 1689 | Locke's Two Treatises of Government | John Locke argues for natural rights and government by consent.
+03:69 | EDITED R1 | Economy & Trade | 1694 | 1694 | The Bank of England is founded | Founded to lend money to the government for war, it later becomes Britain's central bank.
+03:73 | original | Wars & Conflicts | 1700 to 1721 | 1700 – 1721 | Great Northern War | Russia displaces Sweden as the leading Baltic power.
+03:74 | original | Wars & Conflicts | 1701 to 1714 | 1701 – 1714 | War of the Spanish Succession | Europe's powers fight over the Spanish crown.
+03:119 | NEW R1 | Politics & Empires | ~1701 | c. 1701 | Asante Empire rises | Osei Tutu unites the Akan states under the Golden Stool and defeats Denkyira, making Asante a major West African power.
+03:76 | original | Science & Discovery | ~1705 | c. 1705 | Halley predicts the return of a comet | Edmond Halley uses Newton's laws to predict the comet's return in 1758.
+03:75 | original | Politics & Empires | 1707/5/1 | 1 May 1707 | Acts of Union | England and Scotland unite as Great Britain.
+03:77 | original | Technology & Engineering | 1712 | 1712 | Newcomen's steam engine | The first practical steam engine pumps water out of mines.
+03:78 | original | Economy & Trade | 1720 | 1720 | South Sea and Mississippi bubbles | Speculative crashes hit Britain and France.
+03:79 | original | Politics & Empires | 1721 to 1917 | 1721 – 1917 | Russian Empire | Peter the Great takes the title of emperor; the empire grows across northern Eurasia.
+03:80 | original | Science & Discovery | 1735 | 1735 | Linnaeus classifies life | Systema Naturae begins the system of ranking and naming organisms.
+03:81 | original | Technology & Engineering | 1735 to 1761 | 1735 – 1761 | Harrison's marine chronometers | John Harrison builds clocks that solve the problem of finding longitude at sea.
+03:85 | original | Culture & Arts | 1751 to 1772 | 1751 – 1772 | The Encyclopédie | Diderot and d'Alembert compile the Enlightenment's great reference work.
+03:104 | original | Technology & Engineering | 1752 | 1752 | The lightning rod | Benjamin Franklin's experiments lead to the lightning conductor.
+03:82 | original | Disasters & Pandemics | 1755/11/1 | 1 Nov 1755 | Lisbon earthquake | An earthquake and tsunami destroy the city and shake Enlightenment thought.
+03:83 | EDITED R1 | Wars & Conflicts | 1756 to 1763 | 1756 – 1763 | Seven Years' War | Fought across several continents; Britain gains Canada and becomes the leading European power in India.
+03:86 | original | Culture & Arts | 1756 to 1791 | 1756 – 1791 | Wolfgang Amadeus Mozart | The Austrian composer's lifetime is shown.
+03:84 | original | Wars & Conflicts | 1757/6/23 | 23 Jun 1757 | Battle of Plassey | The East India Company defeats the Nawab of Bengal, a step toward British rule in India.
+03:90 | original | Economy & Trade | 1760 to 1840 | 1760 – 1840 | The Industrial Revolution | Mechanised factories, coal and steam transform Britain and then the world.
+03:87 | original | Religion & Philosophy | 1762 | 1762 | Rousseau's The Social Contract | Argues that legitimate government rests on the will of the people.
+03:88 | original | Technology & Engineering | 1764 | 1764 | The spinning jenny | James Hargreaves' machine multiplies the output of cotton spinners.
+03:92 | original | Exploration & Geography | 1768 to 1779 | 1768 – 1779 | Cook's Pacific voyages | James Cook maps Pacific coasts, lands at Botany Bay in 1770 and is killed in Hawaii in 1779.
+03:89 | original | Technology & Engineering | 1769 | 1769 | Watt's improved steam engine | A separate condenser makes steam engines efficient and drives the Industrial Revolution.
+03:91 | original | Disasters & Pandemics | 1769 to 1770 | 1769 – 1770 | Great Bengal famine | Famine kills perhaps a third of Bengal's population.
+03:93 | original | Politics & Empires | 1772 to 1795 | 1772 – 1795 | Partitions of Poland | Russia, Prussia and Austria divide Poland between them until it vanishes from the map.
+03:94 | original | Revolutions & Reform | 1773/12/16 | 16 Dec 1773 | Boston Tea Party | Colonists dump British tea into Boston Harbor to protest taxes.
+03:95 | original | Science & Discovery | 1774 | 1774 | Oxygen is isolated | Joseph Priestley and Carl Scheele isolate the gas; Lavoisier later names it and explains combustion.
+03:96 | original | Wars & Conflicts | 1775 to 1783 | 1775 – 1783 | American Revolutionary War | The thirteen colonies defeat Britain with French help.
+03:98 | original | Economy & Trade | 1776 | 1776 | Adam Smith's The Wealth of Nations | The book lays out the principles of free markets and the division of labour.
+03:97 | original | Revolutions & Reform | 1776/7/4 | 4 Jul 1776 | American Declaration of Independence | The thirteen colonies proclaim their independence from Britain.
+03:99 | original | Revolutions & Reform | 1780 to 1781 | 1780 – 1781 | Túpac Amaru II rebellion | An Indigenous uprising against Spanish rule in Peru.
+03:100 | original | Science & Discovery | 1781 | 1781 | Herschel discovers Uranus | The first planet found with a telescope.
+03:101 | original | Religion & Philosophy | 1781 | 1781 | Kant's Critique of Pure Reason | Immanuel Kant examines the limits and structure of human knowledge.
+03:103 | original | Disasters & Pandemics | 1783 | 1783 | Laki eruption | An Icelandic fissure eruption poisons livestock, causes famine and sends a haze over Europe.
+03:102 | original | Technology & Engineering | 1783/11/21 | 21 Nov 1783 | First human flight | A Montgolfier hot-air balloon carries two men over Paris.
+03:105 | original | Exploration & Geography | 1788/1/26 | 26 Jan 1788 | The First Fleet reaches Sydney Cove | British ships land convicts to found the colony in Australia.
+03:106 | original | Revolutions & Reform | 1789/7/14 | 14 Jul 1789 | French Revolution begins | The storming of the Bastille becomes the symbol of the Revolution.
+03:107 | original | Revolutions & Reform | 1789/8/26 | 26 Aug 1789 | Declaration of the Rights of Man and of the Citizen | The French Assembly proclaims liberty and equality before the law.
+03:108 | EDITED R1 | Revolutions & Reform | 1791 to 1804 | 1791 – 1804 | Haitian Revolution | Enslaved people rebel, defeat French forces and found Haiti, the first nation founded by formerly enslaved people.
+03:109 | original | Revolutions & Reform | 1792 | 1792 | Wollstonecraft's Vindication of the Rights of Woman | An early landmark of feminist thought.
+03:111 | original | Technology & Engineering | 1793 | 1793 | The cotton gin | Eli Whitney's machine speeds the cleaning of cotton and fuels the expansion of slavery in the US.
+03:110 | EDITED R1 | Revolutions & Reform | 1793/9/5 to 1794/7/27 | 5 Sep 1793 – 27 Jul 1794 | Reign of Terror | Revolutionary France executes thousands of suspected enemies, including Queen Marie Antoinette.
+03:112 | original | Science & Discovery | 1796/5/14 | 14 May 1796 | Jenner's smallpox vaccine | Edward Jenner shows that cowpox inoculation protects against smallpox.

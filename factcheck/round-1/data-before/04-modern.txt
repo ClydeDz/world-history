@@ -1,0 +1,192 @@
+# FORMAT: LANE|DATE|END|IMPORTANCE|TITLE|DESCRIPTION  (see 01 file for the key)
+# --- Age of Revolutions and Empire (1800-1914) ---
+T|1800||2|Volta's electric battery|Alessandro Volta invents the first chemical battery.
+P|1803||2|Louisiana Purchase|The United States buys territory from France and doubles in size.
+W|1803|1815|1|Napoleonic Wars|France under Napoleon fights coalitions of European powers.
+P|1804/12/2||1|Napoleon is crowned emperor|Napoleon Bonaparte crowns himself Emperor of the French in Notre-Dame.
+X|1804|1806|2|Lewis and Clark expedition|The first US overland expedition to the Pacific coast and back.
+X|~1804||3|World population reaches 1 billion|By common estimates, humanity first passes one billion around 1804.
+S|1808||2|Dalton's atomic theory|John Dalton proposes that each element is made of its own kind of atom.
+R|1808|1826|1|Latin American wars of independence|Bolívar, San Martín and others free most of Spanish America; Brazil separates from Portugal.
+D|1815/4/10||1|Tambora erupts|The largest eruption in recorded history kills tens of thousands and cools the global climate.
+D|1816||3|The Year Without a Summer|Cold and crop failures across the Northern Hemisphere follow the Tambora eruption.
+W|1815/6/18||1|Battle of Waterloo|Wellington and Blücher defeat Napoleon, ending the Napoleonic Wars.
+P|1814/9|1815/6|2|Congress of Vienna|Europe's great powers redraw the map and aim to restore balance after Napoleon.
+C|1818||2|Frankenstein|Mary Shelley publishes a novel often seen as an early work of science fiction.
+D|1817|1824|2|First cholera pandemic|Cholera spreads from the Ganges delta across Asia.
+X|1820/1/27||2|Antarctica is first sighted|A Russian expedition under Bellingshausen and Lazarev sights the Antarctic mainland.
+R|1821|1832|2|Greek War of Independence|Greeks rebel against Ottoman rule and win independence with the help of European powers.
+E|1821||3|Britain adopts the gold standard|The pound is again tied to gold, a model for later international systems.
+C|1824/5/7||2|Beethoven's Ninth Symphony|The first major symphony to include voices, ending with the "Ode to Joy".
+T|1825/9/27||1|The first public steam railway|The Stockton and Darlington Railway opens in England.
+T|1829||2|Stephenson's Rocket|The locomotive wins the Rainhill trials and sets the pattern for steam engines.
+S|1830||3|Lyell's Principles of Geology|Charles Lyell argues that Earth is shaped by slow processes over vast time.
+F|1830/4/6||3|The Church of Jesus Christ of Latter-day Saints is organised|Joseph Smith founds the church in New York.
+S|1831||1|Faraday discovers electromagnetic induction|The principle behind electric generators and transformers.
+S|1831|1836|2|Darwin's voyage on the Beagle|Charles Darwin collects the evidence that leads to his theory of evolution.
+R|1833/8/28||2|Slavery Abolition Act|The British Parliament abolishes slavery across most of the empire from 1834.
+T|1839||2|Photography is announced|The daguerreotype process is made public in Paris.
+S|1838|1839|3|Cell theory|Schleiden and Schwann propose that all living things are made of cells.
+T|1840/5/1||3|The Penny Black|The world's first adhesive postage stamp is issued in Britain.
+W|1839|1842|2|First Opium War|Britain defeats Qing China; the Treaty of Nanking cedes Hong Kong.
+T|1844/5/24||1|Morse's telegraph message|"What hath God wrought" travels from Washington to Baltimore.
+D|1845|1852|1|The Great Irish Famine|Potato blight kills about a million people and drives another million to emigrate.
+X|1845|1848|3|Franklin's lost expedition|Two British ships vanish while searching for the Northwest Passage.
+S|1846/9/23||2|Neptune is discovered|Predicted from mathematics, the planet is found at the predicted place.
+S|1846/10/16||2|Ether anaesthesia is demonstrated|William Morton shows ether can make surgery painless.
+R|1848|1849|1|Revolutions of 1848|Liberal and nationalist uprisings sweep across Europe.
+F|1848/2||1|The Communist Manifesto|Karl Marx and Friedrich Engels publish their call for working-class revolution.
+R|1848/7/19||2|Seneca Falls Convention|The first US women's rights convention calls for votes for women.
+E|1848|1855|2|The gold rushes|Gold in California (1848) and Australia (1851) draws migrants from around the world.
+E|1851||3|The Great Exhibition|Britain shows its industry in the Crystal Palace in London.
+W|1850|1864|1|Taiping Rebellion|A civil war in China among the deadliest in history, with about 20 million dead.
+W|1853|1856|2|Crimean War|Britain, France and the Ottomans fight Russia; the war highlights modern nursing.
+X|1855||3|Livingstone reaches Victoria Falls|The Scottish missionary names the falls for the British queen.
+T|1856||2|The Bessemer process|Cheap steel can now be made in large quantities.
+W|1856|1860|3|Second Opium War|Britain and France force new trade concessions from Qing China.
+R|1857|1858|2|Indian Rebellion of 1857|A mutiny of soldiers shakes British rule; the Crown takes over from the East India Company.
+P|1858|1947|1|British Raj|Direct British rule over India.
+S|1859/11/24||1|Darwin's On the Origin of Species|Darwin presents evolution by natural selection.
+F|1859||3|Mill's On Liberty|John Stuart Mill defends individual freedom of thought and action.
+T|1858|1866|2|The transatlantic telegraph cable|A first cable works briefly in 1858; a lasting link follows in 1866.
+W|1861/4/12|1865/4/9|1|American Civil War|The Union defeats the Confederacy; slavery is ended.
+P|1861/3/17||2|Kingdom of Italy proclaimed|Italy is unified under Victor Emmanuel II.
+R|1861/3/3||3|Emancipation of the Russian serfs|Tsar Alexander II frees about 23 million serfs.
+S|~1862||1|Germ theory of disease|Louis Pasteur's experiments disprove spontaneous generation and link microbes to disease.
+R|1863/1/1||1|Emancipation Proclamation|Lincoln declares enslaved people in Confederate territory free.
+F|1863||3|Bahá'u'lláh declares his mission|The founder of the Bahá'í Faith makes his announcement in Baghdad.
+R|1865/12/6||2|The 13th Amendment|The US Constitution is amended to abolish slavery.
+S|1865||1|Maxwell's equations|James Clerk Maxwell unifies electricity, magnetism and light.
+S|1866||1|Mendel's laws of inheritance|Gregor Mendel's pea experiments reveal the basic rules of heredity.
+S|1867||2|Lister's antiseptic surgery|Joseph Lister uses carbolic acid to prevent surgical infection.
+F|1867||2|Marx's Das Kapital|Volume I analyses capitalism and shapes socialist movements.
+R|1868|1912|1|Meiji Restoration|Japan ends the shogunate and modernises rapidly under Emperor Meiji.
+T|1869/11/17||1|The Suez Canal opens|A sea route links the Mediterranean to the Red Sea.
+T|1869/5/10||2|US transcontinental railroad|The last spike is driven at Promontory Summit, Utah.
+S|1869||1|Mendeleev's periodic table|Dmitri Mendeleev arranges the elements by atomic weight and predicts new ones.
+W|1870|1871|2|Franco-Prussian War|Prussia defeats France and German unification follows.
+P|1871/1/18||1|The German Empire is proclaimed|Wilhelm I is declared Kaiser at Versailles.
+R|1871||3|Paris Commune|Radicals briefly rule Paris before the government crushes them.
+D|1871/10/8||3|Great Chicago Fire|A fire destroys much of the city and leaves 100,000 people homeless.
+C|1874/4/15||2|First Impressionist exhibition|Monet, Renoir, Degas and others show in Paris.
+T|1876/3/7||1|Alexander Graham Bell patents the telephone|Voice is carried over wires.
+T|1879||2|Edison's practical light bulb|Thomas Edison and others develop a long-lasting incandescent lamp.
+T|1882/9/4||2|Pearl Street Station|Edison opens the first commercial central power plant in New York.
+S|1882/3/24||2|Koch identifies the tuberculosis bacterium|Robert Koch proves that a microbe causes TB.
+D|1883/8/27||1|Krakatoa erupts|The eruption and tsunamis kill about 36,000 people; the sound is heard thousands of kilometres away.
+P|1884/11|1885/2|1|Berlin Conference|European powers set rules for the colonisation of Africa during the Scramble for Africa.
+X|1884/10/13||3|Prime meridian set at Greenwich|The International Meridian Conference adopts it for time and maps.
+R|1885/12/28||3|Indian National Congress founded|The party becomes the main vehicle for Indian independence.
+T|1886/1/29||1|Benz Patent-Motorwagen|Karl Benz patents the first practical petrol-powered car.
+R|1888/5/13||2|Brazil abolishes slavery|The Golden Law ends slavery, the last country in the Americas to do so.
+T|1889/3/31||2|The Eiffel Tower|Gustave Eiffel's iron tower opens for the Paris Exposition.
+E|1890/7/2||3|Sherman Antitrust Act|The US begins to regulate monopolies.
+E|~1870|~1914|2|Second Industrial Revolution|Steel, electricity, chemicals and mass production transform economies.
+R|1893/9/19||1|New Zealand grants women the vote|The first self-governing country to give women the right to vote in national elections.
+S|1895/11/8||1|Röntgen discovers X-rays|The first medical imaging technology.
+C|1895/12/28||1|The Lumière brothers screen films|The first public paid film screening in Paris.
+S|1896||2|Becquerel finds radioactivity|Henri Becquerel discovers rays from uranium.
+C|1896/4/6||2|First modern Olympic Games|Athens hosts the revived Games.
+S|1897||2|J. J. Thomson discovers the electron|The first subatomic particle is identified.
+F|1897/8/29||2|First Zionist Congress|Held in Basel; it launches the political Zionist movement.
+S|1898||1|The Curies discover polonium and radium|Marie and Pierre Curie research radioactivity.
+S|1899||2|Freud's The Interpretation of Dreams|Sigmund Freud's book founds psychoanalysis.
+W|1899|1902|3|Second Boer War|Britain defeats the Boer republics in southern Africa.
+W|1899|1901|3|Boxer Rebellion|An anti-foreign uprising in China is crushed by an eight-nation alliance.
+S|1900/12/14||1|Planck's quantum hypothesis|Max Planck proposes that energy is emitted in discrete packets.
+T|1901/12/12||2|Marconi's transatlantic radio signal|The first radio signal sent across the Atlantic.
+D|1902/5/8||3|Mount Pelée erupts|The eruption destroys the town of Saint-Pierre in Martinique and kills about 28,000 people.
+T|1903/12/17||1|The Wright brothers fly|The first controlled, powered, heavier-than-air flight, at Kitty Hawk.
+S|1905||1|Einstein's miracle year|Papers on special relativity, E=mc², the photoelectric effect and Brownian motion.
+W|1904/2|1905/9|2|Russo-Japanese War|Japan defeats Russia, the first modern victory of an Asian power over a European one.
+R|1905||3|Russian Revolution of 1905|Strikes and uprisings force Tsar Nicholas II to concede a parliament.
+D|1906/4/18||2|San Francisco earthquake|The quake and fires destroy much of the city.
+C|1907||2|Picasso's Les Demoiselles d'Avignon|The painting is a key step toward Cubism.
+T|1908/10/1||2|The Ford Model T|The affordable car begins the age of mass motoring.
+R|1908/7/24||3|Young Turk Revolution|Reformers restore the Ottoman constitution.
+D|1908/12/28||3|Messina earthquake|One of the deadliest earthquakes in Europe; about 80,000 people die in Sicily.
+T|1909|1913|1|The Haber-Bosch process|Ammonia can now be made from air for fertiliser, feeding billions.
+R|1910|1920|2|Mexican Revolution|A decade of civil war ends the Díaz dictatorship.
+R|1911/10/10||1|Xinhai Revolution|The Wuchang uprising leads to the fall of the Qing dynasty in 1912.
+X|1911/12/14||1|Amundsen reaches the South Pole|The Norwegian team is first to the pole.
+S|1911||2|Rutherford discovers the atomic nucleus|He shows atoms have a tiny, dense, positively charged centre.
+D|1912/4/15||2|The Titanic sinks|The liner hits an iceberg on her maiden voyage; about 1,500 people die.
+S|1912||2|Wegener proposes continental drift|Alfred Wegener argues the continents move; plate tectonics later confirms it.
+W|1912|1913|3|Balkan Wars|Balkan states drive the Ottomans from most of Europe, then fight each other.
+S|1913||3|Bohr's atomic model|Niels Bohr applies quantum ideas to the atom.
+T|1913||2|Ford's moving assembly line|It cuts the time to build a car to a fraction of the earlier time.
+E|1913/12/23||2|Federal Reserve Act|The US creates its central banking system.
+# --- World wars and the interwar years (1914-1945) ---
+W|1914/6/28||1|Assassination of Archduke Franz Ferdinand|The killing in Sarajevo sets off the chain of events that leads to World War I.
+W|1914/7/28|1918/11/11|1|World War I|The Great War kills about 10 million soldiers and reshapes Europe and the Middle East.
+T|1914/8/15||2|The Panama Canal opens|A shortcut links the Atlantic and Pacific oceans.
+W|1915|1917|2|Armenian genocide|The Ottoman government kills about 1 to 1.5 million Armenians.
+S|1915/11/25||1|Einstein's general relativity|Gravity is described as the curvature of spacetime.
+R|1916/4/24||3|Easter Rising|Irish republicans rise against British rule in Dublin.
+R|1917/3/8|1917/11/7|1|Russian Revolution|The tsar falls in March (February in the old calendar) and the Bolsheviks take power in the October Revolution.
+W|1918|1922|3|Russian Civil War|The Red Army defeats the White forces and their foreign backers.
+D|1918|1920|1|The Spanish flu|The influenza pandemic kills an estimated 20 to 50 million people or more.
+W|1918/11/11||2|The Armistice|Fighting ends on the Western Front.
+P|1919/6/28||1|Treaty of Versailles|The treaty ends World War I with Germany and sets harsh terms.
+C|1919||3|The Bauhaus is founded|The German design school shapes modern architecture and design.
+R|1919|1921|3|Irish War of Independence|Irish forces fight the British; the Irish Free State follows.
+P|1920/1/10||2|League of Nations|The first worldwide intergovernmental organisation for peace.
+R|1920/8/18||2|19th Amendment|US women win the right to vote.
+S|1921||1|Insulin is discovered|Banting, Best and colleagues in Toronto find a treatment for diabetes.
+P|1922/10/28||2|Mussolini's March on Rome|The Fascist leader becomes Italy's prime minister.
+P|1922/12/30||1|The Soviet Union is founded|Russia and three other republics form the USSR.
+C|1922/2/2||3|Joyce's Ulysses|The modernist novel is published in Paris.
+P|1923/10/29||2|Republic of Turkey proclaimed|Atatürk becomes president and begins sweeping reforms.
+E|1923||2|German hyperinflation|The mark collapses and savings are wiped out.
+D|1923/9/1||2|Great Kantō earthquake|It destroys Tokyo and Yokohama and kills more than 100,000 people.
+C|~1920|~1930|3|Harlem Renaissance and the Jazz Age|African American art, literature and music flourish.
+X|1927/5/20||2|Lindbergh's solo flight across the Atlantic|The first solo non-stop transatlantic flight from New York to Paris.
+C|1927/10/6||3|The Jazz Singer|The first feature film with synchronised dialogue begins the sound era.
+T|1927/9/7||3|First electronic television image|Philo Farnsworth transmits a television picture.
+S|1927||2|Heisenberg's uncertainty principle|Position and momentum cannot both be known exactly.
+S|1927||2|Lemaître proposes an expanding universe|The Belgian priest-physicist's idea becomes the Big Bang theory.
+S|1928/9/28||1|Fleming discovers penicillin|Alexander Fleming notices a mould that kills bacteria; the first antibiotic.
+S|1929||1|Hubble shows the universe is expanding|Edwin Hubble finds that distant galaxies recede faster the farther away they are.
+E|1929/10/29||1|Wall Street Crash|The stock market collapse begins the Great Depression.
+E|1929|1939|1|The Great Depression|A worldwide economic slump brings mass unemployment.
+D|1930|1936|2|The Dust Bowl|Drought and poor farming turn the US southern plains into dust storms.
+R|1930/3/12||2|Gandhi's Salt March|A 24-day march to the sea defies the British salt tax.
+S|1930/2/18||3|Pluto is discovered|Clyde Tombaugh finds the ninth planet; it was reclassified as a dwarf planet in 2006.
+C|1930/7/13||3|First FIFA World Cup|Uruguay hosts and wins the first tournament.
+D|1931||2|Central China floods|Floods on the Yangtze and Yellow rivers kill an estimated one to four million people.
+D|1932|1933|2|The Holodomor|Soviet policies cause a famine in Ukraine that kills millions.
+S|1932||3|Chadwick discovers the neutron|The missing piece of the atomic nucleus.
+P|1933/1/30||1|Hitler becomes German chancellor|The Nazi regime begins.
+E|1933|1939|2|The New Deal|President Franklin Roosevelt's programmes respond to the Depression.
+W|1934/10/16|1935/10/22|3|The Long March|The Chinese Red Army retreats across about 9,000 km.
+T|1935||3|Radar is demonstrated|Robert Watson-Watt shows radio detection of aircraft.
+P|1935/9/15||3|Nuremberg Laws|Nazi Germany strips Jews of citizenship rights.
+S|1936||2|Turing's paper on computable numbers|Alan Turing describes the idea of a universal computing machine.
+W|1936/7/17|1939/4/1|2|Spanish Civil War|Franco's Nationalists defeat the Republic, with German and Italian help.
+W|1937/7/7|1945/9/2|2|Second Sino-Japanese War|Japan invades China; the war merges into World War II.
+W|1937/12/13||2|Nanjing Massacre|Japanese troops kill many civilians and prisoners in the Chinese capital.
+C|1937||3|Picasso's Guernica|The painting protests the bombing of the Spanish town.
+P|1938/9/30||3|Munich Agreement|Britain and France allow Germany to annex the Sudetenland.
+W|1938/11/9||3|Kristallnacht|Nazi pogroms destroy Jewish shops and synagogues in Germany.
+S|1938/12||1|Nuclear fission is discovered|Hahn and Strassmann split uranium; Meitner and Frisch explain it.
+T|1939/8/27||3|First jet aircraft flight|The Heinkel He 178 flies in Germany.
+W|1939/9/1|1945/9/2|1|World War II|The deadliest conflict in history, with an estimated 70 to 85 million dead.
+W|1940/6/22||2|Fall of France|France signs an armistice with Germany.
+W|1940/7/10|1940/10/31|2|Battle of Britain|The RAF defeats the German air assault on Britain.
+T|1941||2|Zuse's Z3|Konrad Zuse builds the first working programmable digital computer.
+W|1941/6/22||1|Operation Barbarossa|Germany invades the Soviet Union.
+W|1941/12/7||1|Attack on Pearl Harbor|Japan strikes the US Pacific Fleet; the US enters the war.
+W|1941|1945|1|The Holocaust|Nazi Germany and its allies murder about six million Jews and millions of others.
+W|1942/6/4|1942/6/7|2|Battle of Midway|The US Navy sinks four Japanese carriers.
+W|1942/8/23|1943/2/2|1|Battle of Stalingrad|The Soviet victory turns the tide on the Eastern Front.
+T|1942/12/2||1|First nuclear chain reaction|Enrico Fermi's team achieves a controlled reaction in Chicago Pile-1.
+D|1943|1944|3|Bengal famine|A famine kills about two to three million people in British India.
+W|1944/6/6||1|D-Day|Allied forces land in Normandy.
+T|1944/6/20||2|V-2 rocket reaches space|The first human-made object to cross the edge of space.
+E|1944/7/1|1944/7/22|1|Bretton Woods Conference|Allied nations design the postwar monetary system and found the IMF and World Bank.
+P|1945/2/4|1945/2/11|3|Yalta Conference|Churchill, Roosevelt and Stalin plan the postwar order.
+W|1945/5/8||1|Victory in Europe Day|Germany's surrender ends the war in Europe.
+S|1945/7/16||2|The Trinity test|The first nuclear weapon is detonated in New Mexico.
+W|1945/8/6||1|Atomic bombs on Hiroshima and Nagasaki|The US drops nuclear weapons on 6 and 9 August.
+W|1945/9/2||2|Japan formally surrenders|The ceremony aboard USS Missouri ends World War II.
+P|1945/10/24||1|The United Nations is founded|The UN Charter comes into force.

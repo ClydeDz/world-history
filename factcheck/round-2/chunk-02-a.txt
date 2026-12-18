@@ -1,0 +1,63 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+02:4 | original | Politics & Empires | 527 to 565 | 527 – 565 CE | Justinian I | The Byzantine emperor reconquers much of the western Mediterranean and codifies Roman law.
+02:5 | original | Politics & Empires | 529 to 534 | 529 – 534 CE | Corpus Juris Civilis | Justinian's codification of Roman law becomes the basis of civil law in much of Europe.
+02:9 | original | Religion & Philosophy | ~529 | c. 529 CE | Benedict's Rule | Saint Benedict founds Monte Cassino; his Rule shapes Western monasticism.
+02:6 | original | Revolutions & Reform | 532/1 | Jan 532 CE | Nika riots | Riots in Constantinople nearly topple Justinian; tens of thousands are killed.
+02:3 | original | Disasters & Pandemics | 536 | 536 CE | Volcanic winter of 536 | A volcanic dust veil dims the sun across the Northern Hemisphere, causing cold, failed harvests and famine.
+02:7 | original | Technology & Engineering | 537/12/27 | 27 Dec 537 CE | Hagia Sophia is completed | Justinian's great church in Constantinople, topped by a vast dome.
+02:8 | original | Disasters & Pandemics | 541 to 549 | 541 – 549 CE | Plague of Justinian | The first major recorded plague pandemic strikes the Mediterranean world and kills millions.
+02:10 | original | Religion & Philosophy | ~552 | c. 552 CE | Buddhism reaches Japan | Traditional date when the Korean kingdom of Baekje sends Buddhist images to the Japanese court.
+02:11 | original | Politics & Empires | 581 to 618 | 581 – 618 CE | Sui dynasty | Reunifies China after centuries of division.
+02:12 | original | Technology & Engineering | 605 | 605 CE | The Grand Canal of China | The Sui begin linking the Yellow and Yangtze rivers; it becomes the world's longest artificial waterway.
+02:13 | original | Politics & Empires | 618 to 907 | 618 – 907 CE | Tang dynasty | A golden age of Chinese poetry, trade and cosmopolitan culture centred on Chang'an.
+02:15 | original | Religion & Philosophy | 622 | 622 CE | The Hijra | Muhammad and his followers migrate from Mecca to Medina; the Islamic calendar begins.
+02:14 | original | Science & Discovery | 628 | 628 CE | Brahmagupta and zero | The Indian mathematician states rules for arithmetic with zero in his Brahmasphutasiddhanta.
+02:16 | original | Religion & Philosophy | 632/6/8 | 8 Jun 632 CE | Death of Muhammad | The Prophet dies; the Rashidun caliphs begin to lead the Muslim community.
+02:17 | original | Wars & Conflicts | 632 to 750 | 632 – 750 CE | Early Muslim conquests | Arab armies conquer the Persian Empire, Syria, Egypt, North Africa and most of Iberia.
+02:120 | NEW R1 | Politics & Empires | 645 | 645 CE | Taika Reform in Japan | The Japanese court starts reforms on the Chinese model that centralise land, taxes and government under the emperor.
+02:19 | original | Religion & Philosophy | ~650 | c. 650 CE | The Quran is compiled | Caliph Uthman has a standard written text of the Quran produced and distributed.
+02:18 | original | Politics & Empires | 661 to 750 | 661 – 750 CE | Umayyad Caliphate | The first hereditary caliphate, based in Damascus, stretches from Spain to Central Asia.
+02:20 | original | Religion & Philosophy | 680/10/10 | 10 Oct 680 CE | Battle of Karbala | Husayn ibn Ali is killed, deepening the split between Sunni and Shia Muslims.
+02:121 | NEW R1 | Politics & Empires | 690 to 705 | 690 – 705 CE | Wu Zetian rules China | Wu Zetian proclaims her own Zhou dynasty and becomes the only woman to rule China as emperor in her own name.
+02:21 | original | Wars & Conflicts | 711 | 711 CE | Muslim armies enter Iberia | Umayyad forces defeat the Visigoths and begin Al-Andalus.
+02:22 | original | Wars & Conflicts | 717 to 718 | 717 – 718 CE | Arab siege of Constantinople | The Byzantines repel the Umayyad attack on their capital.
+02:113 | original | Wars & Conflicts | 718 to 1492 | 718 CE – 1492 | Reconquista | Christian kingdoms recapture the Iberian peninsula from Muslim rule over nearly eight centuries.
+02:23 | original | Wars & Conflicts | 732 | 732 CE | Battle of Tours | Charles Martel stops a Muslim raid into Gaul, boosting Frankish power.
+02:24 | original | Politics & Empires | 750 to 1258 | 750 CE – 1258 | Abbasid Caliphate | Caliphs rule from Baghdad during the Islamic Golden Age until the Mongols destroy the city.
+02:28 | original | Culture & Arts | ~750 | c. 750 CE | Golden age of Tang poetry | Li Bai and Du Fu write verse that Chinese readers still know by heart.
+02:25 | original | Wars & Conflicts | 751 | 751 CE | Battle of Talas | Abbasid and Tang armies clash in Central Asia; papermaking is said to have spread west afterwards.
+02:27 | original | Wars & Conflicts | 755 to 763 | 755 – 763 CE | An Lushan Rebellion | A general's revolt devastates Tang China and weakens the dynasty for good.
+02:26 | original | Politics & Empires | 762 | 762 CE | Baghdad is founded | Caliph al-Mansur builds the Round City, which grows into a world centre of learning and trade.
+02:30 | original | Wars & Conflicts | 793/6/8 | 8 Jun 793 CE | Vikings raid Lindisfarne | The attack on an English monastery marks the start of the Viking Age.
+02:29 | original | Exploration & Geography | 793 to 1066 | 793 CE – 1066 | The Viking Age | Norse raiders, traders and settlers reach Britain, Russia, Iceland, Greenland and North America.
+02:122 | NEW R1 | Politics & Empires | ~800 to ~950 | c. 800 – c. 950 CE | Classic Maya collapse | Many lowland Maya cities stop building monuments and lose most of their population.
+02:31 | original | Politics & Empires | 800/12/25 | 25 Dec 800 CE | Charlemagne is crowned emperor | Pope Leo III crowns the Frankish king in Rome, reviving the imperial title in the West.
+02:32 | original | Politics & Empires | 802 to 1431 | 802 CE – 1431 | Khmer Empire | Based at Angkor, one of the great states of Southeast Asia.
+02:34 | EDITED R1 | Science & Discovery | ~820 | c. 820 CE | Al-Khwarizmi and algebra | The Baghdad scholar writes the book that gives algebra its name; the word algorithm comes from his own name.
+02:33 | original | Culture & Arts | ~825 | c. 825 CE | Borobudur | The world's largest Buddhist temple is built in Java, Indonesia.
+02:35 | original | Science & Discovery | ~830 | c. 830 CE | The House of Wisdom | Under Caliph al-Ma'mun, Baghdad becomes a centre for translating and extending Greek, Persian and Indian science.
+02:38 | original | Politics & Empires | 843 | 843 CE | Treaty of Verdun | Charlemagne's empire is split among his three grandsons, foreshadowing France and Germany.
+02:36 | original | Technology & Engineering | ~850 | c. 850 CE | Gunpowder is invented in China | Daoist alchemists find the explosive mixture; the first written formula dates to 1044.
+02:37 | original | Culture & Arts | 859 | 859 CE | Al-Qarawiyyin is founded in Fez | Fatima al-Fihri founds what is often called the oldest continuously operating university.
+02:39 | original | Exploration & Geography | 874 | 874 CE | Norse settle Iceland | The first permanent settlers arrive; the Althing, a national assembly, follows in 930.
+02:40 | original | Politics & Empires | 882 to 1240 | 882 CE – 1240 | Kievan Rus' | A federation of East Slavic principalities led from Kyiv; the Mongols end it in 1240.
+02:41 | original | Culture & Arts | ~900 | c. 900 CE | The One Thousand and One Nights | Folk tales from Persia, India and Arabia are collected in Arabic over several centuries.
+02:42 | EDITED R1 | Politics & Empires | 909 to 1171 | 909 CE – 1171 | Fatimid Caliphate | A Shia caliphate that begins in Ifriqiya (Tunisia), conquers Egypt and founds Cairo in 969.
+02:43 | original | Politics & Empires | 960 to 1279 | 960 CE – 1279 | Song dynasty | China sees great advances in printing, paper money, navigation and urban life.
+02:44 | original | Politics & Empires | 962/2/2 | 2 Feb 962 CE | Otto I is crowned emperor | The Holy Roman Empire begins; it lasts until 1806.
+02:45 | original | Religion & Philosophy | 988 | 988 CE | Rus' converts to Christianity | Prince Vladimir of Kyiv is baptised, bringing Orthodox Christianity to the Rus'.
+02:47 | original | Exploration & Geography | ~1000 | c. 1000 | Norse reach North America | Leif Erikson's voyages to Vinland; the site at L'Anse aux Meadows in Newfoundland was occupied in 1021.
+02:48 | original | Culture & Arts | ~1010 | c. 1010 | The Tale of Genji | Murasaki Shikibu writes what is often called the world's first novel.
+02:49 | original | Science & Discovery | 1011 to 1021 | 1011 – 1021 | Ibn al-Haytham's Book of Optics | The scholar working in Cairo uses experiments to explain vision, a forerunner of the scientific method.
+02:50 | original | Economy & Trade | ~1023 | c. 1023 | First government paper money | Song China issues state-backed jiaozi notes in Sichuan.
+02:51 | original | Science & Discovery | ~1025 | c. 1025 | Avicenna's Canon of Medicine | The Persian physician's encyclopedia is used in Europe and Asia for some 600 years.
+02:123 | NEW R1 | Wars & Conflicts | 1025 | 1025 | Chola raid on Srivijaya | The South Indian Chola king Rajendra I sends a naval expedition that attacks the Srivijaya ports in Southeast Asia.
+02:52 | EDITED R1 | Politics & Empires | 1037 to 1194 | 1037 – 1194 | Seljuk Empire | A Turkic dynasty rules Persia, Iraq and Syria and revives Sunni power; a branch, the Sultanate of Rum, holds Anatolia.
+02:53 | original | Technology & Engineering | ~1040 | c. 1040 | Movable type | Bi Sheng makes reusable ceramic type in China, four centuries before Gutenberg.
+02:54 | EDITED R1 | Religion & Philosophy | 1054 | 1054 | East-West Schism | Papal legates and the Patriarch of Constantinople excommunicate each other, a symbolic start of the Catholic-Orthodox split.
+02:55 | original | Wars & Conflicts | 1066/10/14 | 14 Oct 1066 | Battle of Hastings | William of Normandy defeats King Harold II; the Norman Conquest of England follows.
+02:56 | original | Wars & Conflicts | 1071 | 1071 | Battle of Manzikert | Seljuks defeat the Byzantines and open Anatolia to Turkish settlement.
+02:57 | original | Politics & Empires | 1086 | 1086 | Domesday Book | William I orders a survey of England's land and wealth.
+02:58 | original | Culture & Arts | 1088 | 1088 | University of Bologna | Generally regarded as the oldest university in continuous operation in Europe.
+02:59 | original | Technology & Engineering | ~1088 | c. 1088 | Shen Kuo describes the magnetic compass | The Song scholar's Dream Pool Essays records a magnetised needle for finding direction.
+02:60 | original | Wars & Conflicts | 1096 to 1099 | 1096 – 1099 | First Crusade | Western Christian armies capture Jerusalem in July 1099.

@@ -1,0 +1,26 @@
+{
+  "chunk": "03-b",
+  "checked": 58,
+  "findings": [
+    {"id": "03:119", "severity": "imprecise", "field": "desc",
+     "current": "Osei Tutu unites the Akan states under the Golden Stool and defeats Denkyira, making Asante a major West African power.",
+     "suggested": "Osei Tutu unites Akan chiefdoms around Kumasi under the Golden Stool and defeats Denkyira, making Asante a major West African power.",
+     "confidence": "medium",
+     "reason": "Osei Tutu united a group of Akan chiefdoms around Kumasi, not all Akan states; other Akan polities such as Fante stayed outside and opposed Asante."},
+    {"id": "03:80", "severity": "imprecise", "field": "desc",
+     "current": "Systema Naturae begins the system of ranking and naming organisms.",
+     "suggested": "The first Systema Naturae sets out a ranked classification of nature; his consistent two-part species names follow in 1753.",
+     "confidence": "medium",
+     "reason": "The 1735 edition introduced the ranked hierarchy, but Linnaeus applied binomial naming consistently only in Species Plantarum (1753) and the 10th edition (1758)."},
+    {"id": "03:95", "severity": "imprecise", "field": "desc",
+     "current": "Joseph Priestley and Carl Scheele isolate the gas; Lavoisier later names it and explains combustion.",
+     "suggested": "Joseph Priestley isolates the gas, which Carl Scheele had found earlier; Lavoisier later names it and explains combustion.",
+     "confidence": "medium",
+     "reason": "Priestley isolated oxygen in August 1774, but Scheele produced it around 1771 to 1772 and published in 1777, so both did not isolate it in 1774."},
+    {"id": "03:102", "severity": "imprecise", "field": "title",
+     "current": "First human flight",
+     "suggested": "First free human flight",
+     "confidence": "medium",
+     "reason": "Pilatre de Rozier made tethered balloon ascents in October 1783; the 21 November 1783 flight was the first untethered (free) human flight."}
+  ]
+}
