@@ -1,0 +1,36 @@
+05|D|2024/1/1||3|The Noto Peninsula earthquake|A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills at least 489 people, including later disaster-related deaths.
+05|S|2024||2|2024 is the hottest year on record|Copernicus finds 2024 is the warmest year on record and the first calendar year more than 1.5°C above pre-industrial levels.
+05|T|2024/1/29||3|First Neuralink brain implant in a human|Neuralink announces that its first human patient has received its wireless brain-computer interface implant.
+05|X|2024/2/22||3|Odysseus lands on the Moon|Intuitive Machines' Odysseus becomes the first commercial spacecraft to soft-land on the Moon, near the lunar south pole.
+05|S|2024/3/16||3|Pig kidney transplanted into a living patient|Surgeons at Massachusetts General Hospital transplant a genetically edited pig kidney into a living person for the first time.
+05|W|2024/3/22||3|Crocus City Hall attack|Gunmen attack a concert hall near Moscow and kill at least 143 people, and the Islamic State group claims the attack.
+05|T|2024/5/13||3|GPT-4o is released|OpenAI releases GPT-4o, a model that works with text, audio and images in real time.
+05|P|2024/5/19||3|Iran's President Raisi dies in a crash|Iranian President Ebrahim Raisi and Foreign Minister Hossein Amir-Abdollahian die in a helicopter crash in northwestern Iran.
+05|X|2024/6/1|2024/6/25|3|Chang'e-6 returns far-side Moon samples|China's Chang'e-6 lands on the Moon's far side and returns the first samples from that side to Earth.
+05|P|2024/6/2||3|Claudia Sheinbaum wins in Mexico|Claudia Sheinbaum wins the Mexican presidential election and becomes the first woman elected president of Mexico.
+05|P|2024/6/4||3|Modi wins a third term in India|The NDA alliance led by Narendra Modi wins India's general election, but the BJP loses its single-party majority.
+05|F|2024/6/14|2024/6/19|3|Heat deaths during the Hajj|Saudi authorities report that 1,301 people die during the Hajj pilgrimage as temperatures reach about 52°C.
+05|E|2024/6/18||3|Nvidia becomes the most valuable company|Demand for AI chips makes Nvidia the world's most valuable listed company, with a value of about 3.3 trillion dollars.
+05|R|2024/6/25||3|Protesters storm Kenya's parliament|Youth-led protesters against a finance bill storm Kenya's parliament, and President Ruto withdraws the bill the next day.
+05|P|2024/7/4||3|Labour wins the UK general election|The Labour Party under Keir Starmer wins the UK general election and ends 14 years of Conservative government.
+05|C|2024/7/14||3|Spain wins Euro 2024|Spain beats England 2-1 in Berlin and wins a record fourth European Championship.
+05|T|2024/7/19||3|The CrowdStrike global IT outage|A faulty CrowdStrike software update crashes about 8.5 million Windows computers and disrupts airlines, banks and hospitals worldwide.
+05|S|2024/7/24||3|Twice-yearly HIV prevention injection|Full results show that twice-yearly lenacapavir injections prevent all HIV infections among trial participants in South Africa and Uganda.
+05|C|2024/7/26|2024/8/11|2|Paris Summer Olympics|Paris hosts the Summer Olympic Games, and the United States and China each win 40 gold medals.
+05|R|2024/8/5||3|Sheikh Hasina leaves Bangladesh|Prime Minister Sheikh Hasina resigns and flees to India after weeks of student-led protests in which hundreds die.
+05|W|2024/8/6||3|Ukrainian forces enter Russia's Kursk region|Ukrainian troops start a cross-border ground offensive into Russia's Kursk region, the largest of the war.
+05|D|2024/8/14||3|Mpox global health emergency|The WHO declares a new mpox surge in Central Africa a public health emergency of international concern.
+05|D|2024/9/26||3|Hurricane Helene|Hurricane Helene makes landfall in Florida and causes flooding across the southeastern United States, with about 250 deaths.
+05|S|2024/10/8||3|Nobel Prize for machine learning|John Hopfield and Geoffrey Hinton win the Nobel Prize in Physics for foundational work on artificial neural networks.
+05|S|2024/10/9||3|Nobel Prize for protein design and prediction|David Baker, Demis Hassabis and John Jumper win the Nobel Prize in Chemistry for protein design and structure prediction.
+05|C|2024/10/10||3|Han Kang wins the Nobel Prize in Literature|South Korean author Han Kang wins the Nobel Prize in Literature for prose that confronts historical traumas.
+05|T|2024/10/13||3|Starship booster caught by its tower|On Starship's fifth test flight, the launch tower's arms catch the returning Super Heavy booster for the first time.
+05|X|2024/10/14||3|Europa Clipper launches|NASA launches Europa Clipper on a Falcon Heavy to study whether Jupiter's moon Europa could support life.
+05|D|2024/10/29||3|The Valencia floods|Flash floods from extreme rainfall hit the Valencia region of Spain and kill at least 230 people.
+05|P|2024/11/5||2|Donald Trump wins the US election|Donald Trump wins the US presidential election with 312 electoral votes and becomes the 47th president.
+05|W|2024/11/27||3|Israel-Hezbollah ceasefire|A ceasefire brokered by the US and France takes effect between Israel and Hezbollah after about 14 months of fighting.
+05|P|2024/12/3||3|Martial law crisis in South Korea|President Yoon Suk Yeol declares martial law, parliament reverses it within hours, and lawmakers impeach him on 14 December.
+05|E|2024/12/5||3|Bitcoin passes 100,000 dollars|The price of bitcoin rises above 100,000 dollars for the first time.
+05|F|2024/12/7||3|Notre-Dame de Paris reopens|Notre-Dame Cathedral in Paris reopens for worship five years after the 2019 fire.
+05|W|2024/12/8||2|Fall of the Assad government|Rebel forces take Damascus after a 10-day offensive, Bashar al-Assad flees to Moscow, and five decades of Assad family rule end.
+05|T|2024/12/9||3|Google's Willow quantum chip|Google announces Willow, a 105-qubit chip whose error rate falls as more qubits are added for error correction.

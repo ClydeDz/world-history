@@ -1,0 +1,16 @@
+{
+  "chunk": "04-a",
+  "checked": 58,
+  "findings": [
+    {"id": "04:243", "severity": "imprecise", "field": "title", "current": "The first steam locomotive", "suggested": "The first railway steam locomotive", "confidence": "medium",
+     "reason": "Trevithick and others had built steam road vehicles earlier (for example the Puffing Devil of 1801). Penydarren is usually called the first working railway steam locomotive."},
+    {"id": "04:213", "severity": "imprecise", "field": "desc", "current": "Louis Agassiz argues that ice sheets once covered much of Europe and North America.", "suggested": "Louis Agassiz argues that a great ice age once covered much of Europe with ice sheets.", "confidence": "medium",
+     "reason": "Agassiz's 1837 Neuchatel address concerned Europe. He extended the glacial theory to North America only after he moved to the United States in 1846."},
+    {"id": "04:251", "severity": "imprecise", "field": "title", "current": "The first commercial oil well", "suggested": "Drake's oil well", "confidence": "medium",
+     "reason": "The first claim is contested: wells near Baku (1846-1848) and at Oil Springs, Ontario (1858) are older. Drake's well is usually called the first in the United States."},
+    {"id": "04:254", "severity": "imprecise", "field": "desc", "current": "Christopher Sholes patents a practical typewriter, and Remington begins to sell it in 1873.", "suggested": "Christopher Sholes patents a practical typewriter, and Remington begins to make it in 1873.", "confidence": "medium",
+     "reason": "Remington signed the contract and began manufacture in 1873. The Sholes and Glidden typewriter went on sale in 1874."},
+    {"id": "04:259", "severity": "imprecise", "field": "desc", "current": "Chicago's Home Insurance Building, held up by a steel frame, is often called the first skyscraper.", "suggested": "Chicago's Home Insurance Building, held up by a metal frame of iron and steel, is often called the first skyscraper.", "confidence": "medium",
+     "reason": "The frame was mostly cast and wrought iron. Steel beams were used only in some upper floors."}
+  ]
+}

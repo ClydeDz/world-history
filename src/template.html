@@ -52,6 +52,11 @@ h1 span{font-family:var(--font);font-weight:400;font-size:12.5px;color:var(--mut
 .zoom{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}
 .zoom input[type=range]{width:96px;accent-color:var(--accent)}
 
+.focus-btn{display:inline-flex;align-items:center;justify-content:center}
+#unfocus{display:none;position:absolute;top:8px;right:12px;z-index:60;width:34px;height:34px;padding:0;border-radius:10px;opacity:.55;background:color-mix(in srgb,var(--panel-2) 88%,transparent);backdrop-filter:blur(6px);transition:opacity .15s}
+#unfocus:hover,#unfocus:focus-visible{opacity:1}
+body.focus #unfocus{display:inline-flex}
+body.focus header.top{display:none}
 .row2{padding:2px 0 9px;gap:7px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
 .chip{--c:var(--ink);display:inline-flex;align-items:center;gap:7px;flex:none;padding:5px 11px 5px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 50%,transparent);background:color-mix(in srgb,var(--c) 15%,transparent);cursor:pointer;font-size:12.5px;font-weight:500;white-space:nowrap;transition:opacity .15s,background .15s}
 .chip .sw{width:9px;height:9px;border-radius:50%;background:var(--c)}
@@ -170,12 +175,14 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
       <button class="btn" id="today" title="Jump to the present">Today ⇥</button>
       <button class="btn icon" id="theme" title="Switch light or dark theme" aria-label="Toggle theme">◐</button>
       <button class="btn icon" id="about" title="About this timeline" aria-label="About">ⓘ</button>
+      <button class="btn icon focus-btn" id="focus" title="Hide the header and filters (F)" aria-label="Hide the header and filters" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     </div>
   </div>
   <div class="row row2" id="chips" role="group" aria-label="Show or hide lanes"></div>
   <div class="row3" id="ovwrap" title="Overview: click or drag to travel through time"><canvas id="ov"></canvas><div id="vp"></div></div>
 </header>
 <main>
+  <button class="btn icon focus-btn" id="unfocus" title="Show the header and filters (F or Esc)" aria-label="Show the header and filters" aria-pressed="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button>
   <div id="scroller" tabindex="0" aria-label="Timeline. Scroll horizontally to move through time.">
     <div id="canvas">
       <div class="axis" id="axis"></div>
@@ -205,7 +212,7 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
     <li><b>Scale:</b> the time axis is piecewise linear. Each stretch has its own pixels-per-year, so the 3 million years of prehistory take about as much room as the last century.</li>
     <li><b>Detail:</b> landmark events always show first. Use zoom or the detail switch to reveal more. A lane label shows how many of its events are visible.</li>
     <li><b>Dates:</b> "c." marks an approximate date. Bars show spans such as empires and wars. Dates are in BCE and CE, and very early dates are scholarly estimates.</li>
-    <li><b>Keys:</b> <kbd>←</kbd> <kbd>→</kbd> pan, <kbd>+</kbd> <kbd>−</kbd> zoom, <kbd>/</kbd> search, <kbd>Esc</kbd> close. Hold <kbd>Ctrl</kbd> or <kbd>⌘</kbd> and scroll to zoom. Hold <kbd>Shift</kbd> and scroll to move between lanes.</li>
+    <li><b>Keys:</b> <kbd>←</kbd> <kbd>→</kbd> pan, <kbd>+</kbd> <kbd>−</kbd> zoom, <kbd>/</kbd> search, <kbd>F</kbd> hide or show the header and filters, <kbd>Esc</kbd> close. Hold <kbd>Ctrl</kbd> or <kbd>⌘</kbd> and scroll to zoom. Hold <kbd>Shift</kbd> and scroll to move between lanes.</li>
   </ul>
   <p id="dfc"></p>
 </dialog>
@@ -575,9 +582,20 @@ $('#theme').addEventListener('click', () => {
   d.dataset.theme = n; try { localStorage.setItem('tl-theme', n); } catch(e){}
   drawOV();
 });
+/* focus mode: hide the header and filters so the timeline fills the page */
+const isFocus = () => document.body.classList.contains('focus');
+function setFocus(on, persist = true){
+  document.body.classList.toggle('focus', on);
+  $('#focus').setAttribute('aria-pressed', String(on));
+  if (persist){ try { localStorage.setItem('tl-focus', on ? '1' : '0'); } catch(e){} }
+  (on ? $('#unfocus') : $('#focus')).focus({preventScroll: true});
+  requestAnimationFrame(() => { drawOV(); updateView(); });
+}
+$('#focus').addEventListener('click', () => setFocus(true));
+$('#unfocus').addEventListener('click', () => setFocus(false));
 const dlg = $('#dlg');
 function fillAbout(){
-  $('#dmeta').textContent = `This page shows ${META.total || EV.length} events across ten lanes, from about 3.3 million years ago to 2023. It is a curated overview, not a complete record.`;
+  $('#dmeta').textContent = `This page shows ${META.total || EV.length} events across ten lanes, from about 3.3 million years ago to 2026. It is a curated overview, not a complete record.`;
   const f = META.factcheck;
   $('#dfc').textContent = f ? `Fact-check: ${f.summary}` : 'Fact-check: not yet run.';
 }
@@ -596,14 +614,16 @@ window.addEventListener('keydown', e => {
   else if (e.key === 'End'){ scroller.scrollTo({left:scroller.scrollWidth, behavior:'smooth'}); }
   else if (e.key === '+' || e.key === '='){ setZoom(S.zoom*1.25); }
   else if (e.key === '-' || e.key === '_'){ setZoom(S.zoom/1.25); }
-  else if (e.key === '/'){ e.preventDefault(); qi.focus(); }
-  else if (e.key === 'Escape'){ closeCard(); }
+  else if (e.key === '/'){ e.preventDefault(); if (isFocus()) setFocus(false); qi.focus(); }
+  else if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey){ setFocus(!isFocus()); }
+  else if (e.key === 'Escape'){ if (!card.hidden) closeCard(); else if (isFocus()) setFocus(false); }
 });
 
 let rt = 0;
 new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(render, 120); }).observe(scroller);
 
 buildChips(); syncChips(); render();
+try { if (localStorage.getItem('tl-focus') === '1') setFocus(true, false); } catch(e){}
 window.__timeline = {S, EV, render, setZoom, select, X, by, bx, TOTAL};
 })();
 </script>

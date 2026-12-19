@@ -1,0 +1,17 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+02:161 | NEW R5 | Exploration & Geography | ~629 | c. 629 CE | Xuanzang travels to India | The Chinese monk's journey brings Buddhist texts to China and records the India of the 7th century.
+02:157 | NEW R5 | Politics & Empires | ~750 | c. 750 CE | The Ghana Empire | The first great West African empire grows rich on the trans-Saharan gold trade.
+02:165 | NEW R5 | Religion & Philosophy | ~800 | c. 800 CE | Adi Shankara and Advaita Vedanta | Shankara's philosophy of non-duality becomes the most influential school of Hindu thought.
+02:156 | NEW R5 | Technology & Engineering | 868 | 868 CE | The Diamond Sutra is printed | This Chinese woodblock-printed scroll is the oldest dated printed book.
+02:158 | NEW R5 | Politics & Empires | 985 | 985 CE | The Chola Empire under Rajaraja I | A South Indian empire becomes a major naval and trading power across the Indian Ocean.
+02:159 | NEW R5 | Politics & Empires | ~1050 | c. 1050 | Cahokia | The largest city north of Mexico becomes the centre of Mississippian culture.
+02:154 | NEW R5 | Science & Discovery | 1054 | 1054 | Chinese astronomers record a supernova | Song astronomers record the explosion that made the Crab Nebula, a key record for modern astrophysics.
+02:155 | NEW R5 | Science & Discovery | 1079 | 1079 | Omar Khayyam's cubic equations and calendar | Omar Khayyam solves cubic equations geometrically and helps to build the very accurate Jalali calendar.
+02:140 | EDITED R4 | Technology & Engineering | 1088 to 1092 | 1088 – 1092 | Su Song's astronomical clock tower | Su Song builds a water-driven astronomical clock tower in Kaifeng, China, with an early escapement, and describes it in a treatise of 1092.
+02:166 | NEW R5 | Religion & Philosophy | 1095 | 1095 | Al-Ghazali's Incoherence of the Philosophers | Al-Ghazali attacks the Aristotelian philosophers of Islam, and his later work brings Sufism into mainstream Sunni thought.
+02:162 | NEW R5 | Exploration & Geography | ~1100 | c. 1100 | Polynesians reach Hawaii and Rapa Nui | Polynesian navigators settle Hawaii and, later, Rapa Nui (Easter Island), the far corners of the Pacific triangle.
+02:167 | NEW R5 | Religion & Philosophy | ~1175 | c. 1175 | Zhu Xi's Neo-Confucianism | His synthesis of Confucian thought becomes the state orthodoxy of China, and shapes Korea and Japan.
+02:168 | NEW R5 | Religion & Philosophy | 1190 | 1190 | Maimonides's Guide for the Perplexed | Maimonides joins Aristotelian philosophy with Jewish faith.
+02:163 | NEW R5 | Culture & Arts | ~1250 | c. 1250 | The moai of Rapa Nui | The islanders carve and move hundreds of large stone statues.
+02:164 | NEW R5 | Culture & Arts | 1327 | 1327 | The Djinguereber Mosque in Timbuktu | The mosque helps to make Timbuktu a centre of Islamic scholarship and manuscripts.
+02:160 | NEW R5 | Politics & Empires | ~1390 | c. 1390 | The Kingdom of Kongo | A major Central African state later becomes a key partner and victim of Portuguese trade.

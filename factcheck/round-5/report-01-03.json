@@ -1,0 +1,16 @@
+{
+  "chunk": "01-03",
+  "checked": 48,
+  "findings": [
+    {"id": "01:207", "severity": "imprecise", "field": "date", "current": "~-600", "suggested": "~-300", "confidence": "medium",
+     "reason": "c. 600 BCE is the traditional date for Sushruta; scholars (e.g. Meulenbeld) date the text's core to the last centuries BCE, with the surviving redaction from the early centuries CE."},
+    {"id": "01:208", "severity": "imprecise", "field": "title", "current": "The Maya Long Count and zero", "suggested": "The Mesoamerican Long Count and zero", "confidence": "high",
+     "reason": "The earliest Long Count dates (Chiapa de Corzo Stela 2, 36 BCE; Tres Zapotes Stela C) come from Epi-Olmec or other non-Maya sites, not from the Maya."},
+    {"id": "01:208", "severity": "imprecise", "field": "desc", "current": "Mesoamerican peoples develop a place-value calendar with a symbol for zero, independently of the Old World.", "suggested": "The earliest known Long Count date is carved in Mesoamerica; this place-value count later gains a zero glyph, invented independently of the Old World.", "confidence": "medium",
+     "reason": "The 36 BCE inscription has no zero digit; the earliest surviving explicit zero glyphs are Maya inscriptions from several centuries later."},
+    {"id": "01:226", "severity": "imprecise", "field": "desc", "current": "Kalidasa becomes the greatest classical writer in Sanskrit.", "suggested": "Kalidasa writes plays and poems such as Shakuntala and Meghaduta, and is widely regarded as the greatest classical Sanskrit writer.", "confidence": "medium",
+     "reason": "Calling him the greatest is a value judgement that is widely held but not a fact; the wording should say he is widely regarded so."},
+    {"id": "02:165", "severity": "imprecise", "field": "desc", "current": "Shankara's philosophy of non-duality becomes the most influential school of Hindu thought.", "suggested": "Shankara's philosophy of non-duality becomes one of the most influential schools of Hindu thought.", "confidence": "medium",
+     "reason": "Advaita is very influential, but Vishishtadvaita, Dvaita and devotional Vaishnava and Shaiva traditions have rival claims, so the superlative is overstated."}
+  ]
+}

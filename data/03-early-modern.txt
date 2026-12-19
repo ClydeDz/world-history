@@ -117,3 +117,55 @@ P|1639||3|Japan closes its borders|The Tokugawa shogunate expels the Portuguese;
 X|1652/4/6||3|Dutch found Cape Town|Jan van Riebeeck sets up a VOC supply station at the Cape, the start of European settlement in South Africa.
 P|1674/6/6||3|Shivaji crowned Maratha king|Shivaji's coronation at Raigad founds the Maratha state, which later becomes the main rival of the Mughals in India.
 P|~1701||3|Asante Empire rises|Osei Tutu unites Akan chiefdoms around Kumasi under the Golden Stool and defeats Denkyira, making Asante a major West African power.
+S|1600||3|Gilbert's De Magnete|William Gilbert argues that the Earth is a giant magnet and separates magnetism from static electricity.
+S|1614||3|Napier invents logarithms|John Napier publishes tables of logarithms, which turn long multiplications into additions.
+S|1637||3|Descartes joins algebra and geometry|In La Géométrie, René Descartes uses coordinates to describe curves with equations.
+S|1643||3|Torricelli invents the barometer|Evangelista Torricelli shows that air has weight by making a vacuum in a tube of mercury.
+S|1654||3|Pascal and Fermat found probability theory|Letters between Blaise Pascal and Pierre de Fermat about games of chance start the mathematics of probability.
+S|1655||3|Huygens discovers Titan|Christiaan Huygens discovers Saturn's largest moon, Titan, and soon after explains Saturn's odd shape as a ring.
+S|1662||3|Boyle's law|Robert Boyle shows that the pressure of a gas rises as its volume falls, when the temperature stays the same.
+S|1665||2|Hooke's Micrographia|Robert Hooke publishes detailed microscope drawings and uses the word "cell" for the tiny chambers he sees in cork.
+S|~1666||3|Newton's plague years|While plague closes Cambridge, Isaac Newton works out early calculus, the nature of colour and ideas about gravity.
+S|1676||3|Rømer measures the speed of light|Ole Rømer sees that eclipses of Jupiter's moons run late when Jupiter is far away, which shows that light has a finite speed.
+S|1684||3|Leibniz publishes calculus|Gottfried Leibniz publishes the first paper on differential calculus, which he developed independently of Isaac Newton.
+S|1748||3|Euler transforms mathematics|Leonhard Euler's textbook on analysis gives mathematics much of its modern notation and form.
+S|1752||3|Lightning is shown to be electrical|Experiments in France and Philadelphia show that lightning is electricity, as Benjamin Franklin had proposed.
+S|1766||3|Cavendish discovers hydrogen|Henry Cavendish isolates a flammable gas and shows that it differs from other gases.
+S|1788||3|Hutton and deep time|James Hutton publishes his Theory of the Earth, which argues that slow processes shape the land over immense ages.
+S|1789||2|Lavoisier founds modern chemistry|Antoine Lavoisier's Elementary Treatise on Chemistry sets out the conservation of mass and a new list of elements.
+S|1798||3|Cavendish weighs the Earth|Henry Cavendish measures the pull between lead balls with a torsion balance and so finds the density of the Earth.
+T|~1600||3|The compound microscope|Dutch spectacle makers build the first compound microscopes, which open a new world of tiny things to science.
+T|1642||3|Pascal's mechanical calculator|Blaise Pascal builds a gear-driven machine that adds and subtracts, to help his father collect taxes.
+T|1654||3|Von Guericke's vacuum pump|Otto von Guericke builds an air pump around 1650 and shows with his Magdeburg hemispheres in 1654 that air pressure is very strong.
+T|1698||3|Savery's steam pump|Thomas Savery patents a steam-driven pump to drain mines, an early step towards the steam engine.
+T|1709||3|Coke-smelted iron|Abraham Darby uses coke instead of charcoal to smelt iron at Coalbrookdale, which makes iron cheaper and more plentiful.
+T|1714||3|Fahrenheit's mercury thermometer|Daniel Fahrenheit builds accurate mercury thermometers and later proposes a temperature scale.
+T|1733||3|The flying shuttle|John Kay patents a shuttle that speeds up weaving, one of the first inventions of the Industrial Revolution.
+T|1781||3|The Iron Bridge|The first large cast-iron bridge opens over the River Severn in England, a sign of the new age of iron.
+T|1785||3|Cartwright's power loom|Edmund Cartwright patents a loom driven by power, which later mechanises weaving.
+T|1794||3|Chappe's optical telegraph|A chain of semaphore towers designed by Claude Chappe carries messages from Paris to Lille in minutes.
+T|1795||2|France adopts the metric system|France introduces the metre and kilogram, a decimal system of measures that most of the world later adopts.
+W|1526/8/29||3|Battle of Mohács|The Ottomans destroy a Hungarian army, King Louis II dies, and Hungary is split.
+W|1529/9||3|The first Siege of Vienna|Suleiman the Magnificent besieges Vienna but fails to take it.
+W|1709/7/8||3|Battle of Poltava|Peter the Great defeats Charles XII of Sweden, and Russia replaces Sweden as the main Baltic power.
+P|1547/1/16||3|Ivan the Terrible becomes tsar|Ivan IV is crowned the first Tsar of Russia.
+P|1556||3|Akbar takes the Mughal throne|Akbar expands the Mughal Empire and promotes religious tolerance during his long reign.
+P|1661||3|Louis XIV begins personal rule|Louis XIV takes full power in France, and his court at Versailles becomes Europe's model of absolute monarchy.
+P|1703/5/27||3|Saint Petersburg is founded|Peter the Great founds a new city on the Baltic that later becomes Russia's capital.
+R|1787/9/17||2|The US Constitution is signed|Delegates in Philadelphia sign a new frame of government, which takes effect in 1789.
+F|1545/12/13||3|The Council of Trent|The Catholic Church meets to answer the Reformation and to set doctrine and reforms.
+C|1642||3|Rembrandt paints The Night Watch|Rembrandt completes his huge group portrait of an Amsterdam militia, a masterpiece of the Dutch Golden Age.
+X|1534||3|Cartier explores the St Lawrence|Jacques Cartier sails into the Gulf of St Lawrence and claims the land for France.
+X|1610||3|Hudson reaches Hudson Bay|Henry Hudson sails into the great bay that now bears his name, and his crew later mutinies.
+E|1799||3|Britain introduces income tax|William Pitt the Younger brings in income tax to pay for the war against France.
+D|1700/1/26||3|The Cascadia earthquake|A giant earthquake off the northwest coast of North America sends a tsunami across the Pacific to Japan.
+S|1638||3|Galileo's Two New Sciences|Galileo founds the modern science of motion and of the strength of materials.
+T|~1550||3|The Benin Bronzes|The Kingdom of Benin makes cast brass plaques and heads of great skill.
+X|1606||3|Janszoon reaches Australia|The Dutch ship Duyfken makes the first recorded European landing in Australia.
+X|1799|1804|3|Humboldt's American expedition|Alexander von Humboldt's travels in Latin America help to found modern geography and ecology.
+P|1613||3|The Romanov dynasty begins|The Romanovs rule Russia for 300 years, until 1917.
+R|1524|1525|3|The German Peasants' War|The largest popular uprising in Europe before the French Revolution is crushed by the nobles.
+C|~1592||3|Journey to the West|This Ming novel becomes one of the four great classical novels of China.
+C|1791||3|Dream of the Red Chamber is printed|This novel is often called the greatest work of Chinese fiction.
+F|1651||2|Hobbes's Leviathan|Thomas Hobbes's book founds modern social contract theory.
+F|1744||3|Wahhabism and the first Saudi alliance|A pact between the preacher al-Wahhab and Muhammad ibn Saud shapes Arabian Islam and the future Saudi state.

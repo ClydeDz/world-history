@@ -1,0 +1,14 @@
+{
+  "chunk": "05-b",
+  "checked": 42,
+  "findings": [
+    {"id": "05:240", "severity": "imprecise", "field": "desc",
+     "current": "After the US withdrawal, the Taliban take Kabul and regain power in Afghanistan.",
+     "suggested": "As US forces withdraw, the Taliban take Kabul and regain power in Afghanistan.",
+     "confidence": "medium",
+     "reason": "Kabul fell on 15 August 2021, but the US withdrawal was still under way and only finished on 30 August 2021."},
+    {"id": "05:272", "severity": "imprecise", "field": "date",
+     "current": "2023/9/10", "suggested": "2023/9/11", "confidence": "low",
+     "reason": "Storm Daniel hit Derna on 10 September, but the two dams failed after midnight in the early hours of 11 September 2023; sources describe the night of 10 to 11 September."}
+  ]
+}

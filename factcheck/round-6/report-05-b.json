@@ -1,0 +1,9 @@
+{
+  "chunk": "05-b",
+  "checked": 36,
+  "findings": [
+    {"id": "05:350", "severity": "imprecise", "field": "desc", "current": "A magnitude 7.7 earthquake near Mandalay kills more than 3,300 people in Myanmar and causes deaths in Bangkok, Thailand.", "suggested": "A magnitude 7.7 earthquake near Mandalay kills more than 3,700 people in Myanmar and causes deaths in Bangkok, Thailand.", "confidence": "medium", "reason": "3,300 was an early-April interim count. State media (via The Star, late May/June 2025) reported 3,739 to 3,740 deaths, and OCHA/AHA Centre reported about 3,700 by mid-April."},
+    {"id": "05:363", "severity": "imprecise", "field": "desc", "current": "AI models from Google DeepMind and OpenAI each score 35 of 42 points on the International Mathematical Olympiad problems.", "suggested": "AI models from Google DeepMind and OpenAI each score 35 of 42 points on IMO problems, but only DeepMind's result is officially certified by the IMO.", "confidence": "medium", "reason": "DeepMind's result (announced 21 July) was graded and certified by the IMO. OpenAI announced on 19 July with grading by former medallists, not the IMO (Gizmodo, TechRepublic, DeepMind blog)."},
+    {"id": "05:351", "severity": "imprecise", "field": "desc", "current": "The USA announces a 10 percent minimum tariff on all imports plus higher country rates, and world stock markets fall sharply.", "suggested": "The USA announces a 10 percent minimum tariff on most imports plus higher country rates, and world stock markets fall sharply.", "confidence": "low", "reason": "Canada and Mexico were exempted from the baseline and reciprocal tariffs because they already faced separate 25 percent duties (Axios, Yahoo/AFP coverage of 2 April 2025)."}
+  ]
+}

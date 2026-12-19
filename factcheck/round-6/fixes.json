@@ -1,0 +1,13 @@
+[
+{"id":"05:308","set":{"desc":"A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 600 people, including later disaster-related deaths."},"why":"Later tallies passed 600."},
+{"id":"05:325","set":{"desc":"Full PURPOSE 1 results show zero HIV infections among young women given twice-yearly lenacapavir injections in South Africa and Uganda."},"why":"Zero infections only in the lenacapavir arm."},
+{"id":"05:327","set":{"desc":"Prime Minister Sheikh Hasina resigns and flees to India after weeks of student-led protests in which the UN estimates up to 1,400 people die."},"why":"UN estimate."},
+{"id":"05:328","set":{"desc":"Ukrainian troops start a cross-border ground offensive into Russia's Kursk region, the largest attack on Russian territory since World War II."},"why":"Not the largest offensive of the war."},
+{"id":"05:336","set":{"desc":"Flash floods from extreme rainfall hit the Valencia region of Spain and kill about 230 people, most of them in Valencia."},"why":"Court count of 232 covers all of Spain."},
+{"id":"05:342","set":{"desc":"Rebel forces take Damascus after an 11-day offensive, Bashar al-Assad flees to Moscow, and five decades of Assad family rule end."},"why":"Offensive ran 27 Nov to 8 Dec."},
+{"id":"05:350","set":{"desc":"A magnitude 7.7 earthquake near Mandalay kills more than 3,700 people in Myanmar and causes deaths in Bangkok, Thailand."},"why":"State media and OCHA toll."},
+{"id":"05:363","set":{"desc":"AI models from Google DeepMind and OpenAI each score 35 of 42 points on IMO problems, but only DeepMind's result is officially certified."},"why":"OpenAI graded its own result."},
+{"id":"05:351","set":{"desc":"The USA announces a 10 percent minimum tariff on most imports plus higher country rates, and world stock markets fall sharply."},"why":"Canada and Mexico were exempt."},
+{"id":"05:396","set":{"date":"2026/6/29"},"why":"Fermilab and St Andrews date the start to the night of 29 June."},
+{"id":"05:395","set":{"desc":"Earthquakes of magnitude 7.2 and 7.5 strike Venezuela 39 seconds apart and kill more than 6,000 people."},"why":"Tolls differ between sources."}
+]

@@ -1,0 +1,25 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+01:191 | NEW R4 | Technology & Engineering | ~-4000 | c. 4,000 BCE | The ox-drawn plough | Farmers in Mesopotamia and Europe harness oxen to simple ploughs, which lets each family work much more land.
+01:192 | NEW R4 | Technology & Engineering | ~-3200 | c. 3,200 BCE | Sailing boats on the Nile | Boats with sails appear on the Nile, which makes river trade faster and cheaper.
+01:193 | NEW R4 | Technology & Engineering | ~-2500 | c. 2,500 BCE | Indus cities build drains and baths | Cities such as Mohenjo-daro have covered drains, private wells, baths, and bricks and weights of standard sizes.
+01:194 | NEW R4 | Technology & Engineering | ~-2000 | c. 2,000 BCE | The horse-drawn chariot | Light chariots with spoked wheels appear on the Eurasian steppe and spread across the Near East, China and Europe over the next centuries.
+01:183 | NEW R4 | Science & Discovery | ~-1800 | c. 1,800 BCE | Babylonian mathematics | Scribes in Babylonia use a base-60 number system and solve problems we would now call algebra, as clay tablets show.
+01:184 | NEW R4 | Science & Discovery | ~-1550 | c. 1,550 BCE | The Ebers Papyrus | An Egyptian medical scroll lists hundreds of remedies and treatments for illness and injury.
+01:201 | NEW R4 | Religion & Philosophy | ~-1000 | c. 1,000 BCE | Zoroaster | The Iranian prophet Zoroaster teaches a faith of one wise god, Ahura Mazda, and a struggle between truth and lie.
+01:195 | NEW R4 | Technology & Engineering | ~-800 | c. 800 BCE | Qanat irrigation | Engineers in Persia dig sloping tunnels called qanats that carry groundwater to dry farmland without pumps.
+01:202 | NEW R4 | Religion & Philosophy | ~-700 | c. 700 BCE | The Upanishads | These Indian texts explore the self and ultimate reality, and shape later Hindu and Buddhist thought.
+01:185 | NEW R4 | Science & Discovery | ~-430 | c. 430 BCE | Democritus proposes atoms | The Greek philosopher Democritus argues that all matter consists of tiny, indivisible particles moving in empty space.
+01:203 | NEW R4 | Religion & Philosophy | ~-350 | c. 350 BCE | The Daodejing | A short text, traditionally credited to Laozi, founds Daoism and teaches life in harmony with the Dao.
+01:186 | NEW R4 | Science & Discovery | ~-340 | c. 340 BCE | Aristotle founds biology and logic | Aristotle describes many animal species and sets out formal logic, which scholars use for nearly two thousand years.
+01:187 | NEW R4 | Science & Discovery | ~-280 | c. 280 BCE | Anatomy in Alexandria | Herophilus and Erasistratus study the human body by dissection and describe the brain, nerves and blood vessels.
+01:196 | NEW R4 | Technology & Engineering | ~-270 | c. 270 BCE | Ctesibius and the water clock | Ctesibius of Alexandria is credited with an improved water clock and with the force pump.
+01:188 | NEW R4 | Science & Discovery | -240 | 240 BCE | Halley's Comet is recorded | Chinese chroniclers record a comet in 240 BCE, the earliest firmly dated sighting of the one later named for Edmond Halley.
+01:204 | NEW R4 | Religion & Philosophy | ~-200 | c. 200 BCE | The Bhagavad Gita | This dialogue between the prince Arjuna and the god Krishna becomes a central text of Hinduism.
+01:198 | NEW R4 | Technology & Engineering | ~-100 | c. 100 BCE | Watermills | Watermills for grinding grain spread across the Mediterranean world and later power many other crafts.
+01:197 | NEW R4 | Technology & Engineering | ~-50 | c. 50 BCE | Glassblowing | Craftsmen in the Roman-ruled Levant invent glassblowing, which makes glass vessels cheap and common.
+01:189 | NEW R4 | Science & Discovery | ~50 | c. 50 CE | The Nine Chapters on the Mathematical Art | A Chinese text collects methods for solving equations and for measuring areas and volumes, and shapes mathematics in East Asia.
+01:205 | NEW R4 | Religion & Philosophy | ~50 | c. 50 CE | Paul's missionary journeys | Paul of Tarsus carries Christianity across the eastern Roman world and writes letters later included in the New Testament.
+01:190 | NEW R4 | Science & Discovery | 77 | 77 CE | Pliny's Natural History | Pliny the Elder publishes a 37-book encyclopedia of the natural world, and dies two years later at Vesuvius.
+01:206 | NEW R4 | Religion & Philosophy | ~200 | c. 200 CE | The Mishnah is written down | Rabbi Judah the Prince records Jewish oral law in the Mishnah, a base for rabbinic Judaism.
+01:200 | NEW R4 | Disasters & Pandemics | 365/7/21 | 21 Jul 365 CE | The Crete earthquake and tsunami | A huge earthquake near Crete sends a tsunami across the eastern Mediterranean and devastates Alexandria.
+01:199 | NEW R4 | Wars & Conflicts | 451 | 451 CE | Battle of the Catalaunian Plains | A Roman and Visigothic army halts Attila's Huns in Gaul.

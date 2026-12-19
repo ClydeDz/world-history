@@ -1,0 +1,36 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+05:294 | NEW R5 | Economy & Trade | 1947/10/30 | 30 Oct 1947 | GATT is signed | The trade agreement lowers tariffs after the war and later leads to the WTO.
+05:286 | NEW R5 | Politics & Empires | 1948/5/15 | 15 May 1948 | The First Arab-Israeli War | Israel survives, and about 700,000 Palestinians flee or are expelled, an event known as the Nakba.
+05:273 | NEW R5 | Science & Discovery | 1949 | 1949 | Radiocarbon dating | Willard Libby's method gives absolute dates to archaeology and recent geology.
+05:288 | NEW R5 | Revolutions & Reform | 1952/7/23 | 23 Jul 1952 | The Egyptian Revolution | Nasser and the Free Officers overthrow the monarchy and inspire Arab nationalism.
+05:289 | NEW R5 | Revolutions & Reform | 1952/10 to 1960 | Oct 1952 – 1960 | The Mau Mau uprising | Kenya's revolt against British rule speeds up decolonisation in East Africa.
+05:287 | NEW R5 | Wars & Conflicts | 1954/5/7 | 7 May 1954 | Battle of Dien Bien Phu | A Viet Minh victory ends French rule in Indochina.
+05:295 | NEW R5 | Economy & Trade | 1955 to 1973 | 1955 – 1973 | Japan's economic miracle | Rapid growth makes Japan the second-largest economy in the world.
+05:290 | NEW R5 | Revolutions & Reform | 1956/10/23 | 23 Oct 1956 | The Hungarian Revolution | Soviet tanks crush a national uprising against communist rule.
+05:274 | NEW R5 | Science & Discovery | 1957 | 1957 | Elements are shown to form in stars | The B2FH paper explains how stars make almost every chemical element.
+05:280 | NEW R5 | Technology & Engineering | 1957 | 1957 | FORTRAN, an early high-level programming language | Programmers can write formulas instead of machine code.
+05:275 | NEW R5 | Science & Discovery | 1963 | 1963 | Lorenz discovers chaos | Edward Lorenz shows that tiny changes make weather unpredictable, the start of chaos theory.
+05:291 | NEW R5 | Revolutions & Reform | 1968/1/5 to 1968/8/21 | 5 Jan 1968 – 21 Aug 1968 | The Prague Spring | Czechoslovak reforms end when Warsaw Pact forces invade.
+05:302 | NEW R5 | Disasters & Pandemics | 1970/5/31 | 31 May 1970 | The Ancash earthquake in Peru | The earthquake and an avalanche kill about 70,000 people.
+05:281 | NEW R5 | Technology & Engineering | 1970 | 1970 | The Aswan High Dam is completed | Egypt controls the Nile floods and makes electricity, with large social and environmental costs.
+05:299 | NEW R5 | Exploration & Geography | 1971/4/19 | 19 Apr 1971 | Salyut 1, the first space station | The Soviet Union launches the first space station.
+05:282 | NEW R5 | Technology & Engineering | 1971 | 1971 | The CT scanner | Computed tomography lets doctors see inside the body in cross-section.
+05:276 | NEW R5 | Science & Discovery | 1972 | 1972 | Tu Youyou isolates artemisinin | A drug from Chinese traditional medicine becomes the main treatment for malaria and saves millions of lives.
+05:283 | NEW R5 | Technology & Engineering | 1974/6/26 | 26 Jun 1974 | The first barcode is scanned | A pack of chewing gum is scanned at a supermarket in Ohio, and barcodes go on to transform retail and shipping.
+05:303 | NEW R5 | Disasters & Pandemics | 1975/8 | Aug 1975 | The Banqiao Dam failure | A typhoon causes the collapse of dams in China, one of the deadliest dam failures in history.
+05:292 | NEW R5 | Revolutions & Reform | 1976/6/16 | 16 Jun 1976 | The Soweto uprising | Student protests against apartheid education become a turning point in South Africa.
+05:277 | NEW R5 | Science & Discovery | 1977 | 1977 | Woese discovers the archaea | Genetic comparison reveals a third domain of life and redraws the tree of life.
+05:278 | NEW R5 | Science & Discovery | 1980 | 1980 | The Alvarez asteroid hypothesis | A layer of iridium in rock suggests that an asteroid impact helped to kill the dinosaurs.
+05:296 | NEW R5 | Economy & Trade | 1983 | 1983 | The Grameen Bank is founded | Muhammad Yunus's bank in Bangladesh makes microcredit popular for the poor.
+05:304 | NEW R5 | Disasters & Pandemics | 1983 to 1985 | 1983 – 1985 | The Ethiopian famine | Drought and war cause a famine that kills hundreds of thousands of people and leads to Live Aid.
+05:305 | NEW R5 | Disasters & Pandemics | 1985/9/19 | 19 Sep 1985 | The Mexico City earthquake | The earthquake kills thousands of people and starts a citizen relief movement.
+05:293 | NEW R5 | Revolutions & Reform | 1986/2 | Feb 1986 | The People Power Revolution | Peaceful protests in the Philippines end the dictatorship of Ferdinand Marcos.
+05:297 | NEW R5 | Economy & Trade | 1994/1/1 | 1 Jan 1994 | NAFTA comes into force | A free-trade area joins the United States, Canada and Mexico.
+05:279 | NEW R5 | Science & Discovery | 1994 | 1994 | Wiles proves Fermat's Last Theorem | A 350-year-old problem in mathematics is solved.
+05:284 | NEW R5 | Technology & Engineering | 2006 | 2006 | The Three Gorges Dam is completed | The dam, the world's largest power station, reshapes the Yangtze River.
+05:298 | NEW R5 | Economy & Trade | 2007/3 | Mar 2007 | M-Pesa launches in Kenya | Mobile money brings banking to millions of people without bank accounts.
+05:306 | NEW R5 | Disasters & Pandemics | 2008/5/2 | 2 May 2008 | Cyclone Nargis | The cyclone is Myanmar's deadliest recorded disaster and kills about 140,000 people.
+05:307 | NEW R5 | Disasters & Pandemics | 2011/2/22 | 22 Feb 2011 | The Christchurch earthquake | The earthquake kills 185 people and destroys much of the city centre.
+05:285 | NEW R5 | Technology & Engineering | 2012 | 2012 | AlexNet starts the deep-learning boom | A neural network wins the ImageNet contest by a wide margin and begins the modern era of AI.
+05:300 | NEW R5 | Exploration & Geography | 2014/9/24 | 24 Sep 2014 | India's Mars Orbiter Mission | India reaches Mars orbit on its first attempt.
+05:301 | NEW R5 | Exploration & Geography | 2014/11/12 | 12 Nov 2014 | Rosetta's probe lands on a comet | Philae makes the first soft landing on a comet.

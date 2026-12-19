@@ -1,0 +1,15 @@
+[
+{"id":"01:207","set":{"date":"~-300","desc":"An Indian medical text, with a core from the last centuries BCE, describes hundreds of surgical procedures and instruments, including early plastic surgery of the nose."},"why":"The traditional 600 BCE date is not secure."},
+{"id":"01:208","set":{"title":"The Mesoamerican Long Count and zero","desc":"A place-value calendar called the Long Count is in use by 36 BCE, and later inscriptions use a zero, invented independently of the Old World."},"why":"Earliest Long Count dates are not Maya; zero glyphs came later."},
+{"id":"01:226","set":{"desc":"Kalidasa writes plays and poems such as Shakuntala and Meghaduta, and is widely regarded as the greatest classical Sanskrit writer."},"why":"Greatest is a judgement."},
+{"id":"02:165","set":{"desc":"Shankara's philosophy of non-duality becomes one of the most influential schools of Hindu thought."},"why":"Superlative overstated."},
+{"id":"05:287","set":{"desc":"A Viet Minh victory leads to the Geneva Accords, which end French rule in Indochina."},"why":"The Geneva Accords ended French rule."},
+{"id":"05:295","set":{"desc":"Rapid growth makes Japan the second-largest capitalist economy by 1968."},"why":"Soviet economy was seen as larger."},
+{"id":"04:322","set":{"desc":"The law explains why heat flows only from hot to cold bodies and limits the efficiency of all heat engines."},"why":"Entropy as a word came in 1865."},
+{"id":"04:347","set":{"desc":"The Union victory, with the fall of Vicksburg, is often called the turning point of the American Civil War."},"why":"Historians weigh Vicksburg equally."},
+{"id":"04:356","set":{"desc":"El Niño drought, made worse by colonial and state policies, causes famines that kill many millions of people in India, China and Brazil."},"why":"China and Brazil were not colonies."},
+{"id":"04:358","set":{"title":"Vivekananda at the World's Parliament of Religions"},"why":"Correct name of the 1893 event."},
+{"id":"04:349","set":{"date":"1894/7"},"why":"Fighting began on 25 July 1894."},
+{"id":"04:327","set":{"title":"Ronald Ross links mosquitoes to malaria","desc":"In India, Ronald Ross finds malaria parasites in a mosquito, and in 1898 shows that mosquitoes spread bird malaria."},"why":"Full proof came in 1898."},
+{"id":"04:329","set":{"desc":"Quarry workers find the Taung Child skull, which Raymond Dart describes in 1925 as an early human relative from Africa."},"why":"Dart published in February 1925."}
+]

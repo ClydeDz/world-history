@@ -1,0 +1,12 @@
+{
+  "chunk": "02",
+  "checked": 26,
+  "findings": [
+    {"id": "02:140", "severity": "error", "field": "date", "current": "1092", "suggested": "1088", "confidence": "medium",
+     "reason": "Su Song's clock tower was erected in Kaifeng in 1088 (wooden pilot model 1088, bronze parts by 1090, full work by about 1094); 1092 is the year of his treatise Xin Yixiang Fayao, not the tower."},
+    {"id": "02:140", "severity": "imprecise", "field": "desc", "current": "Su Song completes a water-driven astronomical clock tower in Kaifeng, China, with an early escapement mechanism.", "suggested": "Su Song builds a water-driven astronomical clock tower in Kaifeng, China, with an early escapement mechanism, and describes it in a treatise of 1092.", "confidence": "medium",
+     "reason": "Construction ran from 1088 to about 1094, so 'completes' in 1092 is not supported; the 1092 date belongs to the treatise."},
+    {"id": "02:136", "severity": "imprecise", "field": "date", "current": "1420", "suggested": "~1424", "confidence": "medium",
+     "reason": "Most sources date construction of the Samarkand observatory to about 1424-1429 (some give 1428); 1420 is the date of Ulugh Beg's madrasa and is only cited by a minority as the founding year, so an exact 1420 is not secure."}
+  ]
+}

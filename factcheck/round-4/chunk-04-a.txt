@@ -1,0 +1,59 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+04:205 | NEW R4 | Science & Discovery | 1800 | 1800 | Herschel finds infrared light | William Herschel measures heat beyond the red end of the spectrum, which shows that invisible light exists.
+04:206 | NEW R4 | Science & Discovery | 1801/1 | Jan 1801 | Ceres is discovered | Giuseppe Piazzi finds Ceres, the first asteroid, in the gap between Mars and Jupiter.
+04:207 | NEW R4 | Science & Discovery | 1801 | 1801 | Gauss's number theory | Carl Friedrich Gauss publishes Disquisitiones Arithmeticae, which makes number theory a modern branch of mathematics.
+04:208 | NEW R4 | Science & Discovery | ~1801 | c. 1801 | Young's double-slit experiment | Thomas Young's experiment makes light waves interfere, strong evidence that light behaves as a wave.
+04:243 | NEW R4 | Technology & Engineering | 1804/2/21 | 21 Feb 1804 | The first steam locomotive | Richard Trevithick's engine hauls iron and passengers along a Welsh tramway at Penydarren.
+04:242 | NEW R4 | Technology & Engineering | ~1804 | c. 1804 | The Jacquard loom | Joseph Marie Jacquard's loom uses punched cards to weave patterns, an idea later used in early computers.
+04:276 | NEW R4 | Wars & Conflicts | 1805/10/21 | 21 Oct 1805 | Battle of Trafalgar | Nelson's fleet destroys a French and Spanish fleet off Spain, which secures British control of the seas, but Nelson dies.
+04:277 | NEW R4 | Wars & Conflicts | 1805/12/2 | 2 Dec 1805 | Battle of Austerlitz | Napoleon defeats the Russian and Austrian emperors in his most famous victory.
+04:244 | NEW R4 | Technology & Engineering | 1807 | 1807 | Fulton's Clermont steamboat | Robert Fulton's steamboat makes a commercial run up the Hudson River, which begins the age of steam on rivers.
+04:278 | NEW R4 | Wars & Conflicts | 1812/6/24 | 24 Jun 1812 | Napoleon invades Russia | The Grande Armée crosses the Niemen and takes Moscow, then loses most of its men in the retreat.
+04:279 | NEW R4 | Wars & Conflicts | 1813/10/16 | 16 Oct 1813 | Battle of Leipzig | Allied armies defeat Napoleon in the largest battle in Europe before 1914.
+04:245 | NEW R4 | Technology & Engineering | 1817 | 1817 | The draisine | Karl von Drais shows his two-wheeled "running machine", the ancestor of the bicycle.
+04:209 | NEW R4 | Science & Discovery | 1820 | 1820 | Ørsted links electricity and magnetism | Hans Christian Ørsted finds that an electric current deflects a compass needle, which unites two forces of nature.
+04:246 | NEW R4 | Technology & Engineering | 1821 | 1821 | Faraday's electric motor | Michael Faraday shows that a wire carrying current can rotate around a magnet, the first electric motor.
+04:210 | NEW R4 | Science & Discovery | 1824 | 1824 | Carnot and thermodynamics | Sadi Carnot analyses the limits of heat engines, which starts the science of thermodynamics.
+04:247 | NEW R4 | Technology & Engineering | 1824 | 1824 | Portland cement | Joseph Aspdin patents Portland cement, a strong binder that later becomes the base of modern concrete.
+04:211 | NEW R4 | Science & Discovery | 1827 | 1827 | Ohm's law | Georg Ohm publishes the law that links voltage, current and resistance in a circuit.
+04:212 | NEW R4 | Science & Discovery | 1828 | 1828 | Wöhler makes urea | Friedrich Wöhler makes urea from inorganic chemicals, which undermines the idea that living things need a special "vital force".
+04:298 | NEW R4 | Revolutions & Reform | 1830/7/27 | 27 Jul 1830 | The July Revolution | Parisians overthrow King Charles X in three days, and Louis-Philippe takes the throne.
+04:305 | NEW R4 | Culture & Arts | ~1831 | c. 1831 | Hokusai's Great Wave | Katsushika Hokusai prints The Great Wave off Kanagawa, which later inspires artists around the world.
+04:299 | NEW R4 | Revolutions & Reform | 1832/6/7 | 7 Jun 1832 | The Great Reform Act | Britain widens the vote and removes seats from tiny "rotten boroughs".
+04:213 | NEW R4 | Science & Discovery | 1837 | 1837 | Agassiz proposes ice ages | Louis Agassiz argues that ice sheets once covered much of Europe and North America.
+04:214 | NEW R4 | Science & Discovery | 1843 | 1843 | Joule measures the mechanical equivalent of heat | James Joule shows that work and heat are equivalent, a key step towards the law of conservation of energy.
+04:248 | NEW R4 | Technology & Engineering | 1846 | 1846 | Howe's sewing machine | Elias Howe patents a lockstitch sewing machine, which speeds up the making of clothes.
+04:215 | NEW R4 | Science & Discovery | 1847 | 1847 | Semmelweis and handwashing | Ignaz Semmelweis shows that doctors who wash their hands with chlorinated lime cut deaths from childbed fever in a Vienna hospital.
+04:216 | NEW R4 | Science & Discovery | 1854 | 1854 | John Snow traces cholera to a water pump | John Snow links London cholera deaths to the Broad Street pump, a founding case of epidemiology.
+04:217 | NEW R4 | Science & Discovery | 1854 | 1854 | Boole's Laws of Thought | George Boole publishes an algebra of logic that later underpins digital circuits.
+04:249 | NEW R4 | Technology & Engineering | 1854 | 1854 | Otis and the safety elevator | Elisha Otis shows a brake that stops a lift from falling if its rope breaks, which makes tall buildings practical.
+04:315 | NEW R4 | Disasters & Pandemics | 1855 to 1960 | 1855 – 1960 | The third plague pandemic | Plague spreads from Yunnan, China, around the world and kills millions of people.
+04:250 | NEW R4 | Technology & Engineering | 1856 | 1856 | Perkin's mauve dye | William Perkin makes the first synthetic dye by accident, which starts the chemical dye industry.
+04:218 | NEW R4 | Science & Discovery | 1859 | 1859 | Spectroscopy reveals what stars are made of | Gustav Kirchhoff and Robert Bunsen show that each element has a unique spectrum, so light can reveal the chemistry of the Sun and stars.
+04:251 | NEW R4 | Technology & Engineering | 1859/8 | Aug 1859 | The first commercial oil well | Edwin Drake strikes oil at Titusville, Pennsylvania, which launches the modern oil industry.
+04:252 | NEW R4 | Technology & Engineering | 1864 | 1864 | Pasteurisation | Louis Pasteur shows that gentle heating kills the microbes that spoil wine, a method later used for milk.
+04:253 | NEW R4 | Technology & Engineering | 1867 | 1867 | Nobel invents dynamite | Alfred Nobel patents dynamite, a stable explosive that transforms mining, building and war.
+04:290 | NEW R4 | Politics & Empires | 1867 | 1867 | Austria-Hungary is created | The Compromise of 1867 makes Hungary an equal partner in a dual monarchy under the Habsburgs.
+04:291 | NEW R4 | Politics & Empires | 1867/7/1 | 1 Jul 1867 | Canadian Confederation | Canada becomes a self-governing dominion within the British Empire.
+04:254 | NEW R4 | Technology & Engineering | 1868 | 1868 | The typewriter | Christopher Sholes patents a practical typewriter, and Remington begins to sell it in 1873.
+04:306 | NEW R4 | Culture & Arts | 1869 | 1869 | Tolstoy's War and Peace | Leo Tolstoy completes his huge novel of Russia during the Napoleonic Wars.
+04:312 | NEW R4 | Economy & Trade | 1870/1 | Jan 1870 | Standard Oil is founded | John D. Rockefeller's company grows to control most US oil refining.
+04:219 | NEW R4 | Science & Discovery | 1874 | 1874 | Cantor and set theory | Georg Cantor proves that some infinite sets are larger than others, which begins modern set theory.
+04:255 | NEW R4 | Technology & Engineering | 1876 | 1876 | Otto's four-stroke engine | Nikolaus Otto builds the four-stroke internal combustion engine, which later powers cars.
+04:256 | NEW R4 | Technology & Engineering | 1877 | 1877 | Edison's phonograph | Thomas Edison records and plays back sound on a tinfoil cylinder, the first machine to do both.
+04:280 | NEW R4 | Wars & Conflicts | 1879/1/22 | 22 Jan 1879 | The Anglo-Zulu War | Zulu warriors destroy a British column at Isandlwana, but Britain wins the war and ends Zulu independence.
+04:220 | NEW R4 | Science & Discovery | 1879 | 1879 | The first psychology laboratory | Wilhelm Wundt opens a laboratory in Leipzig, often seen as the start of experimental psychology.
+04:302 | NEW R4 | Religion & Philosophy | 1882 | 1882 | Nietzsche and the death of God | In The Gay Science, Friedrich Nietzsche argues that belief in God is fading in modern Europe.
+04:257 | NEW R4 | Technology & Engineering | 1882/9/30 | 30 Sep 1882 | The Appleton hydroelectric plant | The Vulcan Street Plant in Appleton, Wisconsin, starts to generate power from falling water and lights nearby buildings.
+04:258 | NEW R4 | Technology & Engineering | 1884 | 1884 | Parsons's steam turbine | Charles Parsons invents the steam turbine, which later drives power stations and ships.
+04:259 | NEW R4 | Technology & Engineering | 1885 | 1885 | The first skyscraper | Chicago's Home Insurance Building, held up by a steel frame, is often called the first skyscraper.
+04:221 | NEW R4 | Science & Discovery | 1885/7/6 | 6 Jul 1885 | Pasteur's rabies vaccine | Louis Pasteur gives the first rabies vaccine to a boy bitten by a rabid dog.
+04:300 | NEW R4 | Revolutions & Reform | 1886/5/4 | 4 May 1886 | The Haymarket affair | A bomb explodes at a labour rally in Chicago and brings a crackdown, but the movement for an eight-hour day continues.
+04:222 | NEW R4 | Science & Discovery | 1887 | 1887 | The Michelson-Morley experiment | Albert Michelson and Edward Morley find no sign of a "luminiferous ether", which helps to pave the way for relativity.
+04:316 | NEW R4 | Disasters & Pandemics | 1887/9 | Sep 1887 | The Yellow River flood | The Yellow River breaks its dikes and floods vast areas of northern China, and may kill about a million people.
+04:260 | NEW R4 | Technology & Engineering | 1888/5 | May 1888 | Tesla's AC induction motor | Nikola Tesla patents a polyphase alternating-current motor, which helps to make AC power practical for industry.
+04:223 | NEW R4 | Science & Discovery | ~1888 | c. 1888 | Hertz produces radio waves | Heinrich Hertz generates and detects electromagnetic waves, which proves Maxwell's theory and leads to radio.
+04:307 | NEW R4 | Culture & Arts | 1889/6 | Jun 1889 | Van Gogh paints The Starry Night | Vincent van Gogh paints the swirling night sky from his asylum in Saint-Rémy.
+04:261 | NEW R4 | Technology & Engineering | 1891 | 1891 | The Tesla coil | Nikola Tesla invents a high-voltage resonant transformer, which he uses to study wireless power and radio.
+04:262 | NEW R4 | Technology & Engineering | 1893/5/1 | 1 May 1893 | The Chicago World's Fair shows AC power | Westinghouse lights the World's Columbian Exposition with alternating current, and millions of visitors see AC power at work.
+04:224 | NEW R4 | Science & Discovery | 1896 | 1896 | Arrhenius and the greenhouse effect | Svante Arrhenius calculates how carbon dioxide in the air affects the temperature of the Earth.

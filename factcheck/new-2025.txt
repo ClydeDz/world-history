@@ -1,0 +1,36 @@
+05|D|2025/1/7|2025/1/31|3|Los Angeles wildfires|The Palisades and Eaton fires destroy more than 16,000 structures in Los Angeles County and kill about 30 people.
+05|F|2025/1/13|2025/2/26|3|Maha Kumbh Mela in Prayagraj|India reports more than 600 million visits to the Hindu festival at Prayagraj, where a crowd crush on 29 January kills dozens.
+05|P|2025/1/20||2|Trump returns as US president|Donald Trump starts his second term and signs orders to withdraw the USA from the WHO and the Paris Agreement.
+05|T|2025/1/20||3|DeepSeek releases its R1 model|The Chinese company DeepSeek releases the low-cost R1 reasoning model, and Nvidia shares fall about 17 percent on 27 January.
+05|P|2025/2/23||3|CDU/CSU wins the German election|The CDU/CSU alliance wins the German federal election, the AfD comes second, and Friedrich Merz becomes chancellor on 6 May.
+05|X|2025/3/2||3|Blue Ghost lands on the Moon|Firefly Aerospace's Blue Ghost lander touches down in Mare Crisium, the first fully successful lunar landing by a private company.
+05|D|2025/3/28||3|Myanmar earthquake|A magnitude 7.7 earthquake near Mandalay kills more than 3,300 people in Myanmar and causes deaths in Bangkok, Thailand.
+05|E|2025/4/2||2|US "Liberation Day" tariffs|The USA announces a 10 percent minimum tariff on all imports plus higher country rates, and world stock markets fall sharply.
+05|F|2025/4/21||3|Pope Francis dies|Pope Francis, the first pope from Latin America, dies at the Vatican at the age of 88 on Easter Monday.
+05|F|2025/5/8||3|Leo XIV becomes pope|The conclave elects Cardinal Robert Prevost, who takes the name Leo XIV and becomes the first pope from the United States.
+05|W|2025/5/7|2025/5/10|3|India-Pakistan military conflict|After an attack at Pahalgam kills 26 people, India and Pakistan exchange strikes for four days until a ceasefire on 10 May.
+05|S|2025/5/15||3|First personalised gene-editing therapy|Doctors in Philadelphia report that a custom base-editing therapy treated baby KJ Muldoon, who has a rare CPS1 deficiency.
+05|X|2025/5/29||3|China launches Tianwen-2|China launches Tianwen-2 to collect samples from the near-Earth asteroid Kamo'oalewa and then to study a comet.
+05|P|2025/6/3||3|Lee Jae-myung wins in South Korea|Lee Jae-myung wins the snap presidential election that follows the removal of Yoon Suk Yeol after his martial-law attempt.
+05|D|2025/6/12||3|Air India Flight 171 crash|A Boeing 787 crashes after takeoff in Ahmedabad, killing 241 of the 242 people on board and others on the ground.
+05|W|2025/6/13|2025/6/24|2|Israel-Iran war|Israel strikes Iranian military and nuclear sites, Iran fires missiles at Israel, the USA bombs three sites, and a ceasefire follows.
+05|S|2025/6/18||3|Twice-yearly HIV prevention injection|The US FDA approves lenacapavir (Yeztugo), an injection given every six months to prevent HIV infection.
+05|S|2025/6/23||3|Rubin Observatory releases first images|The Vera C. Rubin Observatory in Chile releases its first images before it starts a ten-year survey of the sky.
+05|S|2025/7/1||3|Interstellar comet 3I/ATLAS discovered|The ATLAS telescope in Chile finds 3I/ATLAS, the third known object to enter the solar system from interstellar space.
+05|T|2025/7/21||3|AI reaches gold standard at the IMO|AI models from Google DeepMind and OpenAI each score 35 of 42 points on the International Mathematical Olympiad problems.
+05|T|2025/8/7||3|OpenAI releases GPT-5|OpenAI releases GPT-5, its new main model for ChatGPT, to all users, including free accounts.
+05|D|2025/8/31||3|Earthquake in eastern Afghanistan|A magnitude 6.0 earthquake in Kunar and Nangarhar provinces kills about 2,000 to 2,200 people.
+05|R|2025/9/8|2025/9/12|3|Gen Z protests in Nepal|Youth protests against corruption and a social media ban leave dozens dead, Prime Minister Oli resigns, and Sushila Karki becomes interim leader.
+05|R|2025/9/25|2025/10/17|3|Protests and military takeover in Madagascar|Youth-led protests over power and water cuts end with President Rajoelina's removal and Colonel Michael Randrianirina sworn in as president.
+05|E|2025/10/1|2025/11/12|3|Longest US government shutdown|The US federal government shuts down for 43 days, the longest shutdown in US history.
+05|S|2025/10/7||3|Nobel Prize for quantum circuits|John Clarke, Michel Devoret and John Martinis receive the Physics Nobel for macroscopic quantum tunnelling in an electric circuit.
+05|C|2025/10/9||3|Krasznahorkai wins Literature Nobel|The Hungarian author László Krasznahorkai receives the Nobel Prize in Literature.
+05|W|2025/10/10||2|Gaza ceasefire and hostage release|A ceasefire under a US plan starts in Gaza, and on 13 October the last 20 living hostages and nearly 2,000 Palestinian prisoners go free.
+05|P|2025/10/21||3|Takaichi becomes Japan's first woman PM|The Japanese parliament elects Sanae Takaichi as prime minister, the first woman in the post.
+05|W|2025/10/26||3|RSF takes El Fasher in Sudan|The Rapid Support Forces capture El Fasher after an 18-month siege, and the UN reports grave abuses against civilians.
+05|D|2025/10/28||3|Hurricane Melissa hits Jamaica|Hurricane Melissa makes landfall in Jamaica as a Category 5 storm, the strongest on record there, with deaths across the Caribbean.
+05|E|2025/10/29||3|Nvidia reaches $5 trillion value|The chipmaker Nvidia becomes the first company with a stock market value of $5 trillion.
+05|C|2025/11/1||3|Grand Egyptian Museum opens|Egypt opens the Grand Egyptian Museum near the Giza pyramids, with the full Tutankhamun collection on display.
+05|C|2025/11/2||3|India wins Women's Cricket World Cup|India beats South Africa by 52 runs in Navi Mumbai to win its first Women's Cricket World Cup.
+05|D|2025/11/26||3|Wang Fuk Court fire in Hong Kong|A fire spreads through seven residential towers at Wang Fuk Court in Tai Po and kills more than 160 people.
+05|P|2025/12/14||3|Kast wins the Chilean election|José Antonio Kast wins the presidential run-off in Chile with about 58 percent of the vote.

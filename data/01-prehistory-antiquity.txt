@@ -180,3 +180,49 @@ W|208||3|Battle of Red Cliffs|Allied southern forces defeat Cao Cao on the Yangt
 P|9|23|2|Wang Mang's Xin dynasty|Wang Mang seizes the Han throne and attempts radical land reforms before rebels kill him and the Han restore power.
 P|~100|~800|3|Moche civilisation|On Peru's north coast, the Moche build adobe pyramids and irrigation canals and make fine ceramics and metalwork.
 C|~-100|~500|3|Hopewell culture|Peoples of eastern North America build large earthworks and trade copper, shell and obsidian across the continent.
+S|~-1800||3|Babylonian mathematics|Scribes in Babylonia use a base-60 number system and solve problems we would now call algebra, as clay tablets show.
+S|~-1550||3|The Ebers Papyrus|An Egyptian medical scroll lists hundreds of remedies and treatments for illness and injury.
+S|~-430||3|Democritus proposes atoms|The Greek philosopher Democritus argues that all matter consists of tiny, indivisible particles moving in empty space.
+S|~-340||3|Aristotle founds biology and logic|Aristotle describes many animal species and sets out formal logic, which scholars use for nearly two thousand years.
+S|~-280||3|Anatomy in Alexandria|Herophilus and Erasistratus study the human body by dissection and describe the brain, nerves and blood vessels.
+S|-240||3|Halley's Comet is recorded|Chinese chroniclers record a comet in 240 BCE, the earliest firmly dated sighting of the one later named for Edmond Halley.
+S|~50||3|The Nine Chapters on the Mathematical Art|A Chinese text collects methods for solving equations and for measuring areas and volumes, and shapes mathematics in East Asia.
+S|77||3|Pliny's Natural History|Pliny the Elder dedicates his 37-book encyclopedia of the natural world to Titus, and dies two years later at Vesuvius.
+T|~-4000||3|The ox-drawn plough|Farmers in Mesopotamia and Europe harness oxen to simple ploughs, which lets each family work much more land.
+T|~-3200||3|Sailing boats on the Nile|Boats with sails appear on the Nile, which makes river trade faster and cheaper.
+T|~-2500||3|Indus cities build drains and baths|Cities such as Mohenjo-daro have covered drains, private wells, baths, and bricks and weights of standard sizes.
+T|~-2000||3|The horse-drawn chariot|Light chariots with spoked wheels appear on the Eurasian steppe and spread across the Near East, China and Europe over the next centuries.
+T|~-800||3|Qanat irrigation|Engineers in Persia dig sloping tunnels called qanats that carry groundwater to dry farmland without pumps.
+T|~-270||3|Ctesibius and the water clock|Ctesibius of Alexandria is credited with an improved water clock and with the force pump.
+T|~-50||3|Glassblowing|Craftsmen in the Roman-ruled Levant invent glassblowing, which makes glass vessels cheap and common.
+T|~-100||3|Watermills|Watermills for grinding grain spread across the Mediterranean world and later power many other crafts.
+W|451||3|Battle of the Catalaunian Plains|A Roman and Visigothic army halts Attila's Huns in Gaul.
+D|365/7/21||3|The Crete earthquake and tsunami|A huge earthquake near Crete sends a tsunami across the eastern Mediterranean and devastates Alexandria.
+F|~-1000||3|Zoroaster|The Iranian prophet Zoroaster teaches a faith of one wise god, Ahura Mazda, and a struggle between truth and lie.
+F|~-700||3|The Upanishads|These Indian texts explore the self and ultimate reality, and shape later Hindu and Buddhist thought.
+F|~-350||3|The Daodejing|A short text, traditionally credited to Laozi, founds Daoism and teaches life in harmony with the Dao.
+F|~-200||3|The Bhagavad Gita|This dialogue between the prince Arjuna and the god Krishna becomes a central text of Hinduism.
+F|~50||3|Paul's missionary journeys|Paul of Tarsus carries Christianity across the eastern Roman world and writes letters later included in the New Testament.
+F|~200||3|The Mishnah is written down|Rabbi Judah the Prince records Jewish oral law in the Mishnah, a base for rabbinic Judaism.
+S|~-300||2|Sushruta Samhita describes surgery|An Indian medical text, with a core from the last centuries BCE, describes hundreds of surgical procedures and instruments, including early plastic surgery of the nose.
+S|~-36||3|The Mesoamerican Long Count and zero|A place-value calendar called the Long Count is in use by 36 BCE, and later inscriptions use a zero, invented independently of the Old World.
+T|~-1760000||2|Acheulean hand axes|Early humans make the first shaped, symmetrical stone tools, a design used for over a million years.
+T|~-62000||3|The bow and arrow in southern Africa|Stone arrowheads at Sibudu Cave show early use of complex projectile weapons.
+T|~-6000||3|The potato is domesticated|Farmers in the Andes domesticate the potato, a crop that later feeds much of the world.
+T|~-3000||3|Silk production begins in China|Farmers raise silkworms for thread, which gives China a luxury product that drives long-distance trade for thousands of years.
+T|~-500||3|Iron smelting in sub-Saharan Africa|African smiths, as in the Nok culture, make iron tools that help farming and the spread of Bantu-speaking peoples.
+T|~-256||3|The Dujiangyan irrigation system|Li Bing's river-control works, built without a dam, still irrigate the Sichuan plain today.
+T|~350||3|Sugar is crystallised in India|Gupta-era India learns to make granulated sugar, which later reshapes world trade.
+P|~-1000||3|David and Solomon's kingdom|In biblical tradition, David and Solomon rule a kingdom from Jerusalem, which becomes a religious centre; archaeologists debate its size.
+W|-202||2|Battle of Zama|Scipio defeats Hannibal in North Africa, and Rome becomes the leading power of the western Mediterranean.
+W|~-1457||3|Battle of Megiddo|Thutmose III defeats a Canaanite coalition in one of the earliest battles recorded in detail.
+W|9||3|Battle of the Teutoburg Forest|Germanic tribes destroy three Roman legions and halt Roman expansion east of the Rhine.
+X|-138||3|Zhang Qian's mission to the West|A Han envoy travels to Central Asia and opens Chinese contact with the lands to the west.
+E|~50||3|Monsoon trade links Rome and India|Ships use the monsoon winds to cross the Indian Ocean, which links the Roman world with India.
+D|~-10900|~-9700|3|The Younger Dryas|A sudden return of ice-age cold interrupts the end of the last glaciation for over a thousand years.
+C|~-300||2|Valmiki's Ramayana|This Sanskrit epic, traditionally credited to Valmiki, shapes the art, drama and religion of South and Southeast Asia.
+C|~-500||3|Nok terracotta sculptures|The Nok culture of Nigeria makes some of the earliest known large figurative sculptures in sub-Saharan Africa.
+C|~-200||3|The Nazca lines|People in Peru draw huge figures and lines on the desert floor.
+C|~400||3|Kalidasa's poetry and drama|Kalidasa writes plays and poems such as Shakuntala and Meghaduta, and is widely regarded as the greatest classical Sanskrit writer.
+F|~150||3|Nagarjuna and Mahayana Buddhism|The philosopher Nagarjuna develops the Madhyamaka school of Mahayana Buddhism, the main form of Buddhism in East Asia.
+F|426||2|Augustine's City of God|Augustine completes his book on the two cities, which shapes Western Christian thought for a thousand years.

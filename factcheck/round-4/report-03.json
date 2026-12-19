@@ -1,0 +1,11 @@
+{
+  "chunk": "03",
+  "checked": 42,
+  "findings": [
+    {"id": "03:139", "severity": "imprecise", "field": "desc",
+     "current": "Otto von Guericke builds an air pump and shows with his Magdeburg hemispheres that air pressure is very strong.",
+     "suggested": "Otto von Guericke, who built an air pump around 1650, shows with his Magdeburg hemispheres at Regensburg that air pressure is very strong.",
+     "confidence": "medium",
+     "reason": "Guericke built his first air pump around 1650. The 1654 date fits the Magdeburg hemispheres demonstration at the Regensburg Reichstag, not the building of the pump."}
+  ]
+}

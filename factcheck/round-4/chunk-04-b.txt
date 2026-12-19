@@ -1,0 +1,59 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+04:263 | NEW R4 | Technology & Engineering | 1896/11/16 | 16 Nov 1896 | Niagara Falls powers Buffalo | Westinghouse's AC system sends hydroelectric power from Niagara Falls to Buffalo, New York, and helps to settle the "war of the currents" in favour of AC.
+04:264 | NEW R4 | Technology & Engineering | 1897 | 1897 | The diesel engine | Rudolf Diesel builds a working engine that ignites its fuel by compression and wastes less energy than a steam engine.
+04:281 | NEW R4 | Wars & Conflicts | 1898/4 | Apr 1898 | The Spanish-American War | The United States defeats Spain, which gives up Cuba and cedes Puerto Rico, Guam and the Philippines.
+04:265 | NEW R4 | Technology & Engineering | 1898 | 1898 | Tesla's radio-controlled boat | Nikola Tesla shows a boat steered by radio signals at an electrical exhibition in New York.
+04:225 | NEW R4 | Science & Discovery | 1900 | 1900 | Mendel's laws are rediscovered | Hugo de Vries, Carl Correns and Erich von Tschermak independently rediscover Mendel's work, and modern genetics begins.
+04:266 | NEW R4 | Technology & Engineering | 1900/7/2 | 2 Jul 1900 | The first Zeppelin flight | Ferdinand von Zeppelin's rigid airship LZ 1 flies over Lake Constance.
+04:317 | NEW R4 | Disasters & Pandemics | 1900/9/8 | 8 Sep 1900 | The Galveston hurricane | A hurricane destroys Galveston, Texas, and kills thousands, the deadliest natural disaster in US history.
+04:292 | NEW R4 | Politics & Empires | 1901/1/1 | 1 Jan 1901 | Australia becomes a federation | Six British colonies join to form the Commonwealth of Australia.
+04:226 | NEW R4 | Science & Discovery | 1901 | 1901 | Landsteiner discovers blood groups | Karl Landsteiner identifies the ABO blood groups, which makes safe blood transfusion possible.
+04:267 | NEW R4 | Technology & Engineering | 1901 to 1906 | 1901 – 1906 | Tesla's Wardenclyffe Tower | Nikola Tesla builds a tower on Long Island to test wireless power and communication, but the money runs out.
+04:308 | NEW R4 | Culture & Arts | 1901/12/10 | 10 Dec 1901 | The first Nobel Prizes | Prizes for physics, chemistry, medicine, literature and peace are awarded for the first time.
+04:227 | NEW R4 | Science & Discovery | ~1902 | c. 1902 | Pavlov's conditioned reflexes | Ivan Pavlov shows that dogs can learn to salivate at a signal, and founds the study of conditioned reflexes.
+04:268 | NEW R4 | Technology & Engineering | 1904 to 1906 | 1904 – 1906 | Vacuum tubes begin electronics | John Ambrose Fleming's diode valve and Lee de Forest's triode let circuits control and amplify electric signals.
+04:303 | NEW R4 | Religion & Philosophy | 1906/4 | Apr 1906 | The Azusa Street Revival | A revival in Los Angeles helps to start the worldwide Pentecostal movement.
+04:269 | NEW R4 | Technology & Engineering | 1907 | 1907 | Bakelite | Leo Baekeland makes Bakelite, the first fully synthetic plastic.
+04:318 | NEW R4 | Disasters & Pandemics | 1908/6/30 | 30 Jun 1908 | The Tunguska event | An object explodes in the air over Siberia and flattens about 2,000 square kilometres of forest.
+04:228 | NEW R4 | Science & Discovery | 1910 | 1910 | Ehrlich's Salvarsan | Paul Ehrlich introduces Salvarsan, widely seen as the first modern chemotherapy drug, to treat syphilis.
+04:229 | NEW R4 | Science & Discovery | 1912 | 1912 | Leavitt's Cepheid law | Henrietta Leavitt shows that the pulse rate of Cepheid stars reveals their true brightness, which lets astronomers measure cosmic distances.
+04:230 | NEW R4 | Science & Discovery | 1912 | 1912 | Cosmic rays are discovered | Victor Hess measures radiation from space during balloon flights.
+04:309 | NEW R4 | Culture & Arts | 1913/5/29 | 29 May 1913 | The Rite of Spring | Stravinsky's ballet premieres in Paris to a famously noisy audience and changes modern music.
+04:310 | NEW R4 | Culture & Arts | 1913 | 1913 | Tagore wins the Nobel Prize in Literature | Rabindranath Tagore becomes the first non-European winner of the prize.
+04:314 | NEW R4 | Exploration & Geography | 1914 to 1917 | 1914 – 1917 | Shackleton's Endurance expedition | Ernest Shackleton's ship is crushed by ice in Antarctica, but all of his men survive.
+04:282 | NEW R4 | Wars & Conflicts | 1915/4/25 | 25 Apr 1915 | The Gallipoli campaign | Allied troops land at Gallipoli but fail to knock the Ottoman Empire out of the war, and withdraw in 1916.
+04:283 | NEW R4 | Wars & Conflicts | 1916/2/21 | 21 Feb 1916 | Battle of Verdun | French and German armies fight for ten months over Verdun, and the battle costs about 700,000 casualties.
+04:293 | NEW R4 | Politics & Empires | 1916/5/16 | 16 May 1916 | The Sykes-Picot Agreement | Britain and France secretly agree to divide the Ottoman Arab lands into zones of influence.
+04:284 | NEW R4 | Wars & Conflicts | 1916/7/1 | 1 Jul 1916 | Battle of the Somme | British and French forces attack on the Somme, and the battle costs more than a million casualties.
+04:294 | NEW R4 | Politics & Empires | 1917/11/2 | 2 Nov 1917 | The Balfour Declaration | Britain says that it supports a Jewish national home in Palestine.
+04:301 | NEW R4 | Revolutions & Reform | 1918/2/6 | 6 Feb 1918 | Votes for some British women | The Representation of the People Act gives the vote to women over 30 and to all men over 21.
+04:231 | NEW R4 | Science & Discovery | 1918 | 1918 | Noether's theorem | Emmy Noether proves that every continuous symmetry in physics gives a conserved quantity, such as energy.
+04:232 | NEW R4 | Science & Discovery | 1919/5/29 | 29 May 1919 | Eddington confirms general relativity | Starlight bends around the Sun during a solar eclipse, as Einstein predicted, which makes him world famous.
+04:270 | NEW R4 | Technology & Engineering | 1920/11/2 | 2 Nov 1920 | KDKA begins radio broadcasting | Station KDKA in Pittsburgh broadcasts the US presidential election results, an early landmark of mass radio.
+04:319 | NEW R4 | Disasters & Pandemics | 1920/12/16 | 16 Dec 1920 | The Haiyuan earthquake | A magnitude 8 earthquake in northern China kills about 200,000 people.
+04:320 | NEW R4 | Disasters & Pandemics | 1921 to 1922 | 1921 – 1922 | The Russian famine | Drought and civil war cause a famine in the Volga region that kills millions.
+04:295 | NEW R4 | Politics & Empires | 1922/11/1 | 1 Nov 1922 | The Ottoman sultanate is abolished | Turkey's new parliament abolishes the sultanate, which ends more than 600 years of Ottoman rule.
+04:233 | NEW R4 | Science & Discovery | 1924 | 1924 | Hubble finds galaxies beyond the Milky Way | Edwin Hubble shows that the Andromeda "nebula" lies far outside our own galaxy.
+04:234 | NEW R4 | Science & Discovery | 1925 to 1926 | 1925 – 1926 | Quantum mechanics is formulated | Heisenberg's matrix mechanics and Schrödinger's wave equation give physics a working theory of atoms.
+04:304 | NEW R4 | Religion & Philosophy | 1925/7 | Jul 1925 | The Scopes trial | A Tennessee teacher is tried for teaching evolution, and the case becomes a symbol of the clash between science and faith.
+04:271 | NEW R4 | Technology & Engineering | 1926/1 | Jan 1926 | Baird demonstrates television | John Logie Baird shows moving television pictures in London with a mechanical system.
+04:272 | NEW R4 | Technology & Engineering | 1926/3/16 | 16 Mar 1926 | Goddard's liquid-fuel rocket | Robert Goddard launches the first liquid-fuel rocket in Massachusetts, and it rises about 12 metres.
+04:285 | NEW R4 | Wars & Conflicts | 1927 to 1949 | 1927 – 1949 | The Chinese Civil War | Nationalists and Communists fight for control of China, with a pause during the war against Japan.
+04:235 | NEW R4 | Science & Discovery | 1930 | 1930 | The Chandrasekhar limit | Subrahmanyan Chandrasekhar calculates the largest mass a white dwarf star can have, above which it collapses further.
+04:273 | NEW R4 | Technology & Engineering | 1931/5/1 | 1 May 1931 | The Empire State Building opens | The 102-storey tower in New York is the tallest building in the world for almost 40 years.
+04:236 | NEW R4 | Science & Discovery | 1931 | 1931 | Gödel's incompleteness theorems | Kurt Gödel proves that any consistent system of arithmetic rules contains true statements that it cannot prove.
+04:237 | NEW R4 | Science & Discovery | 1932 | 1932 | The positron is discovered | Carl Anderson finds the positron, the first known antimatter particle, which Paul Dirac had predicted.
+04:238 | NEW R4 | Science & Discovery | 1933 | 1933 | Zwicky and dark matter | Fritz Zwicky finds that galaxies in the Coma Cluster move as if far more mass is present than we can see.
+04:239 | NEW R4 | Science & Discovery | 1935 | 1935 | The Richter scale | Charles Richter introduces a scale to compare the sizes of earthquakes.
+04:274 | NEW R4 | Technology & Engineering | 1935 | 1935 | Nylon | Wallace Carothers and his team at DuPont make nylon, the first fully synthetic fibre.
+04:313 | NEW R4 | Economy & Trade | 1936/2 | Feb 1936 | Keynes's General Theory | John Maynard Keynes argues that governments should spend to fight unemployment, which shapes economic policy for decades.
+04:240 | NEW R4 | Science & Discovery | 1937 | 1937 | The Krebs cycle | Hans Krebs describes the chain of chemical reactions that cells use to release energy from food.
+04:286 | NEW R4 | Wars & Conflicts | 1940/5/26 | 26 May 1940 | The Dunkirk evacuation | Small ships and navy vessels rescue about 338,000 Allied troops from the beaches of Dunkirk.
+04:311 | NEW R4 | Culture & Arts | 1941 | 1941 | Citizen Kane | Orson Welles's film changes how cinema tells stories, with deep focus and shifting time.
+04:287 | NEW R4 | Wars & Conflicts | 1941/9/8 to 1944/1/27 | 8 Sep 1941 – 27 Jan 1944 | Siege of Leningrad | German forces besiege Leningrad for about 870 days, and hundreds of thousands of civilians die of hunger and cold.
+04:288 | NEW R4 | Wars & Conflicts | 1943/7/5 | 5 Jul 1943 | Battle of Kursk | The Red Army stops Germany's last big offensive in the east and then drives it back.
+04:275 | NEW R4 | Technology & Engineering | 1943/12 | Dec 1943 | Colossus | Engineers build Colossus, an early programmable electronic computer, to help break German Lorenz ciphers at Bletchley Park.
+04:241 | NEW R4 | Science & Discovery | 1944 | 1944 | DNA is shown to carry heredity | Oswald Avery, Colin MacLeod and Maclyn McCarty show that DNA, not protein, carries genetic information in bacteria.
+04:289 | NEW R4 | Wars & Conflicts | 1944/12/16 | 16 Dec 1944 | Battle of the Bulge | Germany's last major offensive in the west fails in the Ardennes.
+04:296 | NEW R4 | Politics & Empires | 1945/8/17 | 17 Aug 1945 | Indonesia declares independence | Sukarno and Hatta proclaim independence from Dutch rule.
+04:297 | NEW R4 | Politics & Empires | 1945/9/2 | 2 Sep 1945 | Vietnam declares independence | Ho Chi Minh proclaims the Democratic Republic of Vietnam in Hanoi.

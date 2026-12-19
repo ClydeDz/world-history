@@ -1,0 +1,16 @@
+{
+  "chunk": "05",
+  "checked": 35,
+  "findings": [
+    {"id": "05:287", "severity": "imprecise", "field": "desc",
+     "current": "A Viet Minh victory ends French rule in Indochina.",
+     "suggested": "A Viet Minh victory leads to the Geneva Accords, which end French rule in Indochina.",
+     "confidence": "medium",
+     "reason": "The battle itself did not end French rule; the Geneva Accords of July 1954 did, and Cambodia and Laos were already largely independent by 1953."},
+    {"id": "05:295", "severity": "imprecise", "field": "desc",
+     "current": "Rapid growth makes Japan the second-largest economy in the world.",
+     "suggested": "Rapid growth makes Japan the second-largest economy in the non-communist world by 1968.",
+     "confidence": "medium",
+     "reason": "Japan passed West Germany in GNP in 1968, but many estimates put the Soviet economy ahead of Japan until the late 1980s, so sources usually say second in the capitalist world."}
+  ]
+}

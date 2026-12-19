@@ -1,0 +1,23 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+01:209 | NEW R5 | Technology & Engineering | ~-1760000 | c. 1,760,000 BCE | Acheulean hand axes | Early humans make the first shaped, symmetrical stone tools, a design used for over a million years.
+01:210 | NEW R5 | Technology & Engineering | ~-62000 | c. 62,000 BCE | The bow and arrow in southern Africa | Stone arrowheads at Sibudu Cave show early use of complex projectile weapons.
+01:222 | NEW R5 | Disasters & Pandemics | ~-10900 to ~-9700 | c. 10,900 – c. 9,700 BCE | The Younger Dryas | A sudden return of ice-age cold interrupts the end of the last glaciation for over a thousand years.
+01:211 | NEW R5 | Technology & Engineering | ~-6000 | c. 6,000 BCE | The potato is domesticated | Farmers in the Andes domesticate the potato, a crop that later feeds much of the world.
+01:212 | NEW R5 | Technology & Engineering | ~-3000 | c. 3,000 BCE | Silk production begins in China | Farmers raise silkworms for thread, which gives China a luxury product that drives long-distance trade for thousands of years.
+01:218 | NEW R5 | Wars & Conflicts | ~-1457 | c. 1,457 BCE | Battle of Megiddo | Thutmose III defeats a Canaanite coalition in one of the earliest battles recorded in detail.
+01:216 | NEW R5 | Politics & Empires | ~-1000 | c. 1,000 BCE | David and Solomon's kingdom | In biblical tradition, David and Solomon rule a kingdom from Jerusalem, which becomes a religious centre; archaeologists debate its size.
+01:207 | NEW R5 | Science & Discovery | ~-600 | c. 600 BCE | Sushruta Samhita describes surgery | An Indian medical text describes hundreds of surgical procedures and instruments, including early plastic surgery of the nose.
+01:213 | NEW R5 | Technology & Engineering | ~-500 | c. 500 BCE | Iron smelting in sub-Saharan Africa | African smiths, as in the Nok culture, make iron tools that help farming and the spread of Bantu-speaking peoples.
+01:224 | NEW R5 | Culture & Arts | ~-500 | c. 500 BCE | Nok terracotta sculptures | The Nok culture of Nigeria makes some of the earliest known large figurative sculptures in sub-Saharan Africa.
+01:223 | NEW R5 | Culture & Arts | ~-300 | c. 300 BCE | Valmiki's Ramayana | This Sanskrit epic, traditionally credited to Valmiki, shapes the art, drama and religion of South and Southeast Asia.
+01:214 | NEW R5 | Technology & Engineering | ~-256 | c. 256 BCE | The Dujiangyan irrigation system | Li Bing's river-control works, built without a dam, still irrigate the Sichuan plain today.
+01:217 | NEW R5 | Wars & Conflicts | -202 | 202 BCE | Battle of Zama | Scipio defeats Hannibal in North Africa, and Rome becomes the leading power of the western Mediterranean.
+01:225 | NEW R5 | Culture & Arts | ~-200 | c. 200 BCE | The Nazca lines | People in Peru draw huge figures and lines on the desert floor.
+01:220 | NEW R5 | Exploration & Geography | -138 | 138 BCE | Zhang Qian's mission to the West | A Han envoy travels to Central Asia and opens Chinese contact with the lands to the west.
+01:208 | NEW R5 | Science & Discovery | ~-36 | c. 36 BCE | The Maya Long Count and zero | Mesoamerican peoples develop a place-value calendar with a symbol for zero, independently of the Old World.
+01:219 | NEW R5 | Wars & Conflicts | 9 | 9 CE | Battle of the Teutoburg Forest | Germanic tribes destroy three Roman legions and halt Roman expansion east of the Rhine.
+01:221 | NEW R5 | Economy & Trade | ~50 | c. 50 CE | Monsoon trade links Rome and India | Ships use the monsoon winds to cross the Indian Ocean, which links the Roman world with India.
+01:227 | NEW R5 | Religion & Philosophy | ~150 | c. 150 CE | Nagarjuna and Mahayana Buddhism | The philosopher Nagarjuna develops the Madhyamaka school of Mahayana Buddhism, the main form of Buddhism in East Asia.
+01:215 | NEW R5 | Technology & Engineering | ~350 | c. 350 CE | Sugar is crystallised in India | Gupta-era India learns to make granulated sugar, which later reshapes world trade.
+01:226 | NEW R5 | Culture & Arts | ~400 | c. 400 CE | Kalidasa's poetry and drama | Kalidasa becomes the greatest classical writer in Sanskrit.
+01:228 | NEW R5 | Religion & Philosophy | 426 | 426 CE | Augustine's City of God | Augustine completes his book on the two cities, which shapes Western Christian thought for a thousand years.

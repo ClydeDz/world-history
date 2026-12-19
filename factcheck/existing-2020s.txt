@@ -1,0 +1,36 @@
+2015/12/12 [P] Paris Agreement
+2015/12/21 [T] A Falcon 9 booster lands
+2015/4/25 [D] The Nepal earthquake
+2015/7/14 [X] New Horizons flies past Pluto
+2015/9/14 [S] Gravitational waves are detected
+2016/3/9 [T] AlphaGo beats Lee Sedol
+2016/6/23 [P] Brexit referendum
+2017/10 [R] The #MeToo movement
+2017/6 [T] The Transformer architecture
+2018/11 [S] Gene-edited babies
+2019/1/3 [X] Chang'e-4 lands on the Moon's far side
+2019/10/23 [T] Quantum supremacy claim
+2019/4/10 [S] First image of a black hole
+2019/4/15 [D] Notre-Dame fire
+2019/9 [D] Australia's Black Summer
+2020/1/30 [D] COVID-19 pandemic
+2020/1/31 [P] The UK leaves the EU
+2020/11/30 [S] AlphaFold solves protein structure prediction
+2020/12/2 [S] The first mRNA vaccine is authorised
+2020/2/9 [C] Parasite wins Best Picture
+2020/5/25 [R] George Floyd protests
+2020/5/30 [X] SpaceX Crew Dragon flies astronauts
+2021/12/25 [X] James Webb Space Telescope launches
+2021/2/18 [X] Perseverance lands on Mars
+2021/8/15 [P] The Taliban retake Kabul
+2022/1/15 [D] Hunga Tonga eruption
+2022/11/15 [X] World population reaches 8 billion
+2022/11/30 [T] ChatGPT is released
+2022/12/5 [S] Fusion ignition at the NIF
+2022/2/24 [W] Russia invades Ukraine
+2023/10/7 [W] Attack on Israel and the Gaza war
+2023/2/6 [D] Turkey-Syria earthquakes
+2023/3/14 [T] GPT-4 is released
+2023/4/15 [W] War in Sudan
+2023/8/23 [X] Chandrayaan-3 lands near the Moon's south pole
+2023/9/11 [D] The Derna dam floods

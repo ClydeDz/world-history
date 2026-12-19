@@ -202,3 +202,157 @@ R|1919/4/13||2|Amritsar Massacre|British-led troops fire on a crowd at Jallianwa
 R|1919/5/4||2|May Fourth Movement|Student protests in Beijing against the Versailles terms spark a Chinese nationalist and cultural movement.
 W|1931/9/18||2|Mukden Incident|Japan stages a railway bombing as a pretext to invade Manchuria and later sets up the puppet state Manchukuo.
 W|1935/10/3|1936/5/5|3|Italian invasion of Ethiopia|Fascist Italy invades and occupies Ethiopia, exposing the weakness of the League of Nations.
+S|1800||3|Herschel finds infrared light|William Herschel measures heat beyond the red end of the spectrum, which shows that invisible light exists.
+S|1801/1||3|Ceres is discovered|Giuseppe Piazzi finds Ceres, the first asteroid, in the gap between Mars and Jupiter.
+S|1801||3|Gauss's number theory|Carl Friedrich Gauss publishes Disquisitiones Arithmeticae, which makes number theory a modern branch of mathematics.
+S|~1801||3|Young's double-slit experiment|Thomas Young's experiment makes light waves interfere, strong evidence that light behaves as a wave.
+S|1820||2|Ørsted links electricity and magnetism|Hans Christian Ørsted finds that an electric current deflects a compass needle, which unites two forces of nature.
+S|1824||3|Carnot and thermodynamics|Sadi Carnot analyses the limits of heat engines, which starts the science of thermodynamics.
+S|1827||3|Ohm's law|Georg Ohm publishes the law that links voltage, current and resistance in a circuit.
+S|1828||3|Wöhler makes urea|Friedrich Wöhler makes urea from inorganic chemicals, which undermines the idea that living things need a special "vital force".
+S|1837||3|Agassiz proposes ice ages|Louis Agassiz argues that a great ice age once covered much of Europe with ice sheets.
+S|1843||3|Joule measures the mechanical equivalent of heat|James Joule shows that work and heat are equivalent, a key step towards the law of conservation of energy.
+S|1847||3|Semmelweis and handwashing|Ignaz Semmelweis shows that doctors who wash their hands with chlorinated lime cut deaths from childbed fever in a Vienna hospital.
+S|1854||3|John Snow traces cholera to a water pump|John Snow links London cholera deaths to the Broad Street pump, a founding case of epidemiology.
+S|1854||3|Boole's Laws of Thought|George Boole publishes an algebra of logic that later underpins digital circuits.
+S|1859||3|Spectroscopy reveals what stars are made of|Gustav Kirchhoff and Robert Bunsen show that each element has a unique spectrum, so light can reveal the chemistry of the Sun and stars.
+S|1874||3|Cantor and set theory|Georg Cantor proves that some infinite sets are larger than others, which begins modern set theory.
+S|1879||3|The first psychology laboratory|Wilhelm Wundt opens a laboratory in Leipzig, often seen as the start of experimental psychology.
+S|1885/7/6||3|Pasteur's rabies vaccine|Louis Pasteur gives the first rabies vaccine to a boy bitten by a rabid dog.
+S|1887||3|The Michelson-Morley experiment|Albert Michelson and Edward Morley find no sign of a "luminiferous ether", which helps to pave the way for relativity.
+S|~1888||2|Hertz produces radio waves|Heinrich Hertz generates and detects electromagnetic waves, which proves Maxwell's theory and leads to radio.
+S|1896||3|Arrhenius and the greenhouse effect|Svante Arrhenius calculates how carbon dioxide in the air affects the temperature of the Earth.
+S|1900||3|Mendel's laws are rediscovered|Hugo de Vries and Carl Correns, and to a disputed degree Erich von Tschermak, rediscover Mendel's work, and modern genetics begins.
+S|1901||3|Landsteiner discovers blood groups|Karl Landsteiner identifies the A, B and O blood groups, which makes safe blood transfusion possible.
+S|~1902||3|Pavlov's conditioned reflexes|Ivan Pavlov shows that dogs can learn to salivate at a signal, and founds the study of conditioned reflexes.
+S|1910||3|Ehrlich's Salvarsan|Paul Ehrlich introduces Salvarsan, widely seen as the first modern chemotherapy drug, to treat syphilis.
+S|1912||3|Leavitt's Cepheid law|Henrietta Leavitt shows that the pulse rate of Cepheid stars reveals their true brightness, which lets astronomers measure cosmic distances.
+S|1912||3|Cosmic rays are discovered|Victor Hess measures radiation from space during balloon flights.
+S|1918||3|Noether's theorem|Emmy Noether proves that every continuous symmetry in physics gives a conserved quantity, such as energy.
+S|1919/5/29||2|Eddington confirms general relativity|Starlight bends around the Sun during a solar eclipse, as Einstein predicted, which makes him world famous.
+S|1924||3|Hubble finds galaxies beyond the Milky Way|Edwin Hubble shows that the Andromeda "nebula" lies far outside our own galaxy.
+S|1925|1926|2|Quantum mechanics is formulated|Heisenberg's matrix mechanics and Schrödinger's wave equation give physics a working theory of atoms.
+S|1930||3|The Chandrasekhar limit|Subrahmanyan Chandrasekhar calculates the largest mass a white dwarf star can have, above which it collapses further.
+S|1931||3|Gödel's incompleteness theorems|Kurt Gödel proves that any consistent formal system strong enough for basic arithmetic contains true statements that it cannot prove.
+S|1932||3|The positron is discovered|Carl Anderson finds the positron, the first known antimatter particle, which Paul Dirac had predicted.
+S|1933||3|Zwicky and dark matter|Fritz Zwicky finds that galaxies in the Coma Cluster move as if far more mass is present than we can see.
+S|1935||3|The Richter scale|Charles Richter introduces a scale to compare the sizes of earthquakes.
+S|1937||3|The Krebs cycle|Hans Krebs describes the chain of chemical reactions that cells use to release energy from food.
+S|1944||2|DNA is shown to carry heredity|Oswald Avery, Colin MacLeod and Maclyn McCarty show that DNA, not protein, carries genetic information in bacteria.
+T|~1804||3|The Jacquard loom|Joseph Marie Jacquard's loom uses punched cards to weave patterns, an idea later used in early computers.
+T|1804/2/21||3|The first railway steam locomotive|Richard Trevithick's engine hauls iron and passengers along a Welsh tramway at Penydarren.
+T|1807||3|Fulton's Clermont steamboat|Robert Fulton's steamboat makes a commercial run up the Hudson River, which begins the age of steam on rivers.
+T|1817||3|The draisine|Karl von Drais shows his two-wheeled "running machine", the ancestor of the bicycle.
+T|1821||3|Faraday's electric motor|Michael Faraday shows that a wire carrying current can rotate around a magnet, the first electric motor.
+T|1824||3|Portland cement|Joseph Aspdin patents Portland cement, a strong binder that later becomes the base of modern concrete.
+T|1846||3|Howe's sewing machine|Elias Howe patents a lockstitch sewing machine, which speeds up the making of clothes.
+T|1854||3|Otis and the safety elevator|Elisha Otis shows a brake that stops a lift from falling if its rope breaks, which makes tall buildings practical.
+T|1856||3|Perkin's mauve dye|William Perkin makes the first synthetic dye by accident, which starts the chemical dye industry.
+T|1859/8||2|Drake's oil well|Edwin Drake strikes oil at Titusville, Pennsylvania, in a well often called the first commercial oil well in the United States.
+T|1864||3|Pasteurisation|Louis Pasteur shows that gentle heating kills the microbes that spoil wine, a method later used for milk.
+T|1867||3|Nobel invents dynamite|Alfred Nobel patents dynamite, a stable explosive that transforms mining, building and war.
+T|1868||3|The typewriter|Christopher Sholes patents a practical typewriter, and Remington begins to make it in 1873.
+T|1876||3|Otto's four-stroke engine|Nikolaus Otto builds the four-stroke internal combustion engine, which later powers cars.
+T|1877||2|Edison's phonograph|Thomas Edison records and plays back sound on a tinfoil cylinder, the first machine to do both.
+T|1882/9/30||3|The Appleton hydroelectric plant|The Vulcan Street Plant in Appleton, Wisconsin, starts to generate power from falling water and lights nearby buildings.
+T|1884||3|Parsons's steam turbine|Charles Parsons invents the steam turbine, which later drives power stations and ships.
+T|1885||3|The first skyscraper|Chicago's Home Insurance Building, held up by a metal frame of iron and steel, is often called the first skyscraper.
+T|1888/5||2|Tesla's AC induction motor|Nikola Tesla patents a polyphase alternating-current motor, which helps to make AC power practical for industry.
+T|1891||3|The Tesla coil|Nikola Tesla invents a high-voltage resonant transformer, which he uses to study wireless power and radio.
+T|1893/5/1||3|The Chicago World's Fair shows AC power|Westinghouse lights the World's Columbian Exposition with Tesla's polyphase alternating current, and millions of visitors see AC power at work.
+T|1896/11/16||2|Niagara Falls powers Buffalo|Westinghouse's AC system, built on Tesla's polyphase patents, sends hydroelectric power from Niagara Falls to Buffalo, New York, and helps to settle the "war of the currents" in favour of AC.
+T|1897||3|The diesel engine|Rudolf Diesel builds a working engine that ignites its fuel by compression and wastes less energy than a steam engine.
+T|1898||3|Tesla's radio-controlled boat|Nikola Tesla shows a boat steered by radio signals at an electrical exhibition in New York.
+T|1900/7/2||3|The first Zeppelin flight|Ferdinand von Zeppelin's rigid airship LZ 1 flies over Lake Constance.
+T|1901|1906|3|Tesla's Wardenclyffe Tower|Nikola Tesla builds a tower on Long Island to test wireless power and communication, but the money runs out.
+T|1904|1906|3|Vacuum tubes begin electronics|John Ambrose Fleming's diode valve and Lee de Forest's triode let circuits control and amplify electric signals.
+T|1907||3|Bakelite|Leo Baekeland makes Bakelite, the first fully synthetic plastic.
+T|1920/11/2||2|KDKA begins radio broadcasting|Station KDKA in Pittsburgh broadcasts the US presidential election results, an early landmark of mass radio.
+T|1926/1||3|Baird demonstrates television|John Logie Baird shows moving television pictures in London with a mechanical system.
+T|1926/3/16||3|Goddard's liquid-fuel rocket|Robert Goddard launches the first liquid-fuel rocket in Massachusetts, and it rises about 12 metres.
+T|1931/5/1||3|The Empire State Building opens|The 102-storey tower in New York is the tallest building in the world for almost 40 years.
+T|1935||3|Nylon|Wallace Carothers and his team at DuPont make nylon, the first commercially successful fully synthetic fibre.
+T|1943/12||3|Colossus|Engineers build Colossus, an early programmable electronic computer, to help break German Lorenz ciphers at Bletchley Park.
+W|1805/10/21||3|Battle of Trafalgar|Nelson's fleet destroys a French and Spanish fleet off Spain, which secures British control of the seas, but Nelson dies.
+W|1805/12/2||3|Battle of Austerlitz|Napoleon defeats the Russian and Austrian emperors in his most famous victory.
+W|1812/6/24||2|Napoleon invades Russia|The Grande Armée crosses the Niemen and takes Moscow, then loses most of its men in the retreat.
+W|1813/10/16||3|Battle of Leipzig|Allied armies defeat Napoleon in the largest battle in Europe before 1914.
+W|1879/1/22||3|The Anglo-Zulu War|Zulu warriors destroy a British column at Isandlwana, but Britain wins the war and ends Zulu independence.
+W|1898/4||3|The Spanish-American War|The United States defeats Spain, which gives up Cuba and cedes Puerto Rico, Guam and the Philippines.
+W|1915/4/25||3|The Gallipoli campaign|Allied troops land at Gallipoli but fail to knock the Ottoman Empire out of the war, and withdraw in 1916.
+W|1916/2/21||3|Battle of Verdun|French and German armies fight for ten months over Verdun, and the battle costs about 700,000 casualties.
+W|1916/7/1||3|Battle of the Somme|British and French forces attack on the Somme, and the battle costs more than a million casualties.
+W|1927|1949|3|The Chinese Civil War|Nationalists and Communists fight for control of China, with a pause during the war against Japan.
+W|1940/5/26||3|The Dunkirk evacuation|Small ships and navy vessels rescue about 338,000 Allied troops from the beaches of Dunkirk.
+W|1941/9/8|1944/1/27|3|Siege of Leningrad|German forces besiege Leningrad for about 870 days, and hundreds of thousands of civilians die of hunger and cold.
+W|1943/7/5||3|Battle of Kursk|The Red Army stops Germany's last major strategic offensive in the east and then drives it back.
+W|1944/12/16||3|Battle of the Bulge|Germany's last major offensive in the west fails in the Ardennes.
+P|1867||3|Austria-Hungary is created|The Compromise of 1867 makes Hungary an equal partner in a dual monarchy under the Habsburgs.
+P|1867/7/1||3|Canadian Confederation|Canada becomes a self-governing dominion within the British Empire.
+P|1901/1/1||3|Australia becomes a federation|Six British colonies join to form the Commonwealth of Australia.
+P|1916/5/16||3|The Sykes-Picot Agreement|Britain and France secretly agree to divide the Ottoman Arab lands into zones of influence.
+P|1917/11/2||3|The Balfour Declaration|Britain says that it supports a Jewish national home in Palestine.
+P|1922/11/1||3|The Ottoman sultanate is abolished|Turkey's new parliament abolishes the sultanate, which ends more than 600 years of Ottoman rule.
+P|1945/8/17||3|Indonesia declares independence|Sukarno and Hatta proclaim independence from Dutch rule.
+P|1945/9/2||3|Vietnam declares independence|Ho Chi Minh proclaims the Democratic Republic of Vietnam in Hanoi.
+R|1830/7/27||3|The July Revolution|Parisians overthrow King Charles X in three days, and Louis-Philippe takes the throne.
+R|1832/6/7||3|The Great Reform Act|Britain widens the vote and removes seats from tiny "rotten boroughs".
+R|1886/5/4||3|The Haymarket affair|A bomb explodes at a labour rally in Chicago and brings a crackdown, but the movement for an eight-hour day continues.
+R|1918/2/6||3|Votes for some British women|The Representation of the People Act gives the vote to women over 30 who meet property rules, and to almost all men over 21.
+F|1882||3|Nietzsche and the death of God|In The Gay Science, Friedrich Nietzsche argues that belief in God is fading in modern Europe.
+F|1906/4||3|The Azusa Street Revival|A revival in Los Angeles helps to start the worldwide Pentecostal movement.
+F|1925/7||3|The Scopes trial|A Tennessee teacher is tried for teaching evolution, and the case becomes a symbol of the clash between science and faith.
+C|~1831||3|Hokusai's Great Wave|Katsushika Hokusai prints The Great Wave off Kanagawa, which later inspires artists around the world.
+C|1869||3|Tolstoy's War and Peace|Leo Tolstoy completes his huge novel of Russia during the Napoleonic Wars.
+C|1889/6||3|Van Gogh paints The Starry Night|Vincent van Gogh paints the swirling night sky from his asylum in Saint-Rémy.
+C|1901/12/10||3|The first Nobel Prizes|Prizes for physics, chemistry, medicine, literature and peace are awarded for the first time.
+C|1913/5/29||3|The Rite of Spring|Stravinsky's ballet premieres in Paris to a famously noisy audience and changes modern music.
+C|1913||3|Tagore wins the Nobel Prize in Literature|Rabindranath Tagore becomes the first non-European winner of the prize.
+C|1941||3|Citizen Kane|Orson Welles's film changes how cinema tells stories, with deep focus and shifting time.
+E|1870/1||3|Standard Oil is founded|John D. Rockefeller's company grows to control most US oil refining.
+E|1936/2||2|Keynes's General Theory|John Maynard Keynes argues that governments should spend to fight unemployment, which shapes economic policy for decades.
+X|1914|1917|3|Shackleton's Endurance expedition|Ernest Shackleton's ship Endurance is crushed by ice and its crew all survive, but three men of the Ross Sea party die.
+D|1855|1960|3|The third plague pandemic|Plague spreads from Yunnan, China, around the world and kills millions of people.
+D|1887/9||3|The Yellow River flood|The Yellow River breaks its dikes and floods vast areas of northern China, and may kill about a million people.
+D|1900/9/8||3|The Galveston hurricane|A hurricane destroys Galveston, Texas, and kills thousands, the deadliest natural disaster in US history.
+D|1908/6/30||3|The Tunguska event|An object explodes in the air over Siberia and flattens about 2,000 square kilometres of forest.
+D|1920/12/16||3|The Haiyuan earthquake|A magnitude 8 earthquake in northern China kills about 200,000 people.
+D|1921|1922|3|The Russian famine|Drought, civil war and grain requisitioning cause a famine in the Volga region that kills an estimated five million people.
+S|1829||3|Lobachevsky publishes non-Euclidean geometry|Geometry without Euclid's parallel postulate later becomes part of the mathematics of general relativity.
+S|1850||2|Clausius states the second law of thermodynamics|The law explains why heat flows only from hot to cold bodies and limits the efficiency of all heat engines.
+S|1856||3|Neanderthal fossils are found|Workers find bones in the Neander Valley that later define the first recognised extinct human species.
+S|1869||3|Miescher discovers DNA|Friedrich Miescher isolates "nuclein", the substance that is later shown to carry heredity.
+S|1888||2|Ramón y Cajal's neuron doctrine|Santiago Ramón y Cajal shows that the nervous system is made of separate cells, the foundation of neuroscience.
+S|1892||2|Viruses are discovered|Dmitri Ivanovsky and Martinus Beijerinck find an infectious agent that is smaller than any bacterium.
+S|1897||2|Ronald Ross links mosquitoes to malaria|In India, Ronald Ross finds malaria parasites in a mosquito, and in 1898 shows that mosquitoes spread bird malaria.
+S|1913/1||3|Ramanujan writes to Hardy|A self-taught Indian mathematician begins a partnership with G. H. Hardy that transforms number theory.
+S|1924||2|The Taung Child is found|Quarry workers find the Taung Child skull, which Raymond Dart describes in 1925 as an early human relative from Africa.
+S|1925||3|Cecilia Payne shows that stars are mostly hydrogen|Her thesis reveals the true composition of stars and of the universe.
+S|1928||2|The Raman effect is discovered|C. V. Raman's work on light scattering wins the first Nobel Prize in a science for an Asian scientist.
+T|1822||2|Babbage's Difference Engine|Charles Babbage designs an automatic mechanical calculating machine.
+T|1843||2|Ada Lovelace publishes an early computer program|Lovelace writes an algorithm for Babbage's Analytical Engine and foresees general-purpose computing.
+T|1863/1/10||2|The London Underground opens|The first underground railway sets the model for city metro systems.
+T|1866||3|The self-excited dynamo|Siemens and others build the practical generator that powers the electrical age.
+T|1885||3|The safety bicycle|John Kemp Starley's chain-driven Rover gives cheap personal transport to millions.
+T|1890||3|Hollerith's tabulating machine|Punched cards process the US census and found the data-processing industry that later becomes IBM.
+T|1897||3|Aspirin is synthesised|Felix Hoffmann at Bayer makes a pure form of aspirin, which becomes one of the world's most used medicines.
+T|1902||3|Carrier invents air conditioning|Willis Carrier's system changes where people can live and work in hot climates.
+T|1936||3|The Hoover Dam is completed|A huge concrete dam on the Colorado River shows large-scale hydroelectric power and water control.
+P|1804||3|The Sokoto Caliphate is founded|Usman dan Fodio's jihad creates one of the largest states in 19th-century Africa.
+P|1822/9/7||3|Brazil declares independence|Brazil becomes an independent empire, the largest state in South America.
+P|1823/12/2||3|The Monroe Doctrine|The United States declares the Americas closed to new European colonisation.
+P|1910/8||3|Japan annexes Korea|Korea becomes a Japanese colony until 1945.
+W|1830/6/14||3|France invades Algeria|The conquest begins 132 years of French colonial rule in North Africa.
+W|1845|1872|3|The New Zealand Wars|Wars between Māori and colonial forces decide control of land in New Zealand.
+W|1863/7/1||2|Battle of Gettysburg|The Union victory, with the fall of Vicksburg, is often called the turning point of the American Civil War.
+W|1879|1884|3|The War of the Pacific|Chile defeats Peru and Bolivia, and Bolivia loses its coast.
+W|1894/7|1895/4|2|The First Sino-Japanese War|Japan defeats Qing China, takes Taiwan and becomes the leading power in East Asia.
+R|1807/3/25||2|Britain abolishes the slave trade|The Slave Trade Act bans the British Atlantic slave trade, and the navy enforces the ban.
+R|1942/8/8||2|The Quit India Movement|Gandhi's mass campaign demands an immediate end to British rule.
+E|1846/6/25||3|Repeal of the Corn Laws|Britain turns to free trade, which shapes the world economy of the 19th century.
+E|1873||3|The Panic of 1873|A global financial crisis starts a long period of slow growth known as the Long Depression.
+E|1928/10||2|The first Soviet five-year plan|Stalin's planned economy drives rapid industrialisation at great human cost.
+X|1858/7/30||3|Speke reaches Lake Victoria|John Hanning Speke names the lake that he believes is the source of the Nile.
+D|1876|1879|2|The global famines of 1876 to 1879|El Niño drought, made worse by colonial and state policies, causes famines that kill many millions of people in India, China and Brazil.
+C|1913/5/3||3|Raja Harishchandra, India's first feature film|Dadasaheb Phalke's film starts the Indian film industry, now the largest in the world by number of films.
+F|1893/9/11||3|Vivekananda at the World's Parliament of Religions|Swami Vivekananda introduces Hindu thought to a Western audience in Chicago.

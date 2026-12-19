@@ -1,0 +1,27 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+02:129 | NEW R4 | Science & Discovery | ~480 | c. 480 CE | Zu Chongzhi calculates pi | The Chinese mathematician Zu Chongzhi finds pi between 3.1415926 and 3.1415927, a record that stands for over 900 years.
+02:128 | NEW R4 | Science & Discovery | 499 | 499 CE | Aryabhata and the rotating Earth | Aryabhata's Aryabhatiya gives a close value for pi and says that the Earth turns on its axis.
+02:138 | NEW R4 | Technology & Engineering | ~600 | c. 600 CE | The stirrup spreads | The stirrup, first used in China around the 4th century, spreads across Eurasia and changes cavalry warfare.
+02:146 | NEW R4 | Wars & Conflicts | 636/8 | Aug 636 CE | Battle of Yarmouk | Muslim armies defeat the Byzantines and open Syria to Arab rule.
+02:151 | NEW R4 | Culture & Arts | 691 | 691 CE | The Dome of the Rock | Caliph Abd al-Malik completes this domed shrine in Jerusalem, one of the oldest surviving Islamic monuments.
+02:139 | NEW R4 | Technology & Engineering | ~700 | c. 700 CE | The heavy plough | The heavy wheeled plough opens the clay soils of northern Europe to farming.
+02:152 | NEW R4 | Culture & Arts | 785 | 785 CE | The Great Mosque of Córdoba | Abd al-Rahman I begins the mosque, and its horseshoe arches become a symbol of Moorish Spain.
+02:149 | NEW R4 | Economy & Trade | ~800 | c. 800 CE | Trans-Saharan gold trade | Camel caravans carry West African gold and salt across the Sahara, and make the states of the Sahel rich.
+02:130 | NEW R4 | Science & Discovery | ~900 | c. 900 CE | Al-Razi's medicine | The Persian physician al-Razi describes smallpox and measles as separate diseases and writes a huge medical encyclopedia.
+02:131 | NEW R4 | Science & Discovery | ~1025 | c. 1025 | Al-Biruni measures the Earth | Al-Biruni estimates the Earth's radius from the height of a mountain and gets a figure close to the modern value.
+02:140 | NEW R4 | Technology & Engineering | 1092 | 1092 | Su Song's astronomical clock tower | Su Song completes a water-driven astronomical clock tower in Kaifeng, China, with an early escapement mechanism.
+02:141 | NEW R4 | Technology & Engineering | ~1185 | c. 1185 | Windmills appear in Europe | Windmills for grinding grain are recorded in England and northern France, which adds a new source of power.
+02:150 | NEW R4 | Economy & Trade | ~1200 | c. 1200 | Swahili city-states trade across the Indian Ocean | Kilwa, Mombasa and other East African ports trade gold, ivory and other goods with Arabia, India and China.
+02:142 | NEW R4 | Technology & Engineering | 1206 | 1206 | Al-Jazari's Book of Ingenious Devices | The engineer al-Jazari describes water-raising machines, clocks and automata, including crank mechanisms.
+02:147 | NEW R4 | Wars & Conflicts | 1241/4 | Apr 1241 | The Mongols invade Europe | Mongol armies crush Polish and Hungarian forces at Legnica and Mohi, then withdraw.
+02:132 | NEW R4 | Science & Discovery | ~1242 | c. 1242 | Ibn al-Nafis describes lung circulation | The physician Ibn al-Nafis writes that blood passes from the heart through the lungs, centuries before William Harvey.
+02:133 | NEW R4 | Science & Discovery | ~1260 | c. 1260 | The Maragha observatory | Nasir al-Din al-Tusi builds a large observatory in Maragha, where astronomers refine models of planetary motion.
+02:153 | NEW R4 | Culture & Arts | ~1260 | c. 1260 | Rumi's poetry | Rumi writes the Masnavi and thousands of lyric poems that make him one of the world's best-loved poets.
+02:134 | NEW R4 | Science & Discovery | 1267 | 1267 | Roger Bacon champions experiment | The English friar Roger Bacon sends the Pope his Opus Majus, which urges experiment and mathematics as the basis of knowledge.
+02:143 | NEW R4 | Technology & Engineering | ~1286 | c. 1286 | Spectacles are invented | Eyeglasses with convex lenses appear in northern Italy and let scholars and craftsmen read and work into old age.
+02:144 | NEW R4 | Technology & Engineering | ~1326 | c. 1326 | Cannons appear in Europe | Written records and drawings show gunpowder cannons in Europe by the 1320s, after earlier use in China.
+02:135 | NEW R4 | Science & Discovery | ~1380 | c. 1380 | Madhava and the Kerala school | Madhava of Sangamagrama and his successors in Kerala work out infinite series for sine, cosine and pi, long before Europe.
+02:148 | NEW R4 | Wars & Conflicts | 1389/6/15 | 15 Jun 1389 | Battle of Kosovo | Ottoman and Serbian armies clash at Kosovo Polje and both leaders die, and the battle becomes a Serbian national memory.
+02:136 | NEW R4 | Science & Discovery | 1420 | 1420 | Ulugh Beg's observatory | The Timurid ruler Ulugh Beg builds an observatory at Samarkand, where his team later compiles an accurate star catalogue.
+02:137 | NEW R4 | Science & Discovery | 1424 | 1424 | Al-Kashi computes pi | Jamshid al-Kashi calculates pi to 16 decimal places in Samarkand, a record not beaten until the late 1500s.
+02:145 | NEW R4 | Technology & Engineering | ~1440 | c. 1440 | The caravel | Portuguese shipbuilders perfect the caravel, a light ship with triangular sails that suits voyages along the African coast.

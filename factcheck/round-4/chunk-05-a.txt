@@ -1,0 +1,43 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+05:241 | NEW R4 | Religion & Philosophy | 1943 | 1943 | Sartre's Being and Nothingness | Jean-Paul Sartre's book sets out existentialism, the view that people make their own meaning.
+05:207 | NEW R4 | Technology & Engineering | 1947/12 | Dec 1947 | The transistor is invented | The Bell Labs physicists John Bardeen, Walter Brattain and William Shockley create the transistor, the building block of modern electronics.
+05:189 | NEW R4 | Science & Discovery | 1948 | 1948 | Shannon founds information theory | Claude Shannon's paper defines the bit and sets the limits of how much data a channel can carry.
+05:190 | NEW R4 | Science & Discovery | 1951 | 1951 | HeLa cells | Cells taken from Henrietta Lacks without her knowledge become the first immortal human cell line, used in research worldwide.
+05:191 | NEW R4 | Science & Discovery | 1953 | 1953 | The Miller-Urey experiment | Stanley Miller makes amino acids from simple gases and sparks, which shows how the chemistry of life might begin.
+05:208 | NEW R4 | Technology & Engineering | 1954/4/25 | 25 Apr 1954 | The silicon solar cell | Bell Labs unveils the first practical silicon solar cell, which can power ordinary equipment.
+05:243 | NEW R4 | Culture & Arts | 1954 | 1954 | Seven Samurai | Akira Kurosawa's epic film shapes action cinema worldwide.
+05:244 | NEW R4 | Culture & Arts | 1954/7 | Jul 1954 | Rock and roll breaks through | Elvis Presley records "That's All Right" in Memphis, and rock and roll reaches a mass audience.
+05:192 | NEW R4 | Science & Discovery | 1954/12/23 | 23 Dec 1954 | The first successful kidney transplant | The surgeon Joseph Murray transplants a kidney between identical twins in Boston.
+05:193 | NEW R4 | Science & Discovery | 1956 | 1956 | The neutrino is detected | Clyde Cowan and Frederick Reines detect the neutrino, a particle that Wolfgang Pauli had proposed in 1930.
+05:249 | NEW R4 | Economy & Trade | 1960/9 | Sep 1960 | OPEC is founded | Five oil-exporting countries form OPEC in Baghdad to coordinate their oil policy.
+05:209 | NEW R4 | Technology & Engineering | 1962/7/23 | 23 Jul 1962 | Telstar relays live television | Telstar 1 sends the first live television pictures across the Atlantic.
+05:252 | NEW R4 | Exploration & Geography | 1963/6/16 | 16 Jun 1963 | First woman in space | Valentina Tereshkova orbits the Earth in Vostok 6.
+05:194 | NEW R4 | Science & Discovery | 1964 | 1964 | Quarks are proposed | Murray Gell-Mann and George Zweig propose that protons and neutrons contain smaller particles called quarks.
+05:210 | NEW R4 | Technology & Engineering | 1964/10/1 | 1 Oct 1964 | Japan's Shinkansen opens | The first bullet train line connects Tokyo and Osaka at speeds up to 210 kilometres per hour.
+05:253 | NEW R4 | Exploration & Geography | 1965/3/18 | 18 Mar 1965 | First spacewalk | Alexei Leonov leaves his spacecraft in orbit.
+05:211 | NEW R4 | Technology & Engineering | 1965 | 1965 | Moore's law | Gordon Moore predicts that the number of components on a chip will double every year, a pace that later slows to about two years.
+05:234 | NEW R4 | Politics & Empires | 1965/8/9 | 9 Aug 1965 | Singapore becomes independent | Singapore leaves Malaysia and becomes a sovereign state.
+05:195 | NEW R4 | Science & Discovery | 1967 | 1967 | Pulsars are discovered | Jocelyn Bell Burnell finds regular radio pulses from space, which come from spinning neutron stars.
+05:228 | NEW R4 | Wars & Conflicts | 1967/7/6 to 1970/1/15 | 6 Jul 1967 – 15 Jan 1970 | The Nigerian Civil War | The Biafran secession leads to a war and a famine that kill hundreds of thousands of people.
+05:229 | NEW R4 | Wars & Conflicts | 1968/1/30 | 30 Jan 1968 | The Tet Offensive | North Vietnamese and Viet Cong forces attack cities across South Vietnam, and US opinion turns against the war.
+05:242 | NEW R4 | Religion & Philosophy | 1968/8 | Aug 1968 | Liberation theology | At Medellín, Latin American bishops commit the Church to the poor, and liberation theology grows.
+05:212 | NEW R4 | Technology & Engineering | 1968/12/9 | 9 Dec 1968 | The Mother of All Demos | Douglas Engelbart shows a mouse, hypertext, windows and video conferencing in one live demonstration.
+05:254 | NEW R4 | Exploration & Geography | 1968/12/24 | 24 Dec 1968 | Apollo 8 orbits the Moon | The crew become the first people to orbit the Moon and photograph Earthrise.
+05:213 | NEW R4 | Technology & Engineering | 1969/2/9 | 9 Feb 1969 | The Boeing 747 first flight | The jumbo jet makes its first flight, and makes air travel cheaper for millions.
+05:214 | NEW R4 | Technology & Engineering | 1971 | 1971 | Email is sent between computers | Ray Tomlinson sends the first email between computers on a network and chooses the @ sign for addresses.
+05:245 | NEW R4 | Culture & Arts | 1972 | 1972 | Pong | Atari releases Pong, the first hit arcade video game, and a new industry begins.
+05:255 | NEW R4 | Exploration & Geography | 1972/12 | Dec 1972 | Apollo 17 | The last crewed Moon landing of the Apollo programme.
+05:196 | NEW R4 | Science & Discovery | 1973 | 1973 | Recombinant DNA | Stanley Cohen and Herbert Boyer splice genes from different species, which begins genetic engineering.
+05:235 | NEW R4 | Politics & Empires | 1973/9/11 | 11 Sep 1973 | The Chilean coup | A military coup under Augusto Pinochet topples President Salvador Allende.
+05:197 | NEW R4 | Science & Discovery | 1974 | 1974 | Hawking radiation | Stephen Hawking shows that black holes should emit faint radiation and slowly lose mass.
+05:199 | NEW R4 | Science & Discovery | 1974 | 1974 | The Standard Model is established | The discovery of the charm quark confirms the quark theory, and the Standard Model becomes physics' main theory of particles.
+05:198 | NEW R4 | Science & Discovery | 1974/11/24 | 24 Nov 1974 | Lucy is found | Donald Johanson's team finds Lucy, a 3.2-million-year-old skeleton of Australopithecus afarensis, in Ethiopia.
+05:215 | NEW R4 | Technology & Engineering | 1975/4 | Apr 1975 | Microsoft is founded | Bill Gates and Paul Allen found Microsoft, which later dominates personal computer software.
+05:230 | NEW R4 | Wars & Conflicts | 1975/4/13 to 1990 | 13 Apr 1975 – 1990 | The Lebanese Civil War | Fighting between rival militias and outside forces tears Lebanon apart for 15 years.
+05:231 | NEW R4 | Wars & Conflicts | 1975/4/30 | 30 Apr 1975 | The fall of Saigon | North Vietnamese forces take Saigon, and the Vietnam War ends.
+05:216 | NEW R4 | Technology & Engineering | 1976/1/21 | 21 Jan 1976 | Concorde enters passenger service | Concorde begins passenger flights at twice the speed of sound.
+05:217 | NEW R4 | Technology & Engineering | 1976/4 | Apr 1976 | Apple is founded | Steve Jobs, Steve Wozniak and Ronald Wayne found Apple, and the Apple I follows.
+05:200 | NEW R4 | Science & Discovery | 1977 | 1977 | Sanger's DNA sequencing | Frederick Sanger and his colleagues develop a method to read the order of the bases in DNA.
+05:218 | NEW R4 | Technology & Engineering | 1979/7 | Jul 1979 | The Sony Walkman | The Walkman makes music portable and personal.
+05:262 | NEW R4 | Disasters & Pandemics | 1980/5/18 | 18 May 1980 | Mount St Helens erupts | A huge landslide and eruption in Washington state kills 57 people.
+05:246 | NEW R4 | Culture & Arts | 1981/8/1 | 1 Aug 1981 | MTV launches | The music video channel starts in the United States and changes how pop music is sold.

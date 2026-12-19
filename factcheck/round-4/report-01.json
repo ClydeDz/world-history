@@ -1,0 +1,11 @@
+{
+  "chunk": "01",
+  "checked": 24,
+  "findings": [
+    {"id": "01:190", "severity": "imprecise", "field": "desc",
+     "current": "Pliny the Elder publishes a 37-book encyclopedia of the natural world, and dies two years later at Vesuvius.",
+     "suggested": "Pliny the Elder dedicates his 37-book encyclopedia of the natural world to Titus, and dies two years later at Vesuvius.",
+     "confidence": "low",
+     "reason": "The Natural History was dedicated to Titus in 77 CE, but the work was probably not fully finished or released then; parts likely appeared after Pliny's death in 79 CE."}
+  ]
+}

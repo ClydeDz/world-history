@@ -1,0 +1,43 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+03:148 | NEW R4 | Wars & Conflicts | 1526/8/29 | 29 Aug 1526 | Battle of Mohács | The Ottomans destroy a Hungarian army, King Louis II dies, and Hungary is split.
+03:149 | NEW R4 | Wars & Conflicts | 1529/9 | Sep 1529 | The first Siege of Vienna | Suleiman the Magnificent besieges Vienna but fails to take it.
+03:158 | NEW R4 | Exploration & Geography | 1534 | 1534 | Cartier explores the St Lawrence | Jacques Cartier sails into the Gulf of St Lawrence and claims the land for France.
+03:156 | NEW R4 | Religion & Philosophy | 1545/12/13 | 13 Dec 1545 | The Council of Trent | The Catholic Church meets to answer the Reformation and to set doctrine and reforms.
+03:151 | NEW R4 | Politics & Empires | 1547/1/16 | 16 Jan 1547 | Ivan the Terrible becomes tsar | Ivan IV is crowned the first Tsar of Russia.
+03:152 | NEW R4 | Politics & Empires | 1556 | 1556 | Akbar takes the Mughal throne | Akbar expands the Mughal Empire and promotes religious tolerance during his long reign.
+03:120 | NEW R4 | Science & Discovery | 1600 | 1600 | Gilbert's De Magnete | William Gilbert argues that the Earth is a giant magnet and separates magnetism from static electricity.
+03:137 | NEW R4 | Technology & Engineering | ~1600 | c. 1600 | The compound microscope | Dutch spectacle makers build the first compound microscopes, which open a new world of tiny things to science.
+03:159 | NEW R4 | Exploration & Geography | 1610 | 1610 | Hudson reaches Hudson Bay | Henry Hudson sails into the great bay that now bears his name, and his crew later mutinies.
+03:121 | NEW R4 | Science & Discovery | 1614 | 1614 | Napier invents logarithms | John Napier publishes tables of logarithms, which turn long multiplications into additions.
+03:122 | NEW R4 | Science & Discovery | 1637 | 1637 | Descartes joins algebra and geometry | In La Géométrie, René Descartes uses coordinates to describe curves with equations.
+03:138 | NEW R4 | Technology & Engineering | 1642 | 1642 | Pascal's mechanical calculator | Blaise Pascal builds a gear-driven machine that adds and subtracts, to help his father collect taxes.
+03:157 | NEW R4 | Culture & Arts | 1642 | 1642 | Rembrandt paints The Night Watch | Rembrandt completes his huge group portrait of an Amsterdam militia, a masterpiece of the Dutch Golden Age.
+03:123 | NEW R4 | Science & Discovery | 1643 | 1643 | Torricelli invents the barometer | Evangelista Torricelli shows that air has weight by making a vacuum in a tube of mercury.
+03:124 | NEW R4 | Science & Discovery | 1654 | 1654 | Pascal and Fermat found probability theory | Letters between Blaise Pascal and Pierre de Fermat about games of chance start the mathematics of probability.
+03:139 | NEW R4 | Technology & Engineering | 1654 | 1654 | Von Guericke's vacuum pump | Otto von Guericke builds an air pump and shows with his Magdeburg hemispheres that air pressure is very strong.
+03:125 | NEW R4 | Science & Discovery | 1655 | 1655 | Huygens discovers Titan | Christiaan Huygens discovers Saturn's largest moon, Titan, and soon after explains Saturn's odd shape as a ring.
+03:153 | NEW R4 | Politics & Empires | 1661 | 1661 | Louis XIV begins personal rule | Louis XIV takes full power in France, and his court at Versailles becomes Europe's model of absolute monarchy.
+03:126 | NEW R4 | Science & Discovery | 1662 | 1662 | Boyle's law | Robert Boyle shows that the pressure of a gas rises as its volume falls, when the temperature stays the same.
+03:127 | NEW R4 | Science & Discovery | 1665 | 1665 | Hooke's Micrographia | Robert Hooke publishes detailed microscope drawings and uses the word "cell" for the tiny chambers he sees in cork.
+03:128 | NEW R4 | Science & Discovery | ~1666 | c. 1666 | Newton's plague years | While plague closes Cambridge, Isaac Newton works out early calculus, the nature of colour and ideas about gravity.
+03:129 | NEW R4 | Science & Discovery | 1676 | 1676 | Rømer measures the speed of light | Ole Rømer sees that eclipses of Jupiter's moons run late when Jupiter is far away, which shows that light has a finite speed.
+03:130 | NEW R4 | Science & Discovery | 1684 | 1684 | Leibniz publishes calculus | Gottfried Leibniz publishes the first paper on differential calculus, which he developed independently of Isaac Newton.
+03:140 | NEW R4 | Technology & Engineering | 1698 | 1698 | Savery's steam pump | Thomas Savery patents a steam-driven pump to drain mines, an early step towards the steam engine.
+03:161 | NEW R4 | Disasters & Pandemics | 1700/1/26 | 26 Jan 1700 | The Cascadia earthquake | A giant earthquake off the northwest coast of North America sends a tsunami across the Pacific to Japan.
+03:154 | NEW R4 | Politics & Empires | 1703/5/27 | 27 May 1703 | Saint Petersburg is founded | Peter the Great founds a new city on the Baltic that later becomes Russia's capital.
+03:141 | NEW R4 | Technology & Engineering | 1709 | 1709 | Coke-smelted iron | Abraham Darby uses coke instead of charcoal to smelt iron at Coalbrookdale, which makes iron cheaper and more plentiful.
+03:150 | NEW R4 | Wars & Conflicts | 1709/7/8 | 8 Jul 1709 | Battle of Poltava | Peter the Great defeats Charles XII of Sweden, and Russia replaces Sweden as the main Baltic power.
+03:142 | NEW R4 | Technology & Engineering | 1714 | 1714 | Fahrenheit's mercury thermometer | Daniel Fahrenheit builds accurate mercury thermometers and later proposes a temperature scale.
+03:143 | NEW R4 | Technology & Engineering | 1733 | 1733 | The flying shuttle | John Kay patents a shuttle that speeds up weaving, one of the first inventions of the Industrial Revolution.
+03:131 | NEW R4 | Science & Discovery | 1748 | 1748 | Euler transforms mathematics | Leonhard Euler's textbook on analysis gives mathematics much of its modern notation and form.
+03:132 | NEW R4 | Science & Discovery | 1752 | 1752 | Lightning is shown to be electrical | Experiments in France and Philadelphia show that lightning is electricity, as Benjamin Franklin had proposed.
+03:133 | NEW R4 | Science & Discovery | 1766 | 1766 | Cavendish discovers hydrogen | Henry Cavendish isolates a flammable gas and shows that it differs from other gases.
+03:144 | NEW R4 | Technology & Engineering | 1781 | 1781 | The Iron Bridge | The first large cast-iron bridge opens over the River Severn in England, a sign of the new age of iron.
+03:145 | NEW R4 | Technology & Engineering | 1785 | 1785 | Cartwright's power loom | Edmund Cartwright patents a loom driven by power, which later mechanises weaving.
+03:155 | NEW R4 | Revolutions & Reform | 1787/9/17 | 17 Sep 1787 | The US Constitution is signed | Delegates in Philadelphia sign a new frame of government, which takes effect in 1789.
+03:134 | NEW R4 | Science & Discovery | 1788 | 1788 | Hutton and deep time | James Hutton publishes his Theory of the Earth, which argues that slow processes shape the land over immense ages.
+03:135 | NEW R4 | Science & Discovery | 1789 | 1789 | Lavoisier founds modern chemistry | Antoine Lavoisier's Elementary Treatise on Chemistry sets out the conservation of mass and a new list of elements.
+03:146 | NEW R4 | Technology & Engineering | 1794 | 1794 | Chappe's optical telegraph | A chain of semaphore towers designed by Claude Chappe carries messages from Paris to Lille in minutes.
+03:147 | NEW R4 | Technology & Engineering | 1795 | 1795 | France adopts the metric system | France introduces the metre and kilogram, a decimal system of measures that most of the world later adopts.
+03:136 | NEW R4 | Science & Discovery | 1798 | 1798 | Cavendish weighs the Earth | Henry Cavendish measures the pull between lead balls with a torsion balance and so finds the density of the Earth.
+03:160 | NEW R4 | Economy & Trade | 1799 | 1799 | Britain introduces income tax | William Pitt the Younger brings in income tax to pay for the war against France.

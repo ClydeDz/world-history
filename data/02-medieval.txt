@@ -125,3 +125,44 @@ C|~1200||2|Rock-hewn churches of Lalibela|Under King Lalibela of the Zagwe dynas
 W|1260/9/3||3|Battle of Ain Jalut|The Mamluks of Egypt defeat a Mongol army in Palestine and stop the Mongol advance into Egypt.
 P|1392|1897|2|Joseon dynasty|Yi Seong-gye founds the Joseon dynasty, which rules Korea for five centuries with a Neo-Confucian state.
 C|1446||2|Hangul is promulgated|King Sejong the Great publishes the Korean alphabet so that ordinary people can read and write their language.
+S|499||2|Aryabhata and the rotating Earth|Aryabhata's Aryabhatiya gives a close value for pi and says that the Earth turns on its axis.
+S|~480||3|Zu Chongzhi calculates pi|The Chinese mathematician Zu Chongzhi finds pi between 3.1415926 and 3.1415927, a record that stands for over 900 years.
+S|~900||3|Al-Razi's medicine|The Persian physician al-Razi describes smallpox and measles as separate diseases and writes a huge medical encyclopedia.
+S|~1025||3|Al-Biruni measures the Earth|Al-Biruni estimates the Earth's radius from the height of a mountain and gets a figure close to the modern value.
+S|~1242||3|Ibn al-Nafis describes lung circulation|The physician Ibn al-Nafis writes that blood passes from the heart through the lungs, centuries before William Harvey.
+S|~1260||3|The Maragha observatory|Nasir al-Din al-Tusi builds a large observatory in Maragha, where astronomers refine models of planetary motion.
+S|1267||3|Roger Bacon champions experiment|The English friar Roger Bacon sends the Pope his Opus Majus, which urges experiment and mathematics as the basis of knowledge.
+S|~1380||3|Madhava and the Kerala school|Madhava of Sangamagrama and his successors in Kerala work out infinite series for sine, cosine and pi, long before Europe.
+S|~1424||3|Ulugh Beg's observatory|The Timurid ruler Ulugh Beg builds an observatory at Samarkand, where his team later compiles an accurate star catalogue.
+S|1424||3|Al-Kashi computes pi|Jamshid al-Kashi calculates pi to 16 decimal places in Samarkand, a record not beaten until the late 1500s.
+T|~600||3|The stirrup spreads|The stirrup, first used in China around the 4th century, spreads across Eurasia and changes cavalry warfare.
+T|~700||3|The heavy plough|The heavy wheeled plough opens the clay soils of northern Europe to farming.
+T|1088|1092|3|Su Song's astronomical clock tower|Su Song builds a water-driven astronomical clock tower in Kaifeng, China, with an early escapement, and describes it in a treatise of 1092.
+T|~1185||3|Windmills appear in Europe|Windmills for grinding grain are recorded in England and northern France, which adds a new source of power.
+T|1206||3|Al-Jazari's Book of Ingenious Devices|The engineer al-Jazari describes water-raising machines, clocks and automata, including crank mechanisms.
+T|~1286||3|Spectacles are invented|Eyeglasses with convex lenses appear in northern Italy and let scholars and craftsmen read and work into old age.
+T|~1326||3|Cannons appear in Europe|Written records and drawings show gunpowder cannons in Europe by the 1320s, after earlier use in China.
+T|~1440||3|The caravel|Portuguese shipbuilders perfect the caravel, a light ship with triangular sails that suits voyages along the African coast.
+W|636/8||3|Battle of Yarmouk|Muslim armies defeat the Byzantines and open Syria to Arab rule.
+W|1241/4||3|The Mongols invade Europe|Mongol armies crush Polish and Hungarian forces at Legnica and Mohi, then withdraw.
+W|1389/6/15||3|Battle of Kosovo|Ottoman and Serbian armies clash at Kosovo Polje and both leaders die, and the battle becomes a Serbian national memory.
+E|~800||3|Trans-Saharan gold trade|Camel caravans carry West African gold and salt across the Sahara, and make the states of the Sahel rich.
+E|~1200||3|Swahili city-states trade across the Indian Ocean|Kilwa, Mombasa and other East African ports trade gold, ivory and other goods with Arabia, India and China.
+C|691||3|The Dome of the Rock|Caliph Abd al-Malik completes this domed shrine in Jerusalem, one of the oldest surviving Islamic monuments.
+C|785||3|The Great Mosque of Córdoba|Abd al-Rahman I begins the mosque, and its horseshoe arches become a symbol of Moorish Spain.
+C|~1260||3|Rumi's poetry|Rumi writes the Masnavi and thousands of lyric poems that make him one of the world's best-loved poets.
+S|1054||3|Chinese astronomers record a supernova|Song astronomers record the explosion that made the Crab Nebula, a key record for modern astrophysics.
+S|1079||3|Omar Khayyam's cubic equations and calendar|Omar Khayyam solves cubic equations geometrically and helps to build the very accurate Jalali calendar.
+T|868||2|The Diamond Sutra is printed|This Chinese woodblock-printed scroll is the oldest dated printed book.
+P|~750||2|The Ghana Empire|The first great West African empire grows rich on the trans-Saharan gold trade.
+P|985||3|The Chola Empire under Rajaraja I|A South Indian empire becomes a major naval and trading power across the Indian Ocean.
+P|~1050||3|Cahokia|The largest city north of Mexico becomes the centre of Mississippian culture.
+P|~1390||3|The Kingdom of Kongo|A major Central African state later becomes a key partner and victim of Portuguese trade.
+X|~629||2|Xuanzang travels to India|The Chinese monk's journey brings Buddhist texts to China and records the India of the 7th century.
+X|~1100||2|Polynesians reach Hawaii and Rapa Nui|Polynesian navigators settle Hawaii and, later, Rapa Nui (Easter Island), the far corners of the Pacific triangle.
+C|~1250||3|The moai of Rapa Nui|The islanders carve and move hundreds of large stone statues.
+C|1327||3|The Djinguereber Mosque in Timbuktu|The mosque helps to make Timbuktu a centre of Islamic scholarship and manuscripts.
+F|~800||2|Adi Shankara and Advaita Vedanta|Shankara's philosophy of non-duality becomes one of the most influential schools of Hindu thought.
+F|1095||3|Al-Ghazali's Incoherence of the Philosophers|Al-Ghazali attacks the Aristotelian philosophers of Islam, and his later work brings Sufism into mainstream Sunni thought.
+F|~1175||2|Zhu Xi's Neo-Confucianism|His synthesis of Confucian thought becomes the state orthodoxy of China, and shapes Korea and Japan.
+F|1190||3|Maimonides's Guide for the Perplexed|Maimonides joins Aristotelian philosophy with Jewish faith.

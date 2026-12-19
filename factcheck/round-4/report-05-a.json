@@ -1,0 +1,26 @@
+{
+  "chunk": "05-a",
+  "checked": 42,
+  "findings": [
+    {"id": "05:207", "severity": "imprecise", "field": "desc",
+     "current": "The Bell Labs physicists John Bardeen, Walter Brattain and William Shockley create the transistor, the building block of modern electronics.",
+     "suggested": "At Bell Labs, John Bardeen and Walter Brattain build the first transistor in William Shockley's group, which creates the building block of modern electronics.",
+     "confidence": "medium",
+     "reason": "Bardeen and Brattain built the point-contact transistor in December 1947; Shockley led the group and designed the junction transistor weeks later, though all three shared the 1956 Nobel."},
+    {"id": "05:244", "severity": "imprecise", "field": "desc",
+     "current": "Elvis Presley records \"That's All Right\" in Memphis, and rock and roll reaches a mass audience.",
+     "suggested": "Elvis Presley records \"That's All Right\" at Sun Studio in Memphis, an early milestone of rock and roll.",
+     "confidence": "medium",
+     "reason": "The July 1954 single was only a regional hit; rock and roll reached a mass national audience in 1955 and 1956 with Rock Around the Clock and Presley's RCA records."},
+    {"id": "05:209", "severity": "imprecise", "field": "desc",
+     "current": "Telstar 1 sends the first live television pictures across the Atlantic.",
+     "suggested": "Telstar 1 relays the first public live television broadcast across the Atlantic, after test pictures first crossed on 11 July.",
+     "confidence": "medium",
+     "reason": "Telstar was launched on 10 July 1962 and relayed the first live transatlantic TV pictures on 11 July; 23 July was the first public live broadcast."},
+    {"id": "05:228", "severity": "imprecise", "field": "desc",
+     "current": "The Biafran secession leads to a war and a famine that kill hundreds of thousands of people.",
+     "suggested": "The Biafran secession leads to a war and a famine that kill an estimated 500,000 to 2 million people.",
+     "confidence": "medium",
+     "reason": "Common scholarly estimates of deaths, mostly from famine, range from about 500,000 to 2 million, so hundreds of thousands understates the upper range."}
+  ]
+}

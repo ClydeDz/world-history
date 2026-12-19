@@ -1,0 +1,11 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+03:167 | NEW R5 | Revolutions & Reform | 1524 to 1525 | 1524 – 1525 | The German Peasants' War | The largest popular uprising in Europe before the French Revolution is crushed by the nobles.
+03:163 | NEW R5 | Technology & Engineering | ~1550 | c. 1550 | The Benin Bronzes | The Kingdom of Benin makes cast brass plaques and heads of great skill.
+03:168 | NEW R5 | Culture & Arts | ~1592 | c. 1592 | Journey to the West | This Ming novel becomes one of the four great classical novels of China.
+03:164 | NEW R5 | Exploration & Geography | 1606 | 1606 | Janszoon reaches Australia | The Dutch ship Duyfken makes the first recorded European landing in Australia.
+03:166 | NEW R5 | Politics & Empires | 1613 | 1613 | The Romanov dynasty begins | The Romanovs rule Russia for 300 years, until 1917.
+03:162 | NEW R5 | Science & Discovery | 1638 | 1638 | Galileo's Two New Sciences | Galileo founds the modern science of motion and of the strength of materials.
+03:170 | NEW R5 | Religion & Philosophy | 1651 | 1651 | Hobbes's Leviathan | Thomas Hobbes's book founds modern social contract theory.
+03:171 | NEW R5 | Religion & Philosophy | 1744 | 1744 | Wahhabism and the first Saudi alliance | A pact between the preacher al-Wahhab and Muhammad ibn Saud shapes Arabian Islam and the future Saudi state.
+03:169 | NEW R5 | Culture & Arts | 1791 | 1791 | Dream of the Red Chamber is printed | This novel is often called the greatest work of Chinese fiction.
+03:165 | NEW R5 | Exploration & Geography | 1799 to 1804 | 1799 – 1804 | Humboldt's American expedition | Alexander von Humboldt's travels in Latin America help to found modern geography and ecology.

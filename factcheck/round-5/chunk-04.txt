@@ -1,0 +1,41 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+04:341 | NEW R5 | Politics & Empires | 1804 | 1804 | The Sokoto Caliphate is founded | Usman dan Fodio's jihad creates one of the largest states in 19th-century Africa.
+04:350 | NEW R5 | Revolutions & Reform | 1807/3/25 | 25 Mar 1807 | Britain abolishes the slave trade | The Slave Trade Act bans the British Atlantic slave trade, and the navy enforces the ban.
+04:332 | NEW R5 | Technology & Engineering | 1822 | 1822 | Babbage's Difference Engine | Charles Babbage designs an automatic mechanical calculating machine.
+04:342 | NEW R5 | Politics & Empires | 1822/9/7 | 7 Sep 1822 | Brazil declares independence | Brazil becomes an independent empire, the largest state in South America.
+04:343 | NEW R5 | Politics & Empires | 1823/12/2 | 2 Dec 1823 | The Monroe Doctrine | The United States declares the Americas closed to new European colonisation.
+04:321 | NEW R5 | Science & Discovery | 1829 | 1829 | Lobachevsky publishes non-Euclidean geometry | Geometry without Euclid's parallel postulate later becomes part of the mathematics of general relativity.
+04:345 | NEW R5 | Wars & Conflicts | 1830/6/14 | 14 Jun 1830 | France invades Algeria | The conquest begins 132 years of French colonial rule in North Africa.
+04:333 | NEW R5 | Technology & Engineering | 1843 | 1843 | Ada Lovelace publishes an early computer program | Lovelace writes an algorithm for Babbage's Analytical Engine and foresees general-purpose computing.
+04:346 | NEW R5 | Wars & Conflicts | 1845 to 1872 | 1845 – 1872 | The New Zealand Wars | Wars between Māori and colonial forces decide control of land in New Zealand.
+04:352 | NEW R5 | Economy & Trade | 1846/6/25 | 25 Jun 1846 | Repeal of the Corn Laws | Britain turns to free trade, which shapes the world economy of the 19th century.
+04:322 | NEW R5 | Science & Discovery | 1850 | 1850 | Clausius states the second law of thermodynamics | The law of entropy explains why heat flows one way and limits all engines.
+04:323 | NEW R5 | Science & Discovery | 1856 | 1856 | Neanderthal fossils are found | Workers find bones in the Neander Valley that later define the first recognised extinct human species.
+04:355 | NEW R5 | Exploration & Geography | 1858/7/30 | 30 Jul 1858 | Speke reaches Lake Victoria | John Hanning Speke names the lake that he believes is the source of the Nile.
+04:334 | NEW R5 | Technology & Engineering | 1863/1/10 | 10 Jan 1863 | The London Underground opens | The first underground railway sets the model for city metro systems.
+04:347 | NEW R5 | Wars & Conflicts | 1863/7/1 | 1 Jul 1863 | Battle of Gettysburg | The Union victory is the turning point of the American Civil War.
+04:335 | NEW R5 | Technology & Engineering | 1866 | 1866 | The self-excited dynamo | Siemens and others build the practical generator that powers the electrical age.
+04:324 | NEW R5 | Science & Discovery | 1869 | 1869 | Miescher discovers DNA | Friedrich Miescher isolates "nuclein", the substance that is later shown to carry heredity.
+04:353 | NEW R5 | Economy & Trade | 1873 | 1873 | The Panic of 1873 | A global financial crisis starts a long period of slow growth known as the Long Depression.
+04:356 | NEW R5 | Disasters & Pandemics | 1876 to 1879 | 1876 – 1879 | The global famines of 1876 to 1879 | Drought and colonial policy cause famines that kill many millions of people in India, China and Brazil.
+04:348 | NEW R5 | Wars & Conflicts | 1879 to 1884 | 1879 – 1884 | The War of the Pacific | Chile defeats Peru and Bolivia, and Bolivia loses its coast.
+04:336 | NEW R5 | Technology & Engineering | 1885 | 1885 | The safety bicycle | John Kemp Starley's chain-driven Rover gives cheap personal transport to millions.
+04:325 | NEW R5 | Science & Discovery | 1888 | 1888 | Ramón y Cajal's neuron doctrine | Santiago Ramón y Cajal shows that the nervous system is made of separate cells, the foundation of neuroscience.
+04:337 | NEW R5 | Technology & Engineering | 1890 | 1890 | Hollerith's tabulating machine | Punched cards process the US census and found the data-processing industry that later becomes IBM.
+04:326 | NEW R5 | Science & Discovery | 1892 | 1892 | Viruses are discovered | Dmitri Ivanovsky and Martinus Beijerinck find an infectious agent that is smaller than any bacterium.
+04:262 | EDITED R4 | Technology & Engineering | 1893/5/1 | 1 May 1893 | The Chicago World's Fair shows AC power | Westinghouse lights the World's Columbian Exposition with Tesla's polyphase alternating current, and millions of visitors see AC power at work.
+04:358 | NEW R5 | Religion & Philosophy | 1893/9/11 | 11 Sep 1893 | Vivekananda at the Parliament of the World's Religions | Swami Vivekananda introduces Hindu thought to a Western audience in Chicago.
+04:349 | NEW R5 | Wars & Conflicts | 1894/8 to 1895/4 | Aug 1894 – Apr 1895 | The First Sino-Japanese War | Japan defeats Qing China, takes Taiwan and becomes the leading power in East Asia.
+04:263 | EDITED R4 | Technology & Engineering | 1896/11/16 | 16 Nov 1896 | Niagara Falls powers Buffalo | Westinghouse's AC system, built on Tesla's polyphase patents, sends hydroelectric power from Niagara Falls to Buffalo, New York, and helps to settle the "war of the currents" in favour of AC.
+04:327 | NEW R5 | Science & Discovery | 1897 | 1897 | Ronald Ross shows that mosquitoes spread malaria | Work in India proves how malaria spreads and how to fight it.
+04:338 | NEW R5 | Technology & Engineering | 1897 | 1897 | Aspirin is synthesised | Felix Hoffmann at Bayer makes a pure form of aspirin, which becomes one of the world's most used medicines.
+04:339 | NEW R5 | Technology & Engineering | 1902 | 1902 | Carrier invents air conditioning | Willis Carrier's system changes where people can live and work in hot climates.
+04:344 | NEW R5 | Politics & Empires | 1910/8 | Aug 1910 | Japan annexes Korea | Korea becomes a Japanese colony until 1945.
+04:328 | NEW R5 | Science & Discovery | 1913/1 | Jan 1913 | Ramanujan writes to Hardy | A self-taught Indian mathematician begins a partnership with G. H. Hardy that transforms number theory.
+04:357 | NEW R5 | Culture & Arts | 1913/5/3 | 3 May 1913 | Raja Harishchandra, India's first feature film | Dadasaheb Phalke's film starts the Indian film industry, now the largest in the world by number of films.
+04:329 | NEW R5 | Science & Discovery | 1924 | 1924 | The Taung Child is found | Raymond Dart describes the Taung Child, an early human relative, and argues that humans evolved in Africa.
+04:330 | NEW R5 | Science & Discovery | 1925 | 1925 | Cecilia Payne shows that stars are mostly hydrogen | Her thesis reveals the true composition of stars and of the universe.
+04:331 | NEW R5 | Science & Discovery | 1928 | 1928 | The Raman effect is discovered | C. V. Raman's work on light scattering wins the first Nobel Prize in a science for an Asian scientist.
+04:354 | NEW R5 | Economy & Trade | 1928/10 | Oct 1928 | The first Soviet five-year plan | Stalin's planned economy drives rapid industrialisation at great human cost.
+04:340 | NEW R5 | Technology & Engineering | 1936 | 1936 | The Hoover Dam is completed | A huge concrete dam on the Colorado River shows large-scale hydroelectric power and water control.
+04:351 | NEW R5 | Revolutions & Reform | 1942/8/8 | 8 Aug 1942 | The Quit India Movement | Gandhi's mass campaign demands an immediate end to British rule.

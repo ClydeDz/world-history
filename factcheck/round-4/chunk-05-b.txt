@@ -1,0 +1,43 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+05:219 | NEW R4 | Technology & Engineering | 1982/10 | Oct 1982 | The compact disc | The first CD player goes on sale in Japan, which begins the digital audio age.
+05:201 | NEW R4 | Science & Discovery | 1983 | 1983 | PCR is invented | Kary Mullis conceives the polymerase chain reaction, which copies tiny amounts of DNA millions of times over.
+05:220 | NEW R4 | Technology & Engineering | 1984/1/24 | 24 Jan 1984 | The Apple Macintosh | The Macintosh brings the mouse and the graphical interface to a mass market.
+05:236 | NEW R4 | Politics & Empires | 1985/3/11 | 11 Mar 1985 | Gorbachev leads the Soviet Union | Mikhail Gorbachev takes power and starts the reforms of glasnost and perestroika.
+05:263 | NEW R4 | Disasters & Pandemics | 1985/11/13 | 13 Nov 1985 | Nevado del Ruiz erupts | A small eruption melts glacier ice, and mudflows bury the town of Armero in Colombia and kill about 23,000 people.
+05:256 | NEW R4 | Exploration & Geography | 1986/2 | Feb 1986 | The Mir space station | The Soviet Union launches the core of Mir, the first modular space station, which orbits until 2001.
+05:202 | NEW R4 | Science & Discovery | 1986 | 1986 | High-temperature superconductors | Georg Bednorz and Alex Müller find a ceramic that conducts electricity without resistance at a record high temperature.
+05:264 | NEW R4 | Disasters & Pandemics | 1989/3/24 | 24 Mar 1989 | The Exxon Valdez oil spill | A tanker runs aground in Alaska and spills tens of thousands of tonnes of crude oil.
+05:265 | NEW R4 | Disasters & Pandemics | 1991/6/15 | 15 Jun 1991 | Mount Pinatubo erupts | The huge eruption of the Philippine volcano cools the world by about half a degree for two years.
+05:221 | NEW R4 | Technology & Engineering | 1991/8/25 | 25 Aug 1991 | Linux is announced | Linus Torvalds announces a free operating system kernel that later runs most web servers and Android phones.
+05:203 | NEW R4 | Science & Discovery | 1992 | 1992 | The first exoplanets are confirmed | Aleksander Wolszczan and Dale Frail find planets around a pulsar, the first confirmed worlds beyond the solar system.
+05:222 | NEW R4 | Technology & Engineering | 1993 | 1993 | The Mosaic web browser | Mosaic gives the web a simple graphical interface and brings it to ordinary users.
+05:237 | NEW R4 | Politics & Empires | 1993/9/13 | 13 Sep 1993 | The Oslo Accords | Israel and the PLO sign a framework for peace and limited Palestinian self-rule.
+05:266 | NEW R4 | Disasters & Pandemics | 1995/1/17 | 17 Jan 1995 | The Kobe earthquake | An earthquake kills about 6,400 people in Japan's Hanshin region.
+05:247 | NEW R4 | Culture & Arts | 1995/11/22 | 22 Nov 1995 | Toy Story | Pixar releases the first feature film made entirely with computer animation.
+05:257 | NEW R4 | Exploration & Geography | 1997/7/4 | 4 Jul 1997 | Pathfinder lands on Mars | Mars Pathfinder lands, and its Sojourner rover becomes the first wheeled rover on Mars.
+05:204 | NEW R4 | Science & Discovery | 1998 | 1998 | Dark energy is discovered | Two teams of astronomers find that the expansion of the universe is speeding up.
+05:250 | NEW R4 | Economy & Trade | 2000/3 | Mar 2000 | The dot-com bubble bursts | Technology share prices crash after a boom in internet companies.
+05:223 | NEW R4 | Technology & Engineering | 2001/10/23 | 23 Oct 2001 | The iPod | Apple's iPod puts a thousand songs in a pocket.
+05:267 | NEW R4 | Disasters & Pandemics | 2002/11 to 2003/7 | Nov 2002 – Jul 2003 | The SARS outbreak | A new coronavirus spreads from China to more than 25 countries before it is contained in 2003.
+05:224 | NEW R4 | Technology & Engineering | 2005/2/14 | 14 Feb 2005 | YouTube is founded | Three former PayPal employees found YouTube, and online video becomes a mass medium.
+05:205 | NEW R4 | Science & Discovery | 2006 | 2006 | Induced stem cells | Shinya Yamanaka turns ordinary mouse cells into stem cells, which opens new routes for medicine.
+05:225 | NEW R4 | Technology & Engineering | 2008 | 2008 | The Tesla Roadster | Tesla's Roadster shows that an electric car can be fast and have a long range, thanks to lithium-ion batteries.
+05:238 | NEW R4 | Politics & Empires | 2008/11/4 | 4 Nov 2008 | Barack Obama is elected | Obama wins the US presidency and becomes the first Black president of the United States.
+05:268 | NEW R4 | Disasters & Pandemics | 2009/4 to 2010/8 | Apr 2009 – Aug 2010 | The swine flu pandemic | A new H1N1 influenza virus spreads worldwide.
+05:251 | NEW R4 | Economy & Trade | 2010/5 | May 2010 | The eurozone debt crisis | Greece receives its first bailout, and debt worries spread to Ireland, Portugal, Spain and Italy.
+05:258 | NEW R4 | Exploration & Geography | 2012/8/6 | 6 Aug 2012 | Curiosity lands on Mars | NASA's rover starts to explore Gale Crater and finds that the area once could have supported microbes.
+05:239 | NEW R4 | Politics & Empires | 2012/11/15 | 15 Nov 2012 | Xi Jinping takes power in China | Xi Jinping becomes general secretary of the Chinese Communist Party and later ends the limit on presidential terms.
+05:248 | NEW R4 | Culture & Arts | 2012/12 | Dec 2012 | Gangnam Style | Psy's video becomes the first on YouTube to pass a billion views and brings K-pop to the world.
+05:269 | NEW R4 | Disasters & Pandemics | 2013/11/8 | 8 Nov 2013 | Typhoon Haiyan | One of the strongest tropical cyclones ever to hit land devastates the Philippines.
+05:232 | NEW R4 | Wars & Conflicts | 2014/6/29 | 29 Jun 2014 | The Islamic State declares a caliphate | After taking Mosul, the group ISIS proclaims a caliphate across parts of Iraq and Syria.
+05:270 | NEW R4 | Disasters & Pandemics | 2015/4/25 | 25 Apr 2015 | The Nepal earthquake | An earthquake near Kathmandu kills about 9,000 people.
+05:259 | NEW R4 | Exploration & Geography | 2015/7/14 | 14 Jul 2015 | New Horizons flies past Pluto | The probe sends back the first close-up images of Pluto.
+05:206 | NEW R4 | Science & Discovery | 2018/11 | Nov 2018 | Gene-edited babies | He Jiankui says that he has edited the genes of twin girls, and scientists around the world condemn the act.
+05:271 | NEW R4 | Disasters & Pandemics | 2019/9 to 2020/3 | Sep 2019 – Mar 2020 | Australia's Black Summer | Huge bushfires burn about 18 million hectares of Australia.
+05:226 | NEW R4 | Technology & Engineering | 2019/10/23 | 23 Oct 2019 | Quantum supremacy claim | Google says that its Sycamore chip finishes in minutes a task that would take a supercomputer thousands of years, and rivals dispute the claim.
+05:260 | NEW R4 | Exploration & Geography | 2020/5/30 | 30 May 2020 | SpaceX Crew Dragon flies astronauts | SpaceX's Dragon carries two NASA astronauts to the International Space Station, the first crewed orbital flight by a private company.
+05:261 | NEW R4 | Exploration & Geography | 2021/2/18 | 18 Feb 2021 | Perseverance lands on Mars | The rover lands with the Ingenuity helicopter, which makes the first powered flight on another planet in April 2021.
+05:240 | NEW R4 | Politics & Empires | 2021/8/15 | 15 Aug 2021 | The Taliban retake Kabul | After the US withdrawal, the Taliban take Kabul and regain power in Afghanistan.
+05:227 | NEW R4 | Technology & Engineering | 2023/3/14 | 14 Mar 2023 | GPT-4 is released | OpenAI releases GPT-4, a large AI model that accepts both text and images.
+05:233 | NEW R4 | Wars & Conflicts | 2023/4/15 | 15 Apr 2023 | War in Sudan | Fighting between the army and the Rapid Support Forces starts in Khartoum and creates a major humanitarian crisis.
+05:272 | NEW R4 | Disasters & Pandemics | 2023/9/10 | 10 Sep 2023 | The Derna dam floods | Storm Daniel breaks two dams, and floods in Derna, Libya, kill thousands of people.

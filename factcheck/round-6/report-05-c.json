@@ -1,0 +1,10 @@
+{
+  "chunk": "05-c",
+  "checked": 34,
+  "findings": [
+    {"id": "05:396", "severity": "imprecise", "field": "date", "current": "2026/6/30", "suggested": "2026/6/29", "confidence": "low",
+     "reason": "Fermilab and the University of St Andrews say the LSST formally began on the night of 29 June 2026; the NSF-DOE announcement and most news reports are dated 30 June."},
+    {"id": "05:395", "severity": "imprecise", "field": "desc", "current": "Earthquakes of magnitude 7.2 and 7.5 strike Venezuela 39 seconds apart and kill at least 6,500 people.", "suggested": "Earthquakes of magnitude 7.2 and 7.5 strike Venezuela 39 seconds apart and kill more than 6,000 people.", "confidence": "low",
+     "reason": "USGS and Al Jazeera confirm the magnitudes and the 39-second gap. Euronews reports 4,490 dead by 13 July, and the National Assembly president reported 6,125 on 3 August. The 6,509 figure of 24 August appears only in secondary aggregator sources."}
+  ]
+}
