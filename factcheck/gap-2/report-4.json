@@ -1,0 +1,26 @@
+{
+  "chunk": "chunk-4",
+  "checked": 39,
+  "findings": [
+    {"id": "G-E30", "severity": "error", "field": "desc",
+     "current": "The UN General Assembly adopts the Declaration on the Rights of Indigenous Peoples by 144 votes to 4.",
+     "suggested": "The UN General Assembly adopts the Declaration on the Rights of Indigenous Peoples by 143 votes to 4, with 11 abstentions.",
+     "confidence": "high",
+     "reason": "The UN press release (GA/10612) and the UN Digital Library voting record give 143 in favour, 4 against, 11 abstentions; the 144 figure in some secondary sources includes a later declared vote."},
+    {"id": "G-D31", "severity": "imprecise", "field": "desc",
+     "current": "Rebels rise against Sudan's government; government forces and Janjaweed militias respond, and estimates of deaths range from about 200,000 to 300,000.",
+     "suggested": "Rebels rise against Sudan's government; government forces and Janjaweed militias respond, and the UN estimates up to about 300,000 deaths by 2008.",
+     "confidence": "medium",
+     "reason": "The UN gave about 300,000 in April 2008 as an extrapolation; a CRED study gives about 300,000 (range 180,000 to 460,000), so a fixed 200,000 to 300,000 range understates the uncertainty."},
+    {"id": "G-E06", "severity": "imprecise", "field": "desc",
+     "current": "A customs union of most German states removes internal tariffs under Prussian leadership and prepares the economic ground for German unification.",
+     "suggested": "A customs union of 18 German states under Prussian leadership, without Austria, removes internal tariffs and prepares the economic ground for German unification.",
+     "confidence": "medium",
+     "reason": "Encyclopedia.com and Wikipedia state the Zollverein started on 1 January 1834 with 18 states; Austria stayed out and Hanover, Hamburg and Bremen joined only later, so 'most' overstates it."},
+    {"id": "G-E12", "severity": "imprecise", "field": "desc",
+     "current": "The United States bans the immigration of Chinese labourers, the first US law to exclude a group by nationality; it stays until 1943.",
+     "suggested": "The United States bans the immigration of Chinese labourers, the first major US law to restrict immigration by ethnicity; it stays until 1943.",
+     "confidence": "medium",
+     "reason": "The National Archives and other sources call it the first significant law restricting immigration and the first to bar a group by ethnicity; the 1875 Page Act already targeted Chinese women, so a 'major' qualifier is needed."}
+  ]
+}

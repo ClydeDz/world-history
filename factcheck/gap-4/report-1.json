@@ -1,0 +1,23 @@
+{
+  "chunk": "chunk-1",
+  "checked": 16,
+  "verified": [
+    {"id": "G-H01", "source": "Wimbledon.com (The First Championships), History.com, Guinness World Records"},
+    {"id": "G-H02", "source": "History Today, History.com, EBSCO Research Starters"},
+    {"id": "G-H03", "source": "World Athletics, Guinness World Records, History.com"},
+    {"id": "G-H04", "source": "NFL.com, History.com, AP (via Fox11)"},
+    {"id": "G-H05", "source": "History.com, AP (via Fox Sports), CNN, WTA"},
+    {"id": "G-H06", "source": "Olympics.com, History.com, EBSCO Research Starters"},
+    {"id": "G-H07", "source": "History.com, USA Hockey, AP (via KSL)"},
+    {"id": "G-H08", "source": "ICC (icc-cricket.com), ESPNcricinfo scorecard"},
+    {"id": "G-H09", "source": "UEFA.com, ESPN, FIFA.com"},
+    {"id": "G-H10", "source": "Olympics.com, NPR, Al Jazeera"},
+    {"id": "G-H11", "source": "ESPN, Sky Sports, Irish Times, Olympics.com"},
+    {"id": "G-H12", "source": "Science and Media Museum blog, EBSCO Research Starters, Royal Television Society"},
+    {"id": "G-H13", "source": "History.com, Time, EBSCO Research Starters"},
+    {"id": "G-H14", "source": "Guinness World Records, US State Department FRUS (USIA memo, 650 million), AFP via Phys.org (500 million)"},
+    {"id": "G-H15", "source": "PBS NewsHour, Teachers College Columbia library, EBSCO Research Starters"},
+    {"id": "G-H16", "source": "History Hit, Mental Floss, Den of Geek"}
+  ],
+  "findings": []
+}

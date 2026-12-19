@@ -1,0 +1,33 @@
+{
+  "chunk": "chunk-3",
+  "checked": 39,
+  "findings": [
+    {
+      "id": "G-C16",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "Lakota, Northern Cheyenne and Arapaho warriors defeat the US 7th Cavalry in Montana; Custer and about 268 soldiers die.",
+      "suggested": "Lakota, Northern Cheyenne and Arapaho warriors defeat the US 7th Cavalry in Montana; about 268 soldiers, scouts and civilians die, including Custer.",
+      "confidence": "medium",
+      "reason": "The NPS chronology says the figure of 268 counts 7th Cavalry soldiers, civilians and Indian scouts together, and Custer is one of them. It is not 268 soldiers plus Custer."
+    },
+    {
+      "id": "G-C18",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "Métis and Cree forces led by Louis Riel fight Canadian troops in Saskatchewan; Riel is hanged for treason in November.",
+      "suggested": "Métis forces under Louis Riel and Gabriel Dumont, with some Cree bands, fight Canadian troops in Saskatchewan; Riel is hanged for treason in November.",
+      "confidence": "high",
+      "reason": "The Canadian Encyclopedia and the University of Saskatchewan say Cree bands under Poundmaker and Big Bear acted separately and only joined the Métis cause. Riel did not lead them."
+    },
+    {
+      "id": "G-D24",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "The Derg military committee deposes Emperor Haile Selassie and ends the Ethiopian monarchy.",
+      "suggested": "The Derg military committee deposes Emperor Haile Selassie; it formally abolishes the Ethiopian monarchy in March 1975.",
+      "confidence": "high",
+      "reason": "After the coup, the Derg named Crown Prince Asfaw Wossen as king-designate. It abolished the monarchy only in March 1975 (21 or 27 March, sources differ)."
+    }
+  ]
+}

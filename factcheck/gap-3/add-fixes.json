@@ -1,0 +1,227 @@
+[
+ {
+  "add": "C|~-600||3|Hanging Gardens of Babylon described|Ancient writers credit Nebuchadnezzar II with terraced gardens at Babylon, but archaeology has not confirmed them, and some scholars place them at Nineveh.",
+  "file": "01",
+  "why": "gap-2 round 9 G-F01"
+ },
+ {
+  "add": "C|~-550|-356|3|Temple of Artemis at Ephesus|Funded partly by Croesus of Lydia, the temple at Ephesus rises from about 550 BCE; Herostratus burns it in 356 BCE and it is rebuilt.",
+  "file": "01",
+  "why": "gap-2 round 9 G-F02"
+ },
+ {
+  "add": "C|~-435||3|Phidias completes Statue of Zeus at Olympia|Phidias completes a gold and ivory statue of Zeus for the temple at Olympia; it is lost in late antiquity, possibly in a Constantinople fire.",
+  "file": "01",
+  "why": "gap-2 round 9 G-F03"
+ },
+ {
+  "add": "T|~-353|~1522|3|Mausoleum at Halicarnassus|The tomb of Mausolus, built about 350 BCE, falls into ruin; the Knights of St John reuse its stones, mainly from 1494 to 1522.",
+  "file": "01",
+  "why": "gap-2 round 9 G-F04"
+ },
+ {
+  "add": "T|~-292|~-226|3|Colossus of Rhodes|Chares of Lindos builds a bronze statue of Helios at Rhodes about 292 to 280 BCE; an earthquake topples it about 226 BCE.",
+  "file": "01",
+  "why": "gap-2 round 9 G-F05"
+ },
+ {
+  "add": "T|~-300|~1323|2|Lighthouse of Alexandria|Begun under Ptolemy I and completed under Ptolemy II about 280 BCE, the lighthouse on Pharos stands until 14th-century earthquakes ruin it.",
+  "file": "01",
+  "why": "gap-2 round 9 G-F06"
+ },
+ {
+  "add": "C|~-140||3|Antipater of Sidon lists Seven Wonders|The Greek poet Antipater of Sidon names the Seven Wonders in an epigram, one of the earliest surviving lists of them.",
+  "file": "01",
+  "why": "gap-2 round 9 G-F07"
+ },
+ {
+  "add": "T|1477|1479|3|Citadel of Qaitbay built on Pharos site|Mamluk Sultan Qaitbay builds a fortress at Alexandria on the site of the ruined lighthouse, reusing some of its stone.",
+  "file": "02",
+  "why": "gap-2 round 9 G-F08"
+ },
+ {
+  "add": "C|1914/2/7||2|Chaplin's Tramp first appears on screen|Charlie Chaplin's Tramp character first appears in the Keystone short Kid Auto Races at Venice.",
+  "file": "04",
+  "why": "gap-2 round 9 G-G01"
+ },
+ {
+  "add": "E|1919/2/5||3|United Artists is founded|Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W. Griffith found United Artists so that film artists control their own work.",
+  "file": "04",
+  "why": "gap-2 round 9 G-G02"
+ },
+ {
+  "add": "C|1921||3|Chaplin's The Kid|Chaplin writes, directs and stars in The Kid, his first feature-length film, with the child actor Jackie Coogan.",
+  "file": "04",
+  "why": "gap-2 round 9 G-G03"
+ },
+ {
+  "add": "C|1928/11/18||2|Steamboat Willie premieres|Disney's Steamboat Willie, the first Mickey Mouse cartoon released with synchronised sound, opens at the Colony Theater in New York.",
+  "file": "04",
+  "why": "gap-2 round 9 G-G04"
+ },
+ {
+  "add": "C|1929/5/16||3|The first Academy Awards|The first Academy Awards ceremony takes place at the Hollywood Roosevelt Hotel, and the war film Wings wins the top film award.",
+  "file": "04",
+  "why": "gap-2 round 9 G-G05"
+ },
+ {
+  "add": "C|1936/8/3|1936/8/9|2|Jesse Owens wins four Olympic gold medals|At the Berlin Olympics, the African American athlete Jesse Owens wins gold in the 100 m, 200 m, long jump and 4x100 m relay.",
+  "file": "04",
+  "why": "gap-2 round 9 G-G06"
+ },
+ {
+  "add": "C|1940/10/15||3|Chaplin's The Great Dictator|Chaplin's first full talking picture, a satire of Hitler and Nazism in which he plays a dictator and a Jewish barber, opens in New York.",
+  "file": "04",
+  "why": "gap-2 round 9 G-G07"
+ },
+ {
+  "add": "C|1946/9/20||3|The first Cannes Film Festival|The first Cannes Film Festival opens in France, after the war stopped the planned 1939 festival.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G08"
+ },
+ {
+  "add": "R|1947/4/15||2|Jackie Robinson breaks baseball's colour line|Jackie Robinson plays for the Brooklyn Dodgers and becomes the first Black player in Major League Baseball in the modern era.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G09"
+ },
+ {
+  "add": "C|1951/9||3|Rashomon wins the Golden Lion|Akira Kurosawa's Rashomon wins the top prize at the Venice Film Festival and brings Japanese cinema to international audiences.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G10"
+ },
+ {
+  "add": "C|1958/6/29||2|Brazil and Pelé win the World Cup|Brazil beats Sweden 5-2 in Solna for its first World Cup title, and Pelé, aged 17, scores twice in the final.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G11"
+ },
+ {
+  "add": "C|1959/5/4||3|The first Grammy Awards|The first Grammy Awards, for recordings of 1958, take place in Beverly Hills and New York, and Henry Mancini wins Album of the Year.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G12"
+ },
+ {
+  "add": "C|1960/8/5||3|Mughal-e-Azam is released|K. Asif's Mughal-e-Azam, an epic Hindi film about the Mughal prince Salim and the courtesan Anarkali, is released after a long production.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G13"
+ },
+ {
+  "add": "C|1972/3/14||3|The Godfather premieres|Francis Ford Coppola's The Godfather premieres in New York and becomes the highest-grossing film released up to that time.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G14"
+ },
+ {
+  "add": "R|1972/6/23||3|Title IX is signed into law|US President Nixon signs Title IX, which bans sex discrimination in federally funded education, including school and college sport.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G15"
+ },
+ {
+  "add": "C|1973/7/20||3|Bruce Lee dies|The martial artist and actor Bruce Lee dies in Hong Kong aged 32 from a brain oedema, six days before Enter the Dragon premieres there.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G16"
+ },
+ {
+  "add": "C|1973/8||3|Enter the Dragon opens in the US|Enter the Dragon, starring Bruce Lee, opens in the United States in August after its Hong Kong premiere in July.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G17"
+ },
+ {
+  "add": "C|1974/10/30||3|The Rumble in the Jungle|Muhammad Ali knocks out George Foreman in the eighth round in Kinshasa, Zaire, and regains the world heavyweight boxing title.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G18"
+ },
+ {
+  "add": "C|1975/6/20||3|Jaws opens in cinemas|Steven Spielberg's Jaws opens in hundreds of US cinemas at the same time and is often called the first summer blockbuster.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G19"
+ },
+ {
+  "add": "C|1980/4/18||3|Bob Marley plays at Zimbabwe's independence|Bob Marley and the Wailers perform at Rufaro Stadium in Salisbury, now Harare, as Zimbabwe becomes independent at midnight.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G20"
+ },
+ {
+  "add": "C|1980/5/22||3|Pac-Man is released|Namco releases the arcade game Pac-Man in Japan, and it becomes one of the most successful arcade games of all time.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G21"
+ },
+ {
+  "add": "C|1982/11/30||2|Michael Jackson's Thriller|Michael Jackson releases Thriller, which Guinness World Records lists as the best-selling album, with an estimated 67 million or more copies sold.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G22"
+ },
+ {
+  "add": "C|1983/3/25||3|Michael Jackson's first stage moonwalk|At the taping of the Motown 25 television special, Michael Jackson first performs the moonwalk on stage, and NBC broadcasts it on 16 May.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G23"
+ },
+ {
+  "add": "C|1985/9/13||3|Super Mario Bros is released|Nintendo releases Super Mario Bros for the Famicom in Japan, and it becomes one of the best-selling video games of its era.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G24"
+ },
+ {
+  "add": "C|1992||3|Living in Bondage and the rise of Nollywood|The Nigerian home-video film Living in Bondage becomes a hit and is widely credited with starting the Nollywood video-film boom.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G25"
+ },
+ {
+  "add": "T|1994/12/3||3|Sony launches the PlayStation|Sony releases the PlayStation games console in Japan, and it later becomes the first console to sell more than 100 million units.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G26"
+ },
+ {
+  "add": "C|1995/6/24||3|Mandela at the Rugby World Cup final|After South Africa wins the Rugby World Cup in Johannesburg, President Mandela, in a Springbok jersey, gives the trophy to captain Francois Pienaar.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G27"
+ },
+ {
+  "add": "C|2000/2/23||3|Jennifer Lopez's green Versace dress|Jennifer Lopez wears a green Versace dress at the Grammy Awards, and according to Google it becomes its most popular search query to that date.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G28"
+ },
+ {
+  "add": "T|2001/7||3|Google launches Image Search|Google launches Image Search, and according to Eric Schmidt, demand for pictures of Jennifer Lopez's Grammy dress led to its creation.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G29"
+ },
+ {
+  "add": "C|2003/3/23||3|Spirited Away wins an Oscar|Hayao Miyazaki's Spirited Away wins the Academy Award for Best Animated Feature, the first anime film to win an Oscar.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G30"
+ },
+ {
+  "add": "T|2007/1||2|Netflix begins online streaming|Netflix starts its Watch Now streaming service in the United States, which begins its change from DVD rental to streaming.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G31"
+ },
+ {
+  "add": "T|2008/10/7||3|Spotify launches|The Swedish music streaming service Spotify launches in Sweden and several other European countries, with paid subscriptions open to all and free accounts by invitation.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G32"
+ },
+ {
+  "add": "C|2009/6/25||3|Michael Jackson dies|Michael Jackson dies in Los Angeles aged 50 from acute propofol intoxication, and his doctor is later convicted of involuntary manslaughter.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G33"
+ },
+ {
+  "add": "C|2009/8/16||3|Usain Bolt runs 100 m in 9.58 seconds|At the World Championships in Berlin, Jamaica's Usain Bolt sets a 100 m world record of 9.58 seconds.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G34"
+ },
+ {
+  "add": "C|2011/11/18||3|Minecraft is fully released|Mojang releases the full version of Minecraft, which later becomes the best-selling video game of all time.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G35"
+ },
+ {
+  "add": "C|2018/5/27||3|BTS top the Billboard 200|BTS's Love Yourself: Tear becomes the first K-pop album to reach number one on the US Billboard 200 album chart.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G36"
+ },
+ {
+  "add": "T|2018/8/2||3|Musical.ly merges into TikTok|ByteDance merges Musical.ly into TikTok, the international version of Douyin, its short-video app launched in China in 2016.",
+  "file": "05",
+  "why": "gap-2 round 9 G-G37"
+ }
+]

@@ -1,0 +1,32 @@
+{
+  "chunk": "chunk-2",
+  "checked": 16,
+  "verified": [
+    {"id": "G-H17", "source": "BroadwayWorld (HBO press release), EBSCO Research Starters"},
+    {"id": "G-H18", "source": "Variety, The Korea Times (Netflix figures)"},
+    {"id": "G-H19", "source": "Grammy.com, Billboard, MusicBrainz"},
+    {"id": "G-H21", "source": "NobelPrize.org prize announcement, NPR, Guinness World Records"},
+    {"id": "G-H22", "source": "Pollstar via NBC News, CBS News, Fortune; AP via Star-Advertiser (opening night 17 March 2023, Glendale)"},
+    {"id": "G-H23", "source": "Anime News Network encyclopedia, Google Arts & Culture (Tezuka exhibit), Guinness World Records"},
+    {"id": "G-H24", "source": "Deccan Chronicle, Gulf News, Khaleej Times"},
+    {"id": "G-H25", "source": "Al Jazeera, Yash Raj Films, Dawn"},
+    {"id": "G-H26", "source": "Guinness World Records, ABC News, Screen Daily"},
+    {"id": "G-H27", "source": "ABC News, Box Office Mojo, Guinness World Records"},
+    {"id": "G-H28", "source": "Rotten Tomatoes, NPR, PBS NewsHour"},
+    {"id": "G-H29", "source": "Google Arts & Culture (Evolution of Space Invaders), Den of Geek, arcade-history.com"},
+    {"id": "G-H30", "source": "Scientific American, MoneyWeek, EBSCO Research Starters"},
+    {"id": "G-H31", "source": "Nintendo UK interview, Giant Bomb, Zelda Wiki"},
+    {"id": "G-H32", "source": "Bulbapedia, Nintendo/Game Freak release data via Wikipedia"}
+  ],
+  "findings": [
+    {
+      "id": "G-H20",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "Shawn Fanning starts Napster, a peer-to-peer service that lets millions of users share music files and brings legal action from the music industry.",
+      "suggested": "Shawn Fanning and Sean Parker launch Napster, a peer-to-peer service that lets millions of users share music files and brings legal action from the music industry.",
+      "confidence": "medium",
+      "reason": "EBSCO Research Starters and the History of Information site confirm a 1 June 1999 launch, but sources credit Shawn Fanning and Sean Parker as co-founders. The RIAA lawsuit follows in December 1999."
+    }
+  ]
+}

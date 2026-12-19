@@ -1,0 +1,32 @@
+C|1877/7/9|1877/7/19|3|First Wimbledon Championships|The All England Club holds its first lawn tennis championship in London, and Spencer Gore wins the final on 19 July.
+C|1903/7/1|1903/7/19|3|First Tour de France|The newspaper L'Auto starts a six-stage race of about 2,428 km around France, and Maurice Garin wins it.
+C|1954/5/6||2|Bannister runs the first sub-four-minute mile|At Iffley Road in Oxford, Roger Bannister runs a mile in 3 minutes 59.4 seconds, the first time under four minutes.
+C|1967/1/15||2|First Super Bowl|The Green Bay Packers beat the Kansas City Chiefs 35-10 in Los Angeles in the first AFL-NFL championship game.
+R|1973/9/20||2|Battle of the Sexes tennis match|Billie Jean King beats Bobby Riggs in straight sets at the Houston Astrodome before a crowd of about 30,000 and a large television audience.
+C|1976/7/18||3|Comaneci scores a perfect 10|At the Montreal Olympics, 14-year-old Nadia Comaneci receives the first perfect 10 in Olympic gymnastics, on the uneven bars.
+C|1980/2/22||3|Miracle on Ice|At the Lake Placid Winter Olympics, a United States team of amateur players beats the favoured Soviet Union 4-3 in ice hockey.
+C|1983/6/25||3|India wins the Cricket World Cup|India, captained by Kapil Dev, beats the West Indies by 43 runs at Lord's to win its first Cricket World Cup.
+C|1986/6/22||3|Maradona's two goals against England|In a World Cup quarter-final in Mexico City, Diego Maradona scores a handball goal and then a solo goal as Argentina beats England 2-1.
+C|2008/8||3|Phelps wins eight gold medals in Beijing|Michael Phelps wins eight swimming gold medals at the Beijing Olympics, which passes the record of seven at one Games set by Mark Spitz.
+C|2022/12/18||3|Argentina and Messi win the World Cup|Argentina beats France on penalties after a 3-3 draw in Lusail, Qatar, and Lionel Messi wins his first World Cup.
+T|1936/11/2||2|BBC starts regular high-definition television|The BBC starts a regular public television service from Alexandra Palace in London, often called the first regular high-definition service.
+C|1951/10/15||3|I Love Lucy premieres|The CBS comedy series starring Lucille Ball and Desi Arnaz starts, and it becomes the most watched US show for four seasons.
+C|1969/7/20||2|World watches the Moon landing on television|An estimated 500 to 650 million people watch the Apollo 11 moonwalk live on television, one of the largest audiences of the time.
+C|1969/11/10||3|Sesame Street premieres|The educational children's series from the Children's Television Workshop starts on US public television and is later shown in many countries.
+C|1989/12/17||3|The Simpsons premieres as a series|Fox broadcasts the first full episode of the animated series The Simpsons, created by Matt Groening, which becomes a long-running US show.
+C|2011/4/17||3|Game of Thrones premieres|HBO broadcasts the first episode of Game of Thrones, a fantasy drama series based on the novels of George R. R. Martin.
+C|2021/9/17||3|Squid Game launches on Netflix|The South Korean series by Hwang Dong-hyuk starts on Netflix and records 1.65 billion viewing hours in its first 28 days.
+C|1991/9/24||3|Nirvana releases Nevermind|The US band Nirvana releases its album Nevermind on DGC Records, and it brings grunge and alternative rock to a mass audience.
+T|1999/6||3|Napster launches|Shawn Fanning starts Napster, a peer-to-peer service that lets millions of users share music files and brings legal action from the music industry.
+C|2016/10/13||3|Bob Dylan wins the Nobel Prize in Literature|The Swedish Academy gives the prize to Bob Dylan for new poetic expressions within the American song tradition, the first award to a songwriter.
+C|2023/3/17||3|Taylor Swift's Eras Tour|Taylor Swift starts the tour, and by December 2023 it becomes the first concert tour to earn more than one billion US dollars.
+C|1963/1/1||3|Astro Boy starts on Japanese television|Fuji TV broadcasts Astro Boy by Osamu Tezuka, often called the first Japanese TV anime series with a weekly continuing format.
+C|1975/8/15||3|Sholay opens in India|The Hindi action film by Ramesh Sippy opens slowly, then becomes one of the most successful and most quoted films in Indian cinema.
+C|1995/10/20||3|Dilwale Dulhania Le Jayenge opens|The Hindi romance film starring Shah Rukh Khan and Kajol opens, and it plays daily at Mumbai's Maratha Mandir cinema for decades.
+C|2004/2/29||3|Return of the King wins 11 Oscars|The final Lord of the Rings film by Peter Jackson wins all 11 of its nominations, which equals the record of Ben-Hur and Titanic.
+C|2009/12/18||3|Avatar opens|The 3D science-fiction film by James Cameron opens, and in January 2010 it passes Titanic as the highest-grossing film worldwide.
+C|2023/7/21||3|Barbie and Oppenheimer open together|The two films open on the same day, and the Barbenheimer trend helps them earn about 235 million US dollars in their first US weekend.
+C|1978||3|Space Invaders is released|Taito in Japan releases the arcade game Space Invaders by Tomohiro Nishikado, which helps start the golden age of arcade video games.
+C|1984/6||3|Tetris is created|Alexey Pajitnov, a Soviet computer scientist in Moscow, creates the puzzle game Tetris, which later becomes one of the best-selling video games.
+C|1986/2/21||3|The Legend of Zelda is released|Nintendo releases The Legend of Zelda in Japan for the Famicom Disk System, an adventure game designed by Shigeru Miyamoto and Takashi Tezuka.
+C|1996/2/27||3|Pokemon launches in Japan|Game Freak and Nintendo release Pocket Monsters Red and Green for the Game Boy, which starts the Pokemon media franchise.

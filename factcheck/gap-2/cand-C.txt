@@ -1,0 +1,26 @@
+P|~-500||3|Monte Albán is founded|The Zapotec build a hilltop city in the Oaxaca Valley of Mexico that stays a regional capital for over a thousand years.
+P|~600|~1000|3|Tiwanaku dominates the Lake Titicaca basin|From its capital near Lake Titicaca, the Tiwanaku state extends its influence into parts of modern Peru, Chile and Argentina.
+T|~850|~1150|3|Chaco Canyon great houses|Ancestral Puebloans build multistorey great houses such as Pueblo Bonito in New Mexico, linked by roads to over 150 regional sites.
+P|~1450||2|Haudenosaunee (Iroquois) Confederacy forms|Five nations unite under the Great Law of Peace; most scholars date this to the 15th century, some to 1142.
+R|1542/11/20||3|Spain issues the New Laws of the Indies|Charles V issues laws to limit the forced labour of Indigenous people under the encomienda system in Spanish America.
+D|1545|1548|3|Cocoliztli epidemic in New Spain|An epidemic kills an estimated 5 to 15 million people in Mexico; historians still debate its cause and its toll.
+P|1572/9/24||3|Túpac Amaru, the last Inca ruler, is executed|Spanish authorities execute Túpac Amaru in Cusco and end the independent Neo-Inca state of Vilcabamba.
+C|~1577||3|The Florentine Codex is completed|The friar Bernardino de Sahagún and Nahua scholars complete a 12-book record of Aztec life in Nahuatl and Spanish.
+E|1670/5/2||3|Hudson's Bay Company is chartered|An English royal charter gives the company trade rights over the Hudson Bay drainage basin, a base of the North American fur trade.
+W|1675/6/20|1676/8/12|3|King Philip's War|New England colonists fight Native peoples led by the Wampanoag leader Metacom; thousands die on both sides.
+P|1821/9/27||2|Mexico wins independence from Spain|The Army of the Three Guarantees enters Mexico City and ends eleven years of war for independence from Spain.
+P|1830/5/28||3|US Indian Removal Act|The act lets the US president negotiate the removal of Native nations in the southeast to lands west of the Mississippi.
+W|1838|1839|2|The Trail of Tears|The US Army forces more than 15,000 Cherokee west; an estimated 4,000 die from disease, exposure and hunger.
+W|1864/11/29||3|Sand Creek massacre|US volunteer soldiers attack a Cheyenne and Arapaho camp in Colorado and kill an estimated 150 to 230 people, mostly women, children and elderly.
+P|1876/4/12||3|Canada passes the Indian Act|The act gives the federal government wide control over First Nations status, land, government and culture.
+W|1876/6/25||3|Battle of the Little Bighorn|Lakota, Northern Cheyenne and Arapaho warriors defeat the US 7th Cavalry in Montana; Custer and about 268 soldiers die.
+P|1883|1996|2|Canada's residential school system|Canada expands state-funded, church-run schools; about 150,000 Indigenous children attend before the last federally run school closes in 1996.
+W|1885/3/26|1885/7|3|North-West Resistance|Métis and Cree forces led by Louis Riel fight Canadian troops in Saskatchewan; Riel is hanged for treason in November.
+W|1890/12/29||3|Wounded Knee massacre|US 7th Cavalry soldiers kill an estimated 250 to 300 Lakota, many of them women and children, at Wounded Knee Creek.
+R|1924/6/2||3|US Indian Citizenship Act|The act grants US citizenship to all Native Americans born in the country, though some states bar them from voting for decades.
+E|1938/3/18||3|Mexico nationalises its oil industry|President Lázaro Cárdenas expropriates foreign oil companies, and the state company Pemex is created later that year.
+R|1969/11/20|1971/6/11|3|Occupation of Alcatraz|The group Indians of All Tribes occupies Alcatraz Island for 19 months and draws national attention to Native rights.
+R|1994/1/1||3|Zapatista uprising in Chiapas|The Zapatista Army of National Liberation, mostly Indigenous Maya, rises in Chiapas, Mexico, on the day NAFTA comes into force.
+P|2006/1/22||3|Evo Morales becomes president of Bolivia|Morales, an Aymara former leader of coca growers, takes office and is widely described as Bolivia's first Indigenous president.
+R|2015/12/15||3|Canada's Truth and Reconciliation report|The final report records at least 3,200 child deaths in residential schools and describes the system as cultural genocide.
+R|2016/4|2017/2/23|3|Standing Rock pipeline protests|The Standing Rock Sioux and supporters camp in North Dakota to oppose the Dakota Access Pipeline until authorities clear the camp.

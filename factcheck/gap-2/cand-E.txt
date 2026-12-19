@@ -1,0 +1,33 @@
+C|~1374||3|Noh theatre gains shogunal patronage|Shogun Ashikaga Yoshimitsu sees Kan'ami and his son Zeami perform in Kyoto and becomes their patron, which helps Noh develop as a classical art.
+C|~1603||3|Okuni begins kabuki in Kyoto|Izumo no Okuni and her troupe perform dances on the Kamo River bed in Kyoto, which is the usual origin given for kabuki theatre.
+E|1609/1/31||3|The Bank of Amsterdam is founded|The city of Amsterdam sets up the Wisselbank to give merchants a stable money of account and to settle payments between accounts.
+E|1792/5/17||3|The Buttonwood Agreement|Twenty-four New York brokers sign an agreement on trading rules and commissions, the origin of the New York Stock Exchange.
+C|1813/1/28||3|Jane Austen's Pride and Prejudice|Jane Austen's novel of manners about Elizabeth Bennet and Mr Darcy is published anonymously in London.
+E|1834/1/1||3|The German Zollverein begins|A customs union of most German states removes internal tariffs under Prussian leadership and prepares the economic ground for German unification.
+C|1836/3/31|1837/11|3|Dickens's The Pickwick Papers|Charles Dickens's first novel appears in monthly parts and its success makes serial publication of novels popular in Britain.
+E|1844/12/21||3|The Rochdale Pioneers open their store|A society of Rochdale weavers and tradesmen opens a shop on Toad Lane, and its principles become the model for consumer cooperatives.
+R|1863/2/17||2|The Red Cross movement begins|Henri Dunant and four other citizens of Geneva form a committee to aid wounded soldiers, which becomes the International Committee of the Red Cross.
+P|1864/8/22||3|The first Geneva Convention|Twelve states sign a treaty in Geneva that protects wounded soldiers and medical staff in war and adopts the red cross emblem.
+R|1872/3/1||3|Yellowstone, the first national park|The United States Congress sets aside Yellowstone as a public park, generally considered the first national park in the world.
+P|1882/5/6||3|The Chinese Exclusion Act|The United States bans the immigration of Chinese labourers, the first US law to exclude a group by nationality; it stays until 1943.
+P|1892/1/1|1954/11/12|3|Ellis Island opens|The US immigration station in New York Harbor opens, and about 12 million immigrants pass through it before it closes in 1954.
+R|1906/7/20||3|Finnish women get the vote|Finland's Parliament Act gives women the right to vote and to stand for election, and 19 women enter parliament in 1907.
+R|1910|1970|3|The Great Migration in the United States|About six million African Americans move from the rural South to cities in the North, Midwest and West.
+C|1911/10||3|The first Hollywood film studio|The Nestor Film Company opens the first film studio in Hollywood, at Sunset Boulevard and Gower Street in Los Angeles.
+E|1919||3|The International Labour Organization|The Treaty of Versailles creates the ILO to set international standards for working conditions and labour rights.
+E|1930/6/17||3|The Smoot-Hawley Tariff Act|The United States raises tariffs on many imports, and trade partners retaliate as world trade falls in the Great Depression.
+C|1937/12/21||3|Snow White and the Seven Dwarfs|Walt Disney's film premieres in Los Angeles as the first full-length cel-animated feature film from a US studio.
+P|1945/11/20|1946/10/1|2|The Nuremberg trials|An international military tribunal tries leading Nazi officials for war crimes, crimes against humanity and crimes against peace, and sentences twelve to death.
+W|1948|1949|2|The 1948 Palestinian exodus|An estimated 700,000 to 750,000 Palestinian Arabs flee or are expelled during the war of 1948, an event Palestinians call the Nakba.
+P|1949/8/12||3|The four Geneva Conventions|States adopt four Geneva Conventions that protect wounded soldiers, shipwrecked sailors, prisoners of war and civilians in armed conflict.
+P|1951/7/28||2|The Refugee Convention|A UN conference adopts the Convention Relating to the Status of Refugees, which defines a refugee and forbids return to persecution.
+R|1973||3|The Chipko movement|Villagers in the Chamoli district of northern India hug trees to stop commercial logging, in a well-known nonviolent forest protest.
+R|1977||3|The Green Belt Movement|Wangari Maathai starts a movement in Kenya where women's groups plant trees to fight deforestation and soil erosion.
+R|1979/12/18||3|CEDAW is adopted|The UN General Assembly adopts the Convention on the Elimination of All Forms of Discrimination against Women.
+E|1985/9/22||3|The Plaza Accord|Five major economies agree in New York to act together to lower the value of the US dollar against other currencies.
+P|1992/6/3|1992/6/14|3|The Rio Earth Summit|The UN Conference on Environment and Development in Rio de Janeiro opens the climate change and biological diversity conventions for signature.
+P|1997/12/11||3|The Kyoto Protocol|Countries adopt a protocol in Kyoto that sets binding greenhouse gas emission targets for industrialised nations; it comes into force in 2005.
+R|2007/9/13||3|UN Declaration on Indigenous Peoples' Rights|The UN General Assembly adopts the Declaration on the Rights of Indigenous Peoples by 144 votes to 4.
+P|2015|2016|3|The European migrant crisis|More than one million refugees and migrants reach Europe by sea in 2015, mostly from Syria, Afghanistan and Iraq.
+R|2015/6/26||3|Obergefell v. Hodges|The US Supreme Court rules that the Constitution guarantees same-sex couples the right to marry in all states.
+R|2018/9/6||3|India decriminalises homosexuality|India's Supreme Court strikes down the part of Section 377 that made consensual sex between adults of the same sex a crime.

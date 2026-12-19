@@ -1,0 +1,42 @@
+{
+  "chunk": "chunk-2",
+  "checked": 22,
+  "verified": [
+    {"id": "G-G18", "source": "HISTORY.com; BoxRec; Ohio State University Origins"},
+    {"id": "G-G19", "source": "Box Office Mojo (409 theaters); Guinness World Records (first summer blockbuster)"},
+    {"id": "G-G20", "source": "Al Jazeera; Mail & Guardian; Quartz"},
+    {"id": "G-G21", "source": "MoneyWeek; Fox News; Famitsu (Guinness most successful coin-operated game)"},
+    {"id": "G-G22", "source": "Guinness World Records (released 30 November 1982, in excess of 67 million copies)"},
+    {"id": "G-G23", "source": "Rolling Stone; michaeljackson.com; AV Club (taped 25 March 1983, NBC broadcast 16 May 1983)"},
+    {"id": "G-G24", "source": "Nintendo Life; CBS News; Super Mario Wiki release data"},
+    {"id": "G-G25", "source": "Pulse; The Guardian Nigeria; Culture Trip"},
+    {"id": "G-G26", "source": "Sony Interactive Entertainment press release 2004 and company timeline; HISTORY.com"},
+    {"id": "G-G27", "source": "World Rugby; Irish Times; HISTORY.com"},
+    {"id": "G-G28", "source": "Eric Schmidt, Project Syndicate, 'The Tinkerer's Apprentice' (2015): 'the most popular search query we had ever seen'; GRAMMY.com"},
+    {"id": "G-G29", "source": "Google blog (Google Images launched July 2001); Eric Schmidt, Project Syndicate (2015)"},
+    {"id": "G-G30", "source": "Guinness World Records (first anime film to win an Oscar); Anime News Network; Japan Times"},
+    {"id": "G-G31", "source": "Netflix press release, 16 January 2007; TechCrunch"},
+    {"id": "G-G33", "source": "NPR; Billboard; Al Jazeera (conviction 7 November 2011); LA County Coroner finding via AP reports"},
+    {"id": "G-G34", "source": "World Athletics; Guinness World Records"},
+    {"id": "G-G35", "source": "Guinness World Records (best-selling videogame, 350 million); PC Gamer"},
+    {"id": "G-G36", "source": "Billboard; Rolling Stone; Korea.net (announced 27 May 2018, chart dated 2 June 2018)"},
+    {"id": "G-G37", "source": "TechCrunch 2 August 2018; Hollywood Reporter; History of Information (Douyin September 2016)"}
+  ],
+  "findings": [
+    {"id": "G-G16", "severity": "error", "field": "desc",
+     "current": "The martial artist and actor Bruce Lee dies in Hong Kong aged 32 from a brain oedema, weeks before Enter the Dragon opens.",
+     "suggested": "The martial artist and actor Bruce Lee dies in Hong Kong aged 32 from a brain oedema, six days before Enter the Dragon premieres there.",
+     "confidence": "high",
+     "reason": "Newsweek and TIME say Lee died about six days (a week) before the film's release, and IMDb and TMDB list the Hong Kong premiere as 26 July 1973; 'weeks before' is wrong for the first opening."},
+    {"id": "G-G17", "severity": "imprecise", "field": "desc",
+     "current": "Enter the Dragon, a Warner Bros and Golden Harvest film starring Bruce Lee, is released and spreads the martial arts film boom worldwide.",
+     "suggested": "Enter the Dragon, a Warner Bros and Golden Harvest film starring Bruce Lee, opens in the United States after its Hong Kong premiere in July.",
+     "confidence": "medium",
+     "reason": "IMDb and TMDB list a Hong Kong premiere on 26 July 1973; the AFI Catalog gives a New York opening on 17 August 1973 and IMDb Pro a US release on 19 August, so August is only the US release."},
+    {"id": "G-G32", "severity": "imprecise", "field": "desc",
+     "current": "The Swedish music streaming service Spotify opens to the public in Sweden and several other European countries.",
+     "suggested": "The Swedish music streaming service Spotify launches in Sweden and several other European countries, with paid subscriptions open to all and free accounts by invitation.",
+     "confidence": "medium",
+     "reason": "The Local and TheNextWeb report that the 7 October 2008 launch opened paid subscriptions to everyone but kept free accounts invitation-only; open free registration began in the UK only on 10 February 2009."}
+  ]
+}

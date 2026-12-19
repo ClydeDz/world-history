@@ -1,0 +1,21 @@
+{
+  "chunk": "chunk-2",
+  "checked": 36,
+  "findings": [
+    {"id": "G-B06", "severity": "imprecise", "field": "desc",
+     "current": "Ceylon became an independent dominion within the Commonwealth after almost 150 years of British rule; it took the name Sri Lanka in 1972.",
+     "suggested": "Ceylon became an independent dominion within the Commonwealth after about 150 years of British rule; it took the name Sri Lanka in 1972.",
+     "confidence": "medium",
+     "reason": "British rule of coastal Ceylon began in 1796 (Dutch capitulation, 16 Feb 1796), so it lasted about 152 years, not almost 150; sources (Wikipedia British Ceylon, EBSCO) say 150 years."},
+    {"id": "G-B16", "severity": "imprecise", "field": "desc",
+     "current": "Raden Wijaya founded Majapahit in eastern Java, and it became the largest of the Hindu-Buddhist empires of the Indonesian archipelago.",
+     "suggested": "Raden Wijaya founded Majapahit in eastern Java; at its height it claimed tributaries from Sumatra to New Guinea, though the extent of its real control is debated.",
+     "confidence": "low",
+     "reason": "The 1365 Nagarakretagama lists 98 tributaries, but historians debate how much real control this meant, so a flat 'largest' claim needs a qualifier (Wikipedia Majapahit)."},
+    {"id": "G-C10", "severity": "imprecise", "field": "end",
+     "current": "1676/8/12",
+     "suggested": "1678/4/12",
+     "confidence": "medium",
+     "reason": "12 Aug 1676 is the death of Metacom, which effectively ended the war in southern New England, but fighting continued in the north until the Treaty of Casco, 12 Apr 1678 (History.com, World History Encyclopedia). Alternatively keep 1676 and say the main war ended with Metacom's death."}
+  ]
+}

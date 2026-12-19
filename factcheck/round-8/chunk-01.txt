@@ -1,0 +1,18 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+01:229 | NEW R7 | Culture & Arts | ~-2600 | c. 2,600 BCE | Royal Cemetery of Ur | Burials at Ur in Sumer hold gold, lyres and jewellery, and some royal tombs contain dozens of attendants buried with the dead.
+01:232 | NEW R7 | Science & Discovery | ~-1550 | c. 1,550 BCE | The Rhind Mathematical Papyrus | The Egyptian scribe Ahmes copies a papyrus of mathematical problems covering fractions, areas, volumes and simple equations.
+01:233 | NEW R7 | Exploration & Geography | ~-1470 | c. 1,470 BCE | Hatshepsut's expedition to Punt | Ships sent by Queen Hatshepsut sail the Red Sea to Punt and return with incense trees, ebony and other goods.
+01:234 | NEW R7 | Culture & Arts | ~-1450 | c. 1,450 BCE | Linear B script | Mycenaean Greeks adapt Minoan writing as Linear B, the earliest known written form of Greek, used mainly for palace records.
+01:235 | NEW R7 | Culture & Arts | ~-1250 | c. 1,250 BCE | Shang oracle bone inscriptions | Shang diviners carve questions on bones and turtle shells, the earliest large body of Chinese writing.
+01:256 | NEW R7 | Politics & Empires | ~-500 | c. 500 BCE | Monte Albán is founded | The Zapotec build a hilltop city in the Oaxaca Valley of Mexico that stays a regional capital for over a thousand years.
+01:253 | NEW R7 | Politics & Empires | ~-377 to 1017 | c. 377 BCE – 1017 | Anuradhapura Kingdom in Sri Lanka | Anuradhapura, founded by tradition in the 4th century BCE, serves as the main Sri Lankan capital until Chola invasions end its rule around 1017.
+01:254 | NEW R7 | Religion & Philosophy | ~-247 | c. 247 BCE | Buddhism reaches Sri Lanka | By tradition, the monk Mahinda, son of Ashoka, converts King Devanampiya Tissa, and Theravada Buddhism becomes the main religion of the island.
+01:237 | NEW R7 | Culture & Arts | ~8 | c. 8 CE | Ovid's Metamorphoses | The Roman poet Ovid completes the Metamorphoses, a long poem of Greek and Roman myths of transformation, about the time of his exile.
+01:239 | NEW R7 | Revolutions & Reform | 40 to 43 | 40 – 43 CE | Trưng sisters' revolt | The sisters Trưng Trắc and Trưng Nhị lead a revolt against Han rule in northern Vietnam until Han forces defeat them.
+01:242 | NEW R7 | Wars & Conflicts | 132 to 136 | 132 – 136 CE | Bar Kokhba revolt | A Jewish revolt in Judea led by Simon bar Kokhba ends in Roman victory, heavy losses and the expulsion of Jews from Jerusalem.
+01:244 | NEW R7 | Revolutions & Reform | 184 to 205 | 184 – 205 CE | Yellow Turban Rebellion | A peasant uprising led by the Daoist Zhang Jue spreads across Han China and greatly weakens the dynasty.
+01:245 | NEW R7 | Revolutions & Reform | 212 | 212 CE | Roman citizenship for all free men | The Constitutio Antoniniana of Emperor Caracalla gives Roman citizenship to almost all free inhabitants of the empire.
+01:246 | NEW R7 | Disasters & Pandemics | 249 to 262 | 249 – 262 CE | Plague of Cyprian | An epidemic of unknown cause spreads across the Roman Empire and kills large numbers of people during the Crisis of the Third Century.
+01:248 | NEW R7 | Economy & Trade | 301 | 301 CE | Diocletian's Edict on Maximum Prices | Emperor Diocletian fixes maximum prices and wages across the Roman Empire to stop inflation, but the edict largely fails.
+01:251 | NEW R7 | Politics & Empires | 378 | 378 CE | Teotihuacan intervention at Tikal | The warlord Siyaj K'ak', linked to Teotihuacan, arrives at Tikal on the day its king dies, and a new dynasty follows.
+01:252 | NEW R7 | Exploration & Geography | 399 to 412 | 399 – 412 CE | Faxian's journey to India | The Chinese monk Faxian travels overland to India for Buddhist texts and returns by sea, then writes an account of his journey.

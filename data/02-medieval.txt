@@ -166,3 +166,34 @@ F|~800||2|Adi Shankara and Advaita Vedanta|Shankara's philosophy of non-duality 
 F|1095||3|Al-Ghazali's Incoherence of the Philosophers|Al-Ghazali attacks the Aristotelian philosophers of Islam, and his later work brings Sufism into mainstream Sunni thought.
 F|~1175||2|Zhu Xi's Neo-Confucianism|His synthesis of Confucian thought becomes the state orthodoxy of China, and shapes Korea and Japan.
 F|1190||3|Maimonides's Guide for the Perplexed|Maimonides joins Aristotelian philosophy with Jewish faith.
+R|~605||2|Imperial examinations begin in China|The Sui dynasty begins selecting officials by written examination, a system that lasts in China until 1905.
+P|652||3|Baqt treaty between Egypt and Makuria|After the Arab siege of Dongola fails, Arab Egypt and Christian Makuria agree a treaty of trade and peace that lasts for several centuries.
+P|668||2|Silla unifies Korea|Silla, allied with Tang China, defeats Baekje and Goguryeo, then expels Tang forces by 676 and rules most of the peninsula.
+C|683||3|Tomb of Pakal at Palenque|The Maya king K'inich Janaab Pakal dies and is buried in the Temple of the Inscriptions with a carved sarcophagus and jade mask.
+C|731||3|Bede's Ecclesiastical History|The monk Bede completes his Ecclesiastical History of the English People, a main source for early English history.
+E|~810||3|Flying money in Tang China|Tang merchants and officials use paper certificates called flying money to transfer funds without moving heavy coins.
+R|869|883|3|Zanj Rebellion|Enslaved East African workers and others revolt in southern Iraq against the Abbasid Caliphate, and the war kills many thousands.
+D|869||3|Jōgan earthquake and tsunami|A large earthquake off northeast Japan causes a tsunami that floods the Sendai plain far inland.
+X|921|922|3|Ibn Fadlan's journey to the Volga|The Abbasid envoy Ibn Fadlan travels to the Volga Bulgars and writes an account of the peoples he meets, including the Rus.
+S|964||3|Al-Sufi's Book of Fixed Stars|The Persian astronomer al-Sufi publishes a star catalogue that includes the earliest recorded description of the Andromeda Galaxy.
+X|~985||3|Erik the Red settles Greenland|Erik the Red leads Norse settlers from Iceland to southwest Greenland, and according to the sagas 14 of 25 ships arrive.
+C|~477|495|3|Sigiriya rock fortress|King Kashyapa I builds a palace and capital on top of the Sigiriya rock, with gardens, frescoes and a lion gateway.
+W|1219|1221|2|Mongol conquest of the Khwarazmian Empire|Genghis Khan's armies destroy the Khwarazmian Empire and sack Bukhara and Samarkand in 1220, with very heavy loss of life.
+P|939||3|Vietnam gains independence from China|After Ngô Quyền defeats a Southern Han fleet at the Bạch Đằng River in 938, he becomes king of an independent Vietnamese state.
+P|1293|~1527|3|Majapahit Empire|Raden Wijaya founds Majapahit in eastern Java; at its height it claims tributaries from Sumatra to New Guinea, but its real control is debated.
+P|1351|1767|3|Ayutthaya Kingdom|King Ramathibodi I founds Ayutthaya, which rules much of present-day Thailand until Burmese forces destroy the city in 1767.
+P|~600|~1000|3|Tiwanaku dominates the Lake Titicaca basin|From its capital near Lake Titicaca, the Tiwanaku state extends its influence into parts of modern Peru, Chile and Argentina.
+T|~850|~1150|3|Chaco Canyon great houses|Ancestral Puebloans build multistorey great houses such as Pueblo Bonito in New Mexico, linked by roads to over 150 regional sites.
+P|~1450||2|Haudenosaunee (Iroquois) Confederacy forms|Five nations unite under the Great Law of Peace; most scholars date this to the 15th century, some to 1142.
+F|~815||3|Al-Shafi'i's Risala on Islamic law|Al-Shafi'i writes the Risala, the oldest surviving Arabic work on the principles of Islamic jurisprudence; he dies in 820.
+C|970||3|Al-Azhar Mosque is founded in Cairo|The Fatimids begin the al-Azhar Mosque in their new city of Cairo; it later grows into a major centre of Islamic learning.
+S|~1000||3|Al-Zahrawi's encyclopedia of surgery|In Córdoba, al-Zahrawi completes the Kitab al-Tasrif, a 30-part medical work whose surgery volume illustrates over 200 instruments.
+C|1010||3|Ferdowsi completes the Shahnameh|The Persian poet Ferdowsi completes the Shahnameh, an epic of about 50,000 couplets on the history and legends of Iran.
+P|~1070||3|The Almoravids found Marrakesh|The Almoravid dynasty founds Marrakesh as its capital and goes on to rule Morocco, western North Africa and al-Andalus.
+X|1154||3|Al-Idrisi's world map for Roger II|At the Norman court in Sicily, al-Idrisi completes a world geography and map, the Tabula Rogeriana, for King Roger II.
+F|~1180||2|Averroes's Incoherence of the Incoherence|Ibn Rushd (Averroes) defends Aristotelian philosophy against al-Ghazali; his Aristotle commentaries later shape European scholasticism.
+P|1250||2|The Mamluk Sultanate in Egypt|Mamluk soldiers take power in Egypt and found a sultanate that rules Egypt and Syria until the Ottoman conquest.
+P|1270||3|Solomonic dynasty takes the Ethiopian throne|Yekuno Amlak overthrows the Zagwe dynasty and founds the Solomonic line, which rules Ethiopia until 1974.
+P|1493||3|Askia Muhammad takes the Songhai throne|Askia Muhammad seizes power in Songhai, expands the empire and promotes Islamic scholarship in Timbuktu and Gao.
+C|~1374||3|Noh theatre gains shogunal patronage|Shogun Ashikaga Yoshimitsu sees Kan'ami and his son Zeami perform in Kyoto and becomes their patron, which helps Noh develop as a classical art.
+T|1477|1479|3|Citadel of Qaitbay built on Pharos site|Mamluk Sultan Qaitbay builds a fortress at Alexandria on the site of the ruined lighthouse, reusing some of its stone.

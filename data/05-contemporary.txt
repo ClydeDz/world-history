@@ -411,3 +411,105 @@ P|2026/11/3||3|US midterm elections|The Democratic Party wins control of both th
 X|2026/11/18||3|Voyager 1 is one light-day from Earth|Voyager 1 becomes the first human-made object to reach one light-day, about 25.9 billion km, from Earth.
 X|2026/12/5||3|Tianwen-2 samples an asteroid|The Chinese probe Tianwen-2 collects samples from the asteroid Kamo'oalewa, and China becomes the third country to sample an asteroid.
 P|2026/12/10||3|Eisenkot replaces Netanyahu|Gadi Eisenkot becomes prime minister of Israel after his government wins a Knesset confidence vote by 58 to 50.
+P|1948/2/4||2|Ceylon becomes independent|Ceylon becomes an independent dominion within the Commonwealth after about 150 years of British rule; it takes the name Sri Lanka in 1972.
+P|1960/7/21||3|World's first woman prime minister|Sirimavo Bandaranaike becomes Prime Minister of Ceylon, the first woman in the world to lead a government as an elected prime minister.
+W|1983/7|2009/5/18|2|Sri Lankan Civil War|Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; a 2009 UN estimate puts total deaths at 80,000 to 100,000.
+T|1949/8/29|1991/8/29|3|Semipalatinsk nuclear test site|The Soviet Union tests its first atomic bomb in Kazakhstan and carries out more than 450 tests there before Kazakhstan closes the site.
+D|~1960||3|The Aral Sea begins to shrink|Soviet irrigation projects divert the Amu Darya and Syr Darya rivers, and the Aral Sea loses most of its volume in later decades.
+W|1965/10|1966|2|Indonesian mass killings|After a failed coup attempt, the army and allied groups kill an estimated 500,000 to one million suspected communists and others.
+P|1967/8/8||2|ASEAN is founded|Indonesia, Malaysia, the Philippines, Singapore and Thailand sign the Bangkok Declaration and found the Association of Southeast Asian Nations.
+E|1986/12||3|Vietnam's Doi Moi reforms|The Communist Party of Vietnam begins market-oriented reforms that open the economy to private business and foreign investment.
+T|1946/7/1|1958|3|Nuclear tests at Bikini Atoll|The United States moves the people of Bikini Atoll and carries out 23 nuclear tests there between 1946 and 1958.
+R|1967/5/27||3|Australia's 1967 referendum|More than 90 percent of Australian voters approve changes that let Aboriginal people be counted in the census and covered by federal laws.
+W|1985/7/10||3|Sinking of the Rainbow Warrior|French secret service agents bomb the Greenpeace ship Rainbow Warrior in Auckland harbour, and one crew member dies.
+R|1992/6/3||3|The Mabo decision|The High Court of Australia recognises native title and rejects the doctrine that Australia was terra nullius before British settlement.
+R|2008/2/13||3|Apology to the Stolen Generations|Prime Minister Kevin Rudd makes a formal national apology to Aboriginal and Torres Strait Islander children removed from their families.
+R|1969/11/20|1971/6/11|3|Occupation of Alcatraz|The group Indians of All Tribes occupies Alcatraz Island for 19 months and draws national attention to Native rights.
+R|1994/1/1||3|Zapatista uprising in Chiapas|The Zapatista Army of National Liberation, mostly Indigenous Maya, rises in Chiapas, Mexico, on the day NAFTA comes into force.
+P|2006/1/22||3|Evo Morales becomes president of Bolivia|Morales, an Aymara former leader of coca growers, takes office and is widely described as Bolivia's first Indigenous president.
+R|2015/12/15||3|Canada's Truth and Reconciliation report|The final report records at least 3,200 child deaths in residential schools and describes the system as cultural genocide.
+R|2016/4|2017/2/23|3|Standing Rock pipeline protests|The Standing Rock Sioux and supporters camp in North Dakota to oppose the Dakota Access Pipeline until authorities clear the camp.
+P|1961/1/17||3|Patrice Lumumba is killed|Congo's first prime minister, Patrice Lumumba, is executed in Katanga by secessionist forces with Belgian involvement.
+P|1969/9/1||3|Gaddafi takes power in Libya|Army officers led by Muammar Gaddafi overthrow King Idris of Libya; Gaddafi rules until 2011.
+R|1974/9/12||3|Haile Selassie is deposed|The Derg military committee deposes Emperor Haile Selassie; it formally abolishes the Ethiopian monarchy in March 1975.
+W|1975/11/11|2002/4/4|3|The Angolan Civil War|Rival movements fight after Angola's independence from Portugal; foreign powers intervene, and an estimated 500,000 or more people die.
+P|1979/3/26||3|Egypt-Israel peace treaty|Egypt and Israel sign a peace treaty after the Camp David Accords; Israel returns the Sinai Peninsula to Egypt.
+P|1980/4/18||3|Zimbabwe becomes independent|Rhodesia becomes independent Zimbabwe after a guerrilla war and elections, with Robert Mugabe as prime minister.
+C|1988||3|Naguib Mahfouz wins the Nobel Prize|The Egyptian novelist Naguib Mahfouz becomes the first Arabic-language writer to win the Nobel Prize in Literature.
+P|1990/3/21||3|Namibia becomes independent|Namibia gains independence from South African rule after a long liberation war and a UN-supervised election.
+R|1996/4/15||3|Truth and Reconciliation Commission hearings|South Africa's Truth and Reconciliation Commission, chaired by Desmond Tutu, holds its first public hearing on apartheid-era crimes.
+W|2003||2|War in Darfur begins|Rebels rise against Sudan's government; government forces and Janjaweed militias respond, and the UN estimates up to about 300,000 deaths by 2008.
+P|2011/7/9||2|South Sudan becomes independent|After a referendum, South Sudan separates from Sudan and becomes the world's newest internationally recognised state.
+E|2021/1/1||3|African free trade area trading starts|Trading begins under the AfCFTA, signed in Kigali in 2018, which aims at a single market across most of Africa.
+W|1948|1949|2|The 1948 Palestinian exodus|An estimated 700,000 to 750,000 Palestinian Arabs flee or are expelled during the war of 1948, an event Palestinians call the Nakba.
+P|1949/8/12||3|The four Geneva Conventions|States adopt four Geneva Conventions that protect wounded soldiers, shipwrecked sailors, prisoners of war and civilians in armed conflict.
+P|1951/7/28||2|The Refugee Convention|A UN conference adopts the Convention Relating to the Status of Refugees, which defines a refugee and forbids return to persecution.
+R|1973||3|The Chipko movement|Villagers in the Chamoli district of northern India hug trees to stop commercial logging, in a well-known nonviolent forest protest.
+R|1977||3|The Green Belt Movement|Wangari Maathai starts a movement in Kenya where women's groups plant trees to fight deforestation and soil erosion.
+R|1979/12/18||3|CEDAW is adopted|The UN General Assembly adopts the Convention on the Elimination of All Forms of Discrimination against Women.
+E|1985/9/22||3|The Plaza Accord|Five major economies agree in New York to act together to lower the value of the US dollar against other currencies.
+P|1992/6/3|1992/6/14|3|The Rio Earth Summit|The UN Conference on Environment and Development in Rio de Janeiro opens the climate change and biological diversity conventions for signature.
+P|1997/12/11||3|The Kyoto Protocol|Countries adopt a protocol in Kyoto that sets binding greenhouse gas emission targets for industrialised nations; it comes into force in 2005.
+R|2007/9/13||3|UN Declaration on Indigenous Peoples' Rights|The UN General Assembly adopts the Declaration on the Rights of Indigenous Peoples by 143 votes to 4, with 11 abstentions.
+P|2015|2016|3|The European migrant crisis|More than one million refugees and migrants reach Europe by sea in 2015, mostly from Syria, Afghanistan and Iraq.
+R|2015/6/26||3|Obergefell v. Hodges|The US Supreme Court rules that the Constitution guarantees same-sex couples the right to marry in all states.
+R|2018/9/6||3|India decriminalises homosexuality|India's Supreme Court strikes down the part of Section 377 that made consensual sex between adults of the same sex a crime.
+C|1946/9/20||3|The first Cannes Film Festival|The first Cannes Film Festival opens in France, after the war stopped the planned 1939 festival.
+R|1947/4/15||2|Jackie Robinson breaks baseball's colour line|Jackie Robinson plays for the Brooklyn Dodgers and becomes the first Black player in Major League Baseball in the modern era.
+C|1951/9||3|Rashomon wins the Golden Lion|Akira Kurosawa's Rashomon wins the top prize at the Venice Film Festival and brings Japanese cinema to international audiences.
+C|1958/6/29||2|Brazil and Pelé win the World Cup|Brazil beats Sweden 5-2 in Solna for its first World Cup title, and Pelé, aged 17, scores twice in the final.
+C|1959/5/4||3|The first Grammy Awards|The first Grammy Awards, for recordings of 1958, take place in Beverly Hills and New York, and Henry Mancini wins Album of the Year.
+C|1960/8/5||3|Mughal-e-Azam is released|K. Asif's Mughal-e-Azam, an epic Hindi film about the Mughal prince Salim and the courtesan Anarkali, is released after a long production.
+C|1972/3/14||3|The Godfather premieres|Francis Ford Coppola's The Godfather premieres in New York and becomes the highest-grossing film released up to that time.
+R|1972/6/23||3|Title IX is signed into law|US President Nixon signs Title IX, which bans sex discrimination in federally funded education, including school and college sport.
+C|1973/7/20||3|Bruce Lee dies|The martial artist and actor Bruce Lee dies in Hong Kong aged 32 from a brain oedema, six days before Enter the Dragon premieres there.
+C|1973/8||3|Enter the Dragon opens in the US|Enter the Dragon, starring Bruce Lee, opens in the United States in August after its Hong Kong premiere in July.
+C|1974/10/30||3|The Rumble in the Jungle|Muhammad Ali knocks out George Foreman in the eighth round in Kinshasa, Zaire, and regains the world heavyweight boxing title.
+C|1975/6/20||3|Jaws opens in cinemas|Steven Spielberg's Jaws opens in hundreds of US cinemas at the same time and is often called the first summer blockbuster.
+C|1980/4/18||3|Bob Marley plays at Zimbabwe's independence|Bob Marley and the Wailers perform at Rufaro Stadium in Salisbury, now Harare, as Zimbabwe becomes independent at midnight.
+C|1980/5/22||3|Pac-Man is released|Namco releases the arcade game Pac-Man in Japan, and it becomes one of the most successful arcade games of all time.
+C|1982/11/30||2|Michael Jackson's Thriller|Michael Jackson releases Thriller, which Guinness World Records lists as the best-selling album, with an estimated 67 million or more copies sold.
+C|1983/3/25||3|Michael Jackson's first stage moonwalk|At the taping of the Motown 25 television special, Michael Jackson first performs the moonwalk on stage, and NBC broadcasts it on 16 May.
+C|1985/9/13||3|Super Mario Bros is released|Nintendo releases Super Mario Bros for the Famicom in Japan, and it becomes one of the best-selling video games of its era.
+C|1992||3|Living in Bondage and the rise of Nollywood|The Nigerian home-video film Living in Bondage becomes a hit and is widely credited with starting the Nollywood video-film boom.
+T|1994/12/3||3|Sony launches the PlayStation|Sony releases the PlayStation games console in Japan, and it later becomes the first console to sell more than 100 million units.
+C|1995/6/24||3|Mandela at the Rugby World Cup final|After South Africa wins the Rugby World Cup in Johannesburg, President Mandela, in a Springbok jersey, gives the trophy to captain Francois Pienaar.
+C|2000/2/23||3|Jennifer Lopez's green Versace dress|Jennifer Lopez wears a green Versace dress at the Grammy Awards, and according to Google it becomes its most popular search query to that date.
+T|2001/7||3|Google launches Image Search|Google launches Image Search, and according to Eric Schmidt, demand for pictures of Jennifer Lopez's Grammy dress led to its creation.
+C|2003/3/23||3|Spirited Away wins an Oscar|Hayao Miyazaki's Spirited Away wins the Academy Award for Best Animated Feature, the first anime film to win an Oscar.
+T|2007/1||2|Netflix begins online streaming|Netflix starts its Watch Now streaming service in the United States, which begins its change from DVD rental to streaming.
+T|2008/10/7||3|Spotify launches|The Swedish music streaming service Spotify launches in Sweden and several other European countries, with paid subscriptions open to all and free accounts by invitation.
+C|2009/6/25||3|Michael Jackson dies|Michael Jackson dies in Los Angeles aged 50 from acute propofol intoxication, and his doctor is later convicted of involuntary manslaughter.
+C|2009/8/16||3|Usain Bolt runs 100 m in 9.58 seconds|At the World Championships in Berlin, Jamaica's Usain Bolt sets a 100 m world record of 9.58 seconds.
+C|2011/11/18||3|Minecraft is fully released|Mojang releases the full version of Minecraft, which later becomes the best-selling video game of all time.
+C|2018/5/27||3|BTS top the Billboard 200|BTS's Love Yourself: Tear becomes the first K-pop album to reach number one on the US Billboard 200 album chart.
+T|2018/8/2||3|Musical.ly merges into TikTok|ByteDance merges Musical.ly into TikTok, the international version of Douyin, its short-video app launched in China in 2016.
+C|1954/5/6||2|Bannister runs the first sub-four-minute mile|At Iffley Road in Oxford, Roger Bannister runs a mile in 3 minutes 59.4 seconds, the first time under four minutes.
+C|1967/1/15||2|First Super Bowl|The Green Bay Packers beat the Kansas City Chiefs 35-10 in Los Angeles in the first AFL-NFL championship game.
+R|1973/9/20||2|Battle of the Sexes tennis match|Billie Jean King beats Bobby Riggs in straight sets at the Houston Astrodome before a crowd of about 30,000 and a large television audience.
+C|1976/7/18||3|Comaneci scores a perfect 10|At the Montreal Olympics, 14-year-old Nadia Comaneci receives the first perfect 10 in Olympic gymnastics, on the uneven bars.
+C|1980/2/22||3|Miracle on Ice|At the Lake Placid Winter Olympics, a United States team of amateur players beats the favoured Soviet Union 4-3 in ice hockey.
+C|1983/6/25||3|India wins the Cricket World Cup|India, captained by Kapil Dev, beats the West Indies by 43 runs at Lord's to win its first Cricket World Cup.
+C|1986/6/22||3|Maradona's two goals against England|In a World Cup quarter-final in Mexico City, Diego Maradona scores a handball goal and then a solo goal as Argentina beats England 2-1.
+C|2008/8||3|Phelps wins eight gold medals in Beijing|Michael Phelps wins eight swimming gold medals at the Beijing Olympics, which passes the record of seven at one Games set by Mark Spitz.
+C|2022/12/18||3|Argentina and Messi win the World Cup|Argentina beats France on penalties after a 3-3 draw in Lusail, Qatar, and Lionel Messi wins his first World Cup.
+C|1951/10/15||3|I Love Lucy premieres|The CBS comedy series starring Lucille Ball and Desi Arnaz starts, and it becomes the most watched US show for four seasons.
+C|1969/7/20||2|World watches the Moon landing on television|An estimated 500 to 650 million people watch the Apollo 11 moonwalk live on television, one of the largest audiences of the time.
+C|1969/11/10||3|Sesame Street premieres|The educational children's series from the Children's Television Workshop starts on US public television and is later shown in many countries.
+C|1989/12/17||3|The Simpsons premieres as a series|Fox broadcasts the first full episode of the animated series The Simpsons, created by Matt Groening, which becomes a long-running US show.
+C|2011/4/17||3|Game of Thrones premieres|HBO broadcasts the first episode of Game of Thrones, a fantasy drama series based on the novels of George R. R. Martin.
+C|2021/9/17||3|Squid Game launches on Netflix|The South Korean series by Hwang Dong-hyuk starts on Netflix and records 1.65 billion viewing hours in its first 28 days.
+C|1991/9/24||3|Nirvana releases Nevermind|The US band Nirvana releases its album Nevermind on DGC Records, and it brings grunge and alternative rock to a mass audience.
+T|1999/6||3|Napster launches|Shawn Fanning and Sean Parker launch Napster, a peer-to-peer service that lets millions share music files and brings legal action from the music industry.
+C|2016/10/13||3|Bob Dylan wins the Nobel Prize in Literature|The Swedish Academy gives the prize to Bob Dylan for new poetic expressions within the American song tradition, the first award to a songwriter.
+C|2023/3/17||3|Taylor Swift's Eras Tour|Taylor Swift starts the tour, and by December 2023 it becomes the first concert tour to earn more than one billion US dollars.
+C|1963/1/1||3|Astro Boy starts on Japanese television|Fuji TV broadcasts Astro Boy by Osamu Tezuka, often called the first Japanese TV anime series with a weekly continuing format.
+C|1975/8/15||3|Sholay opens in India|The Hindi action film by Ramesh Sippy opens slowly, then becomes one of the most successful and most quoted films in Indian cinema.
+C|1995/10/20||3|Dilwale Dulhania Le Jayenge opens|The Hindi romance film starring Shah Rukh Khan and Kajol opens, and it plays daily at Mumbai's Maratha Mandir cinema for decades.
+C|2004/2/29||3|Return of the King wins 11 Oscars|The final Lord of the Rings film by Peter Jackson wins all 11 of its nominations, which equals the record of Ben-Hur and Titanic.
+C|2009/12/18||3|Avatar opens|The 3D science-fiction film by James Cameron opens, and in January 2010 it passes Titanic as the highest-grossing film worldwide.
+C|2023/7/21||3|Barbie and Oppenheimer open together|The two films open on the same day, and the Barbenheimer trend helps them earn about 235 million US dollars in their first US weekend.
+C|1978||3|Space Invaders is released|Taito in Japan releases the arcade game Space Invaders by Tomohiro Nishikado, which helps start the golden age of arcade video games.
+C|1984/6||3|Tetris is created|Alexey Pajitnov, a Soviet computer scientist in Moscow, creates the puzzle game Tetris, which later becomes one of the best-selling video games.
+C|1986/2/21||3|The Legend of Zelda is released|Nintendo releases The Legend of Zelda in Japan for the Famicom Disk System, an adventure game designed by Shigeru Miyamoto and Takashi Tezuka.
+C|1996/2/27||3|Pokémon launches in Japan|Game Freak and Nintendo release Pocket Monsters Red and Green for the Game Boy, which starts the Pokémon media franchise.

@@ -1,0 +1,31 @@
+{
+  "chunk": "chunk-5",
+  "checked": 23,
+  "findings": [
+    {"id": "G-D18", "severity": "imprecise", "field": "desc", "current": "King Leopold II rules the Congo as a personal colony; forced rubber labour brings atrocities and population loss estimated from one to ten million.", "suggested": "King Leopold II rules the Congo as a personal colony; forced rubber labour brings atrocities and a population loss estimated from one to over ten million.", "confidence": "medium", "reason": "Modern estimates of the population decline range from about 1 to 1.5 million at the low end up to 13 or 15 million at the high end (Wikipedia articles on Atrocities in the Congo Free State and Leopold II, citing the historiographical debate), so ten million is not the upper bound."},
+    {"id": "G-D20", "severity": "imprecise", "field": "date", "current": "1887", "suggested": "~1887", "confidence": "medium", "reason": "The introduction at Massawa is variously dated 1887, 1888 or 1889, and the Italian expedition that probably brought the infected cattle arrived in 1888 (1890s African rinderpest epizootic article, Queen's University rinderpest history). The 80 to 90 percent and Cape 1897 figures are confirmed (Gavi, Van Onselen study)."}
+  ],
+  "verified": [
+    {"id": "G-A10", "source": "Archaeology magazine; Wikipedia Changes in the course of the Yellow River"},
+    {"id": "G-A15", "source": "Ancient World Magazine; Hou Hanshu via Sino-Roman relations"},
+    {"id": "G-A19", "source": "MacTutor History of Mathematics (St Andrews); Wolfram MathWorld"},
+    {"id": "G-A21", "source": "Lawrence University Byzantine coinage essay; Wikimedia Commons; World History Encyclopedia"},
+    {"id": "G-A22", "source": "EBSCO Research Starters; Metropolitan Museum of Art essay; African Archaeological Review (Springer)"},
+    {"id": "G-B08", "source": "ABC News 20 May 2009 (UN estimate); Japan Times"},
+    {"id": "G-B09", "source": "World History Encyclopedia; Encyclopedia.com"},
+    {"id": "G-B13", "source": "Nuclear Threat Initiative; UN News; Kazakhstan Ministry of Foreign Affairs"},
+    {"id": "G-B14", "source": "NASA Earth Observatory; Micklin (Michigan State soviethistory)"},
+    {"id": "G-B20", "source": "Australian War Memorial; DVA Anzac Portal; Osprey Publishing"},
+    {"id": "G-C03", "source": "US National Park Service (Chaco Culture NHP)"},
+    {"id": "G-C13", "source": "US National Park Service; History.com; Georgia Encyclopedia"},
+    {"id": "G-C17", "source": "The Canadian Encyclopedia; Truth and Reconciliation Commission figures"},
+    {"id": "G-D04", "source": "Project Gutenberg edition of al-Zahrawi surgical treatise; Wikipedia Al-Tasrif"},
+    {"id": "G-D12", "source": "Wikipedia Battle of Shimbra Kure and Battle of Wayna Daga; EBSCO Research Starters"},
+    {"id": "G-D15", "source": "EBSCO Research Starters; Encyclopedia.com"},
+    {"id": "G-E13", "source": "US National Park Service fact sheet; History.com"},
+    {"id": "G-E14", "source": "Eduskunta (Parliament of Finland); Library of Congress blog; EBSCO"},
+    {"id": "G-E16", "source": "Los Angeles Daily Mirror (Mary Mallory); Wikipedia Nestor Film Company"},
+    {"id": "G-E19", "source": "D23 (Disney official archive); History.com"},
+    {"id": "G-E20", "source": "US Holocaust Memorial Museum; Harvard Law School Nuremberg project"}
+  ]
+}

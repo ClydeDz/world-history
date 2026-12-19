@@ -1,0 +1,1474 @@
+# DATE|LANE|TITLE of every event the page already has (sorted by date)
+~-3300000|T|Earliest known stone tools
+~-2600000|T|Oldowan toolmaking
+~-1800000|X|Homo erectus spreads beyond Africa
+~-1760000|T|Acheulean hand axes
+~-1000000|T|Humans begin using fire
+~-300000|X|Homo sapiens appears
+~-72000|D|Toba supervolcano erupts
+~-62000|T|The bow and arrow in southern Africa
+~-60000|X|Modern humans spread across Eurasia
+~-50000|X|Humans reach Australia
+~-49000|C|Earliest known figurative art
+~-40000|C|Earliest known musical instruments
+~-33000|C|Chauvet Cave paintings
+~-21000|X|Last Glacial Maximum
+~-18000|T|Earliest pottery
+~-16000|X|People settle the Americas
+~-15000|C|Lascaux cave paintings
+~-12000|T|Dogs are domesticated
+~-10900|D|The Younger Dryas
+~-9700|X|The Ice Age ends and the Holocene begins
+~-9500|F|Göbekli Tepe is built
+~-9500|T|Agriculture begins
+~-8000|P|Jericho becomes a walled town
+~-7100|P|Çatalhöyük
+~-7000|T|Maize is domesticated
+~-7000|T|Rice is domesticated
+~-7000|T|Farming begins at Mehrgarh
+~-6200|X|Doggerland is drowned
+~-6000|T|The potato is domesticated
+~-5000|T|Copper smelting begins
+~-5000|C|Yangshao culture
+~-4000|T|The ox-drawn plough
+~-3500|X|The Green Sahara ends
+~-3500|T|The wheel is invented
+~-3500|P|First cities arise in Sumer
+~-3300|C|Writing emerges in Sumer
+~-3300|T|The Bronze Age begins
+~-3300|P|Indus Valley Civilisation
+~-3200|C|Egyptian hieroglyphs
+~-3200|T|Sailing boats on the Nile
+~-3100|P|Egypt is unified
+~-3000|T|Stonehenge begins
+~-3000|P|Norte Chico (Caral) civilisation
+~-3000|X|Bantu expansion
+~-3000|X|Austronesian expansion begins
+~-3000|T|Silk production begins in China
+~-2700|P|Minoan civilisation
+-2686|P|Old Kingdom of Egypt
+~-2600|C|Royal Cemetery of Ur
+~-2560|T|Great Pyramid of Giza
+~-2500|P|Kingdom of Kerma
+~-2500|T|Indus cities build drains and baths
+~-2350|R|Reforms of Urukagina
+-2334|P|Akkadian Empire
+~-2285|C|Enheduanna, the first named author
+~-2200|D|The 4.2 kiloyear drought
+~-2200|T|Modern domestic horses appear
+~-2100|P|Code of Ur-Nammu
+~-2100|C|Epic of Gilgamesh
+~-2000|T|The horse-drawn chariot
+~-1950|E|Assyrian merchants trade at Kanesh
+~-1900|P|Erlitou culture
+~-1800|S|Babylonian mathematics
+~-1754|P|Code of Hammurabi
+~-1650|P|Hittite Empire
+~-1600|D|Minoan eruption of Thera
+~-1600|P|Shang dynasty
+~-1600|P|Mycenaean Greece
+-1550|P|New Kingdom of Egypt
+~-1550|S|The Ebers Papyrus
+~-1550|S|The Rhind Mathematical Papyrus
+~-1500|F|The Rigveda is composed
+~-1470|X|Hatshepsut's expedition to Punt
+~-1457|W|Battle of Megiddo
+~-1450|C|Linear B script
+~-1350|F|Akhenaten promotes the worship of Aten
+-1274|W|Battle of Kadesh
+~-1259|P|Egyptian-Hittite peace treaty
+~-1250|C|Shang oracle bone inscriptions
+~-1200|P|Late Bronze Age collapse
+~-1200|T|The Iron Age begins
+~-1200|P|Olmec civilisation
+~-1157|R|Deir el-Medina strike
+~-1050|C|The Phoenician alphabet
+-1046|P|Zhou dynasty
+~-1000|F|Zoroaster
+~-1000|P|David and Solomon's kingdom
+-911|P|Neo-Assyrian Empire
+~-900|X|Polynesian ancestors reach Tonga and Samoa
+~-900|F|Chavín de Huántar
+-814|P|Carthage is founded
+~-800|T|Qanat irrigation
+-776|C|First recorded Olympic Games
+-770|F|Hundred Schools of Thought
+-753|P|Rome is founded
+~-750|C|Homer's Iliad and Odyssey
+~-744|P|Kushite pharaohs rule Egypt
+~-700|F|The Upanishads
+-626|P|Neo-Babylonian Empire
+-612|W|Fall of Nineveh
+~-600|E|First coins
+~-600|X|Phoenicians sail around Africa
+~-599|F|Mahavira
+~-586|F|Babylonian exile of the Judeans
+-585/5/28|S|Thales and the eclipse
+~-563|F|The Buddha
+-551|F|Confucius
+-550|P|Achaemenid Persian Empire
+-539|W|Persia takes Babylon
+~-530|S|Pythagoras and the Pythagoreans
+-509|P|Roman Republic
+-508|R|Athenian democracy
+~-500|C|Sun Tzu's The Art of War
+~-500|T|Iron smelting in sub-Saharan Africa
+~-500|C|Nok terracotta sculptures
+~-500|P|Monte Albán is founded
+-499|W|Greco-Persian Wars
+-490|W|Battle of Marathon
+-480|W|Thermopylae and Salamis
+-475|W|Warring States period
+-472|C|Aeschylus's The Persians
+-447|C|The Parthenon is built
+-431|W|Peloponnesian War
+-430|D|Plague of Athens
+~-430|C|Herodotus writes the Histories
+~-430|S|Democritus proposes atoms
+~-400|S|Hippocrates and rational medicine
+-399|F|Death of Socrates
+~-387|F|Plato founds the Academy
+-384|F|Aristotle
+~-377|P|Anuradhapura Kingdom in Sri Lanka
+~-350|F|The Daodejing
+~-340|S|Aristotle founds biology and logic
+-336|P|Alexander the Great
+-331|W|Battle of Gaugamela
+-329|W|Alexander in Bactria and Sogdiana
+~-325|X|Pytheas sails to Britain and beyond
+-323|P|Hellenistic period
+~-322|P|Mauryan Empire
+-312|T|Rome builds its first aqueduct and the Appian Way
+~-300|S|Euclid's Elements
+~-300|P|Kingdom of Kush at Meroe
+~-300|S|Sushruta Samhita describes surgery
+~-300|C|Valmiki's Ramayana
+~-287|S|Archimedes
+~-285|C|Library of Alexandria
+~-280|S|Anatomy in Alexandria
+~-270|S|Aristarchus proposes a Sun-centred model
+~-270|T|Ctesibius and the water clock
+-264|W|Punic Wars
+~-261|F|Ashoka embraces Buddhism
+~-256|T|The Dujiangyan irrigation system
+~-247|P|Parthian Empire
+~-247|F|Buddhism reaches Sri Lanka
+~-240|S|Eratosthenes measures the Earth
+-240|S|Halley's Comet is recorded
+-221|P|Qin dynasty unifies China
+-218|W|Hannibal crosses the Alps
+-216|W|Battle of Cannae
+~-214|T|Qin links walls into a Great Wall
+-210|C|Terracotta Army
+-202|P|Han dynasty
+-202|W|Battle of Zama
+~-200|T|Roman concrete
+~-200|F|The Bhagavad Gita
+~-200|C|The Nazca lines
+-196|C|The Rosetta Stone is inscribed
+~-150|T|Antikythera mechanism
+-146|W|Destruction of Carthage
+-138|X|Zhang Qian's mission to the West
+~-130|S|Hipparchus catalogues the stars
+~-130|E|The Silk Road opens
+~-100|P|Teotihuacan
+~-100|C|Hopewell culture
+~-100|T|Watermills
+~-94|C|Sima Qian completes the Shiji
+-73|R|Spartacus leads a slave revolt
+-58|W|Gallic Wars
+-53|W|Battle of Carrhae
+~-50|T|Glassblowing
+-49/1/10|W|Caesar crosses the Rubicon
+-45/1/1|T|The Julian calendar begins
+-44/3/15|P|Julius Caesar is assassinated
+~-36|S|The Mesoamerican Long Count and zero
+-31/9/2|W|Battle of Actium
+-27|P|Roman Empire
+-27|P|Pax Romana
+~8|C|Ovid's Metamorphoses
+9|P|Wang Mang's Xin dynasty
+9|W|Battle of the Teutoburg Forest
+11|D|The Yellow River changes course
+~30|F|Crucifixion of Jesus
+~30|P|Kushan Empire
+40|R|Trưng sisters' revolt
+~50|S|The Nine Chapters on the Mathematical Art
+~50|F|Paul's missionary journeys
+~50|E|Monsoon trade links Rome and India
+~60|T|Hero's steam device
+~60|S|Dioscorides' De materia medica
+64/7/19|D|Great Fire of Rome
+70|W|Destruction of the Second Temple
+77|S|Pliny's Natural History
+79|D|Vesuvius buries Pompeii
+80|T|The Colosseum opens
+97|X|Gan Ying travels towards Rome
+~100|P|Kingdom of Aksum
+~100|P|Moche civilisation
+105|T|Cai Lun and papermaking
+117|P|Roman Empire at its greatest extent
+132|T|Zhang Heng's seismoscope
+132|W|Bar Kokhba revolt
+~150|S|Ptolemy's Almagest
+~150|F|Nagarjuna and Mahayana Buddhism
+165|D|Antonine Plague
+166|X|Roman envoys reach Han China
+~170|S|Galen's medicine
+184|R|Yellow Turban Rebellion
+~200|F|The Mishnah is written down
+208|W|Battle of Red Cliffs
+212|R|Roman citizenship for all free men
+220|P|The Han dynasty falls
+220|W|Three Kingdoms period
+224|P|Sasanian Empire
+235|P|Crisis of the Third Century
+249|D|Plague of Cyprian
+~250|P|Classic Maya civilisation
+263|S|Liu Hui's commentary on mathematics
+293|P|Diocletian's Tetrarchy
+301|E|Diocletian's Edict on Maximum Prices
+~309|E|Constantine introduces the solidus
+313|F|Edict of Milan
+320|P|Gupta Empire
+325|F|Council of Nicaea
+330|P|Constantinople is founded
+~333|F|Aksum adopts Christianity
+~350|T|Sugar is crystallised in India
+365/7/21|D|The Crete earthquake and tsunami
+378|W|Battle of Adrianople
+378|P|Teotihuacan intervention at Tikal
+380|F|Christianity becomes the Roman state religion
+395|P|Byzantine Empire
+399|X|Faxian's journey to India
+~400|C|Kalidasa's poetry and drama
+410|W|Visigoths sack Rome
+415|S|Hypatia is murdered
+426|F|Augustine's City of God
+~434|W|Attila and the Huns
+451|W|Battle of the Catalaunian Plains
+476/9/4|P|Fall of the Western Roman Empire
+~477|C|Sigiriya rock fortress
+~480|S|Zu Chongzhi calculates pi
+499|S|Aryabhata and the rotating Earth
+527|P|Justinian I
+529|P|Corpus Juris Civilis
+~529|F|Benedict's Rule
+532/1|R|Nika riots
+536|D|Volcanic winter of 536
+537/12/27|T|Hagia Sophia is completed
+541|D|Plague of Justinian
+~552|F|Buddhism reaches Japan
+581|P|Sui dynasty
+~600|T|The stirrup spreads
+~600|P|Tiwanaku dominates the Lake Titicaca basin
+605|T|The Grand Canal of China
+~605|R|Imperial examinations begin in China
+618|P|Tang dynasty
+622|F|The Hijra
+628|S|Brahmagupta and zero
+~629|X|Xuanzang travels to India
+632/6/8|F|Death of Muhammad
+632|W|Early Muslim conquests
+636/8|W|Battle of Yarmouk
+645|P|Taika Reform in Japan
+~650|F|The Quran is compiled
+652|P|Baqt treaty between Egypt and Makuria
+661|P|Umayyad Caliphate
+668|P|Silla unifies Korea
+680/10/10|F|Battle of Karbala
+683|C|Tomb of Pakal at Palenque
+690|P|Wu Zetian rules China
+691|C|The Dome of the Rock
+~700|T|The heavy plough
+711|W|Muslim armies enter Iberia
+717|W|Arab siege of Constantinople
+718|W|Reconquista
+731|C|Bede's Ecclesiastical History
+732|W|Battle of Tours
+750|P|Abbasid Caliphate
+~750|C|Golden age of Tang poetry
+~750|P|The Ghana Empire
+751|W|Battle of Talas
+755|W|An Lushan Rebellion
+762|P|Baghdad is founded
+785|C|The Great Mosque of Córdoba
+793/6/8|W|Vikings raid Lindisfarne
+793|X|The Viking Age
+~800|P|Classic Maya collapse
+~800|E|Trans-Saharan gold trade
+~800|F|Adi Shankara and Advaita Vedanta
+800/12/25|P|Charlemagne is crowned emperor
+802|P|Khmer Empire
+~810|E|Flying money in Tang China
+~815|F|Al-Shafi'i's Risala on Islamic law
+~820|S|Al-Khwarizmi and algebra
+~825|C|Borobudur
+~830|S|The House of Wisdom
+843|P|Treaty of Verdun
+~850|T|Gunpowder is invented in China
+~850|T|Chaco Canyon great houses
+859|C|Al-Qarawiyyin is founded in Fez
+868|T|The Diamond Sutra is printed
+869|R|Zanj Rebellion
+869|D|Jōgan earthquake and tsunami
+874|X|Norse settle Iceland
+882|P|Kievan Rus'
+~900|C|The One Thousand and One Nights
+~900|S|Al-Razi's medicine
+909|P|Fatimid Caliphate
+921|X|Ibn Fadlan's journey to the Volga
+939|P|Vietnam gains independence from China
+960|P|Song dynasty
+962/2/2|P|Otto I is crowned emperor
+964|S|Al-Sufi's Book of Fixed Stars
+970|C|Al-Azhar Mosque is founded in Cairo
+985|P|The Chola Empire under Rajaraja I
+~985|X|Erik the Red settles Greenland
+988|F|Rus' converts to Christianity
+~1000|X|Norse reach North America
+~1000|S|Al-Zahrawi's encyclopedia of surgery
+~1010|C|The Tale of Genji
+1010|C|Ferdowsi completes the Shahnameh
+1011|S|Ibn al-Haytham's Book of Optics
+~1023|E|First government paper money
+~1025|S|Avicenna's Canon of Medicine
+1025|W|Chola raid on Srivijaya
+~1025|S|Al-Biruni measures the Earth
+1037|P|Seljuk Empire
+~1040|T|Movable type
+~1050|P|Cahokia
+1054|F|East-West Schism
+1054|S|Chinese astronomers record a supernova
+1066/10/14|W|Battle of Hastings
+~1070|P|The Almoravids found Marrakesh
+1071|W|Battle of Manzikert
+1079|S|Omar Khayyam's cubic equations and calendar
+1086|P|Domesday Book
+1088|C|University of Bologna
+~1088|T|Shen Kuo describes the magnetic compass
+1088|T|Su Song's astronomical clock tower
+1095|F|Al-Ghazali's Incoherence of the Philosophers
+1096|W|First Crusade
+~1100|P|Great Zimbabwe
+~1100|X|Polynesians reach Hawaii and Rapa Nui
+~1113|C|Angkor Wat
+1154|X|Al-Idrisi's world map for Roger II
+1163|C|Notre-Dame de Paris is built
+~1175|F|Zhu Xi's Neo-Confucianism
+~1180|F|Averroes's Incoherence of the Incoherence
+1185|P|Kamakura shogunate begins
+~1185|T|Windmills appear in Europe
+1187/7/4|W|Battle of Hattin
+1190|F|Maimonides's Guide for the Perplexed
+~1200|C|Rock-hewn churches of Lalibela
+~1200|E|Swahili city-states trade across the Indian Ocean
+1202|S|Fibonacci's Liber Abaci
+1204|W|Fourth Crusade sacks Constantinople
+1206|P|Mongol Empire
+1206|P|Delhi Sultanate
+1206|T|Al-Jazari's Book of Ingenious Devices
+1215/6/15|R|Magna Carta
+1219|W|Mongol conquest of the Khwarazmian Empire
+~1235|P|Mali Empire
+1238|C|The Alhambra is begun
+1241/4|W|The Mongols invade Europe
+1241|E|Hanseatic League takes shape
+~1242|S|Ibn al-Nafis describes lung circulation
+~1250|C|The moai of Rapa Nui
+1250|P|The Mamluk Sultanate in Egypt
+1257|D|Samalas eruption
+1258/2/10|W|Mongols sack Baghdad
+~1260|S|The Maragha observatory
+~1260|C|Rumi's poetry
+1260/9/3|W|Battle of Ain Jalut
+1265|F|Aquinas's Summa Theologica
+1267|S|Roger Bacon champions experiment
+1270|P|Solomonic dynasty takes the Ethiopian throne
+1271|P|Yuan dynasty
+1274|W|Mongol invasions of Japan
+1275|X|Marco Polo reaches Kublai Khan's court
+~1280|X|Polynesians settle New Zealand
+~1286|T|Spectacles are invented
+1293|P|Majapahit Empire
+~1299|P|Ottoman Empire
+~1300|T|Mechanical clocks
+~1300|D|Little Ice Age
+1315|D|Great Famine of 1315 to 1317
+~1320|C|Dante's Divine Comedy
+1324|E|Mansa Musa's pilgrimage
+~1325|P|Tenochtitlan is founded
+1325|X|Ibn Battuta travels
+~1326|T|Cannons appear in Europe
+1327|C|The Djinguereber Mosque in Timbuktu
+1337|W|Hundred Years' War
+1347|D|The Black Death
+1351|R|Red Turban Rebellion
+1351|P|Ayutthaya Kingdom
+1368|P|Ming dynasty
+1370|P|Timurid Empire
+1370|W|Conquests of Timur
+~1374|C|Noh theatre gains shogunal patronage
+1377|S|Ibn Khaldun's Muqaddimah
+~1380|S|Madhava and the Kerala school
+1381|R|English Peasants' Revolt
+~1387|C|The Canterbury Tales
+1389/6/15|W|Battle of Kosovo
+~1390|P|The Kingdom of Kongo
+1392|P|Joseon dynasty
+1397|E|The Medici Bank is founded
+1405|X|Zheng He's treasure voyages
+1415/10/25|W|Battle of Agincourt
+~1424|S|Ulugh Beg's observatory
+1424|S|Al-Kashi computes pi
+1428|P|Aztec Empire
+1429/5/8|W|Joan of Arc lifts the siege of Orléans
+1434|X|Portuguese pass Cape Bojador
+1438|P|Inca Empire
+~1440|T|The caravel
+1446|C|Hangul is promulgated
+~1450|T|Gutenberg's printing press
+~1450|T|Machu Picchu
+~1450|P|Haudenosaunee (Iroquois) Confederacy forms
+1453/5/29|W|Fall of Constantinople
+1455|W|Wars of the Roses
+1464|P|Songhai Empire
+1488|X|Dias rounds the Cape of Good Hope
+1492/1/2|P|Fall of Granada
+1492/10/12|X|Columbus reaches the Americas
+1493|P|Askia Muhammad takes the Songhai throne
+~1493|E|The Columbian Exchange
+1494/6/7|P|Treaty of Tordesillas
+1494|E|Double-entry bookkeeping is published
+1497|X|John Cabot reaches North America
+1498/5/20|X|Vasco da Gama reaches India
+~1499|F|Guru Nanak and Sikhism
+1500/4/22|X|Cabral reaches Brazil
+~1500|E|Transatlantic slave trade
+1501|P|Safavid Empire
+~1503|C|Leonardo paints the Mona Lisa
+~1505|X|Portuguese reach Ceylon
+1507|X|Waldseemüller map names America
+1508|C|Michelangelo paints the Sistine Chapel ceiling
+1511|X|Portugal captures Malacca
+1513|X|Balboa sights the Pacific
+1514/8/23|W|Battle of Chaldiran
+1517|P|Ottomans conquer Mamluk Egypt
+1517/10/31|F|Luther's Ninety-five Theses
+1519|W|Cortés conquers the Aztec Empire
+1519/9/20|X|Magellan-Elcano circumnavigation
+1520|P|Suleiman the Magnificent
+1520|D|Old World diseases devastate the Americas
+1524|R|The German Peasants' War
+~1526|P|Mughal Empire
+1526/8/29|W|Battle of Mohács
+1529/3/9|W|The Ethiopian-Adal War
+1529/9|W|The first Siege of Vienna
+1532|W|Pizarro conquers the Inca Empire
+1534|F|English Reformation
+1534|X|Cartier explores the St Lawrence
+1536|F|Calvin's Institutes
+1540|F|Jesuits approved
+1542/11/20|R|Spain issues the New Laws of the Indies
+1543|S|Copernicus's Sun-centred model
+1543|S|Vesalius's anatomy
+1545|E|Silver is found at Potosí
+1545|D|Cocoliztli epidemic in New Spain
+1545/12/13|F|The Council of Trent
+1547/1/16|P|Ivan the Terrible becomes tsar
+~1550|T|The Benin Bronzes
+1556/1/23|D|Shaanxi earthquake
+1556|P|Akbar takes the Mughal throne
+1565|E|Manila galleons link Asia and the Americas
+1568|R|Dutch Revolt
+1569|S|Mercator projection
+1571/10/7|W|Battle of Lepanto
+1572|S|Tycho Brahe's supernova
+1572/9/24|P|Túpac Amaru, the last Inca ruler, is executed
+~1577|C|The Florentine Codex is completed
+~1582|X|Russia begins to conquer Siberia
+1582/10/15|T|The Gregorian calendar
+1588|W|The Spanish Armada is defeated
+~1588|C|Dutch Golden Age
+~1590|C|Shakespeare's plays
+1591/3/13|W|Battle of Tondibi
+1592|W|Imjin War
+~1592|C|Journey to the West
+~1600|C|Opera is born
+1600|S|Gilbert's De Magnete
+~1600|T|The compound microscope
+1600/10/21|W|Battle of Sekigahara
+1600/12/31|E|English East India Company chartered
+1602|E|Dutch East India Company (VOC)
+1603|P|Tokugawa shogunate
+~1603|C|Okuni begins kabuki in Kyoto
+1605|C|Don Quixote
+1606|X|Janszoon reaches Australia
+1607|X|Jamestown is founded
+1608|X|Quebec is founded
+1608|T|The telescope is invented
+1609/1/31|E|The Bank of Amsterdam is founded
+1609|S|Kepler's laws of planetary motion
+1610|S|Galileo's telescope discoveries
+1610|X|Hudson reaches Hudson Bay
+1611|F|King James Bible
+1613|P|The Romanov dynasty begins
+1614|S|Napier invents logarithms
+1618|W|Thirty Years' War
+1620|X|Mayflower Pilgrims reach New England
+1620|S|Bacon's Novum Organum
+1624|P|Queen Nzinga of Ndongo and Matamba
+1628|S|Harvey explains blood circulation
+1632|C|The Taj Mahal
+1637|E|Tulip mania
+1637|F|Descartes's Discourse on the Method
+1637|S|Descartes joins algebra and geometry
+1638|S|Galileo's Two New Sciences
+1639|P|Japan closes its borders
+1642|X|Abel Tasman sights Tasmania and New Zealand
+1642|W|English Civil Wars
+1642|T|Pascal's mechanical calculator
+1642|C|Rembrandt paints The Night Watch
+1643|S|Torricelli invents the barometer
+1644|P|Qing dynasty
+1648/10/24|P|Peace of Westphalia
+1649/1/30|R|Charles I is executed
+1651|F|Hobbes's Leviathan
+1652/4/6|X|Dutch found Cape Town
+1654|S|Pascal and Fermat found probability theory
+1654|T|Von Guericke's vacuum pump
+1655|S|Huygens discovers Titan
+1656|T|Huygens builds the pendulum clock
+1660|S|The Royal Society is founded
+1661|P|Louis XIV begins personal rule
+1662|S|Boyle's law
+1665|D|Great Plague of London
+1665|S|Hooke's Micrographia
+~1666|S|Newton's plague years
+1666/9/2|D|Great Fire of London
+1670/5/2|E|Hudson's Bay Company is chartered
+1674/6/6|P|Shivaji crowned Maratha king
+1675/6/20|W|King Philip's War
+1676|S|Leeuwenhoek sees microbes
+1676|S|Rømer measures the speed of light
+1680|R|Pueblo Revolt
+1683/9/12|W|Battle of Vienna
+1684|S|Leibniz publishes calculus
+1685|C|Johann Sebastian Bach
+1687|S|Newton's Principia
+1688|R|The Glorious Revolution
+1689|F|Locke's Two Treatises of Government
+1694|E|The Bank of England is founded
+1698|T|Savery's steam pump
+1700/1/26|D|The Cascadia earthquake
+1700|W|Great Northern War
+1701|W|War of the Spanish Succession
+~1701|P|Asante Empire rises
+1703/5/27|P|Saint Petersburg is founded
+~1705|S|Halley predicts the return of a comet
+1707/5/1|P|Acts of Union
+1709|T|Coke-smelted iron
+1709/7/8|W|Battle of Poltava
+1712|T|Newcomen's steam engine
+1714|T|Fahrenheit's mercury thermometer
+1720|E|South Sea and Mississippi bubbles
+1721|P|Russian Empire
+1733|T|The flying shuttle
+1735|S|Linnaeus classifies life
+1735|T|Harrison's marine chronometers
+1744|F|Wahhabism and the first Saudi alliance
+1748|S|Euler transforms mathematics
+1751|C|The Encyclopédie
+1752|T|The lightning rod
+1752|S|Lightning is shown to be electrical
+1755/11/1|D|Lisbon earthquake
+1756|W|Seven Years' War
+1756|C|Wolfgang Amadeus Mozart
+1757/6/23|W|Battle of Plassey
+1760|E|The Industrial Revolution
+1762|F|Rousseau's The Social Contract
+1764|T|The spinning jenny
+1766|S|Cavendish discovers hydrogen
+1768|X|Cook's Pacific voyages
+1769|T|Watt's improved steam engine
+1769|D|Great Bengal famine
+1772|P|Partitions of Poland
+1773/12/16|R|Boston Tea Party
+1774|S|Oxygen is isolated
+1775|W|American Revolutionary War
+1776/7/4|R|American Declaration of Independence
+1776|E|Adam Smith's The Wealth of Nations
+1780|R|Túpac Amaru II rebellion
+1781|S|Herschel discovers Uranus
+1781|F|Kant's Critique of Pure Reason
+1781|T|The Iron Bridge
+1783|D|Laki eruption
+1783/11/21|T|First free human flight
+1785|T|Cartwright's power loom
+1787/9/17|R|The US Constitution is signed
+1788/1/26|X|The First Fleet reaches Sydney Cove
+1788|S|Hutton and deep time
+1789/7/14|R|French Revolution begins
+1789|S|Lavoisier founds modern chemistry
+1789/8/26|R|Declaration of the Rights of Man and of the Citizen
+1791|R|Haitian Revolution
+1791|C|Dream of the Red Chamber is printed
+1792/5/17|E|The Buttonwood Agreement
+1792|R|Wollstonecraft's Vindication of the Rights of Woman
+1793|T|The cotton gin
+1793/9/5|R|Reign of Terror
+1794|T|Chappe's optical telegraph
+1795|T|France adopts the metric system
+1796/5/14|S|Jenner's smallpox vaccine
+1798|S|Cavendish weighs the Earth
+1799|E|Britain introduces income tax
+1799|X|Humboldt's American expedition
+1800|T|Volta's electric battery
+1800|S|Herschel finds infrared light
+1801/1|S|Ceres is discovered
+1801|S|Gauss's number theory
+~1801|S|Young's double-slit experiment
+1803|P|Louisiana Purchase
+1803|W|Napoleonic Wars
+1804/2/21|T|The first railway steam locomotive
+1804|X|Lewis and Clark expedition
+~1804|X|World population reaches 1 billion
+~1804|T|The Jacquard loom
+1804|P|The Sokoto Caliphate is founded
+1804/12/2|P|Napoleon is crowned emperor
+1805|P|Muhammad Ali rules Egypt
+1805/10/21|W|Battle of Trafalgar
+1805/12/2|W|Battle of Austerlitz
+1807/3/25|R|Britain abolishes the slave trade
+1807|T|Fulton's Clermont steamboat
+1808|S|Dalton's atomic theory
+1808|R|Latin American wars of independence
+1812/6/24|W|Napoleon invades Russia
+1813/1/28|C|Jane Austen's Pride and Prejudice
+1813/10/16|W|Battle of Leipzig
+1814/9|P|Congress of Vienna
+1815/3/2|P|The Kandyan Convention
+1815/4/10|D|Tambora erupts
+1815/6/18|W|Battle of Waterloo
+1816|D|The Year Without a Summer
+1816|P|Shaka becomes Zulu king
+1817|D|First cholera pandemic
+1817|T|The draisine
+1818|C|Frankenstein
+1819/2/6|E|Raffles founds British Singapore
+1820/1/27|X|Antarctica is first sighted
+1820|S|Ørsted links electricity and magnetism
+1821|R|Greek War of Independence
+1821|E|Britain restores gold convertibility
+1821|T|Faraday's electric motor
+1821/9/27|P|Mexico wins independence from Spain
+1822|T|Babbage's Difference Engine
+1822/9/7|P|Brazil declares independence
+1823/12/2|P|The Monroe Doctrine
+1824/5/7|C|Beethoven's Ninth Symphony
+1824|S|Carnot and thermodynamics
+1824|T|Portland cement
+1825/9/27|T|The first public steam railway
+1827|S|Ohm's law
+1828|S|Wöhler makes urea
+1829|T|Stephenson's Rocket
+1829|S|Lobachevsky publishes non-Euclidean geometry
+1830/4/6|F|Joseph Smith organises the Church of Christ
+1830/5/28|P|US Indian Removal Act
+1830/6/14|W|France invades Algeria
+1830|S|Lyell's Principles of Geology
+1830/7/27|R|The July Revolution
+1831|S|Faraday discovers electromagnetic induction
+1831|S|Darwin's voyage on the Beagle
+~1831|C|Hokusai's Great Wave
+1832/6/7|R|The Great Reform Act
+1833/8/28|R|Slavery Abolition Act
+1834/1/1|E|The German Zollverein begins
+1836/3/31|C|Dickens's The Pickwick Papers
+1837|S|Agassiz proposes ice ages
+1838|S|Cell theory
+1838|W|The Trail of Tears
+1839|T|Photography is announced
+1839|W|First Opium War
+1839/11/3|P|Tanzimat reforms begin
+1840/2/6|P|Treaty of Waitangi
+1840/5/1|T|The Penny Black
+1843|S|Joule measures the mechanical equivalent of heat
+1843|T|Ada Lovelace publishes an early computer program
+1844/5/24|T|Morse's telegraph message
+1844/12/21|E|The Rochdale Pioneers open their store
+1845|D|The Great Irish Famine
+1845|X|Franklin's lost expedition
+1845|W|The New Zealand Wars
+1846/6/25|E|Repeal of the Corn Laws
+1846|W|Mexican-American War
+1846|T|Howe's sewing machine
+1846/9/23|S|Neptune is discovered
+1846/10/16|S|Ether anaesthesia is demonstrated
+1847|S|Semmelweis and handwashing
+1847/7/26|P|Liberia declares independence
+1848/2|F|The Communist Manifesto
+1848|R|Revolutions of 1848
+1848/7/19|R|Seneca Falls Convention
+1848|E|The gold rushes
+1850|W|Taiping Rebellion
+1850|S|Clausius states the second law of thermodynamics
+1851|E|The Great Exhibition
+1853|W|Crimean War
+1853/7/8|P|Perry's fleet arrives in Japan
+1854|S|John Snow traces cholera to a water pump
+1854|S|Boole's Laws of Thought
+1854|T|Otis and the safety elevator
+1855|X|Livingstone reaches Victoria Falls
+1855|D|The third plague pandemic
+1856|T|The Bessemer process
+1856|W|Second Opium War
+1856|T|Perkin's mauve dye
+1856|S|Neanderthal fossils are found
+1857|R|Indian Rebellion of 1857
+1858|P|British Raj
+1858|T|The transatlantic telegraph cable
+1858/7/30|X|Speke reaches Lake Victoria
+1859|F|Mill's On Liberty
+1859|S|Spectroscopy reveals what stars are made of
+1859/8|T|Drake's oil well
+1859/11/24|S|Darwin's On the Origin of Species
+1861/3/17|P|Kingdom of Italy proclaimed
+1861/3/3|R|Emancipation of the Russian serfs
+1861/4/12|W|American Civil War
+~1862|S|Germ theory of disease
+1863/1/1|R|Emancipation Proclamation
+1863/1/10|T|The London Underground opens
+1863/2/17|R|The Red Cross movement begins
+1863|F|Bahá'u'lláh declares his mission
+1863/7/1|W|Battle of Gettysburg
+1864|W|Paraguayan War
+1864|T|Pasteurisation
+1864/8/22|P|The first Geneva Convention
+1864/11/29|W|Sand Creek massacre
+1865/6|W|Russia captures Tashkent
+1865|S|Maxwell's equations
+1865/12/6|R|The 13th Amendment
+1866|S|Mendel's laws of inheritance
+1866|T|The self-excited dynamo
+1867|S|Lister's antiseptic surgery
+1867|F|Marx's Das Kapital
+1867|T|Nobel invents dynamite
+1867|P|Austria-Hungary is created
+1867/7/1|P|Canadian Confederation
+1868|R|Meiji Restoration and era
+1868|T|The typewriter
+1869/5/10|T|US transcontinental railroad
+1869|S|Mendeleev's periodic table
+1869|C|Tolstoy's War and Peace
+1869|S|Miescher discovers DNA
+1869/11/17|T|The Suez Canal opens
+1870/1|E|Standard Oil is founded
+1870|W|Franco-Prussian War
+~1870|E|Second Industrial Revolution
+1871/1/18|P|The German Empire is proclaimed
+1871|R|Paris Commune
+1871/10/8|D|Great Chicago Fire
+1872/3/1|R|Yellowstone, the first national park
+1873|E|The Panic of 1873
+1874/4/15|C|First Impressionist exhibition
+1874|S|Cantor and set theory
+1876/3/7|T|Alexander Graham Bell patents the telephone
+1876/4/12|P|Canada passes the Indian Act
+1876/6/25|W|Battle of the Little Bighorn
+1876|T|Otto's four-stroke engine
+1876|D|The global famines of 1876 to 1879
+1877|T|Edison's phonograph
+1879/1/22|W|The Anglo-Zulu War
+1879|T|Edison's practical light bulb
+1879|S|The first psychology laboratory
+1879|W|The War of the Pacific
+1882/3/24|S|Koch identifies the tuberculosis bacterium
+1882/5/6|P|The Chinese Exclusion Act
+1882|F|Nietzsche and the death of God
+1882/9/4|T|Pearl Street Station
+1882/9/30|T|The Appleton hydroelectric plant
+1883|P|Canada's residential school system
+1883/8/27|D|Krakatoa erupts
+1884|T|Parsons's steam turbine
+1884/10/13|X|Prime meridian set at Greenwich
+1884/11|P|Berlin Conference
+1885/1/26|W|Mahdist forces take Khartoum
+1885/3/26|W|North-West Resistance
+1885/7/6|S|Pasteur's rabies vaccine
+1885|T|The first skyscraper
+1885|T|The safety bicycle
+1885|P|The Congo Free State
+1885/12/28|R|Indian National Congress founded
+1886/1/29|T|Benz Patent-Motorwagen
+1886/5/4|R|The Haymarket affair
+1887|S|The Michelson-Morley experiment
+~1887|D|Rinderpest epidemic in Africa
+1887/9|D|The Yellow River flood
+1887/10/17|P|French Indochina is formed
+1888/5/13|R|Brazil abolishes slavery
+1888/5|T|Tesla's AC induction motor
+~1888|S|Hertz produces radio waves
+1888|S|Ramón y Cajal's neuron doctrine
+1889/3/31|T|The Eiffel Tower
+1889/6|C|Van Gogh paints The Starry Night
+1890/7/2|E|Sherman Antitrust Act
+1890|T|Hollerith's tabulating machine
+1890/12/29|W|Wounded Knee massacre
+1891|T|The Tesla coil
+1892/1/1|P|Ellis Island opens
+1892|S|Viruses are discovered
+1893/1/17|P|Overthrow of the Hawaiian Kingdom
+1893/5/1|T|The Chicago World's Fair shows AC power
+1893/9/19|R|New Zealand grants women the vote
+1893/9/11|F|Vivekananda at the World's Parliament of Religions
+1894/7|W|The First Sino-Japanese War
+1895/11/8|S|Röntgen discovers X-rays
+1895/12/28|C|The Lumière brothers screen films
+1896/3/1|W|Battle of Adwa
+1896/4/6|C|First modern Olympic Games
+1896|S|Becquerel finds radioactivity
+1896|S|Arrhenius and the greenhouse effect
+1896/11/16|T|Niagara Falls powers Buffalo
+1897|S|J. J. Thomson discovers the electron
+1897|T|The diesel engine
+1897|S|Ronald Ross links mosquitoes to malaria
+1897|T|Aspirin is synthesised
+1897/8/29|F|First Zionist Congress
+1898/4|W|The Spanish-American War
+1898|S|The Curies discover polonium and radium
+1898|T|Tesla's radio-controlled boat
+1899|S|Freud's The Interpretation of Dreams
+1899|W|Second Boer War
+1899|W|Boxer Rebellion
+1900|S|Mendel's laws are rediscovered
+1900/7/2|T|The first Zeppelin flight
+1900/9/8|D|The Galveston hurricane
+1900/12/14|S|Planck's quantum hypothesis
+1901/1/1|P|Australia becomes a federation
+1901|S|Landsteiner discovers blood groups
+1901|T|Tesla's Wardenclyffe Tower
+1901/12/12|T|Marconi's transatlantic radio signal
+1901/12/10|C|The first Nobel Prizes
+1902/5/8|D|Mount Pelée erupts
+~1902|S|Pavlov's conditioned reflexes
+1902|T|Carrier invents air conditioning
+1903/12/17|T|The Wright brothers fly
+1904/2|W|Russo-Japanese War
+1904|W|Herero and Nama genocide
+1904|T|Vacuum tubes begin electronics
+1905|S|Einstein's miracle year
+1905|R|Russian Revolution of 1905
+1905/7|W|The Maji Maji rebellion
+1906/4/18|D|San Francisco earthquake
+1906/4|F|The Azusa Street Revival
+1906/7/20|R|Finnish women get the vote
+1907|C|Picasso's Les Demoiselles d'Avignon
+1907|T|Bakelite
+1908/6/30|D|The Tunguska event
+1908/7/24|R|Young Turk Revolution
+1908/10/1|T|The Ford Model T
+1908/12/28|D|Messina earthquake
+1909|T|The Haber-Bosch process
+1910|R|Mexican Revolution
+1910|S|Ehrlich's Salvarsan
+1910|R|The Great Migration in the United States
+1910/8|P|Japan annexes Korea
+1911|S|Rutherford discovers the atomic nucleus
+1911/10/10|R|Xinhai Revolution
+1911/10|C|The first Hollywood film studio
+1911/12/14|X|Amundsen reaches the South Pole
+1912/1/8|R|African National Congress founded
+1912/4/15|D|The Titanic sinks
+1912|S|Wegener proposes continental drift
+1912|W|Balkan Wars
+1912|S|Leavitt's Cepheid law
+1912|S|Cosmic rays are discovered
+1913/1|S|Ramanujan writes to Hardy
+1913/5/29|C|The Rite of Spring
+1913/5/3|C|Raja Harishchandra, India's first feature film
+1913|S|Bohr's atomic model
+1913|T|Ford's moving assembly line
+1913|C|Tagore wins the Nobel Prize in Literature
+1913/12/23|E|Federal Reserve Act
+1914/6/28|W|Assassination of Archduke Franz Ferdinand
+1914/7/28|W|World War I
+1914|X|Shackleton's Endurance expedition
+1914/8/15|T|The Panama Canal opens
+1915/4/25|W|The Gallipoli campaign
+1915|W|Armenian genocide
+1915/11/25|S|Einstein's general relativity
+1916/2/21|W|Battle of Verdun
+1916/4/24|R|Easter Rising
+1916/5/16|P|The Sykes-Picot Agreement
+1916/7/1|W|Battle of the Somme
+1917/3/8|R|Russian Revolution
+1917/11/2|P|The Balfour Declaration
+1918/2/6|R|Votes for some British women
+1918|W|Russian Civil War
+1918|D|The Spanish flu
+1918|S|Noether's theorem
+1918/11/11|W|The Armistice
+1919/4/13|R|Amritsar Massacre
+1919/5/4|R|May Fourth Movement
+1919/5/29|S|Eddington confirms general relativity
+1919/6/28|P|Treaty of Versailles
+1919|C|The Bauhaus is founded
+1919|R|Irish War of Independence
+1919|E|The International Labour Organization
+1920/1/10|P|League of Nations
+~1920|C|Harlem Renaissance and the Jazz Age
+1920/8/18|R|19th Amendment
+1920/11/2|T|KDKA begins radio broadcasting
+1920/12/16|D|The Haiyuan earthquake
+1921|S|Insulin is discovered
+1921|D|The Russian famine
+1922/2/2|C|Joyce's Ulysses
+1922/10/28|P|Mussolini's March on Rome
+1922/11/1|P|The Ottoman sultanate is abolished
+1922/12/30|P|The Soviet Union is founded
+1923|E|German hyperinflation
+1923/9/1|D|Great Kantō earthquake
+1923/10/29|P|Republic of Turkey proclaimed
+1924/6/2|R|US Indian Citizenship Act
+1924|S|Hubble finds galaxies beyond the Milky Way
+1924|S|The Taung Child is found
+1925|S|Quantum mechanics is formulated
+1925/7|F|The Scopes trial
+1925|S|Cecilia Payne shows that stars are mostly hydrogen
+1926/1|T|Baird demonstrates television
+1926/3/16|T|Goddard's liquid-fuel rocket
+1927/5/20|X|Lindbergh's solo flight across the Atlantic
+1927|S|Heisenberg's uncertainty principle
+1927|S|Lemaître proposes an expanding universe
+1927|W|The Chinese Civil War
+1927/9/7|T|First electronic television image
+1927/10/6|C|The Jazz Singer
+1928|S|The Raman effect is discovered
+1928/9|S|Fleming discovers penicillin
+1928/10|E|The first Soviet five-year plan
+1929|S|Hubble shows the universe is expanding
+1929|E|The Great Depression
+1929/10/29|E|Wall Street Crash
+1930/2/18|S|Pluto is discovered
+1930/3/12|R|Gandhi's Salt March
+1930/6/17|E|The Smoot-Hawley Tariff Act
+1930|D|The Dust Bowl
+1930/7/13|C|First FIFA World Cup
+1930|S|The Chandrasekhar limit
+1930|D|The Kazakh famine
+1931/5/1|T|The Empire State Building opens
+1931|D|Central China floods
+1931|S|Gödel's incompleteness theorems
+1931/9/18|W|Mukden Incident
+1932|D|The Holodomor
+1932|S|Chadwick discovers the neutron
+1932|S|The positron is discovered
+1933/1/30|P|Hitler becomes German chancellor
+1933|E|The New Deal
+1933|S|Zwicky and dark matter
+1934/10/16|W|The Long March
+1935|T|Radar is demonstrated
+1935|S|The Richter scale
+1935|T|Nylon
+1935/9/15|P|Nuremberg Laws
+1935/10/3|W|Italian invasion of Ethiopia
+1936/2|E|Keynes's General Theory
+1936|S|Turing's paper on computable numbers
+1936/7/17|W|Spanish Civil War
+1936|T|The Hoover Dam is completed
+1937/7/7|W|Second Sino-Japanese War
+1937|C|Picasso's Guernica
+1937|S|The Krebs cycle
+1937/12/13|W|Nanjing Massacre
+1937/12/21|C|Snow White and the Seven Dwarfs
+1938/3/18|E|Mexico nationalises its oil industry
+1938/9/30|P|Munich Agreement
+1938/11/9|W|Kristallnacht
+1938/12|S|Nuclear fission is discovered
+1939/8/27|T|First jet aircraft flight
+1939/9/1|W|World War II
+1940/5/26|W|The Dunkirk evacuation
+1940/6/22|W|Fall of France
+1940/7/10|W|Battle of Britain
+1941/6/22|W|Operation Barbarossa
+1941|T|Zuse's Z3
+1941|W|The Holocaust
+1941|C|Citizen Kane
+1941/9/8|W|Siege of Leningrad
+1941/12/7|W|Attack on Pearl Harbor
+1942/2/15|W|The fall of Singapore
+1942/6/4|W|Battle of Midway
+1942/8/23|W|Battle of Stalingrad
+1942/8/8|R|The Quit India Movement
+1942/12/2|T|First controlled nuclear chain reaction
+1943|D|Bengal famine
+1943/7/5|W|Battle of Kursk
+1943|F|Sartre's Being and Nothingness
+1943/12|T|Colossus
+1944/6/6|W|D-Day
+1944/6/20|T|V-2 rocket reaches space
+1944/7/1|E|Bretton Woods Conference
+1944|S|DNA is shown to carry heredity
+1944/12/16|W|Battle of the Bulge
+1945/2/4|P|Yalta Conference
+1945/5/8|W|Victory in Europe Day
+1945/7/16|S|The Trinity test
+1945/8/6|W|Atomic bombs on Hiroshima and Nagasaki
+1945/8/17|P|Indonesia declares independence
+1945/9/2|W|Japan formally surrenders
+1945/9/2|P|Vietnam declares independence
+1945/10/24|P|The United Nations is founded
+1945/11/20|P|The Nuremberg trials
+1946/2/14|T|ENIAC is unveiled
+1946/3/5|P|Churchill's "Iron Curtain" speech
+1946/7/1|T|Nuclear tests at Bikini Atoll
+1947/3/12|P|The Truman Doctrine
+1947|P|The Cold War
+1947/8/15|P|India and Pakistan become independent
+1947/10/30|E|GATT is signed
+1947/12|T|The transistor is invented
+1948/2/4|P|Ceylon becomes independent
+1948/4/3|E|The Marshall Plan
+1948/5/14|P|Israel is declared a state
+1948/5/15|P|The First Arab-Israeli War
+1948|P|Apartheid in South Africa
+1948|S|Shannon founds information theory
+1948|W|The 1948 Palestinian exodus
+1948/12/10|R|Universal Declaration of Human Rights
+1949/4/4|P|NATO is founded
+1949|F|De Beauvoir's The Second Sex
+1949|S|Radiocarbon dating
+1949/8/29|T|Semipalatinsk nuclear test site
+1949/8/12|P|The four Geneva Conventions
+1949/10/1|P|The People's Republic of China is proclaimed
+1950/6/25|W|Korean War
+~1950|T|The Green Revolution
+1951|S|HeLa cells
+1951/7/28|P|The Refugee Convention
+1952/7/23|R|The Egyptian Revolution
+1952/10|R|The Mau Mau uprising
+1952/12/5|D|Great Smog of London
+1953/4/25|S|The structure of DNA
+1953/5/29|X|First ascent of Everest
+1953|S|The Miller-Urey experiment
+1954/4/25|T|The silicon solar cell
+1954/5/7|W|Battle of Dien Bien Phu
+1954/6/27|T|First grid-connected nuclear power plant
+1954|C|Seven Samurai
+1954/7|C|Rock and roll breaks through
+1954/11/1|W|Algerian War of Independence
+1954/12/23|S|The first successful kidney transplant
+1955/4/12|S|Salk's polio vaccine is announced
+1955/4/18|P|Bandung Conference
+1955|E|Japan's economic miracle
+1955/11/1|W|Vietnam War
+1955/12/5|R|Montgomery bus boycott
+1956/4/26|E|First container ship voyage
+1956|T|The Dartmouth workshop
+1956|S|The neutrino is detected
+1956/10/29|W|Suez Crisis
+1956/10/23|R|The Hungarian Revolution
+1957/3/6|P|Ghana becomes independent
+1957/3/25|P|Treaty of Rome
+1957|S|Elements are shown to form in stars
+1957|T|FORTRAN, an early high-level programming language
+1957/10/4|X|Sputnik 1
+1958|C|Achebe's Things Fall Apart
+1958|S|The Keeling Curve begins
+1958/9/12|T|The integrated circuit
+1959/1/1|R|Cuban Revolution
+1959/3/17|F|The Dalai Lama flees Tibet
+1959|D|Great Chinese Famine
+1959/12/1|X|The Antarctic Treaty
+1960/1/23|X|Trieste dives to Challenger Deep
+1960/3/21|R|Sharpeville massacre
+1960/5/9|S|The birth control pill is approved
+1960/5/16|T|The first laser
+1960/5/22|D|Valdivia earthquake
+1960|R|The Year of Africa
+1960/7/21|P|World's first woman prime minister
+~1960|D|The Aral Sea begins to shrink
+1960/9|E|OPEC is founded
+1961/1/17|P|Patrice Lumumba is killed
+1961/4/12|X|Yuri Gagarin orbits Earth
+1961/8/13|P|The Berlin Wall is built
+1962|F|Kuhn's The Structure of Scientific Revolutions
+1962|C|Warhol's Campbell's Soup Cans
+1962/7/23|T|Telstar relays live television
+1962/9/27|R|Silent Spring
+1962/10/16|P|Cuban Missile Crisis
+1962/10/11|F|Second Vatican Council
+1963/5/25|P|Organisation of African Unity is founded
+1963/6/16|X|First woman in space
+1963|S|Lorenz discovers chaos
+1963/8/28|R|March on Washington
+1964/2/9|C|The Beatles on The Ed Sullivan Show
+1964/7/2|R|US Civil Rights Act
+1964|S|Quarks are proposed
+1964/10/1|T|Japan's Shinkansen opens
+1965/3/18|X|First spacewalk
+1965|S|Cosmic microwave background
+1965|T|Moore's law
+1965/8/6|R|US Voting Rights Act
+1965/8/9|P|Singapore becomes independent
+1965/10|W|Indonesian mass killings
+1966|R|Cultural Revolution
+1967/5/27|R|Australia's 1967 referendum
+1967/6/5|W|Six-Day War
+~1967|S|Plate tectonics is accepted
+1967|C|One Hundred Years of Solitude
+1967|S|Pulsars are discovered
+1967/7/6|W|The Nigerian Civil War
+1967/8/8|P|ASEAN is founded
+1967/12/3|S|First human heart transplant
+1968/1/30|W|The Tet Offensive
+1968/1/5|R|The Prague Spring
+1968/5|R|May 1968
+1968/8|F|Liberation theology
+1968/12/9|T|The Mother of All Demos
+1968/12/24|X|Apollo 8 orbits the Moon
+1969/2/9|T|The Boeing 747 first flight
+1969/6/28|R|The Stonewall uprising
+1969/7/20|X|Apollo 11 lands on the Moon
+1969/8/15|C|Woodstock
+1969/9/1|P|Gaddafi takes power in Libya
+1969/10/29|T|The first ARPANET message
+1969/11/20|R|Occupation of Alcatraz
+1970/4/22|R|The first Earth Day
+1970/5/31|D|The Ancash earthquake in Peru
+1970|T|The Aswan High Dam is completed
+1970/11/12|D|Bhola cyclone
+1971/3/26|W|Bangladesh Liberation War
+1971/4/19|X|Salyut 1, the first space station
+1971|F|Rawls's A Theory of Justice
+1971|T|Email is sent between computers
+1971|T|The CT scanner
+1971/8/15|E|The Nixon shock
+1971/11/15|T|The Intel 4004
+1972/2/21|P|Nixon visits China
+1972|C|Pong
+1972|S|Tu Youyou isolates artemisinin
+1972/12|X|Apollo 17
+1973/4/3|T|First mobile phone call
+1973|S|Recombinant DNA
+1973|R|The Chipko movement
+1973/8/11|C|Hip hop is born
+1973/9/11|P|The Chilean coup
+1973/10/17|E|The Arab oil embargo
+1973/10/6|W|Yom Kippur War
+1974/6/26|T|The first barcode is scanned
+1974|X|World population reaches 4 billion
+1974|S|Hawking radiation
+1974|S|The Standard Model is established
+1974/9/12|R|Haile Selassie is deposed
+1974/11/24|S|Lucy is found
+1975/4/17|W|Khmer Rouge rule in Cambodia
+1975/4|T|Microsoft is founded
+1975/4/13|W|The Lebanese Civil War
+1975/4/30|W|The fall of Saigon
+1975/8|D|The Banqiao Dam failure
+1975/11/11|W|The Angolan Civil War
+1976/1/21|T|Concorde enters passenger service
+1976/4|T|Apple is founded
+1976/6/16|R|The Soweto uprising
+1976/7/28|D|Tangshan earthquake
+1976/7/20|X|Viking 1 lands on Mars
+1977/5/25|C|Star Wars
+1977|S|Sanger's DNA sequencing
+1977|S|Woese discovers the archaea
+1977|R|The Green Belt Movement
+1977/8/20|X|Voyager probes launch
+1978/7/25|S|First IVF baby
+1978|R|Iranian Revolution
+1978/10/16|F|John Paul II is elected Pope
+1978/12|E|China's reform and opening-up
+1979/3/26|P|Egypt-Israel peace treaty
+1979/7|T|The Sony Walkman
+1979/12/24|W|Soviet-Afghan War
+1979/12/18|R|CEDAW is adopted
+1980/4/18|P|Zimbabwe becomes independent
+1980/5/8|S|Smallpox is eradicated
+1980/5/18|D|Mount St Helens erupts
+1980|S|The Alvarez asteroid hypothesis
+1980/8/14|R|Solidarity in Poland
+1980/9/22|W|Iran-Iraq War
+1981/4/12|X|First Space Shuttle flight
+1981/6/5|D|AIDS pandemic is recognised
+1981/8/12|T|The IBM PC
+1981/8/1|C|MTV launches
+1982/4/2|W|Falklands War
+1982/10|T|The compact disc
+1983/1/1|T|The internet adopts TCP/IP
+1983|S|HIV is identified
+1983|S|PCR is invented
+1983|E|The Grameen Bank is founded
+1983|D|The Ethiopian famine
+1983/7|W|Sri Lankan Civil War
+1984/1/24|T|The Apple Macintosh
+1984/12/3|D|Bhopal disaster
+1985/3/11|P|Gorbachev leads the Soviet Union
+1985/7/13|C|Live Aid
+1985|S|The ozone hole is reported
+1985/7/10|W|Sinking of the Rainbow Warrior
+1985/9/1|X|The wreck of the Titanic is found
+1985/9/19|D|The Mexico City earthquake
+1985/9/22|E|The Plaza Accord
+1985/11/13|D|Nevado del Ruiz erupts
+1986/1/28|D|Challenger disaster
+1986/2|X|The Mir space station
+1986/2|R|The People Power Revolution
+1986/4/26|D|The Chernobyl disaster
+1986|S|High-temperature superconductors
+1986/12|E|Vietnam's Doi Moi reforms
+1987/9/16|P|Montreal Protocol
+1988|C|Naguib Mahfouz wins the Nobel Prize
+1988/11|S|IPCC is founded
+1989/3/12|T|The World Wide Web is proposed
+1989/3/24|D|The Exxon Valdez oil spill
+1989/6/4|R|Tiananmen Square protests end
+1989|R|Revolutions of 1989
+1989/11/9|P|The Berlin Wall falls
+1990/2/11|R|Nelson Mandela is released
+1990/3/21|P|Namibia becomes independent
+1990/4/24|X|Hubble Space Telescope
+1990/8/2|W|Gulf War
+1990/10/3|P|German reunification
+1991/6/15|D|Mount Pinatubo erupts
+1991|W|Yugoslav Wars
+1991|T|Lithium-ion batteries
+1991/7/24|E|India's economic liberalisation
+1991/8/25|T|Linux is announced
+1991/12/26|P|The Soviet Union is dissolved
+1992/6/3|R|The Mabo decision
+1992/6/3|P|The Rio Earth Summit
+1992|S|The first exoplanets are confirmed
+1993|T|The Mosaic web browser
+1993/9/13|P|The Oslo Accords
+1993/11/1|P|The European Union is established
+1994/1/1|E|NAFTA comes into force
+1994/1/1|R|Zapatista uprising in Chiapas
+1994/4/27|R|South Africa's first multiracial election
+1994/4/7|W|Rwandan genocide
+1994|S|Wiles proves Fermat's Last Theorem
+1995/1/1|E|The World Trade Organization is founded
+1995/1/17|D|The Kobe earthquake
+1995/4/27|T|GPS is fully operational
+1995/10/6|S|First exoplanet around a Sun-like star
+1995/11/22|C|Toy Story
+1996/4/15|R|Truth and Reconciliation Commission hearings
+1996/7/5|S|Dolly the sheep is born
+1997/5/11|T|Deep Blue beats Kasparov
+1997/6/26|C|Harry Potter and the Philosopher's Stone
+1997/7/1|P|Hong Kong is handed to China
+1997/7/2|E|Asian financial crisis begins
+1997/7/4|X|Pathfinder lands on Mars
+1997/12/11|P|The Kyoto Protocol
+1998/4/10|P|Good Friday Agreement
+1998/5/11|W|India and Pakistan test nuclear weapons
+1998|S|Dark energy is discovered
+1998/8/2|W|Second Congo War
+1998/9/4|T|Google is founded
+1998/11/20|X|International Space Station begins
+2000/3|E|The dot-com bubble bursts
+2001/1/15|C|Wikipedia is launched
+2001/4/1|R|First same-sex marriages
+2001/9/11|W|The September 11 attacks
+2001/10/7|W|War in Afghanistan
+2001/10/23|T|The iPod
+2001/12/11|E|China joins the WTO
+2002/1/1|E|Euro notes and coins enter circulation
+2002/7/9|P|The African Union is founded
+2002/11|D|The SARS outbreak
+2003/3/20|W|Iraq War
+2003/4/14|S|Human Genome Project completed
+2003|W|War in Darfur begins
+2004/2/4|T|Facebook launches
+2004/12/26|D|Indian Ocean tsunami
+2005/2/14|T|YouTube is founded
+2005/8/29|D|Hurricane Katrina
+2006/1/22|P|Evo Morales becomes president of Bolivia
+2006|S|Induced stem cells
+2006|T|The Three Gorges Dam is completed
+2007/1/9|T|The iPhone is unveiled
+2007/3|E|M-Pesa launches in Kenya
+2007/9/13|R|UN Declaration on Indigenous Peoples' Rights
+2008/2/13|R|Apology to the Stolen Generations
+2008/5/12|D|Wenchuan earthquake
+2008/5/2|D|Cyclone Nargis
+2008|T|The Tesla Roadster
+2008/9/10|T|Large Hadron Collider starts
+2008/9/15|E|Lehman Brothers collapses
+2008/11/4|P|Barack Obama is elected
+2009/1/3|E|Bitcoin begins
+2009/4|D|The swine flu pandemic
+2010/1/12|D|Haiti earthquake
+2010/4/20|D|Deepwater Horizon oil spill
+2010/5|E|The eurozone debt crisis
+2010/12/17|R|The Arab Spring begins
+2011/2/22|D|The Christchurch earthquake
+2011/3/15|W|The Syrian civil war begins
+2011/3/11|D|Tōhoku earthquake, tsunami and Fukushima
+2011/7/9|P|South Sudan becomes independent
+2012/7/4|S|The Higgs boson is found
+2012|S|CRISPR gene editing
+2012|T|AlexNet starts the deep-learning boom
+2012/8/25|X|Voyager 1 enters interstellar space
+2012/8/6|X|Curiosity lands on Mars
+2012/11/15|P|Xi Jinping takes power in China
+2012/12|C|Gangnam Style
+2013/3/13|F|Pope Francis is elected
+2013/11/8|D|Typhoon Haiyan
+2014/3/18|P|Russia annexes Crimea
+2014/6/29|W|The Islamic State declares a caliphate
+2014|D|West African Ebola epidemic
+2014/9/24|X|India's Mars Orbiter Mission
+2014/11/12|X|Rosetta's probe lands on a comet
+2015/4/25|D|The Nepal earthquake
+2015/6/26|R|Obergefell v. Hodges
+2015/7/14|X|New Horizons flies past Pluto
+2015|P|The European migrant crisis
+2015/9/14|S|Gravitational waves are detected
+2015/12/12|P|Paris Agreement
+2015/12/21|T|A Falcon 9 booster lands
+2015/12/15|R|Canada's Truth and Reconciliation report
+2016/3/9|T|AlphaGo beats Lee Sedol
+2016/4|R|Standing Rock pipeline protests
+2016/6/23|P|Brexit referendum
+2017/6|T|The Transformer architecture
+2017/10|R|The #MeToo movement
+2018/9/6|R|India decriminalises homosexuality
+2018/11|S|Gene-edited babies
+2019/1/3|X|Chang'e-4 lands on the Moon's far side
+2019/4/10|S|First image of a black hole
+2019/4/15|D|Notre-Dame fire
+2019/9|D|Australia's Black Summer
+2019/10/23|T|Quantum supremacy claim
+2020/1/31|P|The UK leaves the EU
+2020/1/30|D|COVID-19 pandemic
+2020/2/9|C|Parasite wins Best Picture
+2020/5/25|R|George Floyd protests
+2020/5/30|X|SpaceX Crew Dragon flies astronauts
+2020/11/30|S|AlphaFold solves protein structure prediction
+2020/12/2|S|The first mRNA vaccine is authorised
+2021/1/1|E|African free trade area trading starts
+2021/2/18|X|Perseverance lands on Mars
+2021/8/15|P|The Taliban retake Kabul
+2021/12/25|X|James Webb Space Telescope launches
+2022/1/15|D|Hunga Tonga eruption
+2022/2/24|W|Russia invades Ukraine
+2022/11/15|X|World population reaches 8 billion
+2022/11/30|T|ChatGPT is released
+2022/12/5|S|Fusion ignition at the NIF
+2023/2/6|D|Turkey-Syria earthquakes
+2023/3/14|T|GPT-4 is released
+2023/4/15|W|War in Sudan
+2023/8/23|X|Chandrayaan-3 lands near the Moon's south pole
+2023/9/11|D|The Derna dam floods
+2023/10/7|W|Attack on Israel and the Gaza war
+2024/1/1|D|The Noto Peninsula earthquake
+2024/1/29|T|First Neuralink brain implant in a human
+2024/2/22|X|Odysseus lands on the Moon
+2024/3/16|S|Pig kidney transplanted into a living patient
+2024/3/22|W|Crocus City Hall attack
+2024/5/13|T|GPT-4o is released
+2024/5/19|P|Iran's President Raisi dies in a crash
+2024/6/1|X|Chang'e-6 returns far-side Moon samples
+2024/6/2|P|Claudia Sheinbaum wins in Mexico
+2024/6/4|P|Modi wins a third term in India
+2024/6/14|F|Heat deaths during the Hajj
+2024/6/18|E|Nvidia becomes the most valuable company
+2024/6/25|R|Protesters storm Kenya's parliament
+2024|S|2024 is the hottest year on record
+2024/7/4|P|Labour wins the UK general election
+2024/7/14|C|Spain wins Euro 2024
+2024/7/19|T|The CrowdStrike global IT outage
+2024/7/24|S|Lenacapavir HIV prevention trial results
+2024/7/26|C|Paris Summer Olympics
+2024/8/5|R|Sheikh Hasina leaves Bangladesh
+2024/8/6|W|Ukrainian forces enter Russia's Kursk region
+2024/8/14|D|Mpox global health emergency
+2024/9/26|D|Hurricane Helene
+2024/10/8|S|Nobel Prize for machine learning
+2024/10/9|S|Nobel Prize for protein design and prediction
+2024/10/10|C|Han Kang wins the Nobel Prize in Literature
+2024/10/13|T|Starship booster caught by its tower
+2024/10/14|X|Europa Clipper launches
+2024/10/29|D|The Valencia floods
+2024/11/5|P|Donald Trump wins the US election
+2024/11/27|W|Israel-Hezbollah ceasefire
+2024/12/3|P|Martial law crisis in South Korea
+2024/12/5|E|Bitcoin passes 100,000 dollars
+2024/12/7|F|Notre-Dame de Paris reopens
+2024/12/8|W|Fall of the Assad government
+2024/12/9|T|Google's Willow quantum chip
+2025/1/7|D|Los Angeles wildfires
+2025/1/13|F|Maha Kumbh Mela in Prayagraj
+2025/1/20|P|Trump returns as US president
+2025/1/20|T|DeepSeek releases its R1 model
+2025/2/23|P|CDU/CSU wins the German election
+2025/3/2|X|Blue Ghost lands on the Moon
+2025/3/28|D|Myanmar earthquake
+2025/4/2|E|US "Liberation Day" tariffs
+2025/4/21|F|Pope Francis dies
+2025/5/8|F|Leo XIV becomes pope
+2025/5/7|W|India-Pakistan military conflict
+2025/5/15|S|First personalised gene-editing therapy
+2025/5/29|X|China launches Tianwen-2
+2025/6/3|P|Lee Jae-myung wins in South Korea
+2025/6/12|D|Air India Flight 171 crash
+2025/6/13|W|Israel-Iran war
+2025/6/18|S|FDA approves lenacapavir for HIV prevention
+2025/6/23|S|Rubin Observatory releases first images
+2025/7/1|S|Interstellar comet 3I/ATLAS discovered
+2025/7/21|T|AI reaches gold standard at the IMO
+2025/8/7|T|OpenAI releases GPT-5
+2025/8/31|D|Earthquake in eastern Afghanistan
+2025/9/8|R|Gen Z protests in Nepal
+2025/9/25|R|Protests and military takeover in Madagascar
+2025/10/1|E|Longest US government shutdown
+2025/10/7|S|Nobel Prize for quantum circuits
+2025/10/9|C|Krasznahorkai wins Literature Nobel
+2025/10/10|W|Gaza ceasefire and hostage release
+2025/10/21|P|Takaichi becomes Japan's first woman PM
+2025/10/26|W|RSF takes El Fasher in Sudan
+2025/10/28|D|Hurricane Melissa hits Jamaica
+2025/10/29|E|Nvidia reaches $5 trillion value
+2025/11/1|C|Grand Egyptian Museum opens
+2025/11/2|C|India wins Women's Cricket World Cup
+2025/11/26|D|Wang Fuk Court fire in Hong Kong
+2025/12/14|P|Kast wins the Chilean election
+2026/1/1|D|Fire at a Crans-Montana ski resort bar
+2026/1/3|W|US strikes Venezuela and captures Maduro
+2026/1/8|R|Nationwide protests in Iran
+2026/2/12|P|The BNP wins the Bangladesh election
+2026/2/6|C|Milano Cortina Winter Olympics
+2026/2/28|W|US and Israeli strikes on Iran start a war
+2026/3/8|P|Mojtaba Khamenei becomes supreme leader
+2026/4/1|X|Artemis II flies astronauts around the Moon
+2026/4/6|T|India's fast breeder reactor reaches criticality
+2026/4/12|P|Tisza wins the Hungarian election
+2026/5/1|E|The UAE leaves OPEC
+2026/5/17|D|Ebola emergency in the DRC and Uganda
+2026/5/25|F|Pope Leo XIV's encyclical on AI
+2026/6/12|E|SpaceX makes the largest IPO in history
+2026/6/21|P|De la Espriella wins the Colombian election
+2026/6/24|D|Twin earthquakes in Venezuela
+2026/6/29|S|Rubin Observatory starts its sky survey
+2026/7/19|C|Spain wins the first 48-team World Cup
+2026/7/20|P|Andy Burnham becomes UK prime minister
+2026/8/5|S|First mRNA flu vaccine is approved
+2026/8/10|D|Earthquake in western Colombia
+2026/8/26|D|Flood on the Nepal-China border
+2026/8/26|S|First RAS-targeted pancreatic cancer drug
+2026/8/30|X|Roman Space Telescope launches
+2026/9/17|S|A new wild cat species is described
+2026/9/29|R|Morocco appoints its first woman prime minister
+2026/10/5|S|Nobel Prizes in the sciences
+2026/10|C|Anne Carson wins the Nobel Prize in Literature
+2026/10/15|T|Magic state cultivation on a quantum chip
+2026/10/25|P|Lula wins a fourth term in Brazil
+2026/11/3|P|US midterm elections
+2026/11/18|X|Voyager 1 is one light-day from Earth
+2026/12/5|X|Tianwen-2 samples an asteroid
+2026/12/10|P|Eisenkot replaces Netanyahu

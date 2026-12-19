@@ -1,0 +1,777 @@
+[
+ {
+  "add": "C|~-2600||3|Royal Cemetery of Ur|Burials at Ur in Sumer hold gold, lyres and jewellery, and some royal tombs contain dozens of attendants buried with the dead.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A01"
+ },
+ {
+  "add": "R|~-2350||3|Reforms of Urukagina|Urukagina of Lagash issues edicts against abuses by officials and priests, often cited as the earliest recorded programme of social and legal reform.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A02"
+ },
+ {
+  "add": "E|~-1950|~-1750|3|Assyrian merchants trade at Kanesh|Merchants from Assur run a trading quarter at Kanesh in Anatolia, exchanging tin and textiles for silver and leaving over 20,000 clay tablets.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A03"
+ },
+ {
+  "add": "S|~-1550||3|The Rhind Mathematical Papyrus|The Egyptian scribe Ahmes copies a papyrus of mathematical problems covering fractions, areas, volumes and simple equations.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A04"
+ },
+ {
+  "add": "X|~-1470||3|Hatshepsut's expedition to Punt|Ships sent by Queen Hatshepsut sail the Red Sea to Punt and return with incense trees, ebony and other goods.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A05"
+ },
+ {
+  "add": "C|~-1450||3|Linear B script|Mycenaean Greeks adapt Minoan writing as Linear B, the earliest known written form of Greek, used mainly for palace records.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A06"
+ },
+ {
+  "add": "C|~-1250||3|Shang oracle bone inscriptions|Shang diviners carve questions on bones and turtle shells, the earliest large body of Chinese writing.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A07"
+ },
+ {
+  "add": "R|~-1157||3|Deir el-Medina strike|Royal tomb workers in Egypt stop work and protest when their grain rations do not arrive, the earliest recorded labour strike.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A08"
+ },
+ {
+  "add": "C|~8||3|Ovid's Metamorphoses|The Roman poet Ovid completes the Metamorphoses, a long poem of Greek and Roman myths of transformation, about the time of his exile.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A09"
+ },
+ {
+  "add": "D|11||3|The Yellow River changes course|The Yellow River breaks its banks and shifts course, causing floods and famine that weaken Wang Mang's Xin dynasty.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A10"
+ },
+ {
+  "add": "R|40|43|3|Trưng sisters' revolt|The sisters Trưng Trắc and Trưng Nhị lead a revolt against Han rule in northern Vietnam until Han forces defeat them.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A11"
+ },
+ {
+  "add": "S|~60||3|Dioscorides' De materia medica|The Greek physician Dioscorides describes about 600 medicinal plants, a work used as a standard reference for over 1,500 years.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A12"
+ },
+ {
+  "add": "X|97||3|Gan Ying travels towards Rome|The Han envoy Gan Ying travels west towards the Roman Empire but turns back at a western sea, probably the Persian Gulf.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A13"
+ },
+ {
+  "add": "W|132|136|2|Bar Kokhba revolt|A Jewish revolt in Judea led by Simon bar Kokhba ends in Roman victory, heavy losses and the expulsion of Jews from Jerusalem.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A14"
+ },
+ {
+  "add": "X|166||3|Roman envoys reach Han China|Chinese records state that envoys from the Roman ruler Andun, probably Marcus Aurelius, reach the Han court by sea.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A15"
+ },
+ {
+  "add": "R|184|205|2|Yellow Turban Rebellion|A peasant uprising led by the Daoist Zhang Jue spreads across Han China and greatly weakens the dynasty.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A16"
+ },
+ {
+  "add": "R|212||2|Roman citizenship for all free men|The Constitutio Antoniniana of Emperor Caracalla gives Roman citizenship to almost all free inhabitants of the empire.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A17"
+ },
+ {
+  "add": "D|249|262|3|Plague of Cyprian|An epidemic of unknown cause spreads across the Roman Empire and kills large numbers of people during the Crisis of the Third Century.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A18"
+ },
+ {
+  "add": "S|263||3|Liu Hui's commentary on mathematics|The Chinese mathematician Liu Hui writes a commentary on the Nine Chapters and calculates pi as about 3.1416 with polygons.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A19"
+ },
+ {
+  "add": "E|301||3|Diocletian's Edict on Maximum Prices|Emperor Diocletian fixes maximum prices and wages across the Roman Empire to stop inflation, but the edict largely fails.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A20"
+ },
+ {
+  "add": "E|~309||3|Constantine introduces the solidus|Constantine introduces the gold solidus, a stable coin used in the Byzantine Empire and beyond for about 700 years.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A21"
+ },
+ {
+  "add": "F|~333||2|Aksum adopts Christianity|King Ezana of Aksum adopts Christianity, probably through the Syrian Frumentius, and his coins replace pagan symbols with the cross.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A22"
+ },
+ {
+  "add": "P|378||3|Teotihuacan intervention at Tikal|The warlord Siyaj K'ak', linked to Teotihuacan, arrives at Tikal on the day its king dies, and a new dynasty follows.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A23"
+ },
+ {
+  "add": "X|399|412|3|Faxian's journey to India|The Chinese monk Faxian travels overland to India for Buddhist texts and returns by sea, then writes an account of his journey.",
+  "file": "01",
+  "why": "gap-2 round 7 G-A24"
+ },
+ {
+  "add": "R|~605||2|Imperial examinations begin in China|The Sui dynasty begins selecting officials by written examination, a system that lasts in China until 1905.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A25"
+ },
+ {
+  "add": "P|652||3|Baqt treaty between Egypt and Makuria|After the Arab siege of Dongola fails, Arab Egypt and Christian Makuria agree a treaty of trade and peace that lasts for several centuries.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A26"
+ },
+ {
+  "add": "P|668||2|Silla unifies Korea|Silla, allied with Tang China, defeats Baekje and Goguryeo, then expels Tang forces by 676 and rules most of the peninsula.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A27"
+ },
+ {
+  "add": "C|683||3|Tomb of Pakal at Palenque|The Maya king K'inich Janaab Pakal dies and is buried in the Temple of the Inscriptions with a carved sarcophagus and jade mask.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A28"
+ },
+ {
+  "add": "C|731||3|Bede's Ecclesiastical History|The monk Bede completes his Ecclesiastical History of the English People, a main source for early English history.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A29"
+ },
+ {
+  "add": "E|~810||3|Flying money in Tang China|Tang merchants and officials use paper certificates called flying money to transfer funds without moving heavy coins.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A30"
+ },
+ {
+  "add": "R|869|883|3|Zanj Rebellion|Enslaved East African workers and others revolt in southern Iraq against the Abbasid Caliphate, and the war kills many thousands.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A31"
+ },
+ {
+  "add": "D|869||3|Jōgan earthquake and tsunami|A large earthquake off northeast Japan causes a tsunami that floods the Sendai plain far inland.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A32"
+ },
+ {
+  "add": "X|921|922|3|Ibn Fadlan's journey to the Volga|The Abbasid envoy Ibn Fadlan travels to the Volga Bulgars and writes an account of the peoples he meets, including the Rus.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A33"
+ },
+ {
+  "add": "S|964||3|Al-Sufi's Book of Fixed Stars|The Persian astronomer al-Sufi publishes a star catalogue that includes the earliest recorded description of the Andromeda Galaxy.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A34"
+ },
+ {
+  "add": "X|~985||3|Erik the Red settles Greenland|Erik the Red leads Norse settlers from Iceland to southwest Greenland, and according to the sagas 14 of 25 ships arrive.",
+  "file": "02",
+  "why": "gap-2 round 7 G-A35"
+ },
+ {
+  "add": "P|~-377|1017|3|Anuradhapura Kingdom in Sri Lanka|Anuradhapura, founded by tradition in the 4th century BCE, serves as the main Sri Lankan capital until Chola invasions end its rule around 1017.",
+  "file": "01",
+  "why": "gap-2 round 7 G-B01"
+ },
+ {
+  "add": "F|~-247||3|Buddhism reaches Sri Lanka|By tradition, the monk Mahinda, son of Ashoka, converts King Devanampiya Tissa, and Theravada Buddhism becomes the main religion of the island.",
+  "file": "01",
+  "why": "gap-2 round 7 G-B02"
+ },
+ {
+  "add": "C|~477|495|3|Sigiriya rock fortress|King Kashyapa I builds a palace and capital on top of the Sigiriya rock, with gardens, frescoes and a lion gateway.",
+  "file": "02",
+  "why": "gap-2 round 7 G-B03"
+ },
+ {
+  "add": "X|~1505||3|Portuguese reach Ceylon|A Portuguese fleet under Lourenço de Almeida reaches Colombo in 1505 or 1506, which begins a period of Portuguese power on the coast.",
+  "file": "03",
+  "why": "gap-2 round 7 G-B04"
+ },
+ {
+  "add": "P|1815/3/2||3|The Kandyan Convention|Kandyan chiefs sign a treaty that ends the Kingdom of Kandy and places the whole of Ceylon under British rule.",
+  "file": "04",
+  "why": "gap-2 round 7 G-B05"
+ },
+ {
+  "add": "P|1948/2/4||2|Ceylon becomes independent|Ceylon becomes an independent dominion within the Commonwealth after about 150 years of British rule; it takes the name Sri Lanka in 1972.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B06"
+ },
+ {
+  "add": "P|1960/7/21||3|World's first woman prime minister|Sirimavo Bandaranaike becomes Prime Minister of Ceylon, the first woman in the world to lead a government as an elected prime minister.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B07"
+ },
+ {
+  "add": "W|1983/7|2009/5/18|2|Sri Lankan Civil War|Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; a 2009 UN estimate puts total deaths at 80,000 to 100,000.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B08"
+ },
+ {
+  "add": "W|-329|-327|3|Alexander in Bactria and Sogdiana|Alexander the Great fights a long campaign against local resistance in Central Asia and marries Roxana, a noblewoman from Sogdiana or Bactria.",
+  "file": "01",
+  "why": "gap-2 round 7 G-B09"
+ },
+ {
+  "add": "W|1219|1221|2|Mongol conquest of the Khwarazmian Empire|Genghis Khan's armies destroy the Khwarazmian Empire and sack Bukhara and Samarkand in 1220, with very heavy loss of life.",
+  "file": "02",
+  "why": "gap-2 round 7 G-B10"
+ },
+ {
+  "add": "W|1865/6||3|Russia captures Tashkent|Russian forces under Mikhail Chernyayev take Tashkent, a key step in the Russian conquest of Central Asia and the creation of Russian Turkestan.",
+  "file": "04",
+  "why": "gap-2 round 7 G-B11"
+ },
+ {
+  "add": "D|1930|1933|3|The Kazakh famine|Soviet collectivisation and forced settlement of nomads cause a famine in Kazakhstan that kills an estimated 1.5 to 2.3 million people.",
+  "file": "04",
+  "why": "gap-2 round 7 G-B12"
+ },
+ {
+  "add": "T|1949/8/29|1991/8/29|3|Semipalatinsk nuclear test site|The Soviet Union tests its first atomic bomb in Kazakhstan and carries out more than 450 tests there before Kazakhstan closes the site.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B13"
+ },
+ {
+  "add": "D|~1960||3|The Aral Sea begins to shrink|Soviet irrigation projects divert the Amu Darya and Syr Darya rivers, and the Aral Sea loses most of its volume in later decades.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B14"
+ },
+ {
+  "add": "P|939||3|Vietnam gains independence from China|After Ngô Quyền defeats a Southern Han fleet at the Bạch Đằng River in 938, he becomes king of an independent Vietnamese state.",
+  "file": "02",
+  "why": "gap-2 round 7 G-B15"
+ },
+ {
+  "add": "P|1293|~1527|3|Majapahit Empire|Raden Wijaya founds Majapahit in eastern Java; at its height it claims tributaries from Sumatra to New Guinea, but its real control is debated.",
+  "file": "02",
+  "why": "gap-2 round 7 G-B16"
+ },
+ {
+  "add": "P|1351|1767|3|Ayutthaya Kingdom|King Ramathibodi I founds Ayutthaya, which rules much of present-day Thailand until Burmese forces destroy the city in 1767.",
+  "file": "02",
+  "why": "gap-2 round 7 G-B17"
+ },
+ {
+  "add": "E|1819/2/6||3|Raffles founds British Singapore|Stamford Raffles signs a treaty with local rulers that lets the British East India Company build a trading post at Singapore.",
+  "file": "04",
+  "why": "gap-2 round 7 G-B18"
+ },
+ {
+  "add": "P|1887/10/17||3|French Indochina is formed|France joins Cochinchina, Annam, Tonkin and Cambodia into the Indochinese Union; Laos joins in the 1890s.",
+  "file": "04",
+  "why": "gap-2 round 7 G-B19"
+ },
+ {
+  "add": "W|1942/2/15||2|The fall of Singapore|British Commonwealth forces surrender Singapore to Japan, and about 80,000 Allied troops become prisoners of war.",
+  "file": "04",
+  "why": "gap-2 round 7 G-B20"
+ },
+ {
+  "add": "W|1965/10|1966|2|Indonesian mass killings|After a failed coup attempt, the army and allied groups kill an estimated 500,000 to one million suspected communists and others.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B21"
+ },
+ {
+  "add": "P|1967/8/8||2|ASEAN is founded|Indonesia, Malaysia, the Philippines, Singapore and Thailand sign the Bangkok Declaration and found the Association of Southeast Asian Nations.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B22"
+ },
+ {
+  "add": "E|1986/12||3|Vietnam's Doi Moi reforms|The Communist Party of Vietnam begins market-oriented reforms that open the economy to private business and foreign investment.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B23"
+ },
+ {
+  "add": "P|1893/1/17||3|Overthrow of the Hawaiian Kingdom|A group of American and European businessmen, with support from US marines, deposes Queen Liliuokalani; the US annexes Hawaii in 1898.",
+  "file": "04",
+  "why": "gap-2 round 7 G-B24"
+ },
+ {
+  "add": "T|1946/7/1|1958|3|Nuclear tests at Bikini Atoll|The United States moves the people of Bikini Atoll and carries out 23 nuclear tests there between 1946 and 1958.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B25"
+ },
+ {
+  "add": "R|1967/5/27||3|Australia's 1967 referendum|More than 90 percent of Australian voters approve changes that let Aboriginal people be counted in the census and covered by federal laws.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B26"
+ },
+ {
+  "add": "W|1985/7/10||3|Sinking of the Rainbow Warrior|French secret service agents bomb the Greenpeace ship Rainbow Warrior in Auckland harbour, and one crew member dies.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B27"
+ },
+ {
+  "add": "R|1992/6/3||3|The Mabo decision|The High Court of Australia recognises native title and rejects the doctrine that Australia was terra nullius before British settlement.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B28"
+ },
+ {
+  "add": "R|2008/2/13||3|Apology to the Stolen Generations|Prime Minister Kevin Rudd makes a formal national apology to Aboriginal and Torres Strait Islander children removed from their families.",
+  "file": "05",
+  "why": "gap-2 round 7 G-B29"
+ },
+ {
+  "add": "P|~-500||3|Monte Albán is founded|The Zapotec build a hilltop city in the Oaxaca Valley of Mexico that stays a regional capital for over a thousand years.",
+  "file": "01",
+  "why": "gap-2 round 7 G-C01"
+ },
+ {
+  "add": "P|~600|~1000|3|Tiwanaku dominates the Lake Titicaca basin|From its capital near Lake Titicaca, the Tiwanaku state extends its influence into parts of modern Peru, Chile and Argentina.",
+  "file": "02",
+  "why": "gap-2 round 7 G-C02"
+ },
+ {
+  "add": "T|~850|~1150|3|Chaco Canyon great houses|Ancestral Puebloans build multistorey great houses such as Pueblo Bonito in New Mexico, linked by roads to over 150 regional sites.",
+  "file": "02",
+  "why": "gap-2 round 7 G-C03"
+ },
+ {
+  "add": "P|~1450||2|Haudenosaunee (Iroquois) Confederacy forms|Five nations unite under the Great Law of Peace; most scholars date this to the 15th century, some to 1142.",
+  "file": "02",
+  "why": "gap-2 round 7 G-C04"
+ },
+ {
+  "add": "R|1542/11/20||3|Spain issues the New Laws of the Indies|Charles V issues laws to limit the forced labour of Indigenous people under the encomienda system in Spanish America.",
+  "file": "03",
+  "why": "gap-2 round 7 G-C05"
+ },
+ {
+  "add": "D|1545|1548|3|Cocoliztli epidemic in New Spain|An epidemic kills an estimated 5 to 15 million people in Mexico; historians still debate its cause and its toll.",
+  "file": "03",
+  "why": "gap-2 round 7 G-C06"
+ },
+ {
+  "add": "P|1572/9/24||3|Túpac Amaru, the last Inca ruler, is executed|Spanish authorities execute Túpac Amaru in Cusco and end the independent Neo-Inca state of Vilcabamba.",
+  "file": "03",
+  "why": "gap-2 round 7 G-C07"
+ },
+ {
+  "add": "C|~1577||3|The Florentine Codex is completed|The friar Bernardino de Sahagún and Nahua scholars complete a 12-book record of Aztec life in Nahuatl and Spanish.",
+  "file": "03",
+  "why": "gap-2 round 7 G-C08"
+ },
+ {
+  "add": "E|1670/5/2||3|Hudson's Bay Company is chartered|An English royal charter gives the company trade rights over the Hudson Bay drainage basin, a base of the North American fur trade.",
+  "file": "03",
+  "why": "gap-2 round 7 G-C09"
+ },
+ {
+  "add": "W|1675/6/20|1678/4/12|3|King Philip's War|New England colonists fight Native peoples led by the Wampanoag leader Metacom, who dies in 1676; fighting in the north ends in 1678.",
+  "file": "03",
+  "why": "gap-2 round 7 G-C10"
+ },
+ {
+  "add": "P|1821/9/27||2|Mexico wins independence from Spain|The Army of the Three Guarantees enters Mexico City and ends eleven years of war for independence from Spain.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C11"
+ },
+ {
+  "add": "P|1830/5/28||3|US Indian Removal Act|The act lets the US president negotiate the removal of Native nations in the southeast to lands west of the Mississippi.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C12"
+ },
+ {
+  "add": "W|1838|1839|2|The Trail of Tears|The US Army forces more than 15,000 Cherokee west; an estimated 4,000 die from disease, exposure and hunger.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C13"
+ },
+ {
+  "add": "W|1864/11/29||3|Sand Creek massacre|US volunteer soldiers attack a Cheyenne and Arapaho camp in Colorado and kill an estimated 150 to 230 people, mostly women, children and elderly.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C14"
+ },
+ {
+  "add": "P|1876/4/12||3|Canada passes the Indian Act|The act gives the federal government wide control over First Nations status, land, government and culture.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C15"
+ },
+ {
+  "add": "W|1876/6/25||3|Battle of the Little Bighorn|Lakota, Northern Cheyenne and Arapaho warriors defeat the US 7th Cavalry in Montana; about 268 soldiers, scouts and civilians die, including Custer.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C16"
+ },
+ {
+  "add": "P|1883|1996|2|Canada's residential school system|Canada expands state-funded, church-run schools; about 150,000 Indigenous children attend before the last federally run school closes in 1996.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C17"
+ },
+ {
+  "add": "W|1885/3/26|1885/7|3|North-West Resistance|Métis forces under Louis Riel and Gabriel Dumont, with some Cree bands, fight Canadian troops in Saskatchewan; Riel is hanged for treason in November.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C18"
+ },
+ {
+  "add": "W|1890/12/29||3|Wounded Knee massacre|US 7th Cavalry soldiers kill an estimated 250 to 300 Lakota, many of them women and children, at Wounded Knee Creek.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C19"
+ },
+ {
+  "add": "R|1924/6/2||3|US Indian Citizenship Act|The act grants US citizenship to all Native Americans born in the country, though some states bar them from voting for decades.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C20"
+ },
+ {
+  "add": "E|1938/3/18||3|Mexico nationalises its oil industry|President Lázaro Cárdenas expropriates foreign oil companies, and the state company Pemex is created later that year.",
+  "file": "04",
+  "why": "gap-2 round 7 G-C21"
+ },
+ {
+  "add": "R|1969/11/20|1971/6/11|3|Occupation of Alcatraz|The group Indians of All Tribes occupies Alcatraz Island for 19 months and draws national attention to Native rights.",
+  "file": "05",
+  "why": "gap-2 round 7 G-C22"
+ },
+ {
+  "add": "R|1994/1/1||3|Zapatista uprising in Chiapas|The Zapatista Army of National Liberation, mostly Indigenous Maya, rises in Chiapas, Mexico, on the day NAFTA comes into force.",
+  "file": "05",
+  "why": "gap-2 round 7 G-C23"
+ },
+ {
+  "add": "P|2006/1/22||3|Evo Morales becomes president of Bolivia|Morales, an Aymara former leader of coca growers, takes office and is widely described as Bolivia's first Indigenous president.",
+  "file": "05",
+  "why": "gap-2 round 7 G-C24"
+ },
+ {
+  "add": "R|2015/12/15||3|Canada's Truth and Reconciliation report|The final report records at least 3,200 child deaths in residential schools and describes the system as cultural genocide.",
+  "file": "05",
+  "why": "gap-2 round 7 G-C25"
+ },
+ {
+  "add": "R|2016/4|2017/2/23|3|Standing Rock pipeline protests|The Standing Rock Sioux and supporters camp in North Dakota to oppose the Dakota Access Pipeline until authorities clear the camp.",
+  "file": "05",
+  "why": "gap-2 round 7 G-C26"
+ },
+ {
+  "add": "F|~815||3|Al-Shafi'i's Risala on Islamic law|Al-Shafi'i writes the Risala, the oldest surviving Arabic work on the principles of Islamic jurisprudence; he dies in 820.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D02"
+ },
+ {
+  "add": "C|970||3|Al-Azhar Mosque is founded in Cairo|The Fatimids begin the al-Azhar Mosque in their new city of Cairo; it later grows into a major centre of Islamic learning.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D03"
+ },
+ {
+  "add": "S|~1000||3|Al-Zahrawi's encyclopedia of surgery|In Córdoba, al-Zahrawi completes the Kitab al-Tasrif, a 30-part medical work whose surgery volume illustrates over 200 instruments.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D04"
+ },
+ {
+  "add": "C|1010||3|Ferdowsi completes the Shahnameh|The Persian poet Ferdowsi completes the Shahnameh, an epic of about 50,000 couplets on the history and legends of Iran.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D05"
+ },
+ {
+  "add": "P|~1070||3|The Almoravids found Marrakesh|The Almoravid dynasty founds Marrakesh as its capital and goes on to rule Morocco, western North Africa and al-Andalus.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D06"
+ },
+ {
+  "add": "X|1154||3|Al-Idrisi's world map for Roger II|At the Norman court in Sicily, al-Idrisi completes a world geography and map, the Tabula Rogeriana, for King Roger II.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D07"
+ },
+ {
+  "add": "F|~1180||2|Averroes's Incoherence of the Incoherence|Ibn Rushd (Averroes) defends Aristotelian philosophy against al-Ghazali; his Aristotle commentaries later shape European scholasticism.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D08"
+ },
+ {
+  "add": "P|1250||2|The Mamluk Sultanate in Egypt|Mamluk soldiers take power in Egypt and found a sultanate that rules Egypt and Syria until the Ottoman conquest.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D09"
+ },
+ {
+  "add": "P|1270||3|Solomonic dynasty takes the Ethiopian throne|Yekuno Amlak overthrows the Zagwe dynasty and founds the Solomonic line, which rules Ethiopia until 1974.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D10"
+ },
+ {
+  "add": "P|1493||3|Askia Muhammad takes the Songhai throne|Askia Muhammad seizes power in Songhai, expands the empire and promotes Islamic scholarship in Timbuktu and Gao.",
+  "file": "02",
+  "why": "gap-2 round 7 G-D11"
+ },
+ {
+  "add": "W|1529/3/9|1543/2/21|3|The Ethiopian-Adal War|Imam Ahmad ibn Ibrahim of Adal conquers much of Ethiopia until Ethiopian and Portuguese forces defeat him at Wayna Daga.",
+  "file": "03",
+  "why": "gap-2 round 7 G-D12"
+ },
+ {
+  "add": "W|1591/3/13||3|Battle of Tondibi|A Moroccan army with firearms defeats the Songhai army, which leads to the collapse of the Songhai Empire.",
+  "file": "03",
+  "why": "gap-2 round 7 G-D13"
+ },
+ {
+  "add": "P|1624|1663|3|Queen Nzinga of Ndongo and Matamba|Nzinga rules Ndongo and later Matamba, and she resists Portuguese expansion in Angola through war and diplomacy.",
+  "file": "03",
+  "why": "gap-2 round 7 G-D14"
+ },
+ {
+  "add": "P|1805|1848|3|Muhammad Ali rules Egypt|Muhammad Ali becomes Ottoman governor of Egypt and builds a modern army, state industries and a dynasty that lasts until 1952.",
+  "file": "04",
+  "why": "gap-2 round 7 G-D15"
+ },
+ {
+  "add": "P|1816||3|Shaka becomes Zulu king|Shaka takes the Zulu throne and builds a powerful military kingdom in southern Africa during a time of wide upheaval.",
+  "file": "04",
+  "why": "gap-2 round 7 G-D16"
+ },
+ {
+  "add": "P|1847/7/26||3|Liberia declares independence|Liberia, settled by freed African Americans, declares independence and becomes Africa's first modern republic.",
+  "file": "04",
+  "why": "gap-2 round 7 G-D17"
+ },
+ {
+  "add": "P|1885|1908|2|The Congo Free State|King Leopold II rules the Congo as a personal colony; forced rubber labour brings atrocities and population loss estimated from one to over ten million.",
+  "file": "04",
+  "why": "gap-2 round 7 G-D18"
+ },
+ {
+  "add": "W|1885/1/26||3|Mahdist forces take Khartoum|Forces of the Mahdi capture Khartoum and kill the British general Charles Gordon, and a Mahdist state rules Sudan until 1898.",
+  "file": "04",
+  "why": "gap-2 round 7 G-D19"
+ },
+ {
+  "add": "D|~1887|1897|3|Rinderpest epidemic in Africa|A cattle plague enters Africa at Massawa and spreads to the Cape, killing an estimated 80 to 90 percent of cattle.",
+  "file": "04",
+  "why": "gap-2 round 7 G-D20"
+ },
+ {
+  "add": "W|1905/7|1907|3|The Maji Maji rebellion|Peoples of German East Africa rise against colonial rule; an estimated 75,000 to 300,000 die, mostly from famine.",
+  "file": "04",
+  "why": "gap-2 round 7 G-D21"
+ },
+ {
+  "add": "P|1961/1/17||3|Patrice Lumumba is killed|Congo's first prime minister, Patrice Lumumba, is executed in Katanga by secessionist forces with Belgian involvement.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D22"
+ },
+ {
+  "add": "P|1969/9/1||3|Gaddafi takes power in Libya|Army officers led by Muammar Gaddafi overthrow King Idris of Libya; Gaddafi rules until 2011.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D23"
+ },
+ {
+  "add": "R|1974/9/12||3|Haile Selassie is deposed|The Derg military committee deposes Emperor Haile Selassie; it formally abolishes the Ethiopian monarchy in March 1975.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D24"
+ },
+ {
+  "add": "W|1975/11/11|2002/4/4|3|The Angolan Civil War|Rival movements fight after Angola's independence from Portugal; foreign powers intervene, and an estimated 500,000 or more people die.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D25"
+ },
+ {
+  "add": "P|1979/3/26||3|Egypt-Israel peace treaty|Egypt and Israel sign a peace treaty after the Camp David Accords; Israel returns the Sinai Peninsula to Egypt.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D26"
+ },
+ {
+  "add": "P|1980/4/18||3|Zimbabwe becomes independent|Rhodesia becomes independent Zimbabwe after a guerrilla war and elections, with Robert Mugabe as prime minister.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D27"
+ },
+ {
+  "add": "C|1988||3|Naguib Mahfouz wins the Nobel Prize|The Egyptian novelist Naguib Mahfouz becomes the first Arabic-language writer to win the Nobel Prize in Literature.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D28"
+ },
+ {
+  "add": "P|1990/3/21||3|Namibia becomes independent|Namibia gains independence from South African rule after a long liberation war and a UN-supervised election.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D29"
+ },
+ {
+  "add": "R|1996/4/15||3|Truth and Reconciliation Commission hearings|South Africa's Truth and Reconciliation Commission, chaired by Desmond Tutu, holds its first public hearing on apartheid-era crimes.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D30"
+ },
+ {
+  "add": "W|2003||2|War in Darfur begins|Rebels rise against Sudan's government; government forces and Janjaweed militias respond, and the UN estimates up to about 300,000 deaths by 2008.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D31"
+ },
+ {
+  "add": "P|2011/7/9||2|South Sudan becomes independent|After a referendum, South Sudan separates from Sudan and becomes the world's newest internationally recognised state.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D32"
+ },
+ {
+  "add": "E|2021/1/1||3|African free trade area trading starts|Trading begins under the AfCFTA, signed in Kigali in 2018, which aims at a single market across most of Africa.",
+  "file": "05",
+  "why": "gap-2 round 7 G-D33"
+ },
+ {
+  "add": "C|~1374||3|Noh theatre gains shogunal patronage|Shogun Ashikaga Yoshimitsu sees Kan'ami and his son Zeami perform in Kyoto and becomes their patron, which helps Noh develop as a classical art.",
+  "file": "02",
+  "why": "gap-2 round 7 G-E01"
+ },
+ {
+  "add": "C|~1603||3|Okuni begins kabuki in Kyoto|Izumo no Okuni and her troupe perform dances on the Kamo River bed in Kyoto, which is the usual origin given for kabuki theatre.",
+  "file": "03",
+  "why": "gap-2 round 7 G-E02"
+ },
+ {
+  "add": "E|1609/1/31||3|The Bank of Amsterdam is founded|The city of Amsterdam sets up the Wisselbank to give merchants a stable money of account and to settle payments between accounts.",
+  "file": "03",
+  "why": "gap-2 round 7 G-E03"
+ },
+ {
+  "add": "E|1792/5/17||3|The Buttonwood Agreement|Twenty-four New York brokers sign an agreement on trading rules and commissions, the origin of the New York Stock Exchange.",
+  "file": "03",
+  "why": "gap-2 round 7 G-E04"
+ },
+ {
+  "add": "C|1813/1/28||3|Jane Austen's Pride and Prejudice|Jane Austen's novel of manners about Elizabeth Bennet and Mr Darcy is published anonymously in London.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E05"
+ },
+ {
+  "add": "E|1834/1/1||3|The German Zollverein begins|A customs union of 18 German states under Prussian leadership, without Austria, removes internal tariffs and prepares the economic ground for German unification.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E06"
+ },
+ {
+  "add": "C|1836/3/31|1837/11|3|Dickens's The Pickwick Papers|Charles Dickens's first novel appears in monthly parts and its success makes serial publication of novels popular in Britain.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E07"
+ },
+ {
+  "add": "E|1844/12/21||3|The Rochdale Pioneers open their store|A society of Rochdale weavers and tradesmen opens a shop on Toad Lane, and its principles become the model for consumer cooperatives.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E08"
+ },
+ {
+  "add": "R|1863/2/17||2|The Red Cross movement begins|Henri Dunant and four other citizens of Geneva form a committee to aid wounded soldiers, which becomes the International Committee of the Red Cross.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E09"
+ },
+ {
+  "add": "P|1864/8/22||3|The first Geneva Convention|Twelve states sign a treaty in Geneva that protects wounded soldiers and medical staff in war and adopts the red cross emblem.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E10"
+ },
+ {
+  "add": "R|1872/3/1||3|Yellowstone, the first national park|The United States Congress sets aside Yellowstone as a public park, generally considered the first national park in the world.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E11"
+ },
+ {
+  "add": "P|1882/5/6||3|The Chinese Exclusion Act|The United States bans the immigration of Chinese labourers, the first major US law to restrict immigration by ethnicity; it stays until 1943.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E12"
+ },
+ {
+  "add": "P|1892/1/1|1954/11/12|3|Ellis Island opens|The US immigration station in New York Harbor opens, and about 12 million immigrants pass through it before it closes in 1954.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E13"
+ },
+ {
+  "add": "R|1906/7/20||3|Finnish women get the vote|Finland's Parliament Act gives women the right to vote and to stand for election, and 19 women enter parliament in 1907.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E14"
+ },
+ {
+  "add": "R|1910|1970|3|The Great Migration in the United States|About six million African Americans move from the rural South to cities in the North, Midwest and West.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E15"
+ },
+ {
+  "add": "C|1911/10||3|The first Hollywood film studio|The Nestor Film Company opens the first film studio in Hollywood, at Sunset Boulevard and Gower Street in Los Angeles.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E16"
+ },
+ {
+  "add": "E|1919||3|The International Labour Organization|The Treaty of Versailles creates the ILO to set international standards for working conditions and labour rights.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E17"
+ },
+ {
+  "add": "E|1930/6/17||3|The Smoot-Hawley Tariff Act|The United States raises tariffs on many imports, and trade partners retaliate as world trade falls in the Great Depression.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E18"
+ },
+ {
+  "add": "C|1937/12/21||3|Snow White and the Seven Dwarfs|Walt Disney's film premieres in Los Angeles as the first full-length cel-animated feature film from a US studio.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E19"
+ },
+ {
+  "add": "P|1945/11/20|1946/10/1|2|The Nuremberg trials|An international military tribunal tries leading Nazi officials for war crimes, crimes against humanity and crimes against peace, and sentences twelve to death.",
+  "file": "04",
+  "why": "gap-2 round 7 G-E20"
+ },
+ {
+  "add": "W|1948|1949|2|The 1948 Palestinian exodus|An estimated 700,000 to 750,000 Palestinian Arabs flee or are expelled during the war of 1948, an event Palestinians call the Nakba.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E21"
+ },
+ {
+  "add": "P|1949/8/12||3|The four Geneva Conventions|States adopt four Geneva Conventions that protect wounded soldiers, shipwrecked sailors, prisoners of war and civilians in armed conflict.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E22"
+ },
+ {
+  "add": "P|1951/7/28||2|The Refugee Convention|A UN conference adopts the Convention Relating to the Status of Refugees, which defines a refugee and forbids return to persecution.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E23"
+ },
+ {
+  "add": "R|1973||3|The Chipko movement|Villagers in the Chamoli district of northern India hug trees to stop commercial logging, in a well-known nonviolent forest protest.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E24"
+ },
+ {
+  "add": "R|1977||3|The Green Belt Movement|Wangari Maathai starts a movement in Kenya where women's groups plant trees to fight deforestation and soil erosion.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E25"
+ },
+ {
+  "add": "R|1979/12/18||3|CEDAW is adopted|The UN General Assembly adopts the Convention on the Elimination of All Forms of Discrimination against Women.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E26"
+ },
+ {
+  "add": "E|1985/9/22||3|The Plaza Accord|Five major economies agree in New York to act together to lower the value of the US dollar against other currencies.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E27"
+ },
+ {
+  "add": "P|1992/6/3|1992/6/14|3|The Rio Earth Summit|The UN Conference on Environment and Development in Rio de Janeiro opens the climate change and biological diversity conventions for signature.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E28"
+ },
+ {
+  "add": "P|1997/12/11||3|The Kyoto Protocol|Countries adopt a protocol in Kyoto that sets binding greenhouse gas emission targets for industrialised nations; it comes into force in 2005.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E29"
+ },
+ {
+  "add": "R|2007/9/13||3|UN Declaration on Indigenous Peoples' Rights|The UN General Assembly adopts the Declaration on the Rights of Indigenous Peoples by 143 votes to 4, with 11 abstentions.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E30"
+ },
+ {
+  "add": "P|2015|2016|3|The European migrant crisis|More than one million refugees and migrants reach Europe by sea in 2015, mostly from Syria, Afghanistan and Iraq.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E31"
+ },
+ {
+  "add": "R|2015/6/26||3|Obergefell v. Hodges|The US Supreme Court rules that the Constitution guarantees same-sex couples the right to marry in all states.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E32"
+ },
+ {
+  "add": "R|2018/9/6||3|India decriminalises homosexuality|India's Supreme Court strikes down the part of Section 377 that made consensual sex between adults of the same sex a crime.",
+  "file": "05",
+  "why": "gap-2 round 7 G-E33"
+ }
+]

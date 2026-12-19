@@ -1,0 +1,33 @@
+F|~330||3|King Ezana makes Aksum Christian|Ezana of Aksum adopts Christianity, and his coins and inscriptions make the kingdom one of the first Christian states.
+F|~815||3|Al-Shafi'i's Risala on Islamic law|Al-Shafi'i writes the Risala, the oldest surviving Arabic work on the principles of Islamic jurisprudence; he dies in 820.
+C|970||3|Al-Azhar Mosque is founded in Cairo|The Fatimids begin the al-Azhar Mosque in their new city of Cairo; it later grows into a major centre of Islamic learning.
+S|~1000||3|Al-Zahrawi's encyclopedia of surgery|In Córdoba, al-Zahrawi completes the Kitab al-Tasrif, a 30-part medical work whose surgery volume illustrates over 200 instruments.
+C|1010||3|Ferdowsi completes the Shahnameh|The Persian poet Ferdowsi completes the Shahnameh, an epic of about 50,000 couplets on the history and legends of Iran.
+P|~1070||3|The Almoravids found Marrakesh|The Almoravid dynasty founds Marrakesh as its capital and goes on to rule Morocco, western North Africa and al-Andalus.
+X|1154||3|Al-Idrisi's world map for Roger II|At the Norman court in Sicily, al-Idrisi completes a world geography and map, the Tabula Rogeriana, for King Roger II.
+F|~1180||2|Averroes's Incoherence of the Incoherence|Ibn Rushd (Averroes) defends Aristotelian philosophy against al-Ghazali; his Aristotle commentaries later shape European scholasticism.
+P|1250||2|The Mamluk Sultanate in Egypt|Mamluk soldiers take power in Egypt and found a sultanate that rules Egypt and Syria until the Ottoman conquest.
+P|1270||3|Solomonic dynasty takes the Ethiopian throne|Yekuno Amlak overthrows the Zagwe dynasty and founds the Solomonic line, which rules Ethiopia until 1974.
+P|1493||3|Askia Muhammad takes the Songhai throne|Askia Muhammad seizes power in Songhai, expands the empire and promotes Islamic scholarship in Timbuktu and Gao.
+W|1529/3/9|1543/2/21|3|The Ethiopian-Adal War|Imam Ahmad ibn Ibrahim of Adal conquers much of Ethiopia until Ethiopian and Portuguese forces defeat him at Wayna Daga.
+W|1591/3/13||3|Battle of Tondibi|A Moroccan army with firearms defeats the Songhai army, which leads to the collapse of the Songhai Empire.
+P|1624|1663|3|Queen Nzinga of Ndongo and Matamba|Nzinga rules Ndongo and later Matamba, and she resists Portuguese expansion in Angola through war and diplomacy.
+P|1805|1848|3|Muhammad Ali rules Egypt|Muhammad Ali becomes Ottoman governor of Egypt and builds a modern army, state industries and a dynasty that lasts until 1952.
+P|1816||3|Shaka becomes Zulu king|Shaka takes the Zulu throne and builds a powerful military kingdom in southern Africa during a time of wide upheaval.
+P|1847/7/26||3|Liberia declares independence|Liberia, settled by freed African Americans, declares independence and becomes Africa's first modern republic.
+P|1885|1908|2|The Congo Free State|King Leopold II rules the Congo as a personal colony; forced rubber labour brings atrocities and population loss estimated from one to ten million.
+W|1885/1/26||3|Mahdist forces take Khartoum|Forces of the Mahdi capture Khartoum and kill the British general Charles Gordon, and a Mahdist state rules Sudan until 1898.
+D|1887|1897|3|Rinderpest epidemic in Africa|A cattle plague enters Africa at Massawa and spreads to the Cape, killing an estimated 80 to 90 percent of cattle.
+W|1905/7|1907|3|The Maji Maji rebellion|Peoples of German East Africa rise against colonial rule; an estimated 75,000 to 300,000 die, mostly from famine.
+P|1961/1/17||3|Patrice Lumumba is killed|Congo's first prime minister, Patrice Lumumba, is executed in Katanga by secessionist forces with Belgian involvement.
+P|1969/9/1||3|Gaddafi takes power in Libya|Army officers led by Muammar Gaddafi overthrow King Idris of Libya; Gaddafi rules until 2011.
+R|1974/9/12||3|Haile Selassie is deposed|The Derg military committee deposes Emperor Haile Selassie and ends the Ethiopian monarchy.
+W|1975/11/11|2002/4/4|3|The Angolan Civil War|Rival movements fight after Angola's independence from Portugal; foreign powers intervene, and an estimated 500,000 or more people die.
+P|1979/3/26||3|Egypt-Israel peace treaty|Egypt and Israel sign a peace treaty after the Camp David Accords; Israel returns the Sinai Peninsula to Egypt.
+P|1980/4/18||3|Zimbabwe becomes independent|Rhodesia becomes independent Zimbabwe after a guerrilla war and elections, with Robert Mugabe as prime minister.
+C|1988||3|Naguib Mahfouz wins the Nobel Prize|The Egyptian novelist Naguib Mahfouz becomes the first Arabic-language writer to win the Nobel Prize in Literature.
+P|1990/3/21||3|Namibia becomes independent|Namibia gains independence from South African rule after a long liberation war and a UN-supervised election.
+R|1996/4/15||3|Truth and Reconciliation Commission hearings|South Africa's Truth and Reconciliation Commission, chaired by Desmond Tutu, holds its first public hearing on apartheid-era crimes.
+W|2003||2|War in Darfur begins|Rebels rise against Sudan's government; government forces and Janjaweed militias respond, and estimates of deaths range from about 200,000 to 300,000.
+P|2011/7/9||2|South Sudan becomes independent|After a referendum, South Sudan separates from Sudan and becomes the world's newest internationally recognised state.
+E|2021/1/1||3|African free trade area trading starts|Trading begins under the AfCFTA, signed in Kigali in 2018, which aims at a single market across most of Africa.

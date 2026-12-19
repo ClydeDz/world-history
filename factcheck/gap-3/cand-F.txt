@@ -1,0 +1,8 @@
+C|~-600||3|Hanging Gardens of Babylon described|Ancient writers credit Nebuchadnezzar II with terraced gardens at Babylon, but archaeology has not confirmed them, and some scholars place them at Nineveh.
+C|~-550|-356|3|Temple of Artemis at Ephesus|Funded partly by Croesus of Lydia, the temple at Ephesus rose from about 550 BCE; Herostratus burned it in 356 BCE and it was rebuilt.
+C|~-435||3|Phidias completes Statue of Zeus at Olympia|Phidias completed a gold and ivory statue of Zeus for the temple at Olympia; it was lost in late antiquity, possibly in a Constantinople fire.
+T|~-353|~1494|3|Mausoleum at Halicarnassus|The tomb of the Carian ruler Mausolus, built about 350 BCE, was later ruined; the Knights of St John reused its stones about 1494.
+T|~-292|~-226|3|Colossus of Rhodes|Chares of Lindos built a bronze statue of Helios at Rhodes about 292 to 280 BCE; an earthquake toppled it about 226 BCE.
+T|~-280|~1323|2|Lighthouse of Alexandria|Built under Ptolemaic rule from about 280 BCE, the lighthouse on Pharos island stood until earthquakes ruined it in the 14th century.
+C|~-140||3|Antipater of Sidon lists Seven Wonders|The Greek poet Antipater of Sidon names the Seven Wonders in an epigram, one of the earliest surviving lists of them.
+T|1477|1479|3|Citadel of Qaitbay built on Pharos site|Mamluk Sultan Qaitbay built a fortress at Alexandria on the site of the ruined lighthouse, reusing some of its stone.

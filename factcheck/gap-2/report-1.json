@@ -1,0 +1,8 @@
+{
+  "chunk": "chunk-1",
+  "checked": 39,
+  "findings": [
+    {"id": "G-A13", "severity": "imprecise", "field": "desc", "current": "The Han envoy Gan Ying travels west to reach the Roman Empire but turns back at the Persian Gulf.", "suggested": "The Han envoy Gan Ying travels west towards the Roman Empire but turns back at a western sea, probably the Persian Gulf.", "confidence": "medium", "reason": "The Book of Later Han says only that he reached the 'Western Sea'. Scholars mostly read this as the Persian Gulf, but the Black Sea and the Mediterranean are also proposed (Hill's Hou Hanshu translation, University of Washington Silk Road texts)."},
+    {"id": "G-A02", "severity": "imprecise", "field": "desc", "current": "Urukagina of Lagash issues edicts against abuses by officials and priests, the earliest known written programme of social and legal reform.", "suggested": "Urukagina of Lagash issues edicts against abuses by officials and priests, often cited as the earliest recorded programme of social and legal reform.", "confidence": "medium", "reason": "The reforms survive only as short claims in royal inscriptions, and CDLI notes that earlier rulers made similar proclamations. The 'earliest known' claim is a common description, not a settled fact."}
+  ]
+}

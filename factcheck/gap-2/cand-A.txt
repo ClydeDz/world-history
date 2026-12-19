@@ -1,0 +1,35 @@
+C|~-2600||3|Royal Cemetery of Ur|Burials at Ur in Sumer hold gold, lyres and jewellery, and some royal tombs contain dozens of attendants buried with the dead.
+R|~-2350||3|Reforms of Urukagina|Urukagina of Lagash issues edicts against abuses by officials and priests, the earliest known written programme of social and legal reform.
+E|~-1950|~-1750|3|Assyrian merchants trade at Kanesh|Merchants from Assur run a trading quarter at Kanesh in Anatolia, exchanging tin and textiles for silver and leaving over 20,000 clay tablets.
+S|~-1550||3|The Rhind Mathematical Papyrus|The Egyptian scribe Ahmes copies a papyrus of mathematical problems covering fractions, areas, volumes and simple equations.
+X|~-1470||3|Hatshepsut's expedition to Punt|Ships sent by Queen Hatshepsut sail the Red Sea to Punt and return with incense trees, ebony and other goods.
+C|~-1450||3|Linear B script|Mycenaean Greeks adapt Minoan writing as Linear B, the earliest known written form of Greek, used mainly for palace records.
+C|~-1250||3|Shang oracle bone inscriptions|Shang diviners carve questions on bones and turtle shells, the earliest large body of Chinese writing.
+R|~-1157||3|Deir el-Medina strike|Royal tomb workers in Egypt stop work and protest when their grain rations do not arrive, the earliest recorded labour strike.
+C|~8||3|Ovid's Metamorphoses|The Roman poet Ovid completes the Metamorphoses, a long poem of Greek and Roman myths of transformation, about the time of his exile.
+D|11||3|The Yellow River changes course|The Yellow River breaks its banks and shifts course, causing floods and famine that weaken Wang Mang's Xin dynasty.
+R|40|43|3|Trưng sisters' revolt|The sisters Trưng Trắc and Trưng Nhị lead a revolt against Han rule in northern Vietnam until Han forces defeat them.
+S|~60||3|Dioscorides' De materia medica|The Greek physician Dioscorides describes about 600 medicinal plants, a work used as a standard reference for over 1,500 years.
+X|97||3|Gan Ying travels towards Rome|The Han envoy Gan Ying travels west to reach the Roman Empire but turns back at the Persian Gulf.
+W|132|136|2|Bar Kokhba revolt|A Jewish revolt in Judea led by Simon bar Kokhba ends in Roman victory, heavy losses and the expulsion of Jews from Jerusalem.
+X|166||3|Roman envoys reach Han China|Chinese records state that envoys from the Roman ruler Andun, probably Marcus Aurelius, reach the Han court by sea.
+R|184|205|2|Yellow Turban Rebellion|A peasant uprising led by the Daoist Zhang Jue spreads across Han China and greatly weakens the dynasty.
+R|212||2|Roman citizenship for all free men|The Constitutio Antoniniana of Emperor Caracalla gives Roman citizenship to almost all free inhabitants of the empire.
+D|249|262|3|Plague of Cyprian|An epidemic of unknown cause spreads across the Roman Empire and kills large numbers of people during the Crisis of the Third Century.
+S|263||3|Liu Hui's commentary on mathematics|The Chinese mathematician Liu Hui writes a commentary on the Nine Chapters and calculates pi as about 3.1416 with polygons.
+E|301||3|Diocletian's Edict on Maximum Prices|Emperor Diocletian fixes maximum prices and wages across the Roman Empire to stop inflation, but the edict largely fails.
+E|~309||3|Constantine introduces the solidus|Constantine introduces the gold solidus, a stable coin used in the Byzantine Empire and beyond for about 700 years.
+F|~333||2|Aksum adopts Christianity|King Ezana of Aksum adopts Christianity, probably through the Syrian Frumentius, and his coins replace pagan symbols with the cross.
+P|378||3|Teotihuacan intervention at Tikal|The warlord Siyaj K'ak', linked to Teotihuacan, arrives at Tikal on the day its king dies, and a new dynasty follows.
+X|399|412|3|Faxian's journey to India|The Chinese monk Faxian travels overland to India for Buddhist texts and returns by sea, then writes an account of his journey.
+R|~605||2|Imperial examinations begin in China|The Sui dynasty begins selecting officials by written examination, a system that lasts in China until 1905.
+P|652||3|Baqt treaty between Egypt and Makuria|After the Arab siege of Dongola fails, Arab Egypt and Christian Makuria agree a treaty of trade and peace that lasts for several centuries.
+P|668||2|Silla unifies Korea|Silla, allied with Tang China, defeats Baekje and Goguryeo, then expels Tang forces by 676 and rules most of the peninsula.
+C|683||3|Tomb of Pakal at Palenque|The Maya king K'inich Janaab Pakal dies and is buried in the Temple of the Inscriptions with a carved sarcophagus and jade mask.
+C|731||3|Bede's Ecclesiastical History|The monk Bede completes his Ecclesiastical History of the English People, a main source for early English history.
+E|~810||3|Flying money in Tang China|Tang merchants and officials use paper certificates called flying money to transfer funds without moving heavy coins.
+R|869|883|3|Zanj Rebellion|Enslaved East African workers and others revolt in southern Iraq against the Abbasid Caliphate, and the war kills many thousands.
+D|869||3|Jōgan earthquake and tsunami|A large earthquake off northeast Japan causes a tsunami that floods the Sendai plain far inland.
+X|921|922|3|Ibn Fadlan's journey to the Volga|The Abbasid envoy Ibn Fadlan travels to the Volga Bulgars and writes an account of the peoples he meets, including the Rus.
+S|964||3|Al-Sufi's Book of Fixed Stars|The Persian astronomer al-Sufi publishes a star catalogue that includes the earliest recorded description of the Andromeda Galaxy.
+X|~985||3|Erik the Red settles Greenland|Erik the Red leads Norse settlers from Iceland to southwest Greenland, and according to the sagas 14 of 25 ships arrive.

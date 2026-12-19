@@ -1,0 +1,452 @@
+[
+ {
+  "id": "G-F01",
+  "area": "F",
+  "lane": "C",
+  "date": "~-600",
+  "end": "",
+  "imp": 3,
+  "title": "Hanging Gardens of Babylon described",
+  "desc": "Ancient writers credit Nebuchadnezzar II with terraced gardens at Babylon, but archaeology has not confirmed them, and some scholars place them at Nineveh."
+ },
+ {
+  "id": "G-F02",
+  "area": "F",
+  "lane": "C",
+  "date": "~-550",
+  "end": "-356",
+  "imp": 3,
+  "title": "Temple of Artemis at Ephesus",
+  "desc": "Funded partly by Croesus of Lydia, the temple at Ephesus rose from about 550 BCE; Herostratus burned it in 356 BCE and it was rebuilt."
+ },
+ {
+  "id": "G-F03",
+  "area": "F",
+  "lane": "C",
+  "date": "~-435",
+  "end": "",
+  "imp": 3,
+  "title": "Phidias completes Statue of Zeus at Olympia",
+  "desc": "Phidias completed a gold and ivory statue of Zeus for the temple at Olympia; it was lost in late antiquity, possibly in a Constantinople fire."
+ },
+ {
+  "id": "G-F04",
+  "area": "F",
+  "lane": "T",
+  "date": "~-353",
+  "end": "~1494",
+  "imp": 3,
+  "title": "Mausoleum at Halicarnassus",
+  "desc": "The tomb of the Carian ruler Mausolus, built about 350 BCE, was later ruined; the Knights of St John reused its stones about 1494."
+ },
+ {
+  "id": "G-F05",
+  "area": "F",
+  "lane": "T",
+  "date": "~-292",
+  "end": "~-226",
+  "imp": 3,
+  "title": "Colossus of Rhodes",
+  "desc": "Chares of Lindos built a bronze statue of Helios at Rhodes about 292 to 280 BCE; an earthquake toppled it about 226 BCE."
+ },
+ {
+  "id": "G-F06",
+  "area": "F",
+  "lane": "T",
+  "date": "~-280",
+  "end": "~1323",
+  "imp": 2,
+  "title": "Lighthouse of Alexandria",
+  "desc": "Built under Ptolemaic rule from about 280 BCE, the lighthouse on Pharos island stood until earthquakes ruined it in the 14th century."
+ },
+ {
+  "id": "G-F07",
+  "area": "F",
+  "lane": "C",
+  "date": "~-140",
+  "end": "",
+  "imp": 3,
+  "title": "Antipater of Sidon lists Seven Wonders",
+  "desc": "The Greek poet Antipater of Sidon names the Seven Wonders in an epigram, one of the earliest surviving lists of them."
+ },
+ {
+  "id": "G-F08",
+  "area": "F",
+  "lane": "T",
+  "date": "1477",
+  "end": "1479",
+  "imp": 3,
+  "title": "Citadel of Qaitbay built on Pharos site",
+  "desc": "Mamluk Sultan Qaitbay built a fortress at Alexandria on the site of the ruined lighthouse, reusing some of its stone."
+ },
+ {
+  "id": "G-G01",
+  "area": "G",
+  "lane": "C",
+  "date": "1914/2/7",
+  "end": "",
+  "imp": 2,
+  "title": "Chaplin's Tramp first appears on screen",
+  "desc": "Charlie Chaplin's Tramp character first appears in the Keystone short Kid Auto Races at Venice."
+ },
+ {
+  "id": "G-G02",
+  "area": "G",
+  "lane": "E",
+  "date": "1919/2/5",
+  "end": "",
+  "imp": 3,
+  "title": "United Artists is founded",
+  "desc": "Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W. Griffith found United Artists so that film artists control their own work."
+ },
+ {
+  "id": "G-G03",
+  "area": "G",
+  "lane": "C",
+  "date": "1921",
+  "end": "",
+  "imp": 3,
+  "title": "Chaplin's The Kid",
+  "desc": "Chaplin writes, directs and stars in The Kid, his first feature-length film, with the child actor Jackie Coogan."
+ },
+ {
+  "id": "G-G04",
+  "area": "G",
+  "lane": "C",
+  "date": "1928/11/18",
+  "end": "",
+  "imp": 2,
+  "title": "Steamboat Willie premieres",
+  "desc": "Disney's Steamboat Willie, the first Mickey Mouse cartoon released with synchronised sound, opens at the Colony Theater in New York."
+ },
+ {
+  "id": "G-G05",
+  "area": "G",
+  "lane": "C",
+  "date": "1929/5/16",
+  "end": "",
+  "imp": 3,
+  "title": "The first Academy Awards",
+  "desc": "The first Academy Awards ceremony takes place at the Hollywood Roosevelt Hotel, and the war film Wings wins the top film award."
+ },
+ {
+  "id": "G-G06",
+  "area": "G",
+  "lane": "C",
+  "date": "1936/8/3",
+  "end": "1936/8/9",
+  "imp": 2,
+  "title": "Jesse Owens wins four Olympic gold medals",
+  "desc": "At the Berlin Olympics, the African American athlete Jesse Owens wins gold in the 100 m, 200 m, long jump and 4x100 m relay."
+ },
+ {
+  "id": "G-G07",
+  "area": "G",
+  "lane": "C",
+  "date": "1940/10/15",
+  "end": "",
+  "imp": 3,
+  "title": "Chaplin's The Great Dictator",
+  "desc": "Chaplin's first full sound film, a satire of Hitler and Nazism in which he plays a dictator and a Jewish barber, opens in New York."
+ },
+ {
+  "id": "G-G08",
+  "area": "G",
+  "lane": "C",
+  "date": "1946/9/20",
+  "end": "",
+  "imp": 3,
+  "title": "The first Cannes Film Festival",
+  "desc": "The first Cannes Film Festival opens in France, after the war stopped the planned 1939 festival."
+ },
+ {
+  "id": "G-G09",
+  "area": "G",
+  "lane": "R",
+  "date": "1947/4/15",
+  "end": "",
+  "imp": 2,
+  "title": "Jackie Robinson breaks baseball's colour line",
+  "desc": "Jackie Robinson plays for the Brooklyn Dodgers and becomes the first Black player in Major League Baseball in the modern era."
+ },
+ {
+  "id": "G-G10",
+  "area": "G",
+  "lane": "C",
+  "date": "1951/9",
+  "end": "",
+  "imp": 3,
+  "title": "Rashomon wins the Golden Lion",
+  "desc": "Akira Kurosawa's Rashomon wins the top prize at the Venice Film Festival and brings Japanese cinema to international audiences."
+ },
+ {
+  "id": "G-G11",
+  "area": "G",
+  "lane": "C",
+  "date": "1958/6/29",
+  "end": "",
+  "imp": 2,
+  "title": "Brazil and Pele win the World Cup",
+  "desc": "Brazil beat Sweden 5-2 in Solna for its first World Cup title, and Pele, aged 17, scores twice in the final."
+ },
+ {
+  "id": "G-G12",
+  "area": "G",
+  "lane": "C",
+  "date": "1959/5/4",
+  "end": "",
+  "imp": 3,
+  "title": "The first Grammy Awards",
+  "desc": "The first Grammy Awards, for recordings of 1958, take place in Beverly Hills and New York, and Henry Mancini wins Album of the Year."
+ },
+ {
+  "id": "G-G13",
+  "area": "G",
+  "lane": "C",
+  "date": "1960/8/5",
+  "end": "",
+  "imp": 3,
+  "title": "Mughal-e-Azam is released",
+  "desc": "K. Asif's Mughal-e-Azam, an epic Hindi film about the Mughal prince Salim and the courtesan Anarkali, is released after a long production."
+ },
+ {
+  "id": "G-G14",
+  "area": "G",
+  "lane": "C",
+  "date": "1972/3/14",
+  "end": "",
+  "imp": 3,
+  "title": "The Godfather premieres",
+  "desc": "Francis Ford Coppola's The Godfather premieres in New York and becomes the highest-grossing film released up to that time."
+ },
+ {
+  "id": "G-G15",
+  "area": "G",
+  "lane": "R",
+  "date": "1972/6/23",
+  "end": "",
+  "imp": 3,
+  "title": "Title IX is signed into law",
+  "desc": "US President Nixon signs Title IX, which bans sex discrimination in federally funded education, including school and college sport."
+ },
+ {
+  "id": "G-G16",
+  "area": "G",
+  "lane": "C",
+  "date": "1973/7/20",
+  "end": "",
+  "imp": 3,
+  "title": "Bruce Lee dies",
+  "desc": "The martial artist and actor Bruce Lee dies in Hong Kong aged 32 from a brain oedema, weeks before Enter the Dragon opens."
+ },
+ {
+  "id": "G-G17",
+  "area": "G",
+  "lane": "C",
+  "date": "1973/8",
+  "end": "",
+  "imp": 3,
+  "title": "Enter the Dragon is released",
+  "desc": "Enter the Dragon, a Warner Bros and Golden Harvest film starring Bruce Lee, is released and spreads the martial arts film boom worldwide."
+ },
+ {
+  "id": "G-G18",
+  "area": "G",
+  "lane": "C",
+  "date": "1974/10/30",
+  "end": "",
+  "imp": 3,
+  "title": "The Rumble in the Jungle",
+  "desc": "Muhammad Ali knocks out George Foreman in the eighth round in Kinshasa, Zaire, and regains the world heavyweight boxing title."
+ },
+ {
+  "id": "G-G19",
+  "area": "G",
+  "lane": "C",
+  "date": "1975/6/20",
+  "end": "",
+  "imp": 3,
+  "title": "Jaws opens in cinemas",
+  "desc": "Steven Spielberg's Jaws opens in hundreds of US cinemas at the same time and is often called the first summer blockbuster."
+ },
+ {
+  "id": "G-G20",
+  "area": "G",
+  "lane": "C",
+  "date": "1980/4/18",
+  "end": "",
+  "imp": 3,
+  "title": "Bob Marley plays at Zimbabwe's independence",
+  "desc": "Bob Marley and the Wailers perform at Rufaro Stadium in Salisbury, now Harare, as Zimbabwe becomes independent at midnight."
+ },
+ {
+  "id": "G-G21",
+  "area": "G",
+  "lane": "C",
+  "date": "1980/5/22",
+  "end": "",
+  "imp": 3,
+  "title": "Pac-Man is released",
+  "desc": "Namco releases the arcade game Pac-Man in Japan, and it becomes one of the most successful arcade games of all time."
+ },
+ {
+  "id": "G-G22",
+  "area": "G",
+  "lane": "C",
+  "date": "1982/11/30",
+  "end": "",
+  "imp": 2,
+  "title": "Michael Jackson's Thriller",
+  "desc": "Michael Jackson releases Thriller, which Guinness World Records lists as the best-selling album, with an estimated 67 million or more copies sold."
+ },
+ {
+  "id": "G-G23",
+  "area": "G",
+  "lane": "C",
+  "date": "1983/3/25",
+  "end": "",
+  "imp": 3,
+  "title": "Michael Jackson's first stage moonwalk",
+  "desc": "At the taping of the Motown 25 television special, Michael Jackson first performs the moonwalk on stage, and NBC broadcasts it on 16 May."
+ },
+ {
+  "id": "G-G24",
+  "area": "G",
+  "lane": "C",
+  "date": "1985/9/13",
+  "end": "",
+  "imp": 3,
+  "title": "Super Mario Bros is released",
+  "desc": "Nintendo releases Super Mario Bros for the Famicom in Japan, and it becomes one of the best-selling video games of its era."
+ },
+ {
+  "id": "G-G25",
+  "area": "G",
+  "lane": "C",
+  "date": "1992",
+  "end": "",
+  "imp": 3,
+  "title": "Living in Bondage and the rise of Nollywood",
+  "desc": "The Nigerian home-video film Living in Bondage becomes a hit and is widely credited with starting the Nollywood video-film boom."
+ },
+ {
+  "id": "G-G26",
+  "area": "G",
+  "lane": "T",
+  "date": "1994/12/3",
+  "end": "",
+  "imp": 3,
+  "title": "Sony launches the PlayStation",
+  "desc": "Sony releases the PlayStation games console in Japan, and it later becomes the first console to sell more than 100 million units."
+ },
+ {
+  "id": "G-G27",
+  "area": "G",
+  "lane": "C",
+  "date": "1995/6/24",
+  "end": "",
+  "imp": 3,
+  "title": "Mandela at the Rugby World Cup final",
+  "desc": "After South Africa wins the Rugby World Cup in Johannesburg, President Mandela, in a Springbok jersey, gives the trophy to captain Francois Pienaar."
+ },
+ {
+  "id": "G-G28",
+  "area": "G",
+  "lane": "C",
+  "date": "2000/2/23",
+  "end": "",
+  "imp": 3,
+  "title": "Jennifer Lopez's green Versace dress",
+  "desc": "Jennifer Lopez wears a green Versace dress at the Grammy Awards, and according to Google it becomes its most popular search query to that date."
+ },
+ {
+  "id": "G-G29",
+  "area": "G",
+  "lane": "T",
+  "date": "2001/7",
+  "end": "",
+  "imp": 3,
+  "title": "Google launches Image Search",
+  "desc": "Google launches Image Search, and according to Eric Schmidt, demand for pictures of Jennifer Lopez's Grammy dress led to its creation."
+ },
+ {
+  "id": "G-G30",
+  "area": "G",
+  "lane": "C",
+  "date": "2003/3/23",
+  "end": "",
+  "imp": 3,
+  "title": "Spirited Away wins an Oscar",
+  "desc": "Hayao Miyazaki's Spirited Away wins the Academy Award for Best Animated Feature, the first anime film to win an Oscar."
+ },
+ {
+  "id": "G-G31",
+  "area": "G",
+  "lane": "T",
+  "date": "2007/1",
+  "end": "",
+  "imp": 2,
+  "title": "Netflix begins online streaming",
+  "desc": "Netflix starts its Watch Now streaming service in the United States, which begins its change from DVD rental to streaming."
+ },
+ {
+  "id": "G-G32",
+  "area": "G",
+  "lane": "T",
+  "date": "2008/10/7",
+  "end": "",
+  "imp": 3,
+  "title": "Spotify launches",
+  "desc": "The Swedish music streaming service Spotify opens to the public in Sweden and several other European countries."
+ },
+ {
+  "id": "G-G33",
+  "area": "G",
+  "lane": "C",
+  "date": "2009/6/25",
+  "end": "",
+  "imp": 3,
+  "title": "Michael Jackson dies",
+  "desc": "Michael Jackson dies in Los Angeles aged 50 from acute propofol intoxication, and his doctor is later convicted of involuntary manslaughter."
+ },
+ {
+  "id": "G-G34",
+  "area": "G",
+  "lane": "C",
+  "date": "2009/8/16",
+  "end": "",
+  "imp": 3,
+  "title": "Usain Bolt runs 100 m in 9.58 seconds",
+  "desc": "At the World Championships in Berlin, Jamaica's Usain Bolt sets a 100 m world record of 9.58 seconds."
+ },
+ {
+  "id": "G-G35",
+  "area": "G",
+  "lane": "C",
+  "date": "2011/11/18",
+  "end": "",
+  "imp": 3,
+  "title": "Minecraft is fully released",
+  "desc": "Mojang releases the full version of Minecraft, which later becomes the best-selling video game of all time."
+ },
+ {
+  "id": "G-G36",
+  "area": "G",
+  "lane": "C",
+  "date": "2018/5/27",
+  "end": "",
+  "imp": 3,
+  "title": "BTS top the Billboard 200",
+  "desc": "BTS's Love Yourself: Tear becomes the first K-pop album to reach number one on the US Billboard 200 album chart."
+ },
+ {
+  "id": "G-G37",
+  "area": "G",
+  "lane": "T",
+  "date": "2018/8/2",
+  "end": "",
+  "imp": 3,
+  "title": "Musical.ly merges into TikTok",
+  "desc": "ByteDance merges Musical.ly into TikTok, the international version of Douyin, its short-video app launched in China in 2016."
+ }
+]

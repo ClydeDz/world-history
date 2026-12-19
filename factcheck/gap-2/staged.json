@@ -1,0 +1,1562 @@
+[
+ {
+  "id": "G-A01",
+  "area": "A",
+  "lane": "C",
+  "date": "~-2600",
+  "end": "",
+  "imp": 3,
+  "title": "Royal Cemetery of Ur",
+  "desc": "Burials at Ur in Sumer hold gold, lyres and jewellery, and some royal tombs contain dozens of attendants buried with the dead."
+ },
+ {
+  "id": "G-A02",
+  "area": "A",
+  "lane": "R",
+  "date": "~-2350",
+  "end": "",
+  "imp": 3,
+  "title": "Reforms of Urukagina",
+  "desc": "Urukagina of Lagash issues edicts against abuses by officials and priests, the earliest known written programme of social and legal reform."
+ },
+ {
+  "id": "G-A03",
+  "area": "A",
+  "lane": "E",
+  "date": "~-1950",
+  "end": "~-1750",
+  "imp": 3,
+  "title": "Assyrian merchants trade at Kanesh",
+  "desc": "Merchants from Assur run a trading quarter at Kanesh in Anatolia, exchanging tin and textiles for silver and leaving over 20,000 clay tablets."
+ },
+ {
+  "id": "G-A04",
+  "area": "A",
+  "lane": "S",
+  "date": "~-1550",
+  "end": "",
+  "imp": 3,
+  "title": "The Rhind Mathematical Papyrus",
+  "desc": "The Egyptian scribe Ahmes copies a papyrus of mathematical problems covering fractions, areas, volumes and simple equations."
+ },
+ {
+  "id": "G-A05",
+  "area": "A",
+  "lane": "X",
+  "date": "~-1470",
+  "end": "",
+  "imp": 3,
+  "title": "Hatshepsut's expedition to Punt",
+  "desc": "Ships sent by Queen Hatshepsut sail the Red Sea to Punt and return with incense trees, ebony and other goods."
+ },
+ {
+  "id": "G-A06",
+  "area": "A",
+  "lane": "C",
+  "date": "~-1450",
+  "end": "",
+  "imp": 3,
+  "title": "Linear B script",
+  "desc": "Mycenaean Greeks adapt Minoan writing as Linear B, the earliest known written form of Greek, used mainly for palace records."
+ },
+ {
+  "id": "G-A07",
+  "area": "A",
+  "lane": "C",
+  "date": "~-1250",
+  "end": "",
+  "imp": 3,
+  "title": "Shang oracle bone inscriptions",
+  "desc": "Shang diviners carve questions on bones and turtle shells, the earliest large body of Chinese writing."
+ },
+ {
+  "id": "G-A08",
+  "area": "A",
+  "lane": "R",
+  "date": "~-1157",
+  "end": "",
+  "imp": 3,
+  "title": "Deir el-Medina strike",
+  "desc": "Royal tomb workers in Egypt stop work and protest when their grain rations do not arrive, the earliest recorded labour strike."
+ },
+ {
+  "id": "G-A09",
+  "area": "A",
+  "lane": "C",
+  "date": "~8",
+  "end": "",
+  "imp": 3,
+  "title": "Ovid's Metamorphoses",
+  "desc": "The Roman poet Ovid completes the Metamorphoses, a long poem of Greek and Roman myths of transformation, about the time of his exile."
+ },
+ {
+  "id": "G-A10",
+  "area": "A",
+  "lane": "D",
+  "date": "11",
+  "end": "",
+  "imp": 3,
+  "title": "The Yellow River changes course",
+  "desc": "The Yellow River breaks its banks and shifts course, causing floods and famine that weaken Wang Mang's Xin dynasty."
+ },
+ {
+  "id": "G-A11",
+  "area": "A",
+  "lane": "R",
+  "date": "40",
+  "end": "43",
+  "imp": 3,
+  "title": "Trưng sisters' revolt",
+  "desc": "The sisters Trưng Trắc and Trưng Nhị lead a revolt against Han rule in northern Vietnam until Han forces defeat them."
+ },
+ {
+  "id": "G-A12",
+  "area": "A",
+  "lane": "S",
+  "date": "~60",
+  "end": "",
+  "imp": 3,
+  "title": "Dioscorides' De materia medica",
+  "desc": "The Greek physician Dioscorides describes about 600 medicinal plants, a work used as a standard reference for over 1,500 years."
+ },
+ {
+  "id": "G-A13",
+  "area": "A",
+  "lane": "X",
+  "date": "97",
+  "end": "",
+  "imp": 3,
+  "title": "Gan Ying travels towards Rome",
+  "desc": "The Han envoy Gan Ying travels west to reach the Roman Empire but turns back at the Persian Gulf."
+ },
+ {
+  "id": "G-A14",
+  "area": "A",
+  "lane": "W",
+  "date": "132",
+  "end": "136",
+  "imp": 2,
+  "title": "Bar Kokhba revolt",
+  "desc": "A Jewish revolt in Judea led by Simon bar Kokhba ends in Roman victory, heavy losses and the expulsion of Jews from Jerusalem."
+ },
+ {
+  "id": "G-A15",
+  "area": "A",
+  "lane": "X",
+  "date": "166",
+  "end": "",
+  "imp": 3,
+  "title": "Roman envoys reach Han China",
+  "desc": "Chinese records state that envoys from the Roman ruler Andun, probably Marcus Aurelius, reach the Han court by sea."
+ },
+ {
+  "id": "G-A16",
+  "area": "A",
+  "lane": "R",
+  "date": "184",
+  "end": "205",
+  "imp": 2,
+  "title": "Yellow Turban Rebellion",
+  "desc": "A peasant uprising led by the Daoist Zhang Jue spreads across Han China and greatly weakens the dynasty."
+ },
+ {
+  "id": "G-A17",
+  "area": "A",
+  "lane": "R",
+  "date": "212",
+  "end": "",
+  "imp": 2,
+  "title": "Roman citizenship for all free men",
+  "desc": "The Constitutio Antoniniana of Emperor Caracalla gives Roman citizenship to almost all free inhabitants of the empire."
+ },
+ {
+  "id": "G-A18",
+  "area": "A",
+  "lane": "D",
+  "date": "249",
+  "end": "262",
+  "imp": 3,
+  "title": "Plague of Cyprian",
+  "desc": "An epidemic of unknown cause spreads across the Roman Empire and kills large numbers of people during the Crisis of the Third Century."
+ },
+ {
+  "id": "G-A19",
+  "area": "A",
+  "lane": "S",
+  "date": "263",
+  "end": "",
+  "imp": 3,
+  "title": "Liu Hui's commentary on mathematics",
+  "desc": "The Chinese mathematician Liu Hui writes a commentary on the Nine Chapters and calculates pi as about 3.1416 with polygons."
+ },
+ {
+  "id": "G-A20",
+  "area": "A",
+  "lane": "E",
+  "date": "301",
+  "end": "",
+  "imp": 3,
+  "title": "Diocletian's Edict on Maximum Prices",
+  "desc": "Emperor Diocletian fixes maximum prices and wages across the Roman Empire to stop inflation, but the edict largely fails."
+ },
+ {
+  "id": "G-A21",
+  "area": "A",
+  "lane": "E",
+  "date": "~309",
+  "end": "",
+  "imp": 3,
+  "title": "Constantine introduces the solidus",
+  "desc": "Constantine introduces the gold solidus, a stable coin used in the Byzantine Empire and beyond for about 700 years."
+ },
+ {
+  "id": "G-A22",
+  "area": "A",
+  "lane": "F",
+  "date": "~333",
+  "end": "",
+  "imp": 2,
+  "title": "Aksum adopts Christianity",
+  "desc": "King Ezana of Aksum adopts Christianity, probably through the Syrian Frumentius, and his coins replace pagan symbols with the cross."
+ },
+ {
+  "id": "G-A23",
+  "area": "A",
+  "lane": "P",
+  "date": "378",
+  "end": "",
+  "imp": 3,
+  "title": "Teotihuacan intervention at Tikal",
+  "desc": "The warlord Siyaj K'ak', linked to Teotihuacan, arrives at Tikal on the day its king dies, and a new dynasty follows."
+ },
+ {
+  "id": "G-A24",
+  "area": "A",
+  "lane": "X",
+  "date": "399",
+  "end": "412",
+  "imp": 3,
+  "title": "Faxian's journey to India",
+  "desc": "The Chinese monk Faxian travels overland to India for Buddhist texts and returns by sea, then writes an account of his journey."
+ },
+ {
+  "id": "G-A25",
+  "area": "A",
+  "lane": "R",
+  "date": "~605",
+  "end": "",
+  "imp": 2,
+  "title": "Imperial examinations begin in China",
+  "desc": "The Sui dynasty begins selecting officials by written examination, a system that lasts in China until 1905."
+ },
+ {
+  "id": "G-A26",
+  "area": "A",
+  "lane": "P",
+  "date": "652",
+  "end": "",
+  "imp": 3,
+  "title": "Baqt treaty between Egypt and Makuria",
+  "desc": "After the Arab siege of Dongola fails, Arab Egypt and Christian Makuria agree a treaty of trade and peace that lasts for several centuries."
+ },
+ {
+  "id": "G-A27",
+  "area": "A",
+  "lane": "P",
+  "date": "668",
+  "end": "",
+  "imp": 2,
+  "title": "Silla unifies Korea",
+  "desc": "Silla, allied with Tang China, defeats Baekje and Goguryeo, then expels Tang forces by 676 and rules most of the peninsula."
+ },
+ {
+  "id": "G-A28",
+  "area": "A",
+  "lane": "C",
+  "date": "683",
+  "end": "",
+  "imp": 3,
+  "title": "Tomb of Pakal at Palenque",
+  "desc": "The Maya king K'inich Janaab Pakal dies and is buried in the Temple of the Inscriptions with a carved sarcophagus and jade mask."
+ },
+ {
+  "id": "G-A29",
+  "area": "A",
+  "lane": "C",
+  "date": "731",
+  "end": "",
+  "imp": 3,
+  "title": "Bede's Ecclesiastical History",
+  "desc": "The monk Bede completes his Ecclesiastical History of the English People, a main source for early English history."
+ },
+ {
+  "id": "G-A30",
+  "area": "A",
+  "lane": "E",
+  "date": "~810",
+  "end": "",
+  "imp": 3,
+  "title": "Flying money in Tang China",
+  "desc": "Tang merchants and officials use paper certificates called flying money to transfer funds without moving heavy coins."
+ },
+ {
+  "id": "G-A31",
+  "area": "A",
+  "lane": "R",
+  "date": "869",
+  "end": "883",
+  "imp": 3,
+  "title": "Zanj Rebellion",
+  "desc": "Enslaved East African workers and others revolt in southern Iraq against the Abbasid Caliphate, and the war kills many thousands."
+ },
+ {
+  "id": "G-A32",
+  "area": "A",
+  "lane": "D",
+  "date": "869",
+  "end": "",
+  "imp": 3,
+  "title": "Jōgan earthquake and tsunami",
+  "desc": "A large earthquake off northeast Japan causes a tsunami that floods the Sendai plain far inland."
+ },
+ {
+  "id": "G-A33",
+  "area": "A",
+  "lane": "X",
+  "date": "921",
+  "end": "922",
+  "imp": 3,
+  "title": "Ibn Fadlan's journey to the Volga",
+  "desc": "The Abbasid envoy Ibn Fadlan travels to the Volga Bulgars and writes an account of the peoples he meets, including the Rus."
+ },
+ {
+  "id": "G-A34",
+  "area": "A",
+  "lane": "S",
+  "date": "964",
+  "end": "",
+  "imp": 3,
+  "title": "Al-Sufi's Book of Fixed Stars",
+  "desc": "The Persian astronomer al-Sufi publishes a star catalogue that includes the earliest recorded description of the Andromeda Galaxy."
+ },
+ {
+  "id": "G-A35",
+  "area": "A",
+  "lane": "X",
+  "date": "~985",
+  "end": "",
+  "imp": 3,
+  "title": "Erik the Red settles Greenland",
+  "desc": "Erik the Red leads Norse settlers from Iceland to southwest Greenland, and according to the sagas 14 of 25 ships arrive."
+ },
+ {
+  "id": "G-B01",
+  "area": "B",
+  "lane": "P",
+  "date": "~-377",
+  "end": "1017",
+  "imp": 3,
+  "title": "Anuradhapura Kingdom in Sri Lanka",
+  "desc": "Anuradhapura, founded in the 4th century BCE by tradition, served as the main Sri Lankan capital until Chola invasions ended its rule around 1017."
+ },
+ {
+  "id": "G-B02",
+  "area": "B",
+  "lane": "F",
+  "date": "~-247",
+  "end": "",
+  "imp": 3,
+  "title": "Buddhism reaches Sri Lanka",
+  "desc": "By tradition, the monk Mahinda, son of Ashoka, converted King Devanampiya Tissa, and Theravada Buddhism became the main religion of the island."
+ },
+ {
+  "id": "G-B03",
+  "area": "B",
+  "lane": "C",
+  "date": "~477",
+  "end": "495",
+  "imp": 3,
+  "title": "Sigiriya rock fortress",
+  "desc": "King Kashyapa I built a palace and capital on top of the Sigiriya rock, with gardens, frescoes and a lion gateway."
+ },
+ {
+  "id": "G-B04",
+  "area": "B",
+  "lane": "X",
+  "date": "~1505",
+  "end": "",
+  "imp": 3,
+  "title": "Portuguese reach Ceylon",
+  "desc": "A Portuguese fleet under Lourenco de Almeida reached Colombo in 1505 or 1506, which began a period of Portuguese power on the coast."
+ },
+ {
+  "id": "G-B05",
+  "area": "B",
+  "lane": "P",
+  "date": "1815/3/2",
+  "end": "",
+  "imp": 3,
+  "title": "The Kandyan Convention",
+  "desc": "Kandyan chiefs signed a treaty that ended the Kingdom of Kandy and placed the whole of Ceylon under British rule."
+ },
+ {
+  "id": "G-B06",
+  "area": "B",
+  "lane": "P",
+  "date": "1948/2/4",
+  "end": "",
+  "imp": 2,
+  "title": "Ceylon becomes independent",
+  "desc": "Ceylon became an independent dominion within the Commonwealth after almost 150 years of British rule; it took the name Sri Lanka in 1972."
+ },
+ {
+  "id": "G-B07",
+  "area": "B",
+  "lane": "P",
+  "date": "1960/7/21",
+  "end": "",
+  "imp": 3,
+  "title": "World's first woman prime minister",
+  "desc": "Sirimavo Bandaranaike became Prime Minister of Ceylon, the first woman in the world to lead a government as an elected prime minister."
+ },
+ {
+  "id": "G-B08",
+  "area": "B",
+  "lane": "W",
+  "date": "1983/7",
+  "end": "2009/5/18",
+  "imp": 2,
+  "title": "Sri Lankan Civil War",
+  "desc": "Government forces fought the Liberation Tigers of Tamil Eelam for 26 years; a 2009 UN estimate put total deaths at 80,000 to 100,000."
+ },
+ {
+  "id": "G-B09",
+  "area": "B",
+  "lane": "W",
+  "date": "-329",
+  "end": "-327",
+  "imp": 3,
+  "title": "Alexander in Bactria and Sogdiana",
+  "desc": "Alexander the Great fought a long campaign against local resistance in Central Asia and married the Sogdian or Bactrian noblewoman Roxana."
+ },
+ {
+  "id": "G-B10",
+  "area": "B",
+  "lane": "W",
+  "date": "1219",
+  "end": "1221",
+  "imp": 2,
+  "title": "Mongol conquest of the Khwarazmian Empire",
+  "desc": "Genghis Khan's armies destroyed the Khwarazmian Empire and sacked Bukhara and Samarkand in 1220, with very heavy loss of life."
+ },
+ {
+  "id": "G-B11",
+  "area": "B",
+  "lane": "W",
+  "date": "1865/6",
+  "end": "",
+  "imp": 3,
+  "title": "Russia captures Tashkent",
+  "desc": "Russian forces under Mikhail Chernyayev took Tashkent, a key step in the Russian conquest of Central Asia and the creation of Russian Turkestan."
+ },
+ {
+  "id": "G-B12",
+  "area": "B",
+  "lane": "D",
+  "date": "1930",
+  "end": "1933",
+  "imp": 3,
+  "title": "The Kazakh famine",
+  "desc": "Soviet collectivisation and forced settlement of nomads caused a famine in Kazakhstan that killed an estimated 1.5 to 2.3 million people."
+ },
+ {
+  "id": "G-B13",
+  "area": "B",
+  "lane": "T",
+  "date": "1949/8/29",
+  "end": "1991/8/29",
+  "imp": 3,
+  "title": "Semipalatinsk nuclear test site",
+  "desc": "The Soviet Union tested its first atomic bomb in Kazakhstan and carried out about 456 tests there before Kazakhstan closed the site."
+ },
+ {
+  "id": "G-B14",
+  "area": "B",
+  "lane": "D",
+  "date": "~1960",
+  "end": "",
+  "imp": 3,
+  "title": "The Aral Sea begins to shrink",
+  "desc": "Soviet irrigation projects diverted the Amu Darya and Syr Darya rivers, and the Aral Sea lost most of its volume in later decades."
+ },
+ {
+  "id": "G-B15",
+  "area": "B",
+  "lane": "P",
+  "date": "939",
+  "end": "",
+  "imp": 3,
+  "title": "Vietnam gains independence from China",
+  "desc": "After Ngo Quyen defeated a Southern Han fleet at the Bach Dang River in 938, he became king of an independent Vietnamese state."
+ },
+ {
+  "id": "G-B16",
+  "area": "B",
+  "lane": "P",
+  "date": "1293",
+  "end": "~1527",
+  "imp": 3,
+  "title": "Majapahit Empire",
+  "desc": "Raden Wijaya founded Majapahit in eastern Java, and it became the largest of the Hindu-Buddhist empires of the Indonesian archipelago."
+ },
+ {
+  "id": "G-B17",
+  "area": "B",
+  "lane": "P",
+  "date": "1351",
+  "end": "1767",
+  "imp": 3,
+  "title": "Ayutthaya Kingdom",
+  "desc": "King Ramathibodi I founded Ayutthaya, which ruled much of present-day Thailand until Burmese forces destroyed the city in 1767."
+ },
+ {
+  "id": "G-B18",
+  "area": "B",
+  "lane": "E",
+  "date": "1819/2/6",
+  "end": "",
+  "imp": 3,
+  "title": "Raffles founds British Singapore",
+  "desc": "Stamford Raffles signed a treaty with local rulers that let the British East India Company build a trading post at Singapore."
+ },
+ {
+  "id": "G-B19",
+  "area": "B",
+  "lane": "P",
+  "date": "1887/10/17",
+  "end": "",
+  "imp": 3,
+  "title": "French Indochina is formed",
+  "desc": "France joined Cochinchina, Annam, Tonkin and Cambodia into the Indochinese Union; Laos was added in the 1890s."
+ },
+ {
+  "id": "G-B20",
+  "area": "B",
+  "lane": "W",
+  "date": "1942/2/15",
+  "end": "",
+  "imp": 2,
+  "title": "The fall of Singapore",
+  "desc": "British Commonwealth forces surrendered Singapore to Japan, and about 80,000 Allied troops became prisoners of war."
+ },
+ {
+  "id": "G-B21",
+  "area": "B",
+  "lane": "W",
+  "date": "1965/10",
+  "end": "1966",
+  "imp": 2,
+  "title": "Indonesian mass killings",
+  "desc": "After a failed coup attempt, the army and allied groups killed an estimated 500,000 to one million suspected communists and others."
+ },
+ {
+  "id": "G-B22",
+  "area": "B",
+  "lane": "P",
+  "date": "1967/8/8",
+  "end": "",
+  "imp": 2,
+  "title": "ASEAN is founded",
+  "desc": "Indonesia, Malaysia, the Philippines, Singapore and Thailand signed the Bangkok Declaration and founded the Association of Southeast Asian Nations."
+ },
+ {
+  "id": "G-B23",
+  "area": "B",
+  "lane": "E",
+  "date": "1986/12",
+  "end": "",
+  "imp": 3,
+  "title": "Vietnam's Doi Moi reforms",
+  "desc": "The Communist Party of Vietnam began market-oriented reforms that opened the economy to private business and foreign investment."
+ },
+ {
+  "id": "G-B24",
+  "area": "B",
+  "lane": "P",
+  "date": "1893/1/17",
+  "end": "",
+  "imp": 3,
+  "title": "Overthrow of the Hawaiian Kingdom",
+  "desc": "A group of American and European businessmen, with support from US marines, deposed Queen Liliuokalani; the US annexed Hawaii in 1898."
+ },
+ {
+  "id": "G-B25",
+  "area": "B",
+  "lane": "T",
+  "date": "1946/7/1",
+  "end": "1958",
+  "imp": 3,
+  "title": "Nuclear tests at Bikini Atoll",
+  "desc": "The United States moved the people of Bikini Atoll and carried out 23 nuclear tests there between 1946 and 1958."
+ },
+ {
+  "id": "G-B26",
+  "area": "B",
+  "lane": "R",
+  "date": "1967/5/27",
+  "end": "",
+  "imp": 3,
+  "title": "Australia's 1967 referendum",
+  "desc": "More than 90 percent of Australian voters approved changes that let Aboriginal people be counted in the census and covered by federal laws."
+ },
+ {
+  "id": "G-B27",
+  "area": "B",
+  "lane": "W",
+  "date": "1985/7/10",
+  "end": "",
+  "imp": 3,
+  "title": "Sinking of the Rainbow Warrior",
+  "desc": "French secret service agents bombed the Greenpeace ship Rainbow Warrior in Auckland harbour, and one crew member died."
+ },
+ {
+  "id": "G-B28",
+  "area": "B",
+  "lane": "R",
+  "date": "1992/6/3",
+  "end": "",
+  "imp": 3,
+  "title": "The Mabo decision",
+  "desc": "The High Court of Australia recognised native title and rejected the doctrine that Australia was terra nullius before British settlement."
+ },
+ {
+  "id": "G-B29",
+  "area": "B",
+  "lane": "R",
+  "date": "2008/2/13",
+  "end": "",
+  "imp": 3,
+  "title": "Apology to the Stolen Generations",
+  "desc": "Prime Minister Kevin Rudd made a formal national apology to Aboriginal and Torres Strait Islander children removed from their families."
+ },
+ {
+  "id": "G-C01",
+  "area": "C",
+  "lane": "P",
+  "date": "~-500",
+  "end": "",
+  "imp": 3,
+  "title": "Monte Albán is founded",
+  "desc": "The Zapotec build a hilltop city in the Oaxaca Valley of Mexico that stays a regional capital for over a thousand years."
+ },
+ {
+  "id": "G-C02",
+  "area": "C",
+  "lane": "P",
+  "date": "~600",
+  "end": "~1000",
+  "imp": 3,
+  "title": "Tiwanaku dominates the Lake Titicaca basin",
+  "desc": "From its capital near Lake Titicaca, the Tiwanaku state extends its influence into parts of modern Peru, Chile and Argentina."
+ },
+ {
+  "id": "G-C03",
+  "area": "C",
+  "lane": "T",
+  "date": "~850",
+  "end": "~1150",
+  "imp": 3,
+  "title": "Chaco Canyon great houses",
+  "desc": "Ancestral Puebloans build multistorey great houses such as Pueblo Bonito in New Mexico, linked by roads to over 150 regional sites."
+ },
+ {
+  "id": "G-C04",
+  "area": "C",
+  "lane": "P",
+  "date": "~1450",
+  "end": "",
+  "imp": 2,
+  "title": "Haudenosaunee (Iroquois) Confederacy forms",
+  "desc": "Five nations unite under the Great Law of Peace; most scholars date this to the 15th century, some to 1142."
+ },
+ {
+  "id": "G-C05",
+  "area": "C",
+  "lane": "R",
+  "date": "1542/11/20",
+  "end": "",
+  "imp": 3,
+  "title": "Spain issues the New Laws of the Indies",
+  "desc": "Charles V issues laws to limit the forced labour of Indigenous people under the encomienda system in Spanish America."
+ },
+ {
+  "id": "G-C06",
+  "area": "C",
+  "lane": "D",
+  "date": "1545",
+  "end": "1548",
+  "imp": 3,
+  "title": "Cocoliztli epidemic in New Spain",
+  "desc": "An epidemic kills an estimated 5 to 15 million people in Mexico; historians still debate its cause and its toll."
+ },
+ {
+  "id": "G-C07",
+  "area": "C",
+  "lane": "P",
+  "date": "1572/9/24",
+  "end": "",
+  "imp": 3,
+  "title": "Túpac Amaru, the last Inca ruler, is executed",
+  "desc": "Spanish authorities execute Túpac Amaru in Cusco and end the independent Neo-Inca state of Vilcabamba."
+ },
+ {
+  "id": "G-C08",
+  "area": "C",
+  "lane": "C",
+  "date": "~1577",
+  "end": "",
+  "imp": 3,
+  "title": "The Florentine Codex is completed",
+  "desc": "The friar Bernardino de Sahagún and Nahua scholars complete a 12-book record of Aztec life in Nahuatl and Spanish."
+ },
+ {
+  "id": "G-C09",
+  "area": "C",
+  "lane": "E",
+  "date": "1670/5/2",
+  "end": "",
+  "imp": 3,
+  "title": "Hudson's Bay Company is chartered",
+  "desc": "An English royal charter gives the company trade rights over the Hudson Bay drainage basin, a base of the North American fur trade."
+ },
+ {
+  "id": "G-C10",
+  "area": "C",
+  "lane": "W",
+  "date": "1675/6/20",
+  "end": "1676/8/12",
+  "imp": 3,
+  "title": "King Philip's War",
+  "desc": "New England colonists fight Native peoples led by the Wampanoag leader Metacom; thousands die on both sides."
+ },
+ {
+  "id": "G-C11",
+  "area": "C",
+  "lane": "P",
+  "date": "1821/9/27",
+  "end": "",
+  "imp": 2,
+  "title": "Mexico wins independence from Spain",
+  "desc": "The Army of the Three Guarantees enters Mexico City and ends eleven years of war for independence from Spain."
+ },
+ {
+  "id": "G-C12",
+  "area": "C",
+  "lane": "P",
+  "date": "1830/5/28",
+  "end": "",
+  "imp": 3,
+  "title": "US Indian Removal Act",
+  "desc": "The act lets the US president negotiate the removal of Native nations in the southeast to lands west of the Mississippi."
+ },
+ {
+  "id": "G-C13",
+  "area": "C",
+  "lane": "W",
+  "date": "1838",
+  "end": "1839",
+  "imp": 2,
+  "title": "The Trail of Tears",
+  "desc": "The US Army forces more than 15,000 Cherokee west; an estimated 4,000 die from disease, exposure and hunger."
+ },
+ {
+  "id": "G-C14",
+  "area": "C",
+  "lane": "W",
+  "date": "1864/11/29",
+  "end": "",
+  "imp": 3,
+  "title": "Sand Creek massacre",
+  "desc": "US volunteer soldiers attack a Cheyenne and Arapaho camp in Colorado and kill an estimated 150 to 230 people, mostly women, children and elderly."
+ },
+ {
+  "id": "G-C15",
+  "area": "C",
+  "lane": "P",
+  "date": "1876/4/12",
+  "end": "",
+  "imp": 3,
+  "title": "Canada passes the Indian Act",
+  "desc": "The act gives the federal government wide control over First Nations status, land, government and culture."
+ },
+ {
+  "id": "G-C16",
+  "area": "C",
+  "lane": "W",
+  "date": "1876/6/25",
+  "end": "",
+  "imp": 3,
+  "title": "Battle of the Little Bighorn",
+  "desc": "Lakota, Northern Cheyenne and Arapaho warriors defeat the US 7th Cavalry in Montana; Custer and about 268 soldiers die."
+ },
+ {
+  "id": "G-C17",
+  "area": "C",
+  "lane": "P",
+  "date": "1883",
+  "end": "1996",
+  "imp": 2,
+  "title": "Canada's residential school system",
+  "desc": "Canada expands state-funded, church-run schools; about 150,000 Indigenous children attend before the last federally run school closes in 1996."
+ },
+ {
+  "id": "G-C18",
+  "area": "C",
+  "lane": "W",
+  "date": "1885/3/26",
+  "end": "1885/7",
+  "imp": 3,
+  "title": "North-West Resistance",
+  "desc": "Métis and Cree forces led by Louis Riel fight Canadian troops in Saskatchewan; Riel is hanged for treason in November."
+ },
+ {
+  "id": "G-C19",
+  "area": "C",
+  "lane": "W",
+  "date": "1890/12/29",
+  "end": "",
+  "imp": 3,
+  "title": "Wounded Knee massacre",
+  "desc": "US 7th Cavalry soldiers kill an estimated 250 to 300 Lakota, many of them women and children, at Wounded Knee Creek."
+ },
+ {
+  "id": "G-C20",
+  "area": "C",
+  "lane": "R",
+  "date": "1924/6/2",
+  "end": "",
+  "imp": 3,
+  "title": "US Indian Citizenship Act",
+  "desc": "The act grants US citizenship to all Native Americans born in the country, though some states bar them from voting for decades."
+ },
+ {
+  "id": "G-C21",
+  "area": "C",
+  "lane": "E",
+  "date": "1938/3/18",
+  "end": "",
+  "imp": 3,
+  "title": "Mexico nationalises its oil industry",
+  "desc": "President Lázaro Cárdenas expropriates foreign oil companies, and the state company Pemex is created later that year."
+ },
+ {
+  "id": "G-C22",
+  "area": "C",
+  "lane": "R",
+  "date": "1969/11/20",
+  "end": "1971/6/11",
+  "imp": 3,
+  "title": "Occupation of Alcatraz",
+  "desc": "The group Indians of All Tribes occupies Alcatraz Island for 19 months and draws national attention to Native rights."
+ },
+ {
+  "id": "G-C23",
+  "area": "C",
+  "lane": "R",
+  "date": "1994/1/1",
+  "end": "",
+  "imp": 3,
+  "title": "Zapatista uprising in Chiapas",
+  "desc": "The Zapatista Army of National Liberation, mostly Indigenous Maya, rises in Chiapas, Mexico, on the day NAFTA comes into force."
+ },
+ {
+  "id": "G-C24",
+  "area": "C",
+  "lane": "P",
+  "date": "2006/1/22",
+  "end": "",
+  "imp": 3,
+  "title": "Evo Morales becomes president of Bolivia",
+  "desc": "Morales, an Aymara former leader of coca growers, takes office and is widely described as Bolivia's first Indigenous president."
+ },
+ {
+  "id": "G-C25",
+  "area": "C",
+  "lane": "R",
+  "date": "2015/12/15",
+  "end": "",
+  "imp": 3,
+  "title": "Canada's Truth and Reconciliation report",
+  "desc": "The final report records at least 3,200 child deaths in residential schools and describes the system as cultural genocide."
+ },
+ {
+  "id": "G-C26",
+  "area": "C",
+  "lane": "R",
+  "date": "2016/4",
+  "end": "2017/2/23",
+  "imp": 3,
+  "title": "Standing Rock pipeline protests",
+  "desc": "The Standing Rock Sioux and supporters camp in North Dakota to oppose the Dakota Access Pipeline until authorities clear the camp."
+ },
+ {
+  "id": "G-D01",
+  "area": "D",
+  "lane": "F",
+  "date": "~330",
+  "end": "",
+  "imp": 3,
+  "title": "King Ezana makes Aksum Christian",
+  "desc": "Ezana of Aksum adopts Christianity, and his coins and inscriptions make the kingdom one of the first Christian states."
+ },
+ {
+  "id": "G-D02",
+  "area": "D",
+  "lane": "F",
+  "date": "~815",
+  "end": "",
+  "imp": 3,
+  "title": "Al-Shafi'i's Risala on Islamic law",
+  "desc": "Al-Shafi'i writes the Risala, the oldest surviving Arabic work on the principles of Islamic jurisprudence; he dies in 820."
+ },
+ {
+  "id": "G-D03",
+  "area": "D",
+  "lane": "C",
+  "date": "970",
+  "end": "",
+  "imp": 3,
+  "title": "Al-Azhar Mosque is founded in Cairo",
+  "desc": "The Fatimids begin the al-Azhar Mosque in their new city of Cairo; it later grows into a major centre of Islamic learning."
+ },
+ {
+  "id": "G-D04",
+  "area": "D",
+  "lane": "S",
+  "date": "~1000",
+  "end": "",
+  "imp": 3,
+  "title": "Al-Zahrawi's encyclopedia of surgery",
+  "desc": "In Córdoba, al-Zahrawi completes the Kitab al-Tasrif, a 30-part medical work whose surgery volume illustrates over 200 instruments."
+ },
+ {
+  "id": "G-D05",
+  "area": "D",
+  "lane": "C",
+  "date": "1010",
+  "end": "",
+  "imp": 3,
+  "title": "Ferdowsi completes the Shahnameh",
+  "desc": "The Persian poet Ferdowsi completes the Shahnameh, an epic of about 50,000 couplets on the history and legends of Iran."
+ },
+ {
+  "id": "G-D06",
+  "area": "D",
+  "lane": "P",
+  "date": "~1070",
+  "end": "",
+  "imp": 3,
+  "title": "The Almoravids found Marrakesh",
+  "desc": "The Almoravid dynasty founds Marrakesh as its capital and goes on to rule Morocco, western North Africa and al-Andalus."
+ },
+ {
+  "id": "G-D07",
+  "area": "D",
+  "lane": "X",
+  "date": "1154",
+  "end": "",
+  "imp": 3,
+  "title": "Al-Idrisi's world map for Roger II",
+  "desc": "At the Norman court in Sicily, al-Idrisi completes a world geography and map, the Tabula Rogeriana, for King Roger II."
+ },
+ {
+  "id": "G-D08",
+  "area": "D",
+  "lane": "F",
+  "date": "~1180",
+  "end": "",
+  "imp": 2,
+  "title": "Averroes's Incoherence of the Incoherence",
+  "desc": "Ibn Rushd (Averroes) defends Aristotelian philosophy against al-Ghazali; his Aristotle commentaries later shape European scholasticism."
+ },
+ {
+  "id": "G-D09",
+  "area": "D",
+  "lane": "P",
+  "date": "1250",
+  "end": "",
+  "imp": 2,
+  "title": "The Mamluk Sultanate in Egypt",
+  "desc": "Mamluk soldiers take power in Egypt and found a sultanate that rules Egypt and Syria until the Ottoman conquest."
+ },
+ {
+  "id": "G-D10",
+  "area": "D",
+  "lane": "P",
+  "date": "1270",
+  "end": "",
+  "imp": 3,
+  "title": "Solomonic dynasty takes the Ethiopian throne",
+  "desc": "Yekuno Amlak overthrows the Zagwe dynasty and founds the Solomonic line, which rules Ethiopia until 1974."
+ },
+ {
+  "id": "G-D11",
+  "area": "D",
+  "lane": "P",
+  "date": "1493",
+  "end": "",
+  "imp": 3,
+  "title": "Askia Muhammad takes the Songhai throne",
+  "desc": "Askia Muhammad seizes power in Songhai, expands the empire and promotes Islamic scholarship in Timbuktu and Gao."
+ },
+ {
+  "id": "G-D12",
+  "area": "D",
+  "lane": "W",
+  "date": "1529/3/9",
+  "end": "1543/2/21",
+  "imp": 3,
+  "title": "The Ethiopian-Adal War",
+  "desc": "Imam Ahmad ibn Ibrahim of Adal conquers much of Ethiopia until Ethiopian and Portuguese forces defeat him at Wayna Daga."
+ },
+ {
+  "id": "G-D13",
+  "area": "D",
+  "lane": "W",
+  "date": "1591/3/13",
+  "end": "",
+  "imp": 3,
+  "title": "Battle of Tondibi",
+  "desc": "A Moroccan army with firearms defeats the Songhai army, which leads to the collapse of the Songhai Empire."
+ },
+ {
+  "id": "G-D14",
+  "area": "D",
+  "lane": "P",
+  "date": "1624",
+  "end": "1663",
+  "imp": 3,
+  "title": "Queen Nzinga of Ndongo and Matamba",
+  "desc": "Nzinga rules Ndongo and later Matamba, and she resists Portuguese expansion in Angola through war and diplomacy."
+ },
+ {
+  "id": "G-D15",
+  "area": "D",
+  "lane": "P",
+  "date": "1805",
+  "end": "1848",
+  "imp": 3,
+  "title": "Muhammad Ali rules Egypt",
+  "desc": "Muhammad Ali becomes Ottoman governor of Egypt and builds a modern army, state industries and a dynasty that lasts until 1952."
+ },
+ {
+  "id": "G-D16",
+  "area": "D",
+  "lane": "P",
+  "date": "1816",
+  "end": "",
+  "imp": 3,
+  "title": "Shaka becomes Zulu king",
+  "desc": "Shaka takes the Zulu throne and builds a powerful military kingdom in southern Africa during a time of wide upheaval."
+ },
+ {
+  "id": "G-D17",
+  "area": "D",
+  "lane": "P",
+  "date": "1847/7/26",
+  "end": "",
+  "imp": 3,
+  "title": "Liberia declares independence",
+  "desc": "Liberia, settled by freed African Americans, declares independence and becomes Africa's first modern republic."
+ },
+ {
+  "id": "G-D18",
+  "area": "D",
+  "lane": "P",
+  "date": "1885",
+  "end": "1908",
+  "imp": 2,
+  "title": "The Congo Free State",
+  "desc": "King Leopold II rules the Congo as a personal colony; forced rubber labour brings atrocities and population loss estimated from one to ten million."
+ },
+ {
+  "id": "G-D19",
+  "area": "D",
+  "lane": "W",
+  "date": "1885/1/26",
+  "end": "",
+  "imp": 3,
+  "title": "Mahdist forces take Khartoum",
+  "desc": "Forces of the Mahdi capture Khartoum and kill the British general Charles Gordon, and a Mahdist state rules Sudan until 1898."
+ },
+ {
+  "id": "G-D20",
+  "area": "D",
+  "lane": "D",
+  "date": "1887",
+  "end": "1897",
+  "imp": 3,
+  "title": "Rinderpest epidemic in Africa",
+  "desc": "A cattle plague enters Africa at Massawa and spreads to the Cape, killing an estimated 80 to 90 percent of cattle."
+ },
+ {
+  "id": "G-D21",
+  "area": "D",
+  "lane": "W",
+  "date": "1905/7",
+  "end": "1907",
+  "imp": 3,
+  "title": "The Maji Maji rebellion",
+  "desc": "Peoples of German East Africa rise against colonial rule; an estimated 75,000 to 300,000 die, mostly from famine."
+ },
+ {
+  "id": "G-D22",
+  "area": "D",
+  "lane": "P",
+  "date": "1961/1/17",
+  "end": "",
+  "imp": 3,
+  "title": "Patrice Lumumba is killed",
+  "desc": "Congo's first prime minister, Patrice Lumumba, is executed in Katanga by secessionist forces with Belgian involvement."
+ },
+ {
+  "id": "G-D23",
+  "area": "D",
+  "lane": "P",
+  "date": "1969/9/1",
+  "end": "",
+  "imp": 3,
+  "title": "Gaddafi takes power in Libya",
+  "desc": "Army officers led by Muammar Gaddafi overthrow King Idris of Libya; Gaddafi rules until 2011."
+ },
+ {
+  "id": "G-D24",
+  "area": "D",
+  "lane": "R",
+  "date": "1974/9/12",
+  "end": "",
+  "imp": 3,
+  "title": "Haile Selassie is deposed",
+  "desc": "The Derg military committee deposes Emperor Haile Selassie and ends the Ethiopian monarchy."
+ },
+ {
+  "id": "G-D25",
+  "area": "D",
+  "lane": "W",
+  "date": "1975/11/11",
+  "end": "2002/4/4",
+  "imp": 3,
+  "title": "The Angolan Civil War",
+  "desc": "Rival movements fight after Angola's independence from Portugal; foreign powers intervene, and an estimated 500,000 or more people die."
+ },
+ {
+  "id": "G-D26",
+  "area": "D",
+  "lane": "P",
+  "date": "1979/3/26",
+  "end": "",
+  "imp": 3,
+  "title": "Egypt-Israel peace treaty",
+  "desc": "Egypt and Israel sign a peace treaty after the Camp David Accords; Israel returns the Sinai Peninsula to Egypt."
+ },
+ {
+  "id": "G-D27",
+  "area": "D",
+  "lane": "P",
+  "date": "1980/4/18",
+  "end": "",
+  "imp": 3,
+  "title": "Zimbabwe becomes independent",
+  "desc": "Rhodesia becomes independent Zimbabwe after a guerrilla war and elections, with Robert Mugabe as prime minister."
+ },
+ {
+  "id": "G-D28",
+  "area": "D",
+  "lane": "C",
+  "date": "1988",
+  "end": "",
+  "imp": 3,
+  "title": "Naguib Mahfouz wins the Nobel Prize",
+  "desc": "The Egyptian novelist Naguib Mahfouz becomes the first Arabic-language writer to win the Nobel Prize in Literature."
+ },
+ {
+  "id": "G-D29",
+  "area": "D",
+  "lane": "P",
+  "date": "1990/3/21",
+  "end": "",
+  "imp": 3,
+  "title": "Namibia becomes independent",
+  "desc": "Namibia gains independence from South African rule after a long liberation war and a UN-supervised election."
+ },
+ {
+  "id": "G-D30",
+  "area": "D",
+  "lane": "R",
+  "date": "1996/4/15",
+  "end": "",
+  "imp": 3,
+  "title": "Truth and Reconciliation Commission hearings",
+  "desc": "South Africa's Truth and Reconciliation Commission, chaired by Desmond Tutu, holds its first public hearing on apartheid-era crimes."
+ },
+ {
+  "id": "G-D31",
+  "area": "D",
+  "lane": "W",
+  "date": "2003",
+  "end": "",
+  "imp": 2,
+  "title": "War in Darfur begins",
+  "desc": "Rebels rise against Sudan's government; government forces and Janjaweed militias respond, and estimates of deaths range from about 200,000 to 300,000."
+ },
+ {
+  "id": "G-D32",
+  "area": "D",
+  "lane": "P",
+  "date": "2011/7/9",
+  "end": "",
+  "imp": 2,
+  "title": "South Sudan becomes independent",
+  "desc": "After a referendum, South Sudan separates from Sudan and becomes the world's newest internationally recognised state."
+ },
+ {
+  "id": "G-D33",
+  "area": "D",
+  "lane": "E",
+  "date": "2021/1/1",
+  "end": "",
+  "imp": 3,
+  "title": "African free trade area trading starts",
+  "desc": "Trading begins under the AfCFTA, signed in Kigali in 2018, which aims at a single market across most of Africa."
+ },
+ {
+  "id": "G-E01",
+  "area": "E",
+  "lane": "C",
+  "date": "~1374",
+  "end": "",
+  "imp": 3,
+  "title": "Noh theatre gains shogunal patronage",
+  "desc": "Shogun Ashikaga Yoshimitsu sees Kan'ami and his son Zeami perform in Kyoto and becomes their patron, which helps Noh develop as a classical art."
+ },
+ {
+  "id": "G-E02",
+  "area": "E",
+  "lane": "C",
+  "date": "~1603",
+  "end": "",
+  "imp": 3,
+  "title": "Okuni begins kabuki in Kyoto",
+  "desc": "Izumo no Okuni and her troupe perform dances on the Kamo River bed in Kyoto, which is the usual origin given for kabuki theatre."
+ },
+ {
+  "id": "G-E03",
+  "area": "E",
+  "lane": "E",
+  "date": "1609/1/31",
+  "end": "",
+  "imp": 3,
+  "title": "The Bank of Amsterdam is founded",
+  "desc": "The city of Amsterdam sets up the Wisselbank to give merchants a stable money of account and to settle payments between accounts."
+ },
+ {
+  "id": "G-E04",
+  "area": "E",
+  "lane": "E",
+  "date": "1792/5/17",
+  "end": "",
+  "imp": 3,
+  "title": "The Buttonwood Agreement",
+  "desc": "Twenty-four New York brokers sign an agreement on trading rules and commissions, the origin of the New York Stock Exchange."
+ },
+ {
+  "id": "G-E05",
+  "area": "E",
+  "lane": "C",
+  "date": "1813/1/28",
+  "end": "",
+  "imp": 3,
+  "title": "Jane Austen's Pride and Prejudice",
+  "desc": "Jane Austen's novel of manners about Elizabeth Bennet and Mr Darcy is published anonymously in London."
+ },
+ {
+  "id": "G-E06",
+  "area": "E",
+  "lane": "E",
+  "date": "1834/1/1",
+  "end": "",
+  "imp": 3,
+  "title": "The German Zollverein begins",
+  "desc": "A customs union of most German states removes internal tariffs under Prussian leadership and prepares the economic ground for German unification."
+ },
+ {
+  "id": "G-E07",
+  "area": "E",
+  "lane": "C",
+  "date": "1836/3/31",
+  "end": "1837/11",
+  "imp": 3,
+  "title": "Dickens's The Pickwick Papers",
+  "desc": "Charles Dickens's first novel appears in monthly parts and its success makes serial publication of novels popular in Britain."
+ },
+ {
+  "id": "G-E08",
+  "area": "E",
+  "lane": "E",
+  "date": "1844/12/21",
+  "end": "",
+  "imp": 3,
+  "title": "The Rochdale Pioneers open their store",
+  "desc": "A society of Rochdale weavers and tradesmen opens a shop on Toad Lane, and its principles become the model for consumer cooperatives."
+ },
+ {
+  "id": "G-E09",
+  "area": "E",
+  "lane": "R",
+  "date": "1863/2/17",
+  "end": "",
+  "imp": 2,
+  "title": "The Red Cross movement begins",
+  "desc": "Henri Dunant and four other citizens of Geneva form a committee to aid wounded soldiers, which becomes the International Committee of the Red Cross."
+ },
+ {
+  "id": "G-E10",
+  "area": "E",
+  "lane": "P",
+  "date": "1864/8/22",
+  "end": "",
+  "imp": 3,
+  "title": "The first Geneva Convention",
+  "desc": "Twelve states sign a treaty in Geneva that protects wounded soldiers and medical staff in war and adopts the red cross emblem."
+ },
+ {
+  "id": "G-E11",
+  "area": "E",
+  "lane": "R",
+  "date": "1872/3/1",
+  "end": "",
+  "imp": 3,
+  "title": "Yellowstone, the first national park",
+  "desc": "The United States Congress sets aside Yellowstone as a public park, generally considered the first national park in the world."
+ },
+ {
+  "id": "G-E12",
+  "area": "E",
+  "lane": "P",
+  "date": "1882/5/6",
+  "end": "",
+  "imp": 3,
+  "title": "The Chinese Exclusion Act",
+  "desc": "The United States bans the immigration of Chinese labourers, the first US law to exclude a group by nationality; it stays until 1943."
+ },
+ {
+  "id": "G-E13",
+  "area": "E",
+  "lane": "P",
+  "date": "1892/1/1",
+  "end": "1954/11/12",
+  "imp": 3,
+  "title": "Ellis Island opens",
+  "desc": "The US immigration station in New York Harbor opens, and about 12 million immigrants pass through it before it closes in 1954."
+ },
+ {
+  "id": "G-E14",
+  "area": "E",
+  "lane": "R",
+  "date": "1906/7/20",
+  "end": "",
+  "imp": 3,
+  "title": "Finnish women get the vote",
+  "desc": "Finland's Parliament Act gives women the right to vote and to stand for election, and 19 women enter parliament in 1907."
+ },
+ {
+  "id": "G-E15",
+  "area": "E",
+  "lane": "R",
+  "date": "1910",
+  "end": "1970",
+  "imp": 3,
+  "title": "The Great Migration in the United States",
+  "desc": "About six million African Americans move from the rural South to cities in the North, Midwest and West."
+ },
+ {
+  "id": "G-E16",
+  "area": "E",
+  "lane": "C",
+  "date": "1911/10",
+  "end": "",
+  "imp": 3,
+  "title": "The first Hollywood film studio",
+  "desc": "The Nestor Film Company opens the first film studio in Hollywood, at Sunset Boulevard and Gower Street in Los Angeles."
+ },
+ {
+  "id": "G-E17",
+  "area": "E",
+  "lane": "E",
+  "date": "1919",
+  "end": "",
+  "imp": 3,
+  "title": "The International Labour Organization",
+  "desc": "The Treaty of Versailles creates the ILO to set international standards for working conditions and labour rights."
+ },
+ {
+  "id": "G-E18",
+  "area": "E",
+  "lane": "E",
+  "date": "1930/6/17",
+  "end": "",
+  "imp": 3,
+  "title": "The Smoot-Hawley Tariff Act",
+  "desc": "The United States raises tariffs on many imports, and trade partners retaliate as world trade falls in the Great Depression."
+ },
+ {
+  "id": "G-E19",
+  "area": "E",
+  "lane": "C",
+  "date": "1937/12/21",
+  "end": "",
+  "imp": 3,
+  "title": "Snow White and the Seven Dwarfs",
+  "desc": "Walt Disney's film premieres in Los Angeles as the first full-length cel-animated feature film from a US studio."
+ },
+ {
+  "id": "G-E20",
+  "area": "E",
+  "lane": "P",
+  "date": "1945/11/20",
+  "end": "1946/10/1",
+  "imp": 2,
+  "title": "The Nuremberg trials",
+  "desc": "An international military tribunal tries leading Nazi officials for war crimes, crimes against humanity and crimes against peace, and sentences twelve to death."
+ },
+ {
+  "id": "G-E21",
+  "area": "E",
+  "lane": "W",
+  "date": "1948",
+  "end": "1949",
+  "imp": 2,
+  "title": "The 1948 Palestinian exodus",
+  "desc": "An estimated 700,000 to 750,000 Palestinian Arabs flee or are expelled during the war of 1948, an event Palestinians call the Nakba."
+ },
+ {
+  "id": "G-E22",
+  "area": "E",
+  "lane": "P",
+  "date": "1949/8/12",
+  "end": "",
+  "imp": 3,
+  "title": "The four Geneva Conventions",
+  "desc": "States adopt four Geneva Conventions that protect wounded soldiers, shipwrecked sailors, prisoners of war and civilians in armed conflict."
+ },
+ {
+  "id": "G-E23",
+  "area": "E",
+  "lane": "P",
+  "date": "1951/7/28",
+  "end": "",
+  "imp": 2,
+  "title": "The Refugee Convention",
+  "desc": "A UN conference adopts the Convention Relating to the Status of Refugees, which defines a refugee and forbids return to persecution."
+ },
+ {
+  "id": "G-E24",
+  "area": "E",
+  "lane": "R",
+  "date": "1973",
+  "end": "",
+  "imp": 3,
+  "title": "The Chipko movement",
+  "desc": "Villagers in the Chamoli district of northern India hug trees to stop commercial logging, in a well-known nonviolent forest protest."
+ },
+ {
+  "id": "G-E25",
+  "area": "E",
+  "lane": "R",
+  "date": "1977",
+  "end": "",
+  "imp": 3,
+  "title": "The Green Belt Movement",
+  "desc": "Wangari Maathai starts a movement in Kenya where women's groups plant trees to fight deforestation and soil erosion."
+ },
+ {
+  "id": "G-E26",
+  "area": "E",
+  "lane": "R",
+  "date": "1979/12/18",
+  "end": "",
+  "imp": 3,
+  "title": "CEDAW is adopted",
+  "desc": "The UN General Assembly adopts the Convention on the Elimination of All Forms of Discrimination against Women."
+ },
+ {
+  "id": "G-E27",
+  "area": "E",
+  "lane": "E",
+  "date": "1985/9/22",
+  "end": "",
+  "imp": 3,
+  "title": "The Plaza Accord",
+  "desc": "Five major economies agree in New York to act together to lower the value of the US dollar against other currencies."
+ },
+ {
+  "id": "G-E28",
+  "area": "E",
+  "lane": "P",
+  "date": "1992/6/3",
+  "end": "1992/6/14",
+  "imp": 3,
+  "title": "The Rio Earth Summit",
+  "desc": "The UN Conference on Environment and Development in Rio de Janeiro opens the climate change and biological diversity conventions for signature."
+ },
+ {
+  "id": "G-E29",
+  "area": "E",
+  "lane": "P",
+  "date": "1997/12/11",
+  "end": "",
+  "imp": 3,
+  "title": "The Kyoto Protocol",
+  "desc": "Countries adopt a protocol in Kyoto that sets binding greenhouse gas emission targets for industrialised nations; it comes into force in 2005."
+ },
+ {
+  "id": "G-E30",
+  "area": "E",
+  "lane": "R",
+  "date": "2007/9/13",
+  "end": "",
+  "imp": 3,
+  "title": "UN Declaration on Indigenous Peoples' Rights",
+  "desc": "The UN General Assembly adopts the Declaration on the Rights of Indigenous Peoples by 144 votes to 4."
+ },
+ {
+  "id": "G-E31",
+  "area": "E",
+  "lane": "P",
+  "date": "2015",
+  "end": "2016",
+  "imp": 3,
+  "title": "The European migrant crisis",
+  "desc": "More than one million refugees and migrants reach Europe by sea in 2015, mostly from Syria, Afghanistan and Iraq."
+ },
+ {
+  "id": "G-E32",
+  "area": "E",
+  "lane": "R",
+  "date": "2015/6/26",
+  "end": "",
+  "imp": 3,
+  "title": "Obergefell v. Hodges",
+  "desc": "The US Supreme Court rules that the Constitution guarantees same-sex couples the right to marry in all states."
+ },
+ {
+  "id": "G-E33",
+  "area": "E",
+  "lane": "R",
+  "date": "2018/9/6",
+  "end": "",
+  "imp": 3,
+  "title": "India decriminalises homosexuality",
+  "desc": "India's Supreme Court strikes down the part of Section 377 that made consensual sex between adults of the same sex a crime."
+ }
+]

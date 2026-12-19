@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-1",
+  "checked": 23,
+  "verified": [
+    {"id": "G-F01", "source": "OUP Blog (Stephanie Dalley); History.com; National Geographic"},
+    {"id": "G-F02", "source": "World History Encyclopedia; University of Chicago Encyclopaedia Romana"},
+    {"id": "G-F03", "source": "World History Encyclopedia; Archaeology magazine (Secrets of the Seven Wonders)"},
+    {"id": "G-F05", "source": "National Geographic; World History Encyclopedia; EBSCO Research Starters"},
+    {"id": "G-F07", "source": "Greek Anthology 9.58 (attalus.org, topostext); Biblical Archaeology Society"},
+    {"id": "G-F08", "source": "Egyptian Ministry of Tourism and Antiquities (egymonuments.gov.eg)"},
+    {"id": "G-G01", "source": "Public Domain Review; CBS News; Senses of Cinema"},
+    {"id": "G-G02", "source": "History.com; TCM; Johns Hopkins University Press (Project MUSE)"},
+    {"id": "G-G03", "source": "AFI Catalog; Filmsite; Saturday Evening Post"},
+    {"id": "G-G04", "source": "MoMA; D23 (Disney official)"},
+    {"id": "G-G05", "source": "Academy Museum; History.com; oscars.org"},
+    {"id": "G-G06", "source": "Olympics.com; History.com; US Olympic and Paralympic Museum"},
+    {"id": "G-G08", "source": "Festival de Cannes official history; US National Archives blog"},
+    {"id": "G-G09", "source": "SABR Games Project; MLB.com; History.com"},
+    {"id": "G-G10", "source": "EBSCO Research Starters; BFI"},
+    {"id": "G-G11", "source": "FIFA tournament page; 11v11 match record; History.com"},
+    {"id": "G-G12", "source": "grammy.com (1st Annual GRAMMY Awards, Album of the Year 1959)"},
+    {"id": "G-G13", "source": "The Business Standard (tbsnews.net); Dawn; Scroll.in"},
+    {"id": "G-G14", "source": "NPR; Loew's State Theatre history"},
+    {"id": "G-G15", "source": "SSA.gov text of P.L. 92-318 (approved June 23, 1972); History.com"}
+  ],
+  "findings": [
+    {"id": "G-F04", "severity": "imprecise", "field": "desc",
+     "current": "The tomb of the Carian ruler Mausolus, built about 350 BCE, was later ruined; the Knights of St John reused its stones about 1494.",
+     "suggested": "The tomb of the Carian ruler Mausolus, built about 350 BCE, fell into ruin; the Knights of St John reused its stones, mainly from 1494 to 1522.",
+     "confidence": "medium",
+     "reason": "World History Encyclopedia and other sources say the Knights used Mausoleum stone when they fortified Bodrum Castle in 1494, and broke up the remaining parts in 1522; some quarrying started from 1402."},
+    {"id": "G-F06", "severity": "imprecise", "field": "desc",
+     "current": "Built under Ptolemaic rule from about 280 BCE, the lighthouse on Pharos island stood until earthquakes ruined it in the 14th century.",
+     "suggested": "Begun under Ptolemy I and completed under Ptolemy II about 280 BCE, the lighthouse on Pharos stood until 14th-century earthquakes ruined it.",
+     "confidence": "medium",
+     "reason": "World History Encyclopedia says Ptolemy I commissioned it about 300 BCE and Ptolemy II completed it about 20 years later, so 280 BCE is the completion, not the start, of construction."},
+    {"id": "G-G07", "severity": "imprecise", "field": "desc",
+     "current": "Chaplin's first full sound film, a satire of Hitler and Nazism in which he plays a dictator and a Jewish barber, opens in New York.",
+     "suggested": "Chaplin's first full talking picture, a satire of Hitler and Nazism in which he plays a dictator and a Jewish barber, opens in New York.",
+     "confidence": "low",
+     "reason": "Filmsite and TCM call it Chaplin's first all-talking picture; his earlier City Lights and Modern Times already had synchronised sound scores, so 'sound film' is ambiguous. The 15 October 1940 New York premiere is confirmed."}
+  ]
+}

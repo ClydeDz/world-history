@@ -1,0 +1,11 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+03:172 | NEW R7 | Exploration & Geography | ~1505 | c. 1505 | Portuguese reach Ceylon | A Portuguese fleet under Lourenço de Almeida reaches Colombo in 1505 or 1506, which begins a period of Portuguese power on the coast.
+03:173 | NEW R7 | Revolutions & Reform | 1542/11/20 | 20 Nov 1542 | Spain issues the New Laws of the Indies | Charles V issues laws to limit the forced labour of Indigenous people under the encomienda system in Spanish America.
+03:175 | NEW R7 | Politics & Empires | 1572/9/24 | 24 Sep 1572 | Túpac Amaru, the last Inca ruler, is executed | Spanish authorities execute Túpac Amaru in Cusco and end the independent Neo-Inca state of Vilcabamba.
+03:176 | NEW R7 | Culture & Arts | ~1577 | c. 1577 | The Florentine Codex is completed | The friar Bernardino de Sahagún and Nahua scholars complete a 12-book record of Aztec life in Nahuatl and Spanish.
+03:180 | NEW R7 | Wars & Conflicts | 1591/3/13 | 13 Mar 1591 | Battle of Tondibi | A Moroccan army with firearms defeats the Songhai army, which leads to the collapse of the Songhai Empire.
+03:182 | NEW R7 | Culture & Arts | ~1603 | c. 1603 | Okuni begins kabuki in Kyoto | Izumo no Okuni and her troupe perform dances on the Kamo River bed in Kyoto, which is the usual origin given for kabuki theatre.
+03:183 | NEW R7 | Economy & Trade | 1609/1/31 | 31 Jan 1609 | The Bank of Amsterdam is founded | The city of Amsterdam sets up the Wisselbank to give merchants a stable money of account and to settle payments between accounts.
+03:181 | NEW R7 | Politics & Empires | 1624 to 1663 | 1624 – 1663 | Queen Nzinga of Ndongo and Matamba | Nzinga rules Ndongo and later Matamba, and she resists Portuguese expansion in Angola through war and diplomacy.
+03:177 | NEW R7 | Economy & Trade | 1670/5/2 | 2 May 1670 | Hudson's Bay Company is chartered | An English royal charter gives the company trade rights over the Hudson Bay drainage basin, a base of the North American fur trade.
+03:184 | NEW R7 | Economy & Trade | 1792/5/17 | 17 May 1792 | The Buttonwood Agreement | Twenty-four New York brokers sign an agreement on trading rules and commissions, the origin of the New York Stock Exchange.

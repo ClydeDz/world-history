@@ -1,0 +1,83 @@
+[
+ {
+  "id": "G-F02",
+  "set": {
+   "desc": "Funded partly by Croesus of Lydia, the temple at Ephesus rises from about 550 BCE; Herostratus burns it in 356 BCE and it is rebuilt."
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-F03",
+  "set": {
+   "desc": "Phidias completes a gold and ivory statue of Zeus for the temple at Olympia; it is lost in late antiquity, possibly in a Constantinople fire."
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-F04",
+  "set": {
+   "desc": "The tomb of Mausolus, built about 350 BCE, falls into ruin; the Knights of St John reuse its stones, mainly from 1494 to 1522.",
+   "end": "~1522"
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-F05",
+  "set": {
+   "desc": "Chares of Lindos builds a bronze statue of Helios at Rhodes about 292 to 280 BCE; an earthquake topples it about 226 BCE."
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-F06",
+  "set": {
+   "desc": "Begun under Ptolemy I and completed under Ptolemy II about 280 BCE, the lighthouse on Pharos stands until 14th-century earthquakes ruin it.",
+   "date": "~-300"
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-F08",
+  "set": {
+   "desc": "Mamluk Sultan Qaitbay builds a fortress at Alexandria on the site of the ruined lighthouse, reusing some of its stone."
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-G07",
+  "set": {
+   "desc": "Chaplin's first full talking picture, a satire of Hitler and Nazism in which he plays a dictator and a Jewish barber, opens in New York."
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-G11",
+  "set": {
+   "title": "Brazil and Pelé win the World Cup",
+   "desc": "Brazil beats Sweden 5-2 in Solna for its first World Cup title, and Pelé, aged 17, scores twice in the final."
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-G16",
+  "set": {
+   "desc": "The martial artist and actor Bruce Lee dies in Hong Kong aged 32 from a brain oedema, six days before Enter the Dragon premieres there."
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-G17",
+  "set": {
+   "title": "Enter the Dragon opens in the US",
+   "desc": "Enter the Dragon, starring Bruce Lee, opens in the United States in August after its Hong Kong premiere in July."
+  },
+  "why": "round 9"
+ },
+ {
+  "id": "G-G32",
+  "set": {
+   "desc": "The Swedish music streaming service Spotify launches in Sweden and several other European countries, with paid subscriptions open to all and free accounts by invitation."
+  },
+  "why": "round 9"
+ }
+]

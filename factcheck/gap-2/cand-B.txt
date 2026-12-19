@@ -1,0 +1,29 @@
+P|~-377|1017|3|Anuradhapura Kingdom in Sri Lanka|Anuradhapura, founded in the 4th century BCE by tradition, served as the main Sri Lankan capital until Chola invasions ended its rule around 1017.
+F|~-247||3|Buddhism reaches Sri Lanka|By tradition, the monk Mahinda, son of Ashoka, converted King Devanampiya Tissa, and Theravada Buddhism became the main religion of the island.
+C|~477|495|3|Sigiriya rock fortress|King Kashyapa I built a palace and capital on top of the Sigiriya rock, with gardens, frescoes and a lion gateway.
+X|~1505||3|Portuguese reach Ceylon|A Portuguese fleet under Lourenco de Almeida reached Colombo in 1505 or 1506, which began a period of Portuguese power on the coast.
+P|1815/3/2||3|The Kandyan Convention|Kandyan chiefs signed a treaty that ended the Kingdom of Kandy and placed the whole of Ceylon under British rule.
+P|1948/2/4||2|Ceylon becomes independent|Ceylon became an independent dominion within the Commonwealth after almost 150 years of British rule; it took the name Sri Lanka in 1972.
+P|1960/7/21||3|World's first woman prime minister|Sirimavo Bandaranaike became Prime Minister of Ceylon, the first woman in the world to lead a government as an elected prime minister.
+W|1983/7|2009/5/18|2|Sri Lankan Civil War|Government forces fought the Liberation Tigers of Tamil Eelam for 26 years; a 2009 UN estimate put total deaths at 80,000 to 100,000.
+W|-329|-327|3|Alexander in Bactria and Sogdiana|Alexander the Great fought a long campaign against local resistance in Central Asia and married the Sogdian or Bactrian noblewoman Roxana.
+W|1219|1221|2|Mongol conquest of the Khwarazmian Empire|Genghis Khan's armies destroyed the Khwarazmian Empire and sacked Bukhara and Samarkand in 1220, with very heavy loss of life.
+W|1865/6||3|Russia captures Tashkent|Russian forces under Mikhail Chernyayev took Tashkent, a key step in the Russian conquest of Central Asia and the creation of Russian Turkestan.
+D|1930|1933|3|The Kazakh famine|Soviet collectivisation and forced settlement of nomads caused a famine in Kazakhstan that killed an estimated 1.5 to 2.3 million people.
+T|1949/8/29|1991/8/29|3|Semipalatinsk nuclear test site|The Soviet Union tested its first atomic bomb in Kazakhstan and carried out about 456 tests there before Kazakhstan closed the site.
+D|~1960||3|The Aral Sea begins to shrink|Soviet irrigation projects diverted the Amu Darya and Syr Darya rivers, and the Aral Sea lost most of its volume in later decades.
+P|939||3|Vietnam gains independence from China|After Ngo Quyen defeated a Southern Han fleet at the Bach Dang River in 938, he became king of an independent Vietnamese state.
+P|1293|~1527|3|Majapahit Empire|Raden Wijaya founded Majapahit in eastern Java, and it became the largest of the Hindu-Buddhist empires of the Indonesian archipelago.
+P|1351|1767|3|Ayutthaya Kingdom|King Ramathibodi I founded Ayutthaya, which ruled much of present-day Thailand until Burmese forces destroyed the city in 1767.
+E|1819/2/6||3|Raffles founds British Singapore|Stamford Raffles signed a treaty with local rulers that let the British East India Company build a trading post at Singapore.
+P|1887/10/17||3|French Indochina is formed|France joined Cochinchina, Annam, Tonkin and Cambodia into the Indochinese Union; Laos was added in the 1890s.
+W|1942/2/15||2|The fall of Singapore|British Commonwealth forces surrendered Singapore to Japan, and about 80,000 Allied troops became prisoners of war.
+W|1965/10|1966|2|Indonesian mass killings|After a failed coup attempt, the army and allied groups killed an estimated 500,000 to one million suspected communists and others.
+P|1967/8/8||2|ASEAN is founded|Indonesia, Malaysia, the Philippines, Singapore and Thailand signed the Bangkok Declaration and founded the Association of Southeast Asian Nations.
+E|1986/12||3|Vietnam's Doi Moi reforms|The Communist Party of Vietnam began market-oriented reforms that opened the economy to private business and foreign investment.
+P|1893/1/17||3|Overthrow of the Hawaiian Kingdom|A group of American and European businessmen, with support from US marines, deposed Queen Liliuokalani; the US annexed Hawaii in 1898.
+T|1946/7/1|1958|3|Nuclear tests at Bikini Atoll|The United States moved the people of Bikini Atoll and carried out 23 nuclear tests there between 1946 and 1958.
+R|1967/5/27||3|Australia's 1967 referendum|More than 90 percent of Australian voters approved changes that let Aboriginal people be counted in the census and covered by federal laws.
+W|1985/7/10||3|Sinking of the Rainbow Warrior|French secret service agents bombed the Greenpeace ship Rainbow Warrior in Auckland harbour, and one crew member died.
+R|1992/6/3||3|The Mabo decision|The High Court of Australia recognised native title and rejected the doctrine that Australia was terra nullius before British settlement.
+R|2008/2/13||3|Apology to the Stolen Generations|Prime Minister Kevin Rudd made a formal national apology to Aboriginal and Torres Strait Islander children removed from their families.
