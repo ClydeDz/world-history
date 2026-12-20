@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World History: from the Big Bang to today</title>
+<meta name="description" content="A horizontally scrolling timeline of world history, from the Big Bang to today, in ten colour-coded swimlanes.">
+<style>
+:root{
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --label-w: 172px;
+  --axis-h: 48px;
+  --bg:#0a0f17; --panel:#0e1521; --panel-2:#141d2c; --ink:#e9edf4; --ink-2:#aab5c6; --muted:#7b879a;
+  --line:rgba(255,255,255,.07); --line-2:rgba(255,255,255,.14); --lane-alt:rgba(255,255,255,.024);
+  --grid:rgba(255,255,255,.055); --shadow:0 14px 44px rgba(0,0,0,.5); --accent:#f5c542;
+  --c-P:#f5c542; --c-W:#ef5350; --c-R:#f472b6; --c-E:#a3e635; --c-S:#38bdf8;
+  --c-T:#7c93ff; --c-X:#2dd4bf; --c-D:#fb923c; --c-C:#c084fc; --c-F:#cbd5e1;
+}
+[data-theme=light]{
+  --bg:#f5f2ea; --panel:#fbf9f4; --panel-2:#ffffff; --ink:#1b2230; --ink-2:#465165; --muted:#7a8496;
+  --line:rgba(20,30,50,.09); --line-2:rgba(20,30,50,.18); --lane-alt:rgba(20,30,50,.03);
+  --grid:rgba(20,30,50,.07); --shadow:0 14px 40px rgba(30,40,60,.2); --accent:#b7791f;
+  --c-P:#c28a05; --c-W:#d32f2f; --c-R:#d6277a; --c-E:#5f9a0a; --c-S:#0284c7;
+  --c-T:#4f46e5; --c-X:#0d9488; --c-D:#e0580c; --c-C:#9333ea; --c-F:#5b6b82;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);display:flex;flex-direction:column;overflow:hidden;-webkit-font-smoothing:antialiased;font-size:14px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- header ---------- */
+header.top{flex:none;background:var(--panel);border-bottom:1px solid var(--line);padding:9px 14px 0;z-index:40}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.row1{padding-bottom:8px}
+h1{margin:0;font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:.2px;white-space:nowrap}
+h1 span{font-family:var(--font);font-weight:400;font-size:12.5px;color:var(--muted);margin-left:10px;letter-spacing:0}
+.tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.btn{background:var(--panel-2);border:1px solid var(--line-2);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12.5px;line-height:1.3;color:var(--ink)}
+.btn:hover{border-color:var(--ink-2)}
+.btn.icon{padding:5px 9px;min-width:30px}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:8px;overflow:hidden;background:var(--panel-2)}
+.seg button{border:0;background:transparent;padding:5px 10px;font-size:12.5px;cursor:pointer;color:var(--ink-2)}
+.seg button+button{border-left:1px solid var(--line-2)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+.search{position:relative}
+.search input{width:190px;background:var(--panel-2);border:1px solid var(--line-2);border-radius:8px;padding:6px 52px 6px 28px;font-size:12.5px;outline:none}
+.search input:focus{border-color:var(--accent)}
+.search svg{position:absolute;left:8px;top:50%;transform:translateY(-50%);opacity:.55}
+.search output{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-size:11px;color:var(--muted)}
+.zoom{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}
+.zoom input[type=range]{width:96px;accent-color:var(--accent)}
+
+.focus-btn{display:inline-flex;align-items:center;justify-content:center}
+#unfocus{display:none;position:absolute;top:8px;right:12px;z-index:60;width:34px;height:34px;padding:0;border-radius:10px;opacity:.55;background:color-mix(in srgb,var(--panel-2) 88%,transparent);backdrop-filter:blur(6px);transition:opacity .15s}
+#unfocus:hover,#unfocus:focus-visible{opacity:1}
+body.focus #unfocus{display:inline-flex}
+body.focus header.top{display:none}
+.row2{padding:2px 0 9px;gap:7px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+.chip{--c:var(--ink);display:inline-flex;align-items:center;gap:7px;flex:none;padding:5px 11px 5px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 50%,transparent);background:color-mix(in srgb,var(--c) 15%,transparent);cursor:pointer;font-size:12.5px;font-weight:500;white-space:nowrap;transition:opacity .15s,background .15s}
+.chip .sw{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.chip small{color:var(--ink-2);font-size:11px;font-weight:400}
+.chip[aria-pressed=false]{opacity:.5;background:transparent;border-color:var(--line-2)}
+.chip[aria-pressed=false] .sw{background:transparent;box-shadow:inset 0 0 0 1.5px var(--c)}
+.chip:hover{border-color:var(--c)}
+.mini{flex:none;background:none;border:0;color:var(--muted);cursor:pointer;font-size:12px;padding:4px 6px;text-decoration:underline;text-underline-offset:3px}
+.mini:hover{color:var(--ink)}
+
+.row3{position:relative;height:42px;margin:0 -14px;border-top:1px solid var(--line);background:var(--bg);cursor:ew-resize;touch-action:none}
+#ov{position:absolute;inset:0;width:100%;height:100%}
+#vp{position:absolute;top:1px;bottom:1px;border:1.5px solid var(--accent);background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:4px;pointer-events:none;min-width:6px}
+
+/* ---------- stage ---------- */
+main{flex:1;min-height:0;position:relative}
+#scroller{position:absolute;inset:0;overflow:auto;cursor:grab;user-select:none;-webkit-user-select:none;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}
+#scroller.drag{cursor:grabbing}
+@media (prefers-reduced-motion:no-preference){#scroller{scroll-behavior:auto}}
+#canvas{position:relative;min-height:100%}
+.axis{position:sticky;top:0;z-index:20;height:var(--axis-h);background:var(--bg);border-bottom:1px solid var(--line-2)}
+.axis .corner{position:sticky;left:0;z-index:30;width:var(--label-w);height:100%;background:var(--panel);border-right:1px solid var(--line-2);padding:6px 12px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.axis .corner b{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);font-weight:600}
+.axis .corner small{font-size:10.5px;color:var(--muted);line-height:1.3}
+.era{position:absolute;top:0;height:22px;padding-left:10px;border-left:1px solid var(--line-2);background:linear-gradient(90deg,hsl(var(--h) 45% 55%/.30),hsl(var(--h) 45% 55%/.12))}
+.era span{position:sticky;left:calc(var(--label-w) + 10px);display:inline-block;max-width:calc(100% - 12px);padding:4px 0 0 0;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+.tick{position:absolute;top:22px;height:26px;border-left:1px solid var(--line-2);padding:3px 0 0 5px;font-size:11px;color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.grid{position:absolute;left:0;right:0;top:var(--axis-h);bottom:0;pointer-events:none;z-index:0}
+.grid i{position:absolute;top:0;bottom:0;width:1px;background:var(--grid)}
+.grid .today{position:absolute;top:0;bottom:0;width:0;border-left:1.5px dashed var(--accent);opacity:.8}
+.grid .today b{position:absolute;top:4px;left:6px;font-size:10.5px;font-weight:600;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+#lanes{position:relative;z-index:1}
+.lane{position:relative;border-bottom:1px solid var(--line)}
+.lane:nth-child(even){background:var(--lane-alt)}
+.lane-label{position:sticky;left:0;z-index:8;width:var(--label-w);height:100%;padding:10px 10px 10px 14px;background:var(--panel);border-right:1px solid var(--line-2);display:flex;flex-direction:column;gap:3px}
+.lane-label::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+.lane-label .nm{display:flex;gap:7px;align-items:flex-start;font-size:12.5px;font-weight:600;line-height:1.25}
+.lane-label .nm em{font-style:normal;font-size:14px;line-height:1.1}
+.lane-label small{color:var(--muted);font-size:11px;padding-left:23px}
+
+/* events */
+.ev{position:absolute;z-index:1;height:22px;display:flex;align-items:center;gap:6px;border:0;background:transparent;color:var(--ink);padding:0 8px 0 var(--pl,5px);border-radius:11px;white-space:nowrap;cursor:pointer;transition:background .12s,box-shadow .12s,opacity .15s;text-align:left}
+.ev .dot{flex:none;width:var(--d);height:var(--d);border-radius:50%;background:var(--c)}
+.ev .t{pointer-events:none}
+.ev:hover,.ev:focus-visible{background:color-mix(in srgb,var(--c) 24%,transparent);z-index:6}
+.ev.i1{--d:10px;--pl:3px;font-size:13px;font-weight:600}
+.ev.i1 .dot{box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 30%,transparent)}
+.ev.i2{--d:8px;--pl:4px;font-size:12px;font-weight:500}
+.ev.i3{--d:6px;--pl:5px;font-size:11.5px;font-weight:400;color:var(--ink-2)}
+.ev.span{padding:0 8px;border-radius:5px;background:color-mix(in srgb,var(--c) 21%,transparent);border-left:3px solid var(--c)}
+.ev.span:hover,.ev.span:focus-visible{background:color-mix(in srgb,var(--c) 34%,transparent)}
+.ev.span .t{overflow:hidden;text-overflow:ellipsis}
+.ev.span:not(.out) .t{position:sticky;left:calc(var(--label-w) + 12px)}
+.ev.span.out{padding:0;background:color-mix(in srgb,var(--c) 30%,transparent)}
+.ev.span.out .t{position:absolute;left:calc(100% + 7px);pointer-events:none}
+.ev.sel{background:color-mix(in srgb,var(--c) 40%,transparent);box-shadow:0 0 0 1.5px var(--c);z-index:7}
+.ev.dim{opacity:.16}
+.ev.hit{box-shadow:0 0 0 1.5px var(--c);background:color-mix(in srgb,var(--c) 22%,transparent)}
+
+/* tooltip + card */
+#tip{position:fixed;z-index:90;pointer-events:none;max-width:320px;padding:9px 12px;border-radius:10px;background:var(--panel-2);border:1px solid var(--line-2);box-shadow:var(--shadow);font-size:12.5px;line-height:1.4;opacity:0;transform:translateY(4px);transition:opacity .1s,transform .1s}
+#tip.on{opacity:1;transform:none}
+#tip .k{display:flex;align-items:center;gap:6px;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:3px}
+#tip .k i,#card .k i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+#tip b{display:block;font-size:13.5px;margin-bottom:1px}
+#tip .w{color:var(--accent);font-size:12px;margin-bottom:4px;font-variant-numeric:tabular-nums}
+#tip p{margin:0;color:var(--ink-2)}
+#card{position:absolute;right:16px;bottom:16px;z-index:50;width:min(380px,calc(100% - 32px));max-height:60%;overflow:auto;padding:16px 18px 14px;border-radius:14px;background:var(--panel-2);border:1px solid var(--line-2);border-top:3px solid var(--c);box-shadow:var(--shadow)}
+#card[hidden]{display:none}
+#card .k{display:flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+#card h2{margin:6px 0 2px;font-family:var(--serif);font-size:21px;line-height:1.2;font-weight:600}
+#card .w{color:var(--accent);font-size:13px;font-variant-numeric:tabular-nums}
+#card p{margin:10px 0 0;line-height:1.55;color:var(--ink)}
+#card .dur{margin-top:6px;color:var(--muted);font-size:12px}
+#card .foot{display:flex;align-items:center;gap:8px;margin-top:14px}
+#card .foot a{margin-left:auto;font-size:12px;color:var(--ink-2);text-underline-offset:3px}
+#card .foot a:hover{color:var(--ink)}
+#card .x{position:absolute;top:8px;right:10px;border:0;background:none;color:var(--muted);font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
+#card .x:hover{color:var(--ink)}
+#readout{position:absolute;left:calc(var(--label-w) + 14px);bottom:14px;z-index:45;padding:5px 11px;border-radius:999px;background:color-mix(in srgb,var(--panel-2) 88%,transparent);border:1px solid var(--line-2);font-size:12px;color:var(--ink-2);backdrop-filter:blur(6px);pointer-events:none;font-variant-numeric:tabular-nums}
+dialog{max-width:620px;width:calc(100% - 32px);border:1px solid var(--line-2);border-radius:16px;background:var(--panel-2);color:var(--ink);padding:24px 26px;box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog h2{margin:0 0 10px;font-family:var(--serif);font-size:22px}
+dialog p,dialog li{line-height:1.55;color:var(--ink-2);font-size:13.5px}
+dialog ul{padding-left:18px;margin:8px 0}
+dialog .close{float:right}
+dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2);border-bottom-width:2px;border-radius:5px;padding:0 5px;background:var(--panel)}
+@media (max-width:760px){
+  h1 span{display:none}
+  .search input{width:140px}
+  .zoom input[type=range]{width:70px}
+  :root{--label-w:118px}
+  .lane-label small{display:none}
+}
+
+/* ---------- print: a list in time order, two columns (period, events) ---------- */
+#print{display:none}
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+  :root,html[data-theme]{--bg:#fff;--panel:#fff;--ink:#1b2230;--ink-2:#465165;--muted:#6b7587;--line:rgba(20,30,50,.12);--line-2:rgba(20,30,50,.25);
+    --c-P:#c28a05;--c-W:#d32f2f;--c-R:#d6277a;--c-E:#5f9a0a;--c-S:#0284c7;--c-T:#4f46e5;--c-X:#0d9488;--c-D:#e0580c;--c-C:#9333ea;--c-F:#5b6b82}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html,body{height:auto;overflow:visible;display:block;background:#fff;color:var(--ink);font-size:9pt}
+  header.top,main,#tip,#dlg{display:none !important}
+  #print{display:block}
+  .ph{margin:0 0 6mm}
+  .ph h1{font:600 21pt var(--serif);margin:0 0 3mm;letter-spacing:-.01em}
+  .ph h1 span{display:block;font:400 10.5pt var(--font);color:var(--muted);margin:1mm 0 0;padding:0;letter-spacing:0}
+  .ph p{margin:0 0 3mm;color:var(--ink-2);font-size:8.5pt;line-height:1.45}
+  .pf{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:.25mm solid var(--line-2);padding:1.8mm 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:1.2mm 3mm}
+  .pk{display:flex;align-items:center;gap:1.6mm;font-size:7pt;line-height:1.2;color:var(--ink-2)}
+  .pk i{width:.9mm;height:3.2mm;background:var(--c);display:block;flex:none}
+  .pt tfoot{display:table-footer-group}
+  .pt tfoot td{height:12.5mm;padding:0;border:0}
+  .pt{width:100%;border-collapse:collapse;table-layout:fixed}
+  .pt thead{display:table-header-group}
+  .pt thead th{text-align:left;font:600 7.5pt var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 0 1.5mm;border-bottom:.4mm solid var(--ink)}
+  .pt tr{break-inside:auto}
+  .pt .era-row th{break-after:avoid;text-align:left;font:700 9.5pt var(--font);letter-spacing:.1em;text-transform:uppercase;padding:1.8mm 2.5mm;background:linear-gradient(90deg,hsl(var(--h) 45% 55%/.30),hsl(var(--h) 45% 55%/.12));border-top:.25mm solid var(--line-2)}
+  .pt .era-row small{font-weight:500;letter-spacing:.04em;text-transform:none;color:var(--ink-2);margin-left:3mm}
+  .pt .per>th{vertical-align:top;text-align:left;font:600 8pt/1.3 var(--font);color:var(--ink);padding:1.6mm 3mm 1.6mm 0;border-top:.2mm solid var(--line-2)}
+  .pt .per>td{vertical-align:top;padding:1.6mm 0 .2mm;border-top:.2mm solid var(--line-2)}
+  .pe{break-inside:avoid;border-left:.9mm solid var(--c);padding:.1mm 0 .1mm 2.2mm;margin:0 0 1.3mm}
+  .pe p{margin:.3mm 0 0;font-size:7.8pt;line-height:1.28;color:var(--ink-2)}
+  .pr{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 2.5mm}
+  .pd{font-size:7.5pt;color:var(--muted);font-variant-numeric:tabular-nums}
+  .pe b{font-size:9pt;font-weight:650}
+  .pe.i1 b{font-size:10pt}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="row row1">
+    <h1>World History<span>From the Big Bang to today</span></h1>
+    <div class="tools">
+      <label class="search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search events…" autocomplete="off" aria-label="Search events">
+        <output id="qc"></output>
+      </label>
+      <div class="seg" role="group" aria-label="Level of detail">
+        <button type="button" data-d="1" aria-pressed="false" title="Landmark events only">Highlights</button>
+        <button type="button" data-d="2" aria-pressed="true" title="Landmark and major events">Balanced</button>
+        <button type="button" data-d="3" aria-pressed="false" title="Every event that fits">Everything</button>
+      </div>
+      <div class="zoom"><button class="btn icon" id="zo" title="Zoom out (-)" aria-label="Zoom out">−</button><input id="zr" type="range" min="0.3" max="3" step="0.02" value="0.8" aria-label="Zoom"><button class="btn icon" id="zi" title="Zoom in (+)" aria-label="Zoom in">+</button></div>
+      <button class="btn" id="today" title="Jump to the present">Today ⇥</button>
+      <button class="btn icon" id="theme" title="Switch light or dark theme" aria-label="Toggle theme">◐</button>
+      <button class="btn icon" id="about" title="About this timeline" aria-label="About">ⓘ</button>
+      <button class="btn icon" id="print-btn" title="Print the events as a list, at the chosen level of detail (Ctrl or ⌘ + P)" aria-label="Print the events as a list"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg></button>
+      <button class="btn icon focus-btn" id="focus" title="Hide the header and filters (F)" aria-label="Hide the header and filters" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+  </div>
+  <div class="row row2" id="chips" role="group" aria-label="Show or hide lanes"></div>
+  <div class="row3" id="ovwrap" title="Overview: click or drag to travel through time"><canvas id="ov"></canvas><div id="vp"></div></div>
+</header>
+<main>
+  <button class="btn icon focus-btn" id="unfocus" title="Show the header and filters (F or Esc)" aria-label="Show the header and filters" aria-pressed="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button>
+  <div id="scroller" tabindex="0" aria-label="Timeline. Scroll horizontally to move through time.">
+    <div id="canvas">
+      <div class="axis" id="axis"></div>
+      <div class="grid" id="grid"></div>
+      <div id="lanes"></div>
+    </div>
+  </div>
+  <div id="readout" aria-live="off"></div>
+  <aside id="card" hidden>
+    <button class="x" id="cx" aria-label="Close details">×</button>
+    <div class="k"><i></i><span id="ck"></span></div>
+    <h2 id="ct"></h2>
+    <div class="w" id="cw"></div>
+    <p id="cd"></p>
+    <div class="dur" id="cdur"></div>
+    <div class="foot"><button class="btn" id="cprev">◀ Earlier</button><button class="btn" id="cnext">Later ▶</button><a id="cwiki" target="_blank" rel="noopener noreferrer">Search Wikipedia ↗</a></div>
+  </aside>
+</main>
+<section id="print" aria-hidden="true"></section>
+<div id="tip" role="tooltip"></div>
+<dialog id="dlg">
+  <button class="btn close" id="dx">Close</button>
+  <h2>About this timeline</h2>
+  <p id="dmeta"></p>
+  <ul>
+    <li><b>Move:</b> drag, scroll or press <kbd>←</kbd> <kbd>→</kbd> to travel through time. Hover an event for a summary and click it for details.</li>
+    <li><b>Lanes:</b> ten colour-coded swimlanes. Click a chip to hide or show a lane; shift-click to show only that lane. Fewer lanes means more room for detail in the rest.</li>
+    <li><b>Scale:</b> the time axis is piecewise linear. Each stretch has its own pixels-per-year. Deep time (13.8 billion years) and prehistory are squeezed together, and recent centuries get more room.</li>
+    <li><b>Detail:</b> landmark events always show first. Use zoom or the detail switch to reveal more. A lane label shows how many of its events are visible.</li>
+    <li><b>Dates:</b> "c." marks an approximate date. Bars show spans such as empires and wars. Dates are in BCE and CE. Events older than one million years show as "years ago". Very early dates are scholarly estimates.</li>
+    <li><b>Print:</b> the printer button, or <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>P</kbd>, prints the events as a list in time order. The list follows the detail switch (Highlights, Balanced or Everything). It has a period column and an events column, and it uses the lane colours.</li>
+    <li><b>Keys:</b> <kbd>←</kbd> <kbd>→</kbd> pan, <kbd>+</kbd> <kbd>−</kbd> zoom, <kbd>/</kbd> search, <kbd>F</kbd> hide or show the header and filters, <kbd>Esc</kbd> close. Hold <kbd>Ctrl</kbd> or <kbd>⌘</kbd> and scroll to zoom. Hold <kbd>Shift</kbd> and scroll to move between lanes.</li>
+  </ul>
+  <p id="dfc"></p>
+</dialog>
+
+<script>
+(function(){
+'use strict';
+const EVENTS = /*__EVENTS__*/[];
+const META = /*__META__*/{};
+
+/* ---------- configuration ---------- */
+const LANES = [
+  {k:'P', name:'Politics & Empires', icon:'🏛️'},
+  {k:'W', name:'Wars & Conflicts', icon:'⚔️'},
+  {k:'R', name:'Revolutions & Reform', icon:'✊'},
+  {k:'E', name:'Economy & Trade', icon:'⚖️'},
+  {k:'S', name:'Science & Discovery', icon:'🔬'},
+  {k:'T', name:'Technology & Engineering', icon:'⚙️'},
+  {k:'X', name:'Exploration & Geography', icon:'🧭'},
+  {k:'D', name:'Disasters & Pandemics', icon:'🌋'},
+  {k:'C', name:'Culture & Arts', icon:'🎭'},
+  {k:'F', name:'Religion & Philosophy', icon:'🕊️'}
+];
+const LANE = Object.fromEntries(LANES.map(l=>[l.k,l]));
+const ERAS = [
+  {n:'Deep Time', a:-14000000000, b:-66000000, h:275},
+  {n:'Age of Mammals', s:'Mammals', a:-66000000, b:-3300000, h:95},
+  {n:'Stone Age', a:-3300000, b:-3000, h:32},
+  {n:'Bronze & Iron Age', a:-3000, b:-500, h:18},
+  {n:'Classical Antiquity', a:-500, b:500, h:200},
+  {n:'Middle Ages', a:500, b:1500, h:265},
+  {n:'Early Modern', a:1500, b:1800, h:150},
+  {n:'Age of Revolutions', a:1800, b:1914, h:335},
+  {n:'World Wars', a:1914, b:1945, h:4},
+  {n:'Cold War', a:1945, b:1991, h:215},
+  {n:'Global Age', a:1991, b:2030, h:168}
+];
+/* [start year, end year, px per year at zoom 1] */
+const SEGS = [[-14000000000,-600000000,0.000000044],[-600000000,-66000000,0.00000155],[-66000000,-3300000,0.000022],[-3300000,-300000,0.0002],[-300000,-50000,0.0032],[-50000,-10000,0.025],[-10000,-3000,0.2],[-3000,-500,1],[-500,500,2.5],[500,1000,3],[1000,1500,5],[1500,1800,10],[1800,1914,25],[1914,1945,60],[1945,1991,45],[1991,2030,55]];
+let acc = 0; for (const s of SEGS){ s.x0 = acc; acc += (s[1]-s[0])*s[2]; }
+const TOTAL = acc;
+const NOW = 2026.96;
+const LABEL_W = () => parseInt(getComputedStyle(document.documentElement).getPropertyValue('--label-w')) || 172;
+const AXIS_H = 48, ROW_H = 25, LANE_PAD = 14, RIGHT_PAD = 260;
+
+const bx = y => { if (y <= SEGS[0][0]) return 0; for (const s of SEGS){ if (y <= s[1]) return s.x0 + (y - s[0])*s[2]; } return TOTAL; };
+const by = x => { x = Math.max(0, Math.min(TOTAL, x)); for (const s of SEGS){ const w = (s[1]-s[0])*s[2]; if (x <= s.x0 + w) return s[0] + (x - s.x0)/s[2]; } return SEGS[SEGS.length-1][1]; };
+const clamp = (v,a,b) => Math.max(a, Math.min(b, v));
+const $ = (s, el=document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const EV = EVENTS.map((e,i) => ({id:i, l:e[0], a:e[1], b:e[2], i:e[3], t:e[4], d:e[5], s:e[6], m:true}));
+const S = { zoom:0.8, detail:2, off:new Set(), q:'', sel:null, shown:[], hits:[], hitIdx:-1, dragged:false };
+
+const scroller = $('#scroller'), canvas = $('#canvas'), axisEl = $('#axis'), gridEl = $('#grid'), lanesEl = $('#lanes');
+const X = y => PAD_L() + bx(y)*S.zoom;
+const PAD_L = () => LABEL_W() + 40;
+
+/* ---------- text measurement ---------- */
+const mctx = document.createElement('canvas').getContext('2d');
+const FONT = getComputedStyle(document.body).fontFamily;
+const FSPEC = {1:'600 13px ', 2:'500 12px ', 3:'400 11.5px '};
+const DOT = {1:10, 2:8, 3:6}, PL = {1:3, 2:4, 3:5};
+const wcache = new Map();
+function textW(e){
+  const k = e.i + e.t; let w = wcache.get(k);
+  if (w === undefined){ mctx.font = FSPEC[e.i] + FONT; w = Math.ceil(mctx.measureText(e.t).width) + 4; wcache.set(k, w); }
+  return w;
+}
+
+/* ---------- year formatting for the axis ---------- */
+function fmtYear(t){
+  if (t === 0) return '1 CE';
+  const n = Math.abs(t);
+  if (t < 0 && n >= 1e6) return parseFloat((n / (n >= 1e9 ? 1e9 : 1e6)).toPrecision(3)) + (n >= 1e9 ? 'B' : 'M') + ' yrs ago';
+  const s = t < 0 ? n.toLocaleString('en-US') : String(n);
+  return t < 0 ? s + ' BCE' : (t < 1000 ? s + ' CE' : s);
+}
+function fmtSpan(n){
+  if (n >= 1e9) return parseFloat((n/1e9).toPrecision(3)) + ' billion years';
+  if (n >= 1e6) return parseFloat((n/1e6).toPrecision(3)) + ' million years';
+  return Math.max(1, Math.round(n)).toLocaleString('en-US') + ' years';
+}
+const NICE = [1,2,5,10,20,25,50,100,200,250,500,1000,2000,2500,5000,10000,20000,25000,50000,100000,200000,250000,500000,1000000,2000000,2500000,5000000,1e7,2e7,2.5e7,5e7,1e8,2e8,2.5e8,5e8,1e9,2e9,2.5e9,5e9];
+
+/* ---------- chips ---------- */
+const counts = META.counts || {};
+function buildChips(){
+  const host = $('#chips');
+  host.innerHTML = '<button class="mini" id="all">Show all</button>' + LANES.map(l =>
+    `<button class="chip" type="button" data-k="${l.k}" aria-pressed="true" style="--c:var(--c-${l.k})" title="Click to hide or show. Shift-click to show only this lane."><span class="sw"></span>${l.icon} ${l.name} <small>${counts[l.k]||0}</small></button>`
+  ).join('') + '<button class="mini" id="none">Hide all</button>';
+  host.addEventListener('click', e => {
+    const c = e.target.closest('.chip');
+    if (c){
+      const k = c.dataset.k;
+      if (e.shiftKey){ LANES.forEach(l => l.k === k ? S.off.delete(l.k) : S.off.add(l.k)); }
+      else { S.off.has(k) ? S.off.delete(k) : S.off.add(k); }
+      syncChips(); render(); return;
+    }
+    if (e.target.id === 'all'){ S.off.clear(); syncChips(); render(); }
+    if (e.target.id === 'none'){ LANES.forEach(l => S.off.add(l.k)); syncChips(); render(); }
+  });
+}
+function syncChips(){ document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', String(!S.off.has(c.dataset.k)))); }
+
+/* ---------- layout and render ---------- */
+function layoutLane(lane, cap){
+  const rows = [], out = [];
+  let hidden = 0, total = 0;
+  const list = EV.filter(e => e.l === lane.k && (S.q ? e.m : true));
+  total = list.length;
+  const cand = list.filter(e => S.q ? true : e.i <= S.detail);
+  cand.sort((p,q) => p.i - q.i || p.a - q.a);
+  for (const e of cand){
+    const x0 = X(e.a), tw = textW(e);
+    let left, w, spanW = 0, inside = true;
+    if (e.b !== null){
+      spanW = Math.max(X(e.b) - x0, 10);
+      inside = spanW >= tw + 24;
+      left = x0; w = inside ? spanW : spanW + 8 + tw;
+    } else {
+      left = x0 - 8; w = PL[e.i] + DOT[e.i] + 6 + tw + 9;
+    }
+    let r = 0;
+    for (; r < cap; r++){
+      const row = rows[r] || (rows[r] = []);
+      let clash = false;
+      for (const iv of row){ if (left < iv[1] + 6 && left + w + 6 > iv[0]){ clash = true; break; } }
+      if (!clash) break;
+    }
+    if (r >= cap){ hidden++; continue; }
+    rows[r].push([left, left + w]);
+    out.push({e, left, w, row:r, spanW, inside});
+  }
+  return {out, rows:rows.length, total, shown:out.length};
+}
+
+function render(){
+  const z = S.zoom, lw = LABEL_W();
+  const vis = LANES.filter(l => !S.off.has(l.k));
+  const availH = Math.max(160, scroller.clientHeight - AXIS_H);
+  const per = vis.length ? availH / vis.length : availH;
+  const cap = clamp(Math.floor((per - LANE_PAD) / ROW_H), 2, 14);
+  const W = PAD_L() + TOTAL*z + RIGHT_PAD;
+  canvas.style.width = W + 'px';
+
+  /* axis */
+  let ah = `<div class="corner"><b>Time</b><small>Zoom in for detail.</small></div>`;
+  for (const e of ERAS){
+    const x0 = e.a <= SEGS[0][0] ? LABEL_W() : X(e.a), x1 = X(e.b); /* the first era starts at the label edge, with no gap */
+    ah += `<div class="era" style="left:${x0}px;width:${x1-x0}px;--h:${e.h}"><span>${e.n}</span></div>`;
+  }
+  let gh = '', lastX = -1e9;
+  for (let si = 0; si < SEGS.length; si++){
+    const s = SEGS[si], ppy = s[2]*z, min = 88/ppy;
+    const step = NICE.find(n => n >= min) || NICE[NICE.length-1];
+    let t = Math.ceil(s[0]/step)*step;
+    for (; t <= s[1]; t += step){
+      if (t === s[1] && si < SEGS.length-1) continue;
+      const astro = t < 0 ? t + 1 : (t === 0 ? 1 : t);
+      const x = X(astro);
+      if (x - lastX < (t <= -1e6 ? 96 : 66)) continue; /* "100M yrs ago" labels are wider */
+      lastX = x;
+      ah += `<div class="tick" style="left:${x}px">${fmtYear(t)}</div>`;
+      gh += `<i style="left:${x}px"></i>`;
+    }
+  }
+  const nx = X(NOW);
+  gh += `<div class="today" style="left:${nx}px"><b>Today</b></div>`;
+  axisEl.innerHTML = ah; gridEl.innerHTML = gh;
+
+  /* lanes */
+  let html = '';
+  const shown = [];
+  for (const lane of vis){
+    const L = layoutLane(lane, cap);
+    const h = Math.max(per, LANE_PAD + L.rows*ROW_H);
+    let inner = `<div class="lane-label" style="--c:var(--c-${lane.k})"><div class="nm"><em>${lane.icon}</em><span>${lane.name}</span></div><small>${L.shown} of ${L.total} shown</small></div>`;
+    for (const it of L.out){
+      const e = it.e, top = 8 + it.row*ROW_H;
+      shown.push(e);
+      const cls = `ev i${e.i}${e.b !== null ? ' span' + (it.inside ? '' : ' out') : ''}${S.sel === e.id ? ' sel' : ''}${S.q ? ' hit' : ''}`;
+      const label = `${esc(e.t)}, ${esc(e.s)}`;
+      if (e.b !== null){
+        inner += `<button class="${cls}" data-id="${e.id}" style="left:${it.left}px;top:${top}px;width:${it.spanW}px;--c:var(--c-${e.l})" aria-label="${label}"><span class="t">${esc(e.t)}</span></button>`;
+      } else {
+        inner += `<button class="${cls}" data-id="${e.id}" style="left:${it.left}px;top:${top}px;--c:var(--c-${e.l})" aria-label="${label}"><i class="dot"></i><span class="t">${esc(e.t)}</span></button>`;
+      }
+    }
+    html += `<section class="lane" data-k="${lane.k}" style="height:${h}px">${inner}</section>`;
+  }
+  if (!vis.length) html = `<div style="padding:48px 24px 0 ${lw+24}px;color:var(--muted)">All lanes are hidden. Use the chips above to show some.</div>`;
+  lanesEl.innerHTML = html;
+  S.shown = shown.sort((p,q) => p.a - q.a);
+  drawOV(); updateView();
+}
+
+/* ---------- overview strip ---------- */
+const ov = $('#ov'), octx = ov.getContext('2d'), vp = $('#vp'), ovwrap = $('#ovwrap');
+function drawOV(){
+  const dpr = window.devicePixelRatio || 1, W = ov.clientWidth, H = ov.clientHeight;
+  if (!W) return;
+  ov.width = W*dpr; ov.height = H*dpr; octx.setTransform(dpr,0,0,dpr,0,0); octx.clearRect(0,0,W,H);
+  const sx = W / TOTAL, cs = getComputedStyle(document.documentElement);
+  octx.font = '600 9.5px ' + FONT; octx.textBaseline = 'middle';
+  for (const e of ERAS){
+    const x0 = bx(e.a)*sx, x1 = bx(e.b)*sx;
+    octx.fillStyle = `hsla(${e.h},45%,55%,.30)`; octx.fillRect(x0, 0, Math.max(0, x1 - x0 - 1), 13);
+    octx.fillStyle = cs.getPropertyValue('--ink-2');
+    const nm = [e.n, e.s].filter(Boolean).map(t => t.toUpperCase()).find(t => octx.measureText(t).width + 8 < x1 - x0);
+    if (nm) octx.fillText(nm, x0 + 4, 7);
+  }
+  const vis = LANES.filter(l => !S.off.has(l.k));
+  if (!vis.length) return;
+  const top = 16, rh = Math.min(3.4, (H - top - 3) / vis.length);
+  vis.forEach((l, li) => {
+    octx.fillStyle = cs.getPropertyValue('--c-' + l.k).trim();
+    for (const e of EV){
+      if (e.l !== l.k || (S.q && !e.m)) continue;
+      const x = bx(e.a)*sx, w = e.b !== null ? Math.max(1.5, (bx(e.b) - bx(e.a))*sx) : 1.8;
+      octx.globalAlpha = e.i === 1 ? 1 : e.i === 2 ? .75 : .5;
+      octx.fillRect(x, top + li*rh, w, Math.max(1.4, rh - .8));
+    }
+  });
+  octx.globalAlpha = 1;
+}
+function updateView(){
+  const lw = LABEL_W(), z = S.zoom, W = ovwrap.clientWidth;
+  const b0 = (scroller.scrollLeft + lw - PAD_L())/z, b1 = (scroller.scrollLeft + scroller.clientWidth - PAD_L())/z;
+  const sx = W / TOTAL;
+  vp.style.left = clamp(b0*sx, 0, W) + 'px';
+  vp.style.width = Math.max(6, clamp(b1*sx, 0, W) - clamp(b0*sx, 0, W)) + 'px';
+  const y0 = by(Math.max(0, b0)), y1 = by(Math.max(0, b1));
+  $('#readout').textContent = 'Viewing ' + fmtYear(Math.round(y0 <= 0 ? y0 - 1 : y0)) + ' to ' + fmtYear(Math.round(y1 <= 0 ? y1 - 1 : y1));
+}
+function goBase(b, smooth){
+  const lw = LABEL_W();
+  const left = PAD_L() + b*S.zoom - lw - (scroller.clientWidth - lw)/2;
+  scroller.scrollTo({left: Math.max(0, left), behavior: smooth ? 'smooth' : 'auto'});
+}
+let ovDown = false;
+const ovMove = e => { const r = ovwrap.getBoundingClientRect(); goBase(clamp((e.clientX - r.left)/r.width, 0, 1)*TOTAL, false); };
+ovwrap.addEventListener('pointerdown', e => { ovDown = true; ovwrap.setPointerCapture(e.pointerId); ovMove(e); });
+ovwrap.addEventListener('pointermove', e => { if (ovDown) ovMove(e); });
+ovwrap.addEventListener('pointerup', () => { ovDown = false; });
+
+/* ---------- zoom ---------- */
+function setZoom(nz, clientX){
+  nz = clamp(nz, 0.3, 3);
+  if (Math.abs(nz - S.zoom) < 1e-4) return;
+  const lw = LABEL_W(), rect = scroller.getBoundingClientRect();
+  const ax = clientX == null ? lw + (rect.width - lw)/2 : clientX - rect.left;
+  const b = (scroller.scrollLeft + ax - PAD_L())/S.zoom;
+  S.zoom = nz; $('#zr').value = nz;
+  render();
+  scroller.scrollLeft = PAD_L() + b*S.zoom - ax;
+}
+$('#zr').addEventListener('input', e => setZoom(+e.target.value));
+$('#zi').addEventListener('click', () => setZoom(S.zoom*1.25));
+$('#zo').addEventListener('click', () => setZoom(S.zoom/1.25));
+
+/* ---------- scrolling, dragging, wheel ---------- */
+let raf = 0;
+scroller.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; updateView(); }); }, {passive:true});
+scroller.addEventListener('wheel', e => {
+  if (e.ctrlKey || e.metaKey){ e.preventDefault(); setZoom(S.zoom * (e.deltaY < 0 ? 1.12 : 1/1.12), e.clientX); return; }
+  const canV = scroller.scrollHeight > scroller.clientHeight + 2;
+  const overAxis = e.target.closest && e.target.closest('.axis');
+  if (e.shiftKey){ e.preventDefault(); scroller.scrollTop += (e.deltaY || e.deltaX); return; }
+  if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && (!canV || overAxis)){ e.preventDefault(); scroller.scrollLeft += e.deltaY; }
+}, {passive:false});
+let drag = null;
+scroller.addEventListener('pointerdown', e => {
+  if (e.pointerType !== 'mouse' || e.button !== 0) return;
+  drag = {x:e.clientX, y:e.clientY, sl:scroller.scrollLeft, st:scroller.scrollTop, moved:false};
+});
+window.addEventListener('pointermove', e => {
+  if (!drag) return;
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (!drag.moved && Math.hypot(dx, dy) > 4){ drag.moved = true; scroller.classList.add('drag'); hideTip(); }
+  if (drag.moved){ scroller.scrollLeft = drag.sl - dx; scroller.scrollTop = drag.st - dy; }
+});
+window.addEventListener('pointerup', () => { if (drag && drag.moved){ S.dragged = true; setTimeout(() => S.dragged = false, 0); } drag = null; scroller.classList.remove('drag'); });
+
+/* ---------- tooltip and card ---------- */
+const tip = $('#tip');
+function tipHTML(e){ return `<div class="k" style="--c:var(--c-${e.l})"><i></i>${LANE[e.l].name}</div><b>${esc(e.t)}</b><div class="w">${esc(e.s)}</div><p>${esc(e.d)}</p>`; }
+function showTip(btn, ev){ const e = EV[+btn.dataset.id]; tip.innerHTML = tipHTML(e); tip.classList.add('on'); moveTip(ev); }
+function moveTip(ev){
+  const w = tip.offsetWidth, h = tip.offsetHeight, pad = 14;
+  let x = ev.clientX + pad, y = ev.clientY + pad;
+  if (x + w > innerWidth - 8) x = ev.clientX - w - pad;
+  if (y + h > innerHeight - 8) y = ev.clientY - h - pad;
+  tip.style.left = Math.max(8, x) + 'px'; tip.style.top = Math.max(8, y) + 'px';
+}
+function hideTip(){ tip.classList.remove('on'); }
+canvas.addEventListener('pointerover', e => { const b = e.target.closest('.ev'); if (b && !drag) showTip(b, e); });
+canvas.addEventListener('pointermove', e => { if (tip.classList.contains('on') && !drag) moveTip(e); });
+canvas.addEventListener('pointerout', e => { if (e.target.closest('.ev')) hideTip(); });
+canvas.addEventListener('click', e => {
+  if (S.dragged) return;
+  const b = e.target.closest('.ev');
+  if (b) select(+b.dataset.id, true);
+});
+const card = $('#card');
+function select(id, center){
+  S.sel = id;
+  document.querySelectorAll('.ev.sel').forEach(n => n.classList.remove('sel'));
+  const node = document.querySelector(`.ev[data-id="${id}"]`);
+  if (node) node.classList.add('sel');
+  const e = EV[id];
+  card.style.setProperty('--c', `var(--c-${e.l})`);
+  card.hidden = false; hideTip();
+  $('#ck').textContent = LANE[e.l].name; $('#ct').textContent = e.t; $('#cw').textContent = e.s; $('#cd').textContent = e.d;
+  $('#cdur').textContent = e.b !== null ? 'Span: about ' + fmtSpan(e.b - e.a) : '';
+  $('#cwiki').href = 'https://en.wikipedia.org/wiki/Special:Search?search=' + encodeURIComponent(e.t);
+  if (center){
+    const lw = LABEL_W(), x = X(e.a), vl = scroller.scrollLeft + lw + 40, vr = scroller.scrollLeft + scroller.clientWidth - 420;
+    if (x < vl || x > vr) scroller.scrollTo({left: Math.max(0, x - lw - (scroller.clientWidth - lw)/3), behavior:'smooth'});
+  }
+}
+function step(dir){
+  if (S.sel === null) return;
+  const e = EV[S.sel]; const list = S.shown;
+  let i = list.indexOf(e);
+  if (i < 0){ i = list.findIndex(x => x.a >= e.a); if (i < 0) i = list.length - 1; }
+  const n = list[clamp(i + dir, 0, list.length - 1)];
+  if (n) select(n.id, true);
+}
+$('#cprev').addEventListener('click', () => step(-1));
+$('#cnext').addEventListener('click', () => step(1));
+$('#cx').addEventListener('click', closeCard);
+function closeCard(){ card.hidden = true; S.sel = null; document.querySelectorAll('.ev.sel').forEach(n => n.classList.remove('sel')); }
+
+/* ---------- search ---------- */
+const qi = $('#q');
+function applySearch(){
+  const toks = qi.value.toLowerCase().split(/\s+/).filter(Boolean);
+  S.q = toks.join(' ');
+  S.hits = [];
+  for (const e of EV){
+    const hay = (e.t + ' ' + e.d + ' ' + e.s).toLowerCase();
+    e.m = !toks.length || toks.every(t => hay.includes(t));
+    if (toks.length && e.m && !S.off.has(e.l)) S.hits.push(e);
+  }
+  S.hits.sort((a,b) => a.a - b.a); S.hitIdx = -1;
+  $('#qc').textContent = toks.length ? S.hits.length + ' found' : '';
+  render();
+}
+let qt = 0;
+qi.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(applySearch, 140); });
+qi.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && S.hits.length){
+    S.hitIdx = (S.hitIdx + (e.shiftKey ? -1 : 1) + S.hits.length) % S.hits.length;
+    const h = S.hits[S.hitIdx];
+    select(h.id, true);
+    const lw = LABEL_W();
+    scroller.scrollTo({left: Math.max(0, X(h.a) - lw - (scroller.clientWidth - lw)/2), behavior:'smooth'});
+  }
+  if (e.key === 'Escape'){ qi.value = ''; applySearch(); qi.blur(); }
+});
+
+/* ---------- controls ---------- */
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+  S.detail = +b.dataset.d;
+  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  render();
+}));
+$('#today').addEventListener('click', () => scroller.scrollTo({left: scroller.scrollWidth, behavior:'smooth'}));
+$('#theme').addEventListener('click', () => {
+  const d = document.documentElement, n = d.dataset.theme === 'dark' ? 'light' : 'dark';
+  d.dataset.theme = n;
+  drawOV();
+});
+/* focus mode: hide the header and filters so the timeline fills the page */
+const isFocus = () => document.body.classList.contains('focus');
+function setFocus(on, persist = true){
+  document.body.classList.toggle('focus', on);
+  $('#focus').setAttribute('aria-pressed', String(on));
+  if (persist){ try { localStorage.setItem('tl-focus', on ? '1' : '0'); } catch(e){} }
+  (on ? $('#unfocus') : $('#focus')).focus({preventScroll: true});
+  requestAnimationFrame(() => { drawOV(); updateView(); });
+}
+$('#focus').addEventListener('click', () => setFocus(true));
+$('#unfocus').addEventListener('click', () => setFocus(false));
+const dlg = $('#dlg');
+function fillAbout(){
+  $('#dmeta').textContent = `This page shows ${META.total || EV.length} events across ten lanes, from about 13.8 billion years ago to 2026. It is a curated overview, not a complete record.`;
+  const f = META.factcheck;
+  $('#dfc').textContent = f ? `Fact-check: ${f.summary}` : 'Fact-check: not yet run.';
+}
+$('#about').addEventListener('click', () => { fillAbout(); dlg.showModal(); });
+$('#dx').addEventListener('click', () => dlg.close());
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+window.addEventListener('keydown', e => {
+  if (e.target === qi || dlg.open) return;
+  const lw = LABEL_W();
+  if (e.key === 'ArrowRight'){ scroller.scrollBy({left: e.shiftKey ? 1200 : 420, behavior:'smooth'}); e.preventDefault(); }
+  else if (e.key === 'ArrowLeft'){ scroller.scrollBy({left: e.shiftKey ? -1200 : -420, behavior:'smooth'}); e.preventDefault(); }
+  else if (e.key === 'Home'){ scroller.scrollTo({left:0, behavior:'smooth'}); }
+  else if (e.key === 'End'){ scroller.scrollTo({left:scroller.scrollWidth, behavior:'smooth'}); }
+  else if (e.key === '+' || e.key === '='){ setZoom(S.zoom*1.25); }
+  else if (e.key === '-' || e.key === '_'){ setZoom(S.zoom/1.25); }
+  else if (e.key === '/'){ e.preventDefault(); if (isFocus()) setFocus(false); qi.focus(); }
+  else if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey){ setFocus(!isFocus()); }
+  else if (e.key === 'Escape'){ if (!card.hidden) closeCard(); else if (isFocus()) setFocus(false); }
+});
+
+let rt = 0;
+new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(render, 120); }).observe(scroller);
+
+/* ---------- print: all events as a list in time order ---------- */
+const printEl = $('#print');
+let printLevel = 0;
+const LEVELS = {1:['Highlights','landmark events'], 2:['Balanced','landmark and major events'], 3:['Everything','events']};
+const toAstro = y => y < 0 ? y + 1 : y;
+const PERIOD_TEXT = {'-14000000000':'13.8 billion to 66 million years ago', '-66000000':'66 to 3.3 million years ago', '-3300000':'3.3 million to 300,000 years ago', '-300000':'300,000 to 50,000 years ago', '-50000':'50,000 to 10,000 years ago', '-10000':'10,000 to 3,000 BCE'};
+function periodLabel(s, e){
+  if (PERIOD_TEXT[s]) return PERIOD_TEXT[s];
+  if (s < 0) return (-s).toLocaleString('en-US') + ' to ' + (e === 1 ? 1 : -e).toLocaleString('en-US') + ' BCE';
+  const last = e - 1, txt = s === last ? String(s) : s + ' to ' + last;
+  return s < 1000 ? txt + ' CE' : txt;
+}
+function printCuts(){
+  const c = [-14e9, -66e6, -3.3e6, -300000, -50000, -10000, -3000, -2500, -2000, -1500, -1000, -500, -400, -300, -200, -100, 1];
+  for (let y = 100; y < 1500; y += 100) c.push(y);
+  c.push(1500, 1550, 1600, 1650, 1700, 1750, 1800);
+  for (let y = 1810; y < 1914; y += 10) c.push(y);
+  c.push(1914, 1919, 1929, 1939, 1945);
+  for (let y = 1950; y <= 1985; y += 5) c.push(y);
+  c.push(1991, 1996, 2001, 2006, 2011, 2016, 2021, 2027);
+  return c;
+}
+function splitPeriod(b){ /* keep each row short: split a crowded period at its middle year */
+  if (b.ev.length <= 26 || b.s < 1 || b.e - b.s < 2) return [b];
+  const mid = Math.floor((b.s + b.e) / 2), cut = toAstro(mid);
+  const lo = {s:b.s, e:mid, ev:b.ev.filter(x => x.a < cut)}, hi = {s:mid, e:b.e, ev:b.ev.filter(x => x.a >= cut)};
+  return [lo, hi].filter(x => x.ev.length).flatMap(splitPeriod);
+}
+function eraAt(astro){ let k = ERAS[0]; for (const e of ERAS) if (astro >= e.a) k = e; return k; }
+function printEvent(e){
+  return `<div class="pe i${e.i}" style="--c:var(--c-${e.l})"><div class="pr"><span class="pd">${esc(e.s)}</span><b>${esc(e.t)}</b></div><p>${esc(e.d)}</p></div>`;
+}
+function buildPrint(){
+  if (printLevel === S.detail) return;
+  printLevel = S.detail;
+  const evs = EV.filter(e => e.i <= S.detail).sort((p, q) => p.a - q.a || p.id - q.id);
+  const cuts = printCuts(), periods = [];
+  for (let i = 0; i < cuts.length - 1; i++){
+    const lo = toAstro(cuts[i]), hi = toAstro(cuts[i+1]);
+    const ev = evs.filter(x => x.a >= lo && x.a < hi);
+    if (ev.length) periods.push(...splitPeriod({s:cuts[i], e:cuts[i+1], ev}));
+  }
+  const eraCount = {};
+  for (const p of periods) p.era = eraAt(toAstro(p.s)), eraCount[p.era.n] = (eraCount[p.era.n] || 0) + p.ev.length;
+  const legend = LANES.map(l => `<span class="pk" style="--c:var(--c-${l.k})"><i></i>${esc(l.name)}</span>`).join('');
+  let h = `<div class="ph"><h1>World History<span>From the Big Bang to today</span></h1>`
+    + `<p><b>${LEVELS[S.detail][0]}:</b> ${evs.length.toLocaleString('en-US')} ${LEVELS[S.detail][1]}${S.detail < 3 ? ` (of ${EV.length.toLocaleString('en-US')}; choose Everything on the page to print all of them)` : ''}, in time order. Each row shows one period and the events in it. The colour bar on each event shows its lane, and the key is at the foot of each page. A date that starts with "c." is approximate. Very early dates are scholarly estimates.</p>`
+    + `</div>`
+    + `<table class="pt"><colgroup><col style="width:28mm"><col></colgroup><thead><tr><th>Period</th><th>Events</th></tr></thead><tbody>`;
+  let lastEra = null;
+  for (const p of periods){
+    if (p.era !== lastEra){
+      lastEra = p.era;
+      h += `<tr class="era-row" style="--h:${p.era.h}"><th colspan="2">${esc(p.era.n)}<small>${eraCount[p.era.n]} ${eraCount[p.era.n] === 1 ? 'event' : 'events'}</small></th></tr>`;
+    }
+    h += `<tr class="per"><th scope="row">${esc(periodLabel(p.s, p.e))}</th><td>${p.ev.map(printEvent).join('')}</td></tr>`;
+  }
+  printEl.innerHTML = h + `</tbody><tfoot><tr><td colspan="2"></td></tr></tfoot></table><div class="pf" aria-hidden="true">${legend}</div>`;
+}
+$('#print-btn').addEventListener('click', () => { buildPrint(); window.print(); });
+window.addEventListener('beforeprint', buildPrint);
+try { const pm = matchMedia('print'); pm.addEventListener('change', ev => { if (ev.matches) buildPrint(); }); } catch(e){}
+
+buildChips(); syncChips(); render();
+try { if (localStorage.getItem('tl-focus') === '1') setFocus(true, false); } catch(e){}
+window.__timeline = {S, EV, render, setZoom, select, X, by, bx, TOTAL, buildPrint};
+})();
+</script>
+</body>
+</html>

@@ -102,6 +102,20 @@ export function loadAll() {
   return events;
 }
 
+// Reads config.json (creditName, creditUrl). The page shows "Created by <name>" in the About dialog and at the end of the print list.
+// Leave creditName empty to hide the credit. creditUrl must start with http:// or https://.
+function readCredit() {
+  const cfgPath = path.join(root, 'config.json');
+  let cfg = {};
+  if (fs.existsSync(cfgPath)) {
+    try { cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8')); } catch (err) { errors.push(`config.json: ${err.message}`); }
+  } else warn.push('config.json not found: no credit line');
+  const name = String(cfg.creditName || '').trim();
+  const url = String(cfg.creditUrl || '').trim();
+  if (url && !/^https?:\/\//i.test(url)) errors.push(`config.json: creditUrl must start with http:// or https:// (got "${url}")`);
+  return { name, url };
+}
+
 function writeChunks(events, round, onlyIds) {
   const dir = path.join(root, 'factcheck', `round-${round}`);
   fs.mkdirSync(dir, { recursive: true });
@@ -142,6 +156,7 @@ function writeChunks(events, round, onlyIds) {
 function main() {
   const args = process.argv.slice(2);
   const events = loadAll();
+  const credit = readCredit();
   if (errors.length) {
     console.error('DATA ERRORS:\n' + errors.join('\n'));
     process.exit(1);
@@ -156,6 +171,7 @@ function main() {
   const meta = { total: events.length, counts, factcheck: fc, built: new Date().toISOString().slice(0, 10) };
   let html = fs.readFileSync(path.join(root, 'src', 'template.html'), 'utf8');
   html = html.replace('/*__EVENTS__*/[]', () => JSON.stringify(rows)).replace('/*__META__*/{}', () => JSON.stringify(meta));
+  html = html.replace('/*__CREDIT__*/{}', () => JSON.stringify(credit).replace(/</g, '\\u003c'));
   fs.writeFileSync(path.join(root, 'index.html'), html);
   console.log(`Built index.html with ${events.length} events (${(html.length / 1024).toFixed(0)} KB).`, JSON.stringify(counts));
 

@@ -39,7 +39,8 @@ h1 span{font-family:var(--font);font-weight:400;font-size:12.5px;color:var(--mut
 .tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .btn{background:var(--panel-2);border:1px solid var(--line-2);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12.5px;line-height:1.3;color:var(--ink)}
 .btn:hover{border-color:var(--ink-2)}
-.btn.icon{padding:5px 9px;min-width:30px}
+.btn.icon{padding:0;width:32px;height:28.25px;display:inline-flex;align-items:center;justify-content:center}
+.btn.icon svg{display:block;flex:none}
 .seg{display:inline-flex;border:1px solid var(--line-2);border-radius:8px;overflow:hidden;background:var(--panel-2)}
 .seg button{border:0;background:transparent;padding:5px 10px;font-size:12.5px;cursor:pointer;color:var(--ink-2)}
 .seg button+button{border-left:1px solid var(--line-2)}
@@ -143,6 +144,9 @@ dialog h2{margin:0 0 10px;font-family:var(--serif);font-size:22px}
 dialog p,dialog li{line-height:1.55;color:var(--ink-2);font-size:13.5px}
 dialog ul{padding-left:18px;margin:8px 0}
 dialog .close{float:right}
+dialog .credit{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+dialog .credit a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+dialog .credit a:hover{text-decoration-thickness:2px}
 dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2);border-bottom-width:2px;border-radius:5px;padding:0 5px;background:var(--panel)}
 @media (max-width:760px){
   h1 span{display:none}
@@ -150,6 +154,44 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
   .zoom input[type=range]{width:70px}
   :root{--label-w:118px}
   .lane-label small{display:none}
+}
+
+/* ---------- print: a list in time order, two columns (period, events) ---------- */
+#print{display:none}
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+  :root,html[data-theme]{--bg:#fff;--panel:#fff;--ink:#1b2230;--ink-2:#465165;--muted:#6b7587;--line:rgba(20,30,50,.12);--line-2:rgba(20,30,50,.25);
+    --c-P:#c28a05;--c-W:#d32f2f;--c-R:#d6277a;--c-E:#5f9a0a;--c-S:#0284c7;--c-T:#4f46e5;--c-X:#0d9488;--c-D:#e0580c;--c-C:#9333ea;--c-F:#5b6b82}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html,body{height:auto;overflow:visible;display:block;background:#fff;color:var(--ink);font-size:9pt}
+  header.top,main,#tip,#dlg{display:none !important}
+  #print{display:block}
+  .ph{margin:0 0 6mm}
+  .ph h1{font:600 21pt var(--serif);margin:0 0 3mm;letter-spacing:-.01em}
+  .ph h1 span{display:block;font:400 10.5pt var(--font);color:var(--muted);margin:1mm 0 0;padding:0;letter-spacing:0}
+  .ph p{margin:0 0 3mm;color:var(--ink-2);font-size:8.5pt;line-height:1.45}
+  .pf{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:.25mm solid var(--line-2);padding:1.8mm 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:1.2mm 3mm}
+  .pk{display:flex;align-items:center;gap:1.6mm;font-size:7pt;line-height:1.2;color:var(--ink-2)}
+  .pk i{width:.9mm;height:3.2mm;background:var(--c);display:block;flex:none}
+  .pt tfoot{display:table-footer-group}
+  .pt tfoot td{height:12.5mm;padding:0;border:0}
+  .pt{width:100%;border-collapse:collapse;table-layout:fixed}
+  .pt thead{display:table-header-group}
+  .pt thead th{text-align:left;font:600 7.5pt var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 0 1.5mm;border-bottom:.4mm solid var(--ink)}
+  .pt tr{break-inside:auto}
+  .pt .era-row th{break-after:avoid;text-align:left;font:700 9.5pt var(--font);letter-spacing:.1em;text-transform:uppercase;padding:1.8mm 2.5mm;background:linear-gradient(90deg,hsl(var(--h) 45% 55%/.30),hsl(var(--h) 45% 55%/.12));border-top:.25mm solid var(--line-2)}
+  .pt .era-row small{font-weight:500;letter-spacing:.04em;text-transform:none;color:var(--ink-2);margin-left:3mm}
+  .pt .per>th{vertical-align:top;text-align:left;font:600 8pt/1.3 var(--font);color:var(--ink);padding:1.6mm 3mm 1.6mm 0;border-top:.2mm solid var(--line-2)}
+  .pt .per>td{vertical-align:top;padding:1.6mm 0 .2mm;border-top:.2mm solid var(--line-2)}
+  .pe{break-inside:avoid;border-left:.9mm solid var(--c);padding:.1mm 0 .1mm 2.2mm;margin:0 0 1.3mm}
+  .pe p{margin:.3mm 0 0;font-size:7.8pt;line-height:1.28;color:var(--ink-2)}
+  .pr{display:flex;flex-wrap:wrap;align-items:center;gap:0 2.5mm}
+  .pd{font-size:7.5pt;color:var(--muted);font-variant-numeric:tabular-nums}
+  .pe b{font-size:9pt;font-weight:650}
+  .pe.i1 b{font-size:10pt}
+  .pt .pcr{break-inside:avoid}
+  .pt .pcr td{padding:3mm 0 0;border-top:.2mm solid var(--line-2);font-size:8pt;color:var(--muted)}
+  .pt .pcr a{color:var(--ink);font-weight:600;text-decoration:none}
 }
 </style>
 </head>
@@ -172,6 +214,7 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
       <button class="btn" id="today" title="Jump to the present">Today ⇥</button>
       <button class="btn icon" id="theme" title="Switch light or dark theme" aria-label="Toggle theme">◐</button>
       <button class="btn icon" id="about" title="About this timeline" aria-label="About">ⓘ</button>
+      <button class="btn icon" id="print-btn" title="Print the events as a list, at the chosen level of detail (Ctrl or ⌘ + P)" aria-label="Print the events as a list"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg></button>
       <button class="btn icon focus-btn" id="focus" title="Hide the header and filters (F)" aria-label="Hide the header and filters" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     </div>
   </div>
@@ -198,6 +241,7 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
     <div class="foot"><button class="btn" id="cprev">◀ Earlier</button><button class="btn" id="cnext">Later ▶</button><a id="cwiki" target="_blank" rel="noopener noreferrer">Search Wikipedia ↗</a></div>
   </aside>
 </main>
+<section id="print" aria-hidden="true"></section>
 <div id="tip" role="tooltip"></div>
 <dialog id="dlg">
   <button class="btn close" id="dx">Close</button>
@@ -209,9 +253,11 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
     <li><b>Scale:</b> the time axis is piecewise linear. Each stretch has its own pixels-per-year. Deep time (13.8 billion years) and prehistory are squeezed together, and recent centuries get more room.</li>
     <li><b>Detail:</b> landmark events always show first. Use zoom or the detail switch to reveal more. A lane label shows how many of its events are visible.</li>
     <li><b>Dates:</b> "c." marks an approximate date. Bars show spans such as empires and wars. Dates are in BCE and CE. Events older than one million years show as "years ago". Very early dates are scholarly estimates.</li>
+    <li><b>Print:</b> the printer button, or <kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>P</kbd>, prints the events as a list in time order. The list follows the detail switch (Highlights, Balanced or Everything). It has a period column and an events column, and it uses the lane colours.</li>
     <li><b>Keys:</b> <kbd>←</kbd> <kbd>→</kbd> pan, <kbd>+</kbd> <kbd>−</kbd> zoom, <kbd>/</kbd> search, <kbd>F</kbd> hide or show the header and filters, <kbd>Esc</kbd> close. Hold <kbd>Ctrl</kbd> or <kbd>⌘</kbd> and scroll to zoom. Hold <kbd>Shift</kbd> and scroll to move between lanes.</li>
   </ul>
   <p id="dfc"></p>
+  <p id="dcredit" class="credit" hidden></p>
 </dialog>
 
 <script>
@@ -219,6 +265,8 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
 'use strict';
 const EVENTS = /*__EVENTS__*/[];
 const META = /*__META__*/{};
+// Set in config.json (creditName, creditUrl); build.mjs fills this in. An empty name hides the credit.
+const CREDIT = Object.assign({name:'', url:''}, /*__CREDIT__*/{});
 
 /* ---------- configuration ---------- */
 const LANES = [
@@ -260,6 +308,11 @@ const by = x => { x = Math.max(0, Math.min(TOTAL, x)); for (const s of SEGS){ co
 const clamp = (v,a,b) => Math.max(a, Math.min(b, v));
 const $ = (s, el=document) => el.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function creditHtml(){
+  if (!CREDIT.name) return '';
+  const n = esc(CREDIT.name);
+  return 'Created by ' + (CREDIT.url ? `<a href="${esc(CREDIT.url)}" target="_blank" rel="noopener noreferrer">${n}</a>` : n);
+}
 
 const EV = EVENTS.map((e,i) => ({id:i, l:e[0], a:e[1], b:e[2], i:e[3], t:e[4], d:e[5], s:e[6], m:true}));
 const S = { zoom:0.8, detail:2, off:new Set(), q:'', sel:null, shown:[], hits:[], hitIdx:-1, dragged:false };
@@ -601,6 +654,7 @@ function fillAbout(){
   $('#dmeta').textContent = `This page shows ${META.total || EV.length} events across ten lanes, from about 13.8 billion years ago to 2026. It is a curated overview, not a complete record.`;
   const f = META.factcheck;
   $('#dfc').textContent = f ? `Fact-check: ${f.summary}` : 'Fact-check: not yet run.';
+  const dc = $('#dcredit'); dc.innerHTML = creditHtml(); dc.hidden = !dc.innerHTML;
 }
 $('#about').addEventListener('click', () => { fillAbout(); dlg.showModal(); });
 $('#dx').addEventListener('click', () => dlg.close());
@@ -623,9 +677,73 @@ window.addEventListener('keydown', e => {
 let rt = 0;
 new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(render, 120); }).observe(scroller);
 
+/* ---------- print: all events as a list in time order ---------- */
+const printEl = $('#print');
+let printLevel = 0;
+const LEVELS = {1:['Highlights','landmark events'], 2:['Balanced','landmark and major events'], 3:['Everything','events']};
+const toAstro = y => y < 0 ? y + 1 : y;
+const PERIOD_TEXT = {'-14000000000':'13.8 billion to 66 million years ago', '-66000000':'66 to 3.3 million years ago', '-3300000':'3.3 million to 300,000 years ago', '-300000':'300,000 to 50,000 years ago', '-50000':'50,000 to 10,000 years ago', '-10000':'10,000 to 3,000 BCE'};
+function periodLabel(s, e){
+  if (PERIOD_TEXT[s]) return PERIOD_TEXT[s];
+  if (s < 0) return (-s).toLocaleString('en-US') + ' to ' + (e === 1 ? 1 : -e).toLocaleString('en-US') + ' BCE';
+  const last = e - 1, txt = s === last ? String(s) : s + ' to ' + last;
+  return s < 1000 ? txt + ' CE' : txt;
+}
+function printCuts(){
+  const c = [-14e9, -66e6, -3.3e6, -300000, -50000, -10000, -3000, -2500, -2000, -1500, -1000, -500, -400, -300, -200, -100, 1];
+  for (let y = 100; y < 1500; y += 100) c.push(y);
+  c.push(1500, 1550, 1600, 1650, 1700, 1750, 1800);
+  for (let y = 1810; y < 1914; y += 10) c.push(y);
+  c.push(1914, 1919, 1929, 1939, 1945);
+  for (let y = 1950; y <= 1985; y += 5) c.push(y);
+  c.push(1991, 1996, 2001, 2006, 2011, 2016, 2021, 2027);
+  return c;
+}
+function splitPeriod(b){ /* keep each row short: split a crowded period at its middle year */
+  if (b.ev.length <= 26 || b.s < 1 || b.e - b.s < 2) return [b];
+  const mid = Math.floor((b.s + b.e) / 2), cut = toAstro(mid);
+  const lo = {s:b.s, e:mid, ev:b.ev.filter(x => x.a < cut)}, hi = {s:mid, e:b.e, ev:b.ev.filter(x => x.a >= cut)};
+  return [lo, hi].filter(x => x.ev.length).flatMap(splitPeriod);
+}
+function eraAt(astro){ let k = ERAS[0]; for (const e of ERAS) if (astro >= e.a) k = e; return k; }
+function printEvent(e){
+  return `<div class="pe i${e.i}" style="--c:var(--c-${e.l})"><div class="pr"><span class="pd">${esc(e.s)}</span><b>${esc(e.t)}</b></div><p>${esc(e.d)}</p></div>`;
+}
+function buildPrint(){
+  if (printLevel === S.detail) return;
+  printLevel = S.detail;
+  const evs = EV.filter(e => e.i <= S.detail).sort((p, q) => p.a - q.a || p.id - q.id);
+  const cuts = printCuts(), periods = [];
+  for (let i = 0; i < cuts.length - 1; i++){
+    const lo = toAstro(cuts[i]), hi = toAstro(cuts[i+1]);
+    const ev = evs.filter(x => x.a >= lo && x.a < hi);
+    if (ev.length) periods.push(...splitPeriod({s:cuts[i], e:cuts[i+1], ev}));
+  }
+  const eraCount = {};
+  for (const p of periods) p.era = eraAt(toAstro(p.s)), eraCount[p.era.n] = (eraCount[p.era.n] || 0) + p.ev.length;
+  const legend = LANES.map(l => `<span class="pk" style="--c:var(--c-${l.k})"><i></i>${esc(l.name)}</span>`).join('');
+  let h = `<div class="ph"><h1>World History<span>From the Big Bang to today</span></h1>`
+    + `<p><b>${LEVELS[S.detail][0]}:</b> ${evs.length.toLocaleString('en-US')} ${LEVELS[S.detail][1]}${S.detail < 3 ? ` (of ${EV.length.toLocaleString('en-US')}; choose Everything on the page to print all of them)` : ''}, in time order. Each row shows one period and the events in it. The colour bar on each event shows its lane, and the key is at the foot of each page. A date that starts with "c." is approximate. Very early dates are scholarly estimates.</p>`
+    + `</div>`
+    + `<table class="pt"><colgroup><col style="width:28mm"><col></colgroup><thead><tr><th>Period</th><th>Events</th></tr></thead><tbody>`;
+  let lastEra = null;
+  for (const p of periods){
+    if (p.era !== lastEra){
+      lastEra = p.era;
+      h += `<tr class="era-row" style="--h:${p.era.h}"><th colspan="2">${esc(p.era.n)}<small>${eraCount[p.era.n]} ${eraCount[p.era.n] === 1 ? 'event' : 'events'}</small></th></tr>`;
+    }
+    h += `<tr class="per"><th scope="row">${esc(periodLabel(p.s, p.e))}</th><td>${p.ev.map(printEvent).join('')}</td></tr>`;
+  }
+  if (CREDIT.name) h += `<tr class="pcr"><td colspan="2">${creditHtml()}</td></tr>`;
+  printEl.innerHTML = h + `</tbody><tfoot><tr><td colspan="2"></td></tr></tfoot></table><div class="pf" aria-hidden="true">${legend}</div>`;
+}
+$('#print-btn').addEventListener('click', () => { buildPrint(); window.print(); });
+window.addEventListener('beforeprint', buildPrint);
+try { const pm = matchMedia('print'); pm.addEventListener('change', ev => { if (ev.matches) buildPrint(); }); } catch(e){}
+
 buildChips(); syncChips(); render();
 try { if (localStorage.getItem('tl-focus') === '1') setFocus(true, false); } catch(e){}
-window.__timeline = {S, EV, render, setZoom, select, X, by, bx, TOTAL};
+window.__timeline = {S, EV, render, setZoom, select, X, by, bx, TOTAL, buildPrint};
 })();
 </script>
 </body>
