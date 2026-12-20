@@ -1,0 +1,6 @@
+[
+ {"id":"G-K02","set":{"desc":"A sudden global warming lasts about 200,000 years, and the earliest modern-type primates and hoofed mammals spread quickly across the northern continents."},"why":"checker: duration 150-220 kyr; the groups spread, not originate"},
+ {"id":"G-K03","remove":true,"why":"checker: true but a single fossil, not a landmark; user asked for significant events only"},
+ {"id":"G-K05","set":{"desc":"Fossil jaws from Tanzania, about 25 million years old, suggest that the ape and Old World monkey lineages have already separated."},"why":"checker: each species rests on one partial jaw"},
+ {"id":"G-K06","set":{"desc":"Over millions of years, grasslands spread as climates cool and dry, and many hoofed mammals, including horses, evolve high-crowned teeth suited to grazing."},"why":"checker: teeth do not track grassland onset in lockstep"}
+]

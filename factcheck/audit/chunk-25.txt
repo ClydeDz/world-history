@@ -1,0 +1,35 @@
+04:380 | P | 1885 | 1908 | 1885 – 1908 | The Congo Free State | King Leopold II rules the Congo as a personal colony; forced rubber labour brings atrocities and population loss estimated from one to over ten million.
+04:221 | S | 1885/7/6 | - | 6 Jul 1885 | Pasteur's rabies vaccine | Louis Pasteur gives the first rabies vaccine to a boy bitten by a rabid dog.
+04:79 | R | 1885/12/28 | - | 28 Dec 1885 | Indian National Congress founded | The party becomes the main vehicle for Indian independence.
+04:80 | T | 1886/1/29 | - | 29 Jan 1886 | Benz Patent-Motorwagen | Karl Benz patents the first practical petrol-powered car.
+04:300 | R | 1886/5/4 | - | 4 May 1886 | The Haymarket affair | A bomb explodes at a labour rally in Chicago and brings a crackdown, but the movement for an eight-hour day continues.
+04:222 | S | 1887 | - | 1887 | The Michelson-Morley experiment | Albert Michelson and Edward Morley find no sign of a "luminiferous ether", which helps to pave the way for relativity.
+04:382 | D | ~1887 | 1897 | c. 1887 – 1897 | Rinderpest epidemic in Africa | A cattle plague enters Africa at Massawa and spreads to the Cape, killing an estimated 80 to 90 percent of cattle.
+04:316 | D | 1887/9 | - | Sep 1887 | The Yellow River flood | The Yellow River breaks its dikes and floods vast areas of northern China, and may kill about a million people.
+04:363 | P | 1887/10/17 | - | 17 Oct 1887 | French Indochina is formed | France joins Cochinchina, Annam, Tonkin and Cambodia into the Indochinese Union; Laos joins in the 1890s.
+04:260 | T | 1888/5 | - | May 1888 | Tesla's AC induction motor | Nikola Tesla patents a polyphase alternating-current motor, which helps to make AC power practical for industry.
+04:81 | R | 1888/5/13 | - | 13 May 1888 | Brazil abolishes slavery | The Golden Law ends slavery, the last country in the Americas to do so.
+04:223 | S | ~1888 | - | c. 1888 | Hertz produces radio waves | Heinrich Hertz generates and detects electromagnetic waves, which proves Maxwell's theory and leads to radio.
+04:325 | S | 1888 | - | 1888 | Ramón y Cajal's neuron doctrine | Santiago Ramón y Cajal shows that the nervous system is made of separate cells, the foundation of neuroscience.
+04:82 | T | 1889/3/31 | - | 31 Mar 1889 | The Eiffel Tower | Gustave Eiffel's iron tower opens for the Paris Exposition.
+04:307 | C | 1889/6 | - | Jun 1889 | Van Gogh paints The Starry Night | Vincent van Gogh paints the swirling night sky from his asylum in Saint-Rémy.
+04:337 | T | 1890 | - | 1890 | Hollerith's tabulating machine | Punched cards process the US census and found the data-processing industry that later becomes IBM.
+04:83 | E | 1890/7/2 | - | 2 Jul 1890 | Sherman Antitrust Act | The US begins to regulate monopolies.
+04:374 | W | 1890/12/29 | - | 29 Dec 1890 | Wounded Knee massacre | US 7th Cavalry soldiers kill an estimated 250 to 300 Lakota, many of them women and children, at Wounded Knee Creek.
+04:261 | T | 1891 | - | 1891 | The Tesla coil | Nikola Tesla invents a high-voltage resonant transformer, which he uses to study wireless power and radio.
+04:392 | P | 1892/1/1 | 1954/11/12 | 1 Jan 1892 – 12 Nov 1954 | Ellis Island opens | The US immigration station in New York Harbor opens, and about 12 million immigrants pass through it before it closes in 1954.
+04:326 | S | 1892 | - | 1892 | Viruses are discovered | Dmitri Ivanovsky and Martinus Beijerinck find an infectious agent that is smaller than any bacterium.
+04:365 | P | 1893/1/17 | - | 17 Jan 1893 | Overthrow of the Hawaiian Kingdom | A group of American and European businessmen, with support from US marines, deposes Queen Liliuokalani; the US annexes Hawaii in 1898.
+04:262 | T | 1893/5/1 | - | 1 May 1893 | The Chicago World's Fair shows AC power | Westinghouse lights the World's Columbian Exposition with Tesla's polyphase alternating current, and millions of visitors see AC power at work.
+04:358 | F | 1893/9/11 | - | 11 Sep 1893 | Vivekananda at the World's Parliament of Religions | Swami Vivekananda introduces Hindu thought to a Western audience in Chicago.
+04:85 | R | 1893/9/19 | - | 19 Sep 1893 | New Zealand grants women the vote | The first self-governing country to give women the right to vote in national elections.
+04:349 | W | 1894/7 | 1895/4 | Jul 1894 – Apr 1895 | The First Sino-Japanese War | Japan defeats Qing China, takes Taiwan and becomes the leading power in East Asia.
+04:86 | S | 1895/11/8 | - | 8 Nov 1895 | Röntgen discovers X-rays | The first medical imaging technology.
+04:87 | C | 1895/12/28 | - | 28 Dec 1895 | The Lumière brothers screen films | A landmark public paid film screening in Paris, often seen as the birth of cinema.
+04:198 | W | 1896/3/1 | - | 1 Mar 1896 | Battle of Adwa | Ethiopia under Menelik II defeats an Italian army and keeps its independence during the Scramble for Africa.
+04:89 | C | 1896/4/6 | - | 6 Apr 1896 | First modern Olympic Games | Athens hosts the revived Games.
+04:224 | S | 1896 | - | 1896 | Arrhenius and the greenhouse effect | Svante Arrhenius calculates how carbon dioxide in the air affects the temperature of the Earth.
+04:88 | S | 1896 | - | 1896 | Becquerel finds radioactivity | Henri Becquerel discovers rays from uranium.
+04:263 | T | 1896/11/16 | - | 16 Nov 1896 | Niagara Falls powers Buffalo | Westinghouse's AC system, built on Tesla's polyphase patents, sends hydroelectric power from Niagara Falls to Buffalo, New York, and helps to settle the "war of the currents" in favour of AC.
+04:264 | T | 1897 | - | 1897 | The diesel engine | Rudolf Diesel builds a working engine that ignites its fuel by compression and wastes less energy than a steam engine.
+04:327 | S | 1897 | - | 1897 | Ronald Ross links mosquitoes to malaria | In India, Ronald Ross finds malaria parasites in a mosquito, and in 1898 shows that mosquitoes spread bird malaria.

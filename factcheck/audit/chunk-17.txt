@@ -1,0 +1,35 @@
+03:116 | P | 1639 | - | 1639 | Japan closes its borders | The Tokugawa shogunate expels the Portuguese; by 1641 the Dutch at Nagasaki are the only European traders, beside Chinese merchants.
+03:138 | T | 1642 | - | 1642 | Pascal's mechanical calculator | Blaise Pascal builds a gear-driven machine that adds and subtracts, to help his father collect taxes.
+03:157 | C | 1642 | - | 1642 | Rembrandt paints The Night Watch | Rembrandt completes his huge group portrait of an Amsterdam militia, a masterpiece of the Dutch Golden Age.
+03:52 | X | 1642 | - | 1642 | Abel Tasman sights Tasmania and New Zealand | The Dutch navigator's voyage shows the outline of the southern lands.
+03:53 | W | 1642 | 1651 | 1642 – 1651 | English Civil Wars | Parliament defeats the king; England briefly becomes a republic.
+03:123 | S | 1643 | - | 1643 | Torricelli invents the barometer | Evangelista Torricelli shows that air has weight by making a vacuum in a tube of mercury.
+03:55 | P | 1644 | 1912 | 1644 – 1912 | Qing dynasty | Manchu rulers expand China to its largest extent; the last imperial dynasty.
+03:57 | P | 1648/10/24 | - | 24 Oct 1648 | Peace of Westphalia | Treaties end the Thirty Years' War and are often seen as a foundation of the modern system of sovereign states.
+03:54 | R | 1649/1/30 | - | 30 Jan 1649 | Charles I is executed | England's king is tried and beheaded by Parliament.
+03:170 | F | 1651 | - | 1651 | Hobbes's Leviathan | Thomas Hobbes's book founds modern social contract theory.
+03:117 | X | 1652/4/6 | - | 6 Apr 1652 | Dutch found Cape Town | Jan van Riebeeck sets up a VOC supply station at the Cape, the start of European settlement in South Africa.
+03:124 | S | 1654 | - | 1654 | Pascal and Fermat found probability theory | Letters between Blaise Pascal and Pierre de Fermat about games of chance start the mathematics of probability.
+03:139 | T | 1654 | - | 1654 | Von Guericke's vacuum pump | Otto von Guericke builds an air pump around 1650 and shows with his Magdeburg hemispheres in 1654 that air pressure is very strong.
+03:125 | S | 1655 | - | 1655 | Huygens discovers Titan | Christiaan Huygens discovers Saturn's largest moon, Titan, and soon after explains Saturn's odd shape as a ring.
+03:59 | T | 1656 | - | 1656 | Huygens builds the pendulum clock | Christiaan Huygens makes the first accurate pendulum clock.
+03:60 | S | 1660 | - | 1660 | The Royal Society is founded | A London society for experimental science with the motto "Nullius in verba".
+03:153 | P | 1661 | - | 1661 | Louis XIV begins personal rule | Louis XIV takes full power in France, and his court at Versailles becomes Europe's model of absolute monarchy.
+03:126 | S | 1662 | - | 1662 | Boyle's law | Robert Boyle shows that the pressure of a gas rises as its volume falls, when the temperature stays the same.
+03:127 | S | 1665 | - | 1665 | Hooke's Micrographia | Robert Hooke publishes detailed microscope drawings and uses the word "cell" for the tiny chambers he sees in cork.
+03:61 | D | 1665 | 1666 | 1665 – 1666 | Great Plague of London | Plague kills roughly a fifth of London's people.
+03:128 | S | ~1666 | - | c. 1666 | Newton's plague years | While plague closes Cambridge, Isaac Newton works out early calculus, the nature of colour and ideas about gravity.
+03:62 | D | 1666/9/2 | - | 2 Sep 1666 | Great Fire of London | A fire destroys much of the medieval city.
+03:177 | E | 1670/5/2 | - | 2 May 1670 | Hudson's Bay Company is chartered | An English royal charter gives the company trade rights over the Hudson Bay drainage basin, a base of the North American fur trade.
+03:118 | P | 1674/6/6 | - | 6 Jun 1674 | Shivaji crowned Maratha king | Shivaji's coronation at Raigad founds the Maratha state, which later becomes the main rival of the Mughals in India.
+03:178 | W | 1675/6/20 | 1678/4/12 | 20 Jun 1675 – 12 Apr 1678 | King Philip's War | New England colonists fight Native peoples led by the Wampanoag leader Metacom, who dies in 1676; fighting in the north ends in 1678.
+03:129 | S | 1676 | - | 1676 | Rømer measures the speed of light | Ole Rømer sees that eclipses of Jupiter's moons run late when Jupiter is far away, which shows that light has a finite speed.
+03:63 | S | 1676 | - | 1676 | Leeuwenhoek sees microbes | Using handmade microscopes, he describes bacteria and protozoa.
+03:64 | R | 1680 | - | 1680 | Pueblo Revolt | Pueblo peoples drive Spanish colonists out of New Mexico.
+03:66 | W | 1683/9/12 | - | 12 Sep 1683 | Battle of Vienna | A Polish-Habsburg force relieves the city, halting the Ottoman advance into Europe.
+03:130 | S | 1684 | - | 1684 | Leibniz publishes calculus | Gottfried Leibniz publishes the first paper on differential calculus, which he developed independently of Isaac Newton.
+03:72 | C | 1685 | 1750 | 1685 – 1750 | Johann Sebastian Bach | The German composer perfects Baroque counterpoint; his lifetime is shown.
+03:65 | S | 1687 | - | 1687 | Newton's Principia | Newton sets out the laws of motion and universal gravitation.
+03:67 | R | 1688 | 1689 | 1688 – 1689 | The Glorious Revolution | William of Orange replaces James II, and the English Bill of Rights limits the crown.
+03:68 | F | 1689 | - | 1689 | Locke's Two Treatises of Government | John Locke argues for natural rights and government by consent.
+03:69 | E | 1694 | - | 1694 | The Bank of England is founded | Founded to lend money to the government for war, it later becomes Britain's central bank.

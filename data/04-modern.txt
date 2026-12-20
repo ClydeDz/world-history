@@ -14,7 +14,7 @@ W|1815/6/18||1|Battle of Waterloo|Wellington and Blücher defeat Napoleon, endin
 P|1814/9|1815/6|2|Congress of Vienna|Europe's great powers redraw the map and aim to restore balance after Napoleon.
 C|1818||2|Frankenstein|Mary Shelley publishes a novel often seen as an early work of science fiction.
 D|1817|1824|2|First cholera pandemic|Cholera spreads from the Ganges delta across Asia.
-X|1820/1/27||2|Antarctica is first sighted|A Russian expedition under Bellingshausen and Lazarev sights an Antarctic ice shelf; Bransfield's British party sights the peninsula days later.
+X|1820/1/27||2|Antarctica is first sighted|A Russian expedition under Bellingshausen and Lazarev sights an Antarctic ice shelf, usually credited as the first sighting; Bransfield's party sights the peninsula days later.
 R|1821|1832|2|Greek War of Independence|Greeks rebel against Ottoman rule and win independence with the help of European powers.
 E|1821||3|Britain restores gold convertibility|The pound is again tied to gold, a model for later international systems.
 C|1824/5/7||2|Beethoven's Ninth Symphony|The first major symphony to include voices, ending with the "Ode to Joy".
@@ -79,7 +79,7 @@ X|1884/10/13||3|Prime meridian set at Greenwich|The International Meridian Confe
 R|1885/12/28||3|Indian National Congress founded|The party becomes the main vehicle for Indian independence.
 T|1886/1/29||1|Benz Patent-Motorwagen|Karl Benz patents the first practical petrol-powered car.
 R|1888/5/13||2|Brazil abolishes slavery|The Golden Law ends slavery, the last country in the Americas to do so.
-T|1889/3/31||2|The Eiffel Tower|Gustave Eiffel's iron tower opens for the Paris Exposition.
+T|1889/3/31||2|The Eiffel Tower|Gustave Eiffel inaugurates his iron tower for the Paris Exposition; it opens to the public on 15 May 1889.
 E|1890/7/2||3|Sherman Antitrust Act|The US begins to regulate monopolies.
 E|~1870|~1914|2|Second Industrial Revolution|Steel, electricity, chemicals and mass production transform economies.
 R|1893/9/19||1|New Zealand grants women the vote|The first self-governing country to give women the right to vote in national elections.
@@ -96,7 +96,7 @@ W|1899|1901|3|Boxer Rebellion|An anti-foreign uprising in China is crushed by an
 S|1900/12/14||1|Planck's quantum hypothesis|Max Planck proposes that energy is emitted in discrete packets.
 T|1901/12/12||2|Marconi's transatlantic radio signal|Marconi reports receiving the first radio signal sent across the Atlantic; some historians doubt the claim.
 D|1902/5/8||3|Mount Pelée erupts|The eruption destroys the town of Saint-Pierre in Martinique and kills about 28,000 people.
-T|1903/12/17||1|The Wright brothers fly|The first controlled, powered, heavier-than-air flight, at Kitty Hawk.
+T|1903/12/17||1|The Wright brothers fly|The first controlled, powered, heavier-than-air flight, at Kill Devil Hills near Kitty Hawk, North Carolina.
 S|1905||1|Einstein's miracle year|Papers on special relativity, E=mc², the photoelectric effect and Brownian motion.
 W|1904/2|1905/9|2|Russo-Japanese War|Japan defeats Russia, the first modern victory of an Asian power over a European one.
 R|1905||3|Russian Revolution of 1905|Strikes and uprisings force Tsar Nicholas II to concede a parliament.
@@ -118,9 +118,9 @@ T|1913||2|Ford's moving assembly line|It cuts the time to build a car to a fract
 E|1913/12/23||2|Federal Reserve Act|The US creates its central banking system.
 # --- World wars and the interwar years (1914-1945) ---
 W|1914/6/28||1|Assassination of Archduke Franz Ferdinand|The killing in Sarajevo sets off the chain of events that leads to World War I.
-W|1914/7/28|1918/11/11|1|World War I|The Great War kills about 10 million soldiers and reshapes Europe and the Middle East.
+W|1914/7/28|1918/11/11|1|World War I|The Great War kills an estimated 8.5 to 10 million soldiers and reshapes Europe and the Middle East.
 T|1914/8/15||2|The Panama Canal opens|A shortcut links the Atlantic and Pacific oceans.
-W|1915|1917|2|Armenian genocide|The Ottoman government kills about 1 to 1.5 million Armenians.
+W|1915|1917|2|Armenian genocide|The Ottoman government kills an estimated 600,000 to 1.5 million Armenians.
 S|1915/11/25||1|Einstein's general relativity|Gravity is described as the curvature of spacetime.
 R|1916/4/24||3|Easter Rising|Irish republicans rise against British rule in Dublin.
 R|1917/3/8|1917/11/7|1|Russian Revolution|The tsar falls in March (February in the old calendar) and the Bolsheviks take power in the October Revolution.
@@ -138,18 +138,18 @@ P|1922/12/30||1|The Soviet Union is founded|Russia and three other republics for
 C|1922/2/2||3|Joyce's Ulysses|The modernist novel is published in Paris.
 P|1923/10/29||2|Republic of Turkey proclaimed|Atatürk becomes president and begins sweeping reforms.
 E|1923||2|German hyperinflation|The mark collapses and savings are wiped out.
-D|1923/9/1||2|Great Kantō earthquake|It destroys Tokyo and Yokohama and kills more than 100,000 people.
-C|~1920|~1930|3|Harlem Renaissance and the Jazz Age|African American art, literature and music flourish.
+D|1923/9/1||2|Great Kantō earthquake|It devastates Tokyo and Yokohama and kills more than 100,000 people.
+C|~1920|~1935|3|Harlem Renaissance and the Jazz Age|African American art, literature and music flourish.
 X|1927/5/20||2|Lindbergh's solo flight across the Atlantic|The first solo non-stop transatlantic flight from New York to Paris.
 C|1927/10/6||3|The Jazz Singer|The first feature film with synchronised dialogue begins the sound era.
 T|1927/9/7||3|First electronic television image|Philo Farnsworth transmits a television picture.
 S|1927||2|Heisenberg's uncertainty principle|Position and momentum cannot both be known exactly.
-S|1927||2|Lemaître proposes an expanding universe|The Belgian priest-physicist's idea becomes the Big Bang theory.
+S|1927||2|Lemaître proposes an expanding universe|The Belgian priest-physicist's expanding-universe idea later leads to the Big Bang theory.
 S|1928/9||1|Fleming discovers penicillin|Alexander Fleming notices that a Penicillium mould kills bacteria; Florey and Chain later develop penicillin, the first widely used antibiotic.
 S|1929||1|Hubble shows the universe is expanding|Edwin Hubble finds that distant galaxies recede faster the farther away they are.
-E|1929/10/29||1|Wall Street Crash|The stock market collapse marks the start of the Great Depression; economists see it as one trigger among several.
+E|1929/10/29||1|Wall Street Crash|The stock market collapse is often seen as the start of the Great Depression; economists see it as one trigger among several.
 E|1929|1939|1|The Great Depression|A worldwide economic slump brings mass unemployment.
-D|1930|1936|2|The Dust Bowl|Drought and poor farming turn the US southern plains into dust storms.
+D|1930|1939|2|The Dust Bowl|Drought and poor farming turn the US southern plains into dust storms.
 R|1930/3/12||2|Gandhi's Salt March|A 24-day march to the sea defies the British salt tax.
 S|1930/2/18||3|Pluto is discovered|Clyde Tombaugh finds the ninth planet; it was reclassified as a dwarf planet in 2006.
 C|1930/7/13||3|First FIFA World Cup|Uruguay hosts and wins the first tournament.
@@ -158,7 +158,7 @@ D|1932|1933|2|The Holodomor|Soviet policies cause a famine in Ukraine that kills
 S|1932||3|Chadwick discovers the neutron|The missing piece of the atomic nucleus.
 P|1933/1/30||1|Hitler becomes German chancellor|The Nazi regime begins.
 E|1933|1939|2|The New Deal|President Franklin Roosevelt's programmes respond to the Depression.
-W|1934/10/16|1935/10/22|3|The Long March|The Chinese Red Army retreats across about 9,000 km.
+W|1934/10/16|1935/10/19|3|The Long March|The Chinese Red Army retreats across a distance traditionally given as about 10,000 km, though estimates vary.
 T|1935||3|Radar is demonstrated|Robert Watson-Watt shows radio detection of aircraft.
 P|1935/9/15||3|Nuremberg Laws|Nazi Germany strips Jews of citizenship rights.
 S|1936||2|Turing's paper on computable numbers|Alan Turing describes the idea of a universal computing machine.
@@ -170,7 +170,7 @@ P|1938/9/30||3|Munich Agreement|Britain and France allow Germany to annex the Su
 W|1938/11/9||3|Kristallnacht|Nazi pogroms destroy Jewish shops and synagogues in Germany.
 S|1938/12||1|Nuclear fission is discovered|Hahn and Strassmann split uranium; Meitner and Frisch explain it.
 T|1939/8/27||3|First jet aircraft flight|The Heinkel He 178 flies in Germany.
-W|1939/9/1|1945/9/2|1|World War II|The deadliest conflict in history, with an estimated 70 to 85 million dead.
+W|1939/9/1|1945/9/2|1|World War II|The deadliest conflict in history, with estimates of the dead that vary widely, commonly from about 60 to 85 million.
 W|1940/6/22||2|Fall of France|France signs an armistice with Germany.
 W|1940/7/10|1940/10/31|2|Battle of Britain|The RAF defeats the German air assault on Britain.
 T|1941||2|Zuse's Z3|Konrad Zuse builds the first working programmable digital computer.
@@ -209,7 +209,7 @@ S|~1801||3|Young's double-slit experiment|Thomas Young's experiment makes light 
 S|1820||2|Ørsted links electricity and magnetism|Hans Christian Ørsted finds that an electric current deflects a compass needle, which unites two forces of nature.
 S|1824||3|Carnot and thermodynamics|Sadi Carnot analyses the limits of heat engines, which starts the science of thermodynamics.
 S|1827||3|Ohm's law|Georg Ohm publishes the law that links voltage, current and resistance in a circuit.
-S|1828||3|Wöhler makes urea|Friedrich Wöhler makes urea from inorganic chemicals, which undermines the idea that living things need a special "vital force".
+S|1828||3|Wöhler makes urea|Friedrich Wöhler makes urea from inorganic chemicals, which later writers cite against the idea that living things need a special "vital force".
 S|1837||3|Agassiz proposes ice ages|Louis Agassiz argues that a great ice age once covered much of Europe with ice sheets.
 S|1843||3|Joule measures the mechanical equivalent of heat|James Joule shows that work and heat are equivalent, a key step towards the law of conservation of energy.
 S|1847||3|Semmelweis and handwashing|Ignaz Semmelweis shows that doctors who wash their hands with chlorinated lime cut deaths from childbed fever in a Vienna hospital.
@@ -229,7 +229,7 @@ S|1910||3|Ehrlich's Salvarsan|Paul Ehrlich introduces Salvarsan, widely seen as 
 S|1912||3|Leavitt's Cepheid law|Henrietta Leavitt shows that the pulse rate of Cepheid stars reveals their true brightness, which lets astronomers measure cosmic distances.
 S|1912||3|Cosmic rays are discovered|Victor Hess measures radiation from space during balloon flights.
 S|1918||3|Noether's theorem|Emmy Noether proves that every continuous symmetry in physics gives a conserved quantity, such as energy.
-S|1919/5/29||2|Eddington confirms general relativity|Starlight bends around the Sun during a solar eclipse, as Einstein predicted, which makes him world famous.
+S|1919/5/29||2|Eddington confirms general relativity|Eclipse photographs show starlight bending around the Sun as Einstein predicted, and the November 1919 announcement makes him world famous.
 S|1924||3|Hubble finds galaxies beyond the Milky Way|Edwin Hubble shows that the Andromeda "nebula" lies far outside our own galaxy.
 S|1925|1926|2|Quantum mechanics is formulated|Heisenberg's matrix mechanics and Schrödinger's wave equation give physics a working theory of atoms.
 S|1930||3|The Chandrasekhar limit|Subrahmanyan Chandrasekhar calculates the largest mass a white dwarf star can have, above which it collapses further.
@@ -243,13 +243,13 @@ T|~1804||3|The Jacquard loom|Joseph Marie Jacquard's loom uses punched cards to 
 T|1804/2/21||3|The first railway steam locomotive|Richard Trevithick's engine hauls iron and passengers along a Welsh tramway at Penydarren.
 T|1807||3|Fulton's Clermont steamboat|Robert Fulton's steamboat makes a commercial run up the Hudson River, which begins the age of steam on rivers.
 T|1817||3|The draisine|Karl von Drais shows his two-wheeled "running machine", the ancestor of the bicycle.
-T|1821||3|Faraday's electric motor|Michael Faraday shows that a wire carrying current can rotate around a magnet, the first electric motor.
-T|1824||3|Portland cement|Joseph Aspdin patents Portland cement, a strong binder that later becomes the base of modern concrete.
+T|1821||3|Faraday's electric motor|Michael Faraday shows that a wire carrying current can rotate around a magnet, a device often called the first electric motor.
+T|1824||3|Portland cement|Joseph Aspdin patents Portland cement, an early binder that later producers develop into the base of modern concrete.
 T|1846||3|Howe's sewing machine|Elias Howe patents a lockstitch sewing machine, which speeds up the making of clothes.
 T|1854||3|Otis and the safety elevator|Elisha Otis shows a brake that stops a lift from falling if its rope breaks, which makes tall buildings practical.
-T|1856||3|Perkin's mauve dye|William Perkin makes the first synthetic dye by accident, which starts the chemical dye industry.
+T|1856||3|Perkin's mauve dye|William Perkin makes mauveine, the first commercially successful synthetic dye, by accident, which starts the chemical dye industry.
 T|1859/8||2|Drake's oil well|Edwin Drake strikes oil at Titusville, Pennsylvania, in a well often called the first commercial oil well in the United States.
-T|1864||3|Pasteurisation|Louis Pasteur shows that gentle heating kills the microbes that spoil wine, a method later used for milk.
+T|~1864||3|Pasteurisation|Louis Pasteur shows that gentle heating kills the microbes that spoil wine, a method later used for milk.
 T|1867||3|Nobel invents dynamite|Alfred Nobel patents dynamite, a stable explosive that transforms mining, building and war.
 T|1868||3|The typewriter|Christopher Sholes patents a practical typewriter, and Remington begins to make it in 1873.
 T|1876||3|Otto's four-stroke engine|Nikolaus Otto builds the four-stroke internal combustion engine, which later powers cars.
@@ -260,7 +260,7 @@ T|1885||3|The first skyscraper|Chicago's Home Insurance Building, held up by a m
 T|1888/5||2|Tesla's AC induction motor|Nikola Tesla patents a polyphase alternating-current motor, which helps to make AC power practical for industry.
 T|1891||3|The Tesla coil|Nikola Tesla invents a high-voltage resonant transformer, which he uses to study wireless power and radio.
 T|1893/5/1||3|The Chicago World's Fair shows AC power|Westinghouse lights the World's Columbian Exposition with Tesla's polyphase alternating current, and millions of visitors see AC power at work.
-T|1896/11/16||2|Niagara Falls powers Buffalo|Westinghouse's AC system, built on Tesla's polyphase patents, sends hydroelectric power from Niagara Falls to Buffalo, New York, and helps to settle the "war of the currents" in favour of AC.
+T|1896/11/16||2|Niagara Falls powers Buffalo|Westinghouse's AC system, built on Tesla's polyphase patents, sends Niagara hydropower to Buffalo, New York, and helps to settle the "war of the currents" in favour of AC.
 T|1897||3|The diesel engine|Rudolf Diesel builds a working engine that ignites its fuel by compression and wastes less energy than a steam engine.
 T|1898||3|Tesla's radio-controlled boat|Nikola Tesla shows a boat steered by radio signals at an electrical exhibition in New York.
 T|1900/7/2||3|The first Zeppelin flight|Ferdinand von Zeppelin's rigid airship LZ 1 flies over Lake Constance.
@@ -283,7 +283,7 @@ W|1915/4/25||3|The Gallipoli campaign|Allied troops land at Gallipoli but fail t
 W|1916/2/21||3|Battle of Verdun|French and German armies fight for ten months over Verdun, and the battle costs about 700,000 casualties.
 W|1916/7/1||3|Battle of the Somme|British and French forces attack on the Somme, and the battle costs more than a million casualties.
 W|1927|1949|3|The Chinese Civil War|Nationalists and Communists fight for control of China, with a pause during the war against Japan.
-W|1940/5/26||3|The Dunkirk evacuation|Small ships and navy vessels rescue about 338,000 Allied troops from the beaches of Dunkirk.
+W|1940/5/26|1940/6/4|3|The Dunkirk evacuation|Small ships and navy vessels rescue about 338,000 Allied troops from the beaches of Dunkirk.
 W|1941/9/8|1944/1/27|3|Siege of Leningrad|German forces besiege Leningrad for about 870 days, and hundreds of thousands of civilians die of hunger and cold.
 W|1943/7/5||3|Battle of Kursk|The Red Army stops Germany's last major strategic offensive in the east and then drives it back.
 W|1944/12/16||3|Battle of the Bulge|Germany's last major offensive in the west fails in the Ardennes.
@@ -312,18 +312,18 @@ C|1941||3|Citizen Kane|Orson Welles's film changes how cinema tells stories, wit
 E|1870/1||3|Standard Oil is founded|John D. Rockefeller's company grows to control most US oil refining.
 E|1936/2||2|Keynes's General Theory|John Maynard Keynes argues that governments should spend to fight unemployment, which shapes economic policy for decades.
 X|1914|1917|3|Shackleton's Endurance expedition|Ernest Shackleton's ship Endurance is crushed by ice and its crew all survive, but three men of the Ross Sea party die.
-D|1855|1960|3|The third plague pandemic|Plague spreads from Yunnan, China, around the world and kills millions of people.
+D|1855|1959|3|The third plague pandemic|Plague spreads from Yunnan, China, around the world and kills millions of people.
 D|1887/9||3|The Yellow River flood|The Yellow River breaks its dikes and floods vast areas of northern China, and may kill about a million people.
 D|1900/9/8||3|The Galveston hurricane|A hurricane destroys Galveston, Texas, and kills thousands, the deadliest natural disaster in US history.
 D|1908/6/30||3|The Tunguska event|An object explodes in the air over Siberia and flattens about 2,000 square kilometres of forest.
-D|1920/12/16||3|The Haiyuan earthquake|A magnitude 8 earthquake in northern China kills about 200,000 people.
+D|1920/12/16||3|The Haiyuan earthquake|An earthquake of about magnitude 8 in northern China kills an estimated 200,000 people or more.
 D|1921|1922|3|The Russian famine|Drought, civil war and grain requisitioning cause a famine in the Volga region that kills an estimated five million people.
 S|1829||3|Lobachevsky publishes non-Euclidean geometry|Geometry without Euclid's parallel postulate later becomes part of the mathematics of general relativity.
-S|1850||2|Clausius states the second law of thermodynamics|The law explains why heat flows only from hot to cold bodies and limits the efficiency of all heat engines.
+S|1850||2|Clausius states the second law of thermodynamics|The law explains why heat flows on its own only from hot to cold bodies and limits the efficiency of all heat engines.
 S|1856||3|Neanderthal fossils are found|Workers find bones in the Neander Valley that later define the first recognised extinct human species.
 S|1869||3|Miescher discovers DNA|Friedrich Miescher isolates "nuclein", the substance that is later shown to carry heredity.
 S|1888||2|Ramón y Cajal's neuron doctrine|Santiago Ramón y Cajal shows that the nervous system is made of separate cells, the foundation of neuroscience.
-S|1892||2|Viruses are discovered|Dmitri Ivanovsky and Martinus Beijerinck find an infectious agent that is smaller than any bacterium.
+S|1892||2|Viruses are discovered|Dmitri Ivanovsky shows that tobacco mosaic disease passes through bacteria-proof filters; in 1898 Martinus Beijerinck identifies a new non-bacterial agent.
 S|1897||2|Ronald Ross links mosquitoes to malaria|In India, Ronald Ross finds malaria parasites in a mosquito, and in 1898 shows that mosquitoes spread bird malaria.
 S|1913/1||3|Ramanujan writes to Hardy|A self-taught Indian mathematician begins a partnership with G. H. Hardy that transforms number theory.
 S|1924||2|The Taung Child is found|Quarry workers find the Taung Child skull, which Raymond Dart describes in 1925 as an early human relative from Africa.
@@ -333,7 +333,7 @@ T|1822||2|Babbage's Difference Engine|Charles Babbage designs an automatic mecha
 T|1843||2|Ada Lovelace publishes an early computer program|Lovelace writes an algorithm for Babbage's Analytical Engine and foresees general-purpose computing.
 T|1863/1/10||2|The London Underground opens|The first underground railway sets the model for city metro systems.
 T|1866||3|The self-excited dynamo|Siemens and others build the practical generator that powers the electrical age.
-T|1885||3|The safety bicycle|John Kemp Starley's chain-driven Rover gives cheap personal transport to millions.
+T|1885||3|The safety bicycle|John Kemp Starley's chain-driven Rover sets the pattern for the safety bicycle, which later gives cheap personal transport to millions.
 T|1890||3|Hollerith's tabulating machine|Punched cards process the US census and found the data-processing industry that later becomes IBM.
 T|1897||3|Aspirin is synthesised|Felix Hoffmann at Bayer makes a pure form of aspirin, which becomes one of the world's most used medicines.
 T|1902||3|Carrier invents air conditioning|Willis Carrier's system changes where people can live and work in hot climates.
@@ -344,7 +344,7 @@ P|1823/12/2||3|The Monroe Doctrine|The United States declares the Americas close
 P|1910/8||3|Japan annexes Korea|Korea becomes a Japanese colony until 1945.
 W|1830/6/14||3|France invades Algeria|The conquest begins 132 years of French colonial rule in North Africa.
 W|1845|1872|3|The New Zealand Wars|Wars between Māori and colonial forces decide control of land in New Zealand.
-W|1863/7/1||2|Battle of Gettysburg|The Union victory, with the fall of Vicksburg, is often called the turning point of the American Civil War.
+W|1863/7/1|1863/7/3|2|Battle of Gettysburg|The Union victory, with the fall of Vicksburg, is often called the turning point of the American Civil War.
 W|1879|1884|3|The War of the Pacific|Chile defeats Peru and Bolivia, and Bolivia loses its coast.
 W|1894/7|1895/4|2|The First Sino-Japanese War|Japan defeats Qing China, takes Taiwan and becomes the leading power in East Asia.
 R|1807/3/25||2|Britain abolishes the slave trade|The Slave Trade Act bans the British Atlantic slave trade, and the navy enforces the ban.
@@ -352,13 +352,13 @@ R|1942/8/8||2|The Quit India Movement|Gandhi's mass campaign demands an immediat
 E|1846/6/25||3|Repeal of the Corn Laws|Britain turns to free trade, which shapes the world economy of the 19th century.
 E|1873||3|The Panic of 1873|A global financial crisis starts a long period of slow growth known as the Long Depression.
 E|1928/10||2|The first Soviet five-year plan|Stalin's planned economy drives rapid industrialisation at great human cost.
-X|1858/7/30||3|Speke reaches Lake Victoria|John Hanning Speke names the lake that he believes is the source of the Nile.
+X|1858||3|Speke reaches Lake Victoria|John Hanning Speke names the lake that he believes is the source of the Nile.
 D|1876|1879|2|The global famines of 1876 to 1879|El Niño drought, made worse by colonial and state policies, causes famines that kill many millions of people in India, China and Brazil.
 C|1913/5/3||3|Raja Harishchandra, India's first feature film|Dadasaheb Phalke's film starts the Indian film industry, now the largest in the world by number of films.
 F|1893/9/11||3|Vivekananda at the World's Parliament of Religions|Swami Vivekananda introduces Hindu thought to a Western audience in Chicago.
 P|1815/3/2||3|The Kandyan Convention|Kandyan chiefs sign a treaty that ends the Kingdom of Kandy and places the whole of Ceylon under British rule.
 W|1865/6||3|Russia captures Tashkent|Russian forces under Mikhail Chernyayev take Tashkent, a key step in the Russian conquest of Central Asia and the creation of Russian Turkestan.
-D|1930|1933|3|The Kazakh famine|Soviet collectivisation and forced settlement of nomads cause a famine in Kazakhstan that kills an estimated 1.5 to 2.3 million people.
+D|1930|1933|3|The Kazakh famine|Soviet collectivisation and forced settlement of nomads cause a famine in Kazakhstan that kills an estimated 1.5 million or more people.
 E|1819/2/6||3|Raffles founds British Singapore|Stamford Raffles signs a treaty with local rulers that lets the British East India Company build a trading post at Singapore.
 P|1887/10/17||3|French Indochina is formed|France joins Cochinchina, Annam, Tonkin and Cambodia into the Indochinese Union; Laos joins in the 1890s.
 W|1942/2/15||2|The fall of Singapore|British Commonwealth forces surrender Singapore to Japan, and about 80,000 Allied troops become prisoners of war.
@@ -377,7 +377,7 @@ E|1938/3/18||3|Mexico nationalises its oil industry|President Lázaro Cárdenas 
 P|1805|1848|3|Muhammad Ali rules Egypt|Muhammad Ali becomes Ottoman governor of Egypt and builds a modern army, state industries and a dynasty that lasts until 1952.
 P|1816||3|Shaka becomes Zulu king|Shaka takes the Zulu throne and builds a powerful military kingdom in southern Africa during a time of wide upheaval.
 P|1847/7/26||3|Liberia declares independence|Liberia, settled by freed African Americans, declares independence and becomes Africa's first modern republic.
-P|1885|1908|2|The Congo Free State|King Leopold II rules the Congo as a personal colony; forced rubber labour brings atrocities and population loss estimated from one to over ten million.
+P|1885|1908|2|The Congo Free State|King Leopold II rules the Congo as a personal colony; forced rubber labour brings atrocities and a population loss estimated in the millions.
 W|1885/1/26||3|Mahdist forces take Khartoum|Forces of the Mahdi capture Khartoum and kill the British general Charles Gordon, and a Mahdist state rules Sudan until 1898.
 D|~1887|1897|3|Rinderpest epidemic in Africa|A cattle plague enters Africa at Massawa and spreads to the Cape, killing an estimated 80 to 90 percent of cattle.
 W|1905/7|1907|3|The Maji Maji rebellion|Peoples of German East Africa rise against colonial rule; an estimated 75,000 to 300,000 die, mostly from famine.
@@ -399,7 +399,7 @@ C|1937/12/21||3|Snow White and the Seven Dwarfs|Walt Disney's film premieres in 
 P|1945/11/20|1946/10/1|2|The Nuremberg trials|An international military tribunal tries leading Nazi officials for war crimes, crimes against humanity and crimes against peace, and sentences twelve to death.
 C|1914/2/7||2|Chaplin's Tramp first appears on screen|Charlie Chaplin's Tramp character first appears in the Keystone short Kid Auto Races at Venice.
 E|1919/2/5||3|United Artists is founded|Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W. Griffith found United Artists so that film artists control their own work.
-C|1921||3|Chaplin's The Kid|Chaplin writes, directs and stars in The Kid, his first feature-length film, with the child actor Jackie Coogan.
+C|1921||3|Chaplin's The Kid|Chaplin writes, directs and stars in The Kid, the first feature-length film he directs, with the child actor Jackie Coogan.
 C|1928/11/18||2|Steamboat Willie premieres|Disney's Steamboat Willie, the first Mickey Mouse cartoon released with synchronised sound, opens at the Colony Theater in New York.
 C|1929/5/16||3|The first Academy Awards|The first Academy Awards ceremony takes place at the Hollywood Roosevelt Hotel, and the war film Wings wins the top film award.
 C|1936/8/3|1936/8/9|2|Jesse Owens wins four Olympic gold medals|At the Berlin Olympics, the African American athlete Jesse Owens wins gold in the 100 m, 200 m, long jump and 4x100 m relay.
@@ -407,3 +407,9 @@ C|1940/10/15||3|Chaplin's The Great Dictator|Chaplin's first full talking pictur
 C|1877/7/9|1877/7/19|3|First Wimbledon Championships|The All England Club holds its first lawn tennis championship in London, and Spencer Gore wins the final on 19 July.
 C|1903/7/1|1903/7/19|3|First Tour de France|The newspaper L'Auto starts a six-stage race of about 2,428 km around France, and Maurice Garin wins it.
 T|1936/11/2||2|BBC starts regular high-definition television|The BBC starts a regular public television service from Alexandra Palace in London, often called the first regular high-definition service.
+S|1824/2/20||2|Buckland names Megalosaurus|William Buckland describes Megalosaurus to the Geological Society of London, the first scientific description of a dinosaur.
+S|1825/2/10||3|Mantell describes Iguanodon|Gideon Mantell presents Iguanodon to the Royal Society, the second dinosaur to receive a scientific description.
+S|1842||2|Richard Owen coins the word dinosaur|Richard Owen names the group Dinosauria, meaning "terrible lizards", in a report on British fossil reptiles.
+C|1854||3|Crystal Palace dinosaur sculptures open|Life-size dinosaur models by Benjamin Waterhouse Hawkins open to the public in the Crystal Palace park in south London.
+S|1861||3|First Archaeopteryx skeleton is found|Quarry workers in Bavaria find a feathered skeleton that becomes a key fossil link between dinosaurs and birds.
+S|1877|1892|3|The Bone Wars between Cope and Marsh|Edward Drinker Cope and Othniel Charles Marsh compete fiercely to find and name dinosaur fossils in the American West.

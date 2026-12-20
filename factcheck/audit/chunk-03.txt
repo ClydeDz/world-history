@@ -1,0 +1,35 @@
+01:40 | T | ~-3000 | - | c. 3,000 BCE | Stonehenge begins | The first earthwork enclosure is dug in England; the large sarsen stones are raised about 2500 BCE.
+01:41 | P | ~-3000 | ~-1800 | c. 3,000 – c. 1,800 BCE | Norte Chico (Caral) civilisation | A complex society on the coast of Peru with monumental platform mounds, among the oldest in the Americas.
+01:66 | X | ~-3000 | ~1000 | c. 3,000 BCE – c. 1000 | Bantu expansion | Bantu-speaking peoples spread from West-Central Africa across central, eastern and southern Africa over thousands of years.
+01:42 | P | ~-2700 | ~-1450 | c. 2,700 – c. 1,450 BCE | Minoan civilisation | A palace culture on Crete centred on Knossos; Europe's first advanced Bronze Age society.
+01:43 | P | -2686 | -2181 | 2,686 – 2,181 BCE | Old Kingdom of Egypt | The age of the pyramid builders.
+01:229 | C | ~-2600 | - | c. 2,600 BCE | Royal Cemetery of Ur | Burials at Ur in Sumer hold gold, lyres and jewellery, and some royal tombs contain dozens of attendants buried with the dead.
+01:44 | T | ~-2560 | - | c. 2,560 BCE | Great Pyramid of Giza | Pharaoh Khufu's tomb, built about 2600 to 2560 BCE, is the tallest human-made structure for some 3,800 years.
+01:174 | P | ~-2500 | ~-1500 | c. 2,500 – c. 1,500 BCE | Kingdom of Kerma | A powerful Nubian kingdom in Sudan, centred on Kerma, trades with and rivals Middle Kingdom Egypt.
+01:193 | T | ~-2500 | - | c. 2,500 BCE | Indus cities build drains and baths | Cities such as Mohenjo-daro have covered drains, private wells, baths, and bricks and weights of standard sizes.
+01:230 | R | ~-2350 | - | c. 2,350 BCE | Reforms of Urukagina | Urukagina of Lagash issues edicts against abuses by officials and priests, often cited as the earliest recorded programme of social and legal reform.
+01:47 | P | -2334 | -2154 | 2,334 – 2,154 BCE | Akkadian Empire | Sargon of Akkad unites the city-states of Mesopotamia, creating one of the first empires.
+01:48 | C | ~-2285 | - | c. 2,285 BCE | Enheduanna, the first named author | A priestess of Ur composes hymns to the goddess Inanna.
+01:45 | D | ~-2200 | - | c. 2,200 BCE | The 4.2 kiloyear drought | A severe, long drought across Africa and Asia coincides with the collapse of the Akkadian Empire and Egypt's Old Kingdom.
+01:46 | T | ~-2200 | - | c. 2,200 BCE | Modern domestic horses appear | The domestic horse lineage spreads from the Eurasian steppe, enabling chariots and later cavalry.
+01:49 | P | ~-2100 | - | c. 2,100 BCE | Code of Ur-Nammu | The oldest known surviving law code, from the Sumerian city of Ur.
+01:50 | C | ~-2100 | - | c. 2,100 BCE | Epic of Gilgamesh | Sumerian poems about the king of Uruk, the earliest great work of literature.
+01:194 | T | ~-2000 | - | c. 2,000 BCE | The horse-drawn chariot | Light chariots with spoked wheels appear on the Eurasian steppe and spread across the Near East, China and Europe over the next centuries.
+01:231 | E | ~-1950 | ~-1750 | c. 1,950 – c. 1,750 BCE | Assyrian merchants trade at Kanesh | Merchants from Assur run a trading quarter at Kanesh in Anatolia, exchanging tin and textiles for silver and leaving over 20,000 clay tablets.
+01:175 | P | ~-1900 | ~-1500 | c. 1,900 – c. 1,500 BCE | Erlitou culture | An early Bronze Age state in China's Yellow River valley with palaces and bronze casting, often linked to the Xia dynasty.
+01:183 | S | ~-1800 | - | c. 1,800 BCE | Babylonian mathematics | Scribes in Babylonia use a base-60 number system and solve problems we would now call algebra, as clay tablets show.
+01:51 | P | ~-1754 | - | c. 1,754 BCE | Code of Hammurabi | The Babylonian king has 282 laws inscribed on a stone stele.
+01:54 | P | ~-1650 | ~-1180 | c. 1,650 – c. 1,180 BCE | Hittite Empire | An Anatolian kingdom centred on Hattusa that rivals Egypt.
+01:52 | D | ~-1600 | - | c. 1,600 BCE | Minoan eruption of Thera | A huge volcanic eruption on Santorini devastates the Aegean; its date, about 1600 BCE, is debated.
+01:53 | P | ~-1600 | -1046 | c. 1,600 – 1,046 BCE | Shang dynasty | China's first dynasty with written records: oracle bones, bronze casting and chariots.
+01:55 | P | ~-1600 | ~-1100 | c. 1,600 – c. 1,100 BCE | Mycenaean Greece | Palace-based Bronze Age Greece of Mycenae and Pylos, which used the Linear B script.
+01:184 | S | ~-1550 | - | c. 1,550 BCE | The Ebers Papyrus | An Egyptian medical scroll lists hundreds of remedies and treatments for illness and injury.
+01:232 | S | ~-1550 | - | c. 1,550 BCE | The Rhind Mathematical Papyrus | The Egyptian scribe Ahmes copies a papyrus of mathematical problems covering fractions, areas, volumes and simple equations.
+01:56 | P | -1550 | -1070 | 1,550 – 1,070 BCE | New Kingdom of Egypt | Egypt's imperial age under Thutmose III, Hatshepsut, Akhenaten and Ramesses II.
+01:57 | F | ~-1500 | - | c. 1,500 BCE | The Rigveda is composed | Vedic hymns in Sanskrit, a foundational text of Hinduism, composed about 1500 to 1200 BCE.
+01:233 | X | ~-1470 | - | c. 1,470 BCE | Hatshepsut's expedition to Punt | Ships sent by Queen Hatshepsut sail the Red Sea to Punt and return with incense trees, ebony and other goods.
+01:218 | W | ~-1457 | - | c. 1,457 BCE | Battle of Megiddo | Thutmose III defeats a Canaanite coalition in one of the earliest battles recorded in detail.
+01:234 | C | ~-1450 | - | c. 1,450 BCE | Linear B script | Mycenaean Greeks adapt Minoan writing as Linear B, the earliest known written form of Greek, used mainly for palace records.
+01:58 | F | ~-1350 | - | c. 1,350 BCE | Akhenaten promotes the worship of Aten | The pharaoh imposes the cult of the sun disk, often called the first attempt at state monotheism.
+01:59 | W | -1274 | - | 1,274 BCE | Battle of Kadesh | Ramesses II of Egypt fights the Hittites in one of the largest chariot battles ever recorded.
+01:60 | P | ~-1259 | - | c. 1,259 BCE | Egyptian-Hittite peace treaty | One of the earliest known surviving international peace treaties, with texts in Egyptian and Akkadian.

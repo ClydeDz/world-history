@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-41",
+  "checked": 35,
+  "verified": [
+    {"id": "05:137", "source": "HISTORY.com; Harvard Business School Baker Library Lehman exhibit"},
+    {"id": "05:481", "source": "Spotify 2008 launch announcement (rsms.me archive); The Next Web"},
+    {"id": "05:138", "source": "Nasdaq; Decrypt; CoinDesk (genesis block mined 3 Jan 2009)"},
+    {"id": "05:268", "source": "ECDC; PAHO; UN News (outbreak April 2009, WHO declared over 10 Aug 2010)"},
+    {"id": "05:482", "source": "NPR; Al Jazeera; Billboard (Murray convicted Nov 2011)"},
+    {"id": "05:483", "source": "World Athletics; Guinness World Records"},
+    {"id": "05:510", "source": "ABC News; Box Office Mojo; RNZ (passed Titanic 25 Jan 2010)"},
+    {"id": "05:140", "source": "US Department of the Interior; USGS flow-rate review; PNAS 2012"},
+    {"id": "05:251", "source": "Council on Foreign Relations timeline; Washington Times; PBS NewsHour"},
+    {"id": "05:141", "source": "HISTORY.com; European Parliament Sakharov Prize page; EBSCO"},
+    {"id": "05:307", "source": "NZHistory (Manatu Taonga); New Zealand Police list of deceased"},
+    {"id": "05:143", "source": "Japan Meteorological Agency; British Geological Survey; NOAA NCEI"},
+    {"id": "05:142", "source": "Council on Foreign Relations; Al Jazeera; Britannica (via mirror)"},
+    {"id": "05:500", "source": "BroadwayWorld; Euronews; Cord Cutters News"},
+    {"id": "05:442", "source": "United Nations; World Bank; UK Government; Al Jazeera"},
+    {"id": "05:145", "source": "CERN press release 4 July 2012; US Department of Energy"},
+    {"id": "05:258", "source": "NASA JPL; NASA Astrobiology (Yellowknife Bay habitable environment)"},
+    {"id": "05:144", "source": "NASA JPL press release; Physics Today"},
+    {"id": "05:239", "source": "NPR (15 Nov 2012); NPR and Al Jazeera (term limits removed March 2018)"},
+    {"id": "05:520", "source": "NASA JPL CNEOS (about 18 m); Scientific American (about 1,500 injured, mostly by glass)"},
+    {"id": "05:147", "source": "Pew Research Center; PBS NewsHour; MPR News/AP"},
+    {"id": "05:269", "source": "NOAA Climate.gov; NASA Earth Observatory; Weather Underground"},
+    {"id": "05:149", "source": "UN Digital Library A/RES/68/262; Library of Congress Global Legal Monitor"},
+    {"id": "05:232", "source": "CBS News; Axios; MPR News timeline"},
+    {"id": "05:148", "source": "CDC (28,652 cases, 11,325 deaths); WHO (largest Ebola outbreak)"},
+    {"id": "05:300", "source": "Nature; The Register; Physics Today"},
+    {"id": "05:301", "source": "ESA (Philae first landing on a comet, 12 Nov 2014)"},
+    {"id": "05:270", "source": "USGS; EBSCO (about 8,960 deaths)"},
+    {"id": "05:455", "source": "Cornell Law School Legal Information Institute (decided 26 June 2015)"}
+  ],
+  "findings": [
+    {"id": "05:238", "severity": "imprecise", "field": "desc", "current": "Obama wins the US presidency and becomes the first Black president of the United States.", "suggested": "Obama wins the US presidential election and becomes the first Black person elected president of the United States.", "confidence": "low", "reason": "On 4 Nov 2008 Obama is elected; he becomes president only at his inauguration on 20 Jan 2009 (HISTORY.com, VOA)."},
+    {"id": "05:139", "severity": "imprecise", "field": "desc", "current": "A quake kills well over 100,000 people.", "suggested": "A quake kills a disputed number of people, with estimates from below 100,000 to more than 300,000.", "confidence": "medium", "reason": "The death toll is disputed: the Haitian government cites up to 316,000, USGS lists 222,570, but a Radio Netherlands study estimates about 92,000 (Britannica text, USGS, NHESS 2013 study)."},
+    {"id": "05:484", "severity": "unsure", "field": "desc", "current": "Mojang releases the full version of Minecraft, which later becomes the best-selling video game of all time.", "suggested": "Mojang releases the full version of Minecraft at MineCon in Las Vegas.", "confidence": "low", "reason": "PC Gamer confirms the 18 Nov 2011 full release, but no second source found for the best-selling claim; only Wikipedia mirrors state it. The claim is widely reported, so a quick check with Microsoft or Guinness may restore it."},
+    {"id": "05:146", "severity": "imprecise", "field": "desc", "current": "Doudna and Charpentier show how to use CRISPR-Cas9 to edit DNA.", "suggested": "Doudna and Charpentier show that CRISPR-Cas9 can be programmed to cut chosen DNA sequences, the basis of gene editing.", "confidence": "medium", "reason": "The 2012 Science paper (Jinek et al.) shows programmable DNA cutting in test tubes; editing in living cells came in 2013 (UC Berkeley, Physics Today, Nobel Prize 2020 summary)."},
+    {"id": "05:285", "severity": "imprecise", "field": "desc", "current": "A neural network wins the ImageNet contest by a wide margin and begins the modern era of AI.", "suggested": "A neural network wins the ImageNet contest by a wide margin and helps start the modern deep-learning era of AI.", "confidence": "low", "reason": "AlexNet's 15.3% vs 26.2% error is confirmed (Communications of the ACM), but sources such as Pinecone note the deep-learning surge did not come from AlexNet alone."},
+    {"id": "05:248", "severity": "imprecise", "field": "desc", "current": "Psy's video becomes the first on YouTube to pass a billion views and brings K-pop to the world.", "suggested": "Psy's video becomes the first on YouTube to pass a billion views and brings K-pop to a much wider global audience.", "confidence": "low", "reason": "The 21 Dec 2012 milestone is confirmed (YouTube blog, Guinness World Records), but K-pop already had an international audience before 2012, so the claim is overstated."}
+  ]
+}

@@ -1,0 +1,35 @@
+05:81 | W | 1979/12/24 | 1989/2/15 | 24 Dec 1979 – 15 Feb 1989 | Soviet-Afghan War | The USSR invades Afghanistan and fights mujahideen rebels.
+05:491 | C | 1980/2/22 | - | 22 Feb 1980 | Miracle on Ice | At the Lake Placid Winter Olympics, a United States team of amateur players beats the favoured Soviet Union 4-3 in ice hockey.
+05:437 | P | 1980/4/18 | - | 18 Apr 1980 | Zimbabwe becomes independent | Rhodesia becomes independent Zimbabwe after a guerrilla war and elections, with Robert Mugabe as prime minister.
+05:469 | C | 1980/4/18 | - | 18 Apr 1980 | Bob Marley plays at Zimbabwe's independence | Bob Marley and the Wailers perform at Rufaro Stadium in Salisbury, now Harare, as Zimbabwe becomes independent at midnight.
+05:82 | S | 1980/5/8 | - | 8 May 1980 | Smallpox is eradicated | The WHO declares the first human disease wiped out by vaccination.
+05:262 | D | 1980/5/18 | - | 18 May 1980 | Mount St Helens erupts | A huge landslide and eruption in Washington state kills 57 people.
+05:470 | C | 1980/5/22 | - | 22 May 1980 | Pac-Man is released | Namco releases the arcade game Pac-Man in Japan, and it becomes one of the most successful arcade games of all time.
+05:278 | S | 1980 | - | 1980 | The Alvarez asteroid hypothesis | A layer of iridium in rock suggests that an asteroid impact helped to kill the dinosaurs.
+05:83 | R | 1980/8/14 | - | 14 Aug 1980 | Solidarity in Poland | Strikes at Gdańsk lead to the first independent trade union in the Eastern bloc.
+05:84 | W | 1980/9/22 | 1988/8/20 | 22 Sep 1980 – 20 Aug 1988 | Iran-Iraq War | A long war of attrition with about a million casualties.
+05:86 | X | 1981/4/12 | - | 12 Apr 1981 | First Space Shuttle flight | Columbia is the first reusable crewed spacecraft to reach orbit.
+05:87 | D | 1981/6/5 | - | 5 Jun 1981 | AIDS pandemic is recognised | US health officials report the first cases of the disease later known as AIDS.
+05:246 | C | 1981/8/1 | - | 1 Aug 1981 | MTV launches | The music video channel starts in the United States and changes how pop music is sold.
+05:85 | T | 1981/8/12 | - | 12 Aug 1981 | The IBM PC | IBM's personal computer sets the standard for business PCs and for the many compatible clones that follow.
+05:88 | W | 1982/4/2 | 1982/6/14 | 2 Apr 1982 – 14 Jun 1982 | Falklands War | Britain retakes the islands after Argentina invades.
+05:219 | T | 1982/10 | - | Oct 1982 | The compact disc | The first CD player goes on sale in Japan, which begins the digital audio age.
+05:471 | C | 1982/11/30 | - | 30 Nov 1982 | Michael Jackson's Thriller | Michael Jackson releases Thriller, which Guinness World Records lists as the best-selling album, with an estimated 67 million or more copies sold.
+05:90 | T | 1983/1/1 | - | 1 Jan 1983 | The internet adopts TCP/IP | The switch creates the network of networks we use today.
+05:472 | C | 1983/3/25 | - | 25 Mar 1983 | Michael Jackson's first stage moonwalk | At the taping of the Motown 25 television special, Michael Jackson first performs the moonwalk on stage, and NBC broadcasts it on 16 May.
+05:492 | C | 1983/6/25 | - | 25 Jun 1983 | India wins the Cricket World Cup | India, captained by Kapil Dev, beats the West Indies by 43 runs at Lord's to win its first Cricket World Cup.
+05:201 | S | 1983 | - | 1983 | PCR is invented | Kary Mullis conceives the polymerase chain reaction, which copies tiny amounts of DNA millions of times over.
+05:296 | E | 1983 | - | 1983 | The Grameen Bank is founded | Muhammad Yunus's bank in Bangladesh makes microcredit popular for the poor.
+05:304 | D | 1983 | 1985 | 1983 – 1985 | The Ethiopian famine | Drought and war cause a famine that kills hundreds of thousands of people and leads to Live Aid.
+05:89 | S | 1983 | - | 1983 | HIV is identified | Françoise Barré-Sinoussi and Luc Montagnier isolate the virus.
+05:416 | W | 1983/7 | 2009/5/18 | Jul 1983 – 18 May 2009 | Sri Lankan Civil War | Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; a 2009 UN estimate puts total deaths at 80,000 to 100,000.
+05:220 | T | 1984/1/24 | - | 24 Jan 1984 | The Apple Macintosh | The Macintosh brings the mouse and the graphical interface to a mass market.
+05:513 | C | 1984/6 | - | Jun 1984 | Tetris is created | Alexey Pajitnov, a Soviet computer scientist in Moscow, creates the puzzle game Tetris, which later becomes one of the best-selling video games.
+05:91 | D | 1984/12/3 | - | 3 Dec 1984 | Bhopal disaster | A gas leak at a pesticide plant kills thousands.
+05:236 | P | 1985/3/11 | - | 11 Mar 1985 | Gorbachev leads the Soviet Union | Mikhail Gorbachev takes power and starts the reforms of glasnost and perestroika.
+05:94 | S | 1985 | - | 1985 | The ozone hole is reported | British Antarctic Survey scientists publish evidence of ozone loss.
+05:424 | W | 1985/7/10 | - | 10 Jul 1985 | Sinking of the Rainbow Warrior | French secret service agents bomb the Greenpeace ship Rainbow Warrior in Auckland harbour, and one crew member dies.
+05:92 | C | 1985/7/13 | - | 13 Jul 1985 | Live Aid | A global music event raises money for famine relief in Ethiopia.
+05:93 | X | 1985/9/1 | - | 1 Sep 1985 | The wreck of the Titanic is found | Robert Ballard's team locates it on the Atlantic seabed.
+05:473 | C | 1985/9/13 | - | 13 Sep 1985 | Super Mario Bros is released | Nintendo releases Super Mario Bros for the Famicom in Japan, and it becomes one of the best-selling video games of its era.
+05:305 | D | 1985/9/19 | - | 19 Sep 1985 | The Mexico City earthquake | The earthquake kills thousands of people and starts a citizen relief movement.

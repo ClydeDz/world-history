@@ -1,0 +1,35 @@
+05:503 | T | 1999/6 | - | Jun 1999 | Napster launches | Shawn Fanning and Sean Parker launch Napster, a peer-to-peer service that lets millions share music files and brings legal action from the music industry.
+05:477 | C | 2000/2/23 | - | 23 Feb 2000 | Jennifer Lopez's green Versace dress | Jennifer Lopez wears a green Versace dress at the Grammy Awards, and according to Google it becomes its most popular search query to that date.
+05:250 | E | 2000/3 | - | Mar 2000 | The dot-com bubble bursts | Technology share prices crash after a boom in internet companies.
+05:124 | C | 2001/1/15 | - | 15 Jan 2001 | Wikipedia is launched | The online encyclopedia grows into one of the most visited websites.
+05:125 | R | 2001/4/1 | - | 1 Apr 2001 | First same-sex marriages | The Netherlands is the first country to legalise them.
+05:478 | T | 2001/7 | - | Jul 2001 | Google launches Image Search | Google launches Image Search, and according to Eric Schmidt, demand for pictures of Jennifer Lopez's Grammy dress led to its creation.
+05:126 | W | 2001/9/11 | - | 11 Sep 2001 | The September 11 attacks | Terrorists hijack four airliners and strike the US; nearly 3,000 people die.
+05:128 | W | 2001/10/7 | 2021/8/30 | 7 Oct 2001 – 30 Aug 2021 | War in Afghanistan | A US-led force topples the Taliban; the Taliban retake power in 2021.
+05:223 | T | 2001/10/23 | - | 23 Oct 2001 | The iPod | Apple's iPod puts a thousand songs in a pocket.
+05:127 | E | 2001/12/11 | - | 11 Dec 2001 | China joins the WTO | China's entry speeds its growth as a global manufacturer.
+05:123 | E | 2002/1/1 | - | 1 Jan 2002 | Euro notes and coins enter circulation | Twelve countries replace their national currencies.
+05:188 | P | 2002/7/9 | - | 9 Jul 2002 | The African Union is founded | The African Union replaces the Organisation of African Unity at a summit in Durban.
+05:267 | D | 2002/11 | 2003/7 | Nov 2002 – Jul 2003 | The SARS outbreak | A new coronavirus spreads from China to more than 25 countries before it is contained in 2003.
+05:129 | W | 2003/3/20 | 2011/12/18 | 20 Mar 2003 – 18 Dec 2011 | Iraq War | A US-led invasion topples Saddam Hussein and is followed by years of conflict.
+05:479 | C | 2003/3/23 | - | 23 Mar 2003 | Spirited Away wins an Oscar | Hayao Miyazaki's Spirited Away wins the Academy Award for Best Animated Feature, the first anime film to win an Oscar.
+05:130 | S | 2003/4/14 | - | 14 Apr 2003 | Human Genome Project completed | An essentially complete sequence of human DNA is announced; the remaining gaps close in 2022, and the Y chromosome follows in 2023.
+05:441 | W | 2003 | - | 2003 | War in Darfur begins | Rebels rise against Sudan's government; government forces and Janjaweed militias respond, and the UN estimates up to about 300,000 deaths by 2008.
+05:131 | T | 2004/2/4 | - | 4 Feb 2004 | Facebook launches | The social network reaches billions of users.
+05:509 | C | 2004/2/29 | - | 29 Feb 2004 | Return of the King wins 11 Oscars | The final Lord of the Rings film by Peter Jackson wins all 11 of its nominations, which equals the record of Ben-Hur and Titanic.
+05:132 | D | 2004/12/26 | - | 26 Dec 2004 | Indian Ocean tsunami | A magnitude 9.1 earthquake triggers waves that kill about 230,000 people.
+05:224 | T | 2005/2/14 | - | 14 Feb 2005 | YouTube is founded | Three former PayPal employees found YouTube, and online video becomes a mass medium.
+05:133 | D | 2005/8/29 | - | 29 Aug 2005 | Hurricane Katrina | The storm and flood devastate New Orleans.
+05:429 | P | 2006/1/22 | - | 22 Jan 2006 | Evo Morales becomes president of Bolivia | Morales, an Aymara former leader of coca growers, takes office and is widely described as Bolivia's first Indigenous president.
+05:205 | S | 2006 | - | 2006 | Induced stem cells | Shinya Yamanaka turns ordinary mouse cells into stem cells, which opens new routes for medicine.
+05:284 | T | 2006 | - | 2006 | The Three Gorges Dam is completed | The dam, the world's largest power station, reshapes the Yangtze River.
+05:480 | T | 2007/1 | - | Jan 2007 | Netflix begins online streaming | Netflix starts its Watch Now streaming service in the United States, which begins its change from DVD rental to streaming.
+05:134 | T | 2007/1/9 | - | 9 Jan 2007 | The iPhone is unveiled | The smartphone changes how people use the internet.
+05:298 | E | 2007/3 | - | Mar 2007 | M-Pesa launches in Kenya | Mobile money brings banking to millions of people without bank accounts.
+05:453 | R | 2007/9/13 | - | 13 Sep 2007 | UN Declaration on Indigenous Peoples' Rights | The UN General Assembly adopts the Declaration on the Rights of Indigenous Peoples by 143 votes to 4, with 11 abstentions.
+05:426 | R | 2008/2/13 | - | 13 Feb 2008 | Apology to the Stolen Generations | Prime Minister Kevin Rudd makes a formal national apology to Aboriginal and Torres Strait Islander children removed from their families.
+05:306 | D | 2008/5/2 | - | 2 May 2008 | Cyclone Nargis | The cyclone is Myanmar's deadliest recorded disaster and kills about 140,000 people.
+05:135 | D | 2008/5/12 | - | 12 May 2008 | Wenchuan earthquake | A quake in Sichuan kills about 87,000 people.
+05:225 | T | 2008 | - | 2008 | The Tesla Roadster | Tesla's Roadster shows that an electric car can be fast and have a long range, thanks to lithium-ion batteries.
+05:494 | C | 2008/8 | - | Aug 2008 | Phelps wins eight gold medals in Beijing | Michael Phelps wins eight swimming gold medals at the Beijing Olympics, which passes the record of seven at one Games set by Mark Spitz.
+05:136 | T | 2008/9/10 | - | 10 Sep 2008 | Large Hadron Collider starts | The particle accelerator at CERN starts up.

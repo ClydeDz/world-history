@@ -1,0 +1,35 @@
+04:106 | R | 1908/7/24 | - | 24 Jul 1908 | Young Turk Revolution | Reformers restore the Ottoman constitution.
+04:105 | T | 1908/10/1 | - | 1 Oct 1908 | The Ford Model T | The affordable car begins the age of mass motoring.
+04:107 | D | 1908/12/28 | - | 28 Dec 1908 | Messina earthquake | One of the deadliest earthquakes in European history; about 80,000 people die in Messina, Sicily, and Reggio Calabria.
+04:108 | T | 1909 | 1913 | 1909 – 1913 | The Haber-Bosch process | Ammonia can now be made from air for fertiliser, feeding billions.
+04:109 | R | 1910 | 1920 | 1910 – 1920 | Mexican Revolution | A decade of civil war ends the Díaz dictatorship.
+04:228 | S | 1910 | - | 1910 | Ehrlich's Salvarsan | Paul Ehrlich introduces Salvarsan, widely seen as the first modern chemotherapy drug, to treat syphilis.
+04:394 | R | 1910 | 1970 | 1910 – 1970 | The Great Migration in the United States | About six million African Americans move from the rural South to cities in the North, Midwest and West.
+04:344 | P | 1910/8 | - | Aug 1910 | Japan annexes Korea | Korea becomes a Japanese colony until 1945.
+04:112 | S | 1911 | - | 1911 | Rutherford discovers the atomic nucleus | He shows atoms have a tiny, dense, positively charged centre.
+04:395 | C | 1911/10 | - | Oct 1911 | The first Hollywood film studio | The Nestor Film Company opens the first film studio in Hollywood, at Sunset Boulevard and Gower Street in Los Angeles.
+04:110 | R | 1911/10/10 | - | 10 Oct 1911 | Xinhai Revolution | The Wuchang uprising leads to the fall of the Qing dynasty in 1912.
+04:111 | X | 1911/12/14 | - | 14 Dec 1911 | Amundsen reaches the South Pole | The Norwegian team is first to the pole.
+04:200 | R | 1912/1/8 | - | 8 Jan 1912 | African National Congress founded | The South African Native National Congress, later the ANC, forms in Bloemfontein to defend Black South Africans' rights.
+04:113 | D | 1912/4/15 | - | 15 Apr 1912 | The Titanic sinks | The liner hits an iceberg on her maiden voyage; about 1,500 people die.
+04:114 | S | 1912 | - | 1912 | Wegener proposes continental drift | Alfred Wegener argues the continents move; plate tectonics later confirms it.
+04:115 | W | 1912 | 1913 | 1912 – 1913 | Balkan Wars | Balkan states drive the Ottomans from most of Europe, then fight each other.
+04:229 | S | 1912 | - | 1912 | Leavitt's Cepheid law | Henrietta Leavitt shows that the pulse rate of Cepheid stars reveals their true brightness, which lets astronomers measure cosmic distances.
+04:230 | S | 1912 | - | 1912 | Cosmic rays are discovered | Victor Hess measures radiation from space during balloon flights.
+04:328 | S | 1913/1 | - | Jan 1913 | Ramanujan writes to Hardy | A self-taught Indian mathematician begins a partnership with G. H. Hardy that transforms number theory.
+04:357 | C | 1913/5/3 | - | 3 May 1913 | Raja Harishchandra, India's first feature film | Dadasaheb Phalke's film starts the Indian film industry, now the largest in the world by number of films.
+04:309 | C | 1913/5/29 | - | 29 May 1913 | The Rite of Spring | Stravinsky's ballet premieres in Paris to a famously noisy audience and changes modern music.
+04:116 | S | 1913 | - | 1913 | Bohr's atomic model | Niels Bohr applies quantum ideas to the atom.
+04:117 | T | 1913 | - | 1913 | Ford's moving assembly line | It cuts the time to build a car to a fraction of the earlier time.
+04:310 | C | 1913 | - | 1913 | Tagore wins the Nobel Prize in Literature | Rabindranath Tagore becomes the first non-European winner of the prize.
+04:118 | E | 1913/12/23 | - | 23 Dec 1913 | Federal Reserve Act | The US creates its central banking system.
+04:400 | C | 1914/2/7 | - | 7 Feb 1914 | Chaplin's Tramp first appears on screen | Charlie Chaplin's Tramp character first appears in the Keystone short Kid Auto Races at Venice.
+04:120 | W | 1914/6/28 | - | 28 Jun 1914 | Assassination of Archduke Franz Ferdinand | The killing in Sarajevo sets off the chain of events that leads to World War I.
+04:314 | X | 1914 | 1917 | 1914 – 1917 | Shackleton's Endurance expedition | Ernest Shackleton's ship Endurance is crushed by ice and its crew all survive, but three men of the Ross Sea party die.
+04:121 | W | 1914/7/28 | 1918/11/11 | 28 Jul 1914 – 11 Nov 1918 | World War I | The Great War kills about 10 million soldiers and reshapes Europe and the Middle East.
+04:122 | T | 1914/8/15 | - | 15 Aug 1914 | The Panama Canal opens | A shortcut links the Atlantic and Pacific oceans.
+04:282 | W | 1915/4/25 | - | 25 Apr 1915 | The Gallipoli campaign | Allied troops land at Gallipoli but fail to knock the Ottoman Empire out of the war, and withdraw in 1916.
+04:123 | W | 1915 | 1917 | 1915 – 1917 | Armenian genocide | The Ottoman government kills about 1 to 1.5 million Armenians.
+04:124 | S | 1915/11/25 | - | 25 Nov 1915 | Einstein's general relativity | Gravity is described as the curvature of spacetime.
+04:283 | W | 1916/2/21 | - | 21 Feb 1916 | Battle of Verdun | French and German armies fight for ten months over Verdun, and the battle costs about 700,000 casualties.
+04:125 | R | 1916/4/24 | - | 24 Apr 1916 | Easter Rising | Irish republicans rise against British rule in Dublin.

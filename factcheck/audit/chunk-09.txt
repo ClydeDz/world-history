@@ -1,0 +1,35 @@
+01:169 | W | ~434 | 453 | c. 434 – 453 CE | Attila and the Huns | Attila leads the Huns, raiding the Eastern Empire, Gaul and Italy until he dies in 453.
+01:199 | W | 451 | - | 451 CE | Battle of the Catalaunian Plains | A Roman and Visigothic army halts Attila's Huns in Gaul.
+01:170 | P | 476/9/4 | - | 4 Sep 476 CE | Fall of the Western Roman Empire | Odoacer deposes Romulus Augustulus; the traditional end of antiquity in the West.
+02:180 | C | ~477 | 495 | c. 477 – 495 CE | Sigiriya rock fortress | King Kashyapa I builds a palace and capital on top of the Sigiriya rock, with gardens, frescoes and a lion gateway.
+02:129 | S | ~480 | - | c. 480 CE | Zu Chongzhi calculates pi | The Chinese mathematician Zu Chongzhi finds pi between 3.1415926 and 3.1415927, a record that stands for over 900 years.
+02:128 | S | 499 | - | 499 CE | Aryabhata and the rotating Earth | Aryabhata's Aryabhatiya gives a close value for pi and says that the Earth turns on its axis.
+02:4 | P | 527 | 565 | 527 – 565 CE | Justinian I | The Byzantine emperor reconquers much of the western Mediterranean and codifies Roman law.
+02:5 | P | 529 | 534 | 529 – 534 CE | Corpus Juris Civilis | Justinian's codification of Roman law becomes the basis of civil law in much of Europe.
+02:9 | F | ~529 | - | c. 529 CE | Benedict's Rule | Saint Benedict founds Monte Cassino; his Rule shapes Western monasticism.
+02:6 | R | 532/1 | - | Jan 532 CE | Nika riots | Riots in Constantinople nearly topple Justinian; tens of thousands are killed.
+02:3 | D | 536 | - | 536 CE | Volcanic winter of 536 | A volcanic dust veil dims the sun across the Northern Hemisphere, causing cold, failed harvests and famine.
+02:7 | T | 537/12/27 | - | 27 Dec 537 CE | Hagia Sophia is completed | Justinian's great church in Constantinople, topped by a vast dome.
+02:8 | D | 541 | 549 | 541 – 549 CE | Plague of Justinian | The first major recorded plague pandemic strikes the Mediterranean world and kills millions.
+02:10 | F | ~552 | - | c. 552 CE | Buddhism reaches Japan | Traditional date when the Korean kingdom of Baekje sends Buddhist images to the Japanese court.
+02:11 | P | 581 | 618 | 581 – 618 CE | Sui dynasty | Reunifies China after centuries of division.
+02:138 | T | ~600 | - | c. 600 CE | The stirrup spreads | The stirrup, first used in China around the 4th century, spreads across Eurasia and changes cavalry warfare.
+02:185 | P | ~600 | ~1000 | c. 600 CE – c. 1000 | Tiwanaku dominates the Lake Titicaca basin | From its capital near Lake Titicaca, the Tiwanaku state extends its influence into parts of modern Peru, Chile and Argentina.
+02:12 | T | 605 | - | 605 CE | The Grand Canal of China | The Sui begin linking the Yellow and Yangtze rivers; it becomes the world's longest artificial waterway.
+02:169 | R | ~605 | - | c. 605 CE | Imperial examinations begin in China | The Sui dynasty begins selecting officials by written examination, a system that lasts in China until 1905.
+02:13 | P | 618 | 907 | 618 – 907 CE | Tang dynasty | A golden age of Chinese poetry, trade and cosmopolitan culture centred on Chang'an.
+02:15 | F | 622 | - | 622 CE | The Hijra | Muhammad and his followers migrate from Mecca to Medina; the Islamic calendar counts its years from this event.
+02:14 | S | 628 | - | 628 CE | Brahmagupta and zero | The Indian mathematician states rules for arithmetic with zero in his Brahmasphutasiddhanta.
+02:161 | X | ~629 | - | c. 629 CE | Xuanzang travels to India | The Chinese monk's journey brings Buddhist texts to China and records the India of the 7th century.
+02:16 | F | 632/6/8 | - | 8 Jun 632 CE | Death of Muhammad | The Prophet dies; the Rashidun caliphs begin to lead the Muslim community.
+02:17 | W | 632 | 750 | 632 – 750 CE | Early Muslim conquests | Arab armies conquer the Persian Empire, Syria, Egypt, North Africa and most of Iberia.
+02:146 | W | 636/8 | - | Aug 636 CE | Battle of Yarmouk | Muslim armies defeat the Byzantines and open Syria to Arab rule.
+02:120 | P | 645 | - | 645 CE | Taika Reform in Japan | The Japanese court starts reforms on the Chinese model that centralise land, taxes and government under the emperor.
+02:19 | F | ~650 | - | c. 650 CE | The Quran is compiled | Caliph Uthman has a standard written text of the Quran produced and distributed.
+02:170 | P | 652 | - | 652 CE | Baqt treaty between Egypt and Makuria | After the Arab siege of Dongola fails, Arab Egypt and Christian Makuria agree a treaty of trade and peace that lasts for several centuries.
+02:18 | P | 661 | 750 | 661 – 750 CE | Umayyad Caliphate | The first hereditary caliphate, based in Damascus, stretches from Spain to Central Asia.
+02:171 | P | 668 | - | 668 CE | Silla unifies Korea | Silla, allied with Tang China, defeats Baekje and Goguryeo, then expels Tang forces by 676 and rules most of the peninsula.
+02:20 | F | 680/10/10 | - | 10 Oct 680 CE | Battle of Karbala | Husayn ibn Ali is killed, deepening the split between Sunni and Shia Muslims.
+02:172 | C | 683 | - | 683 CE | Tomb of Pakal at Palenque | The Maya king K'inich Janaab Pakal dies and is buried in the Temple of the Inscriptions with a carved sarcophagus and jade mask.
+02:121 | P | 690 | 705 | 690 – 705 CE | Wu Zetian rules China | Wu Zetian proclaims her own Zhou dynasty and becomes the only woman to rule China as emperor in her own name.
+02:151 | C | 691 | - | 691 CE | The Dome of the Rock | Caliph Abd al-Malik completes this domed shrine in Jerusalem, one of the oldest surviving Islamic monuments.

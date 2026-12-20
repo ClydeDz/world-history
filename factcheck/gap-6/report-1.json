@@ -1,0 +1,30 @@
+{
+  "chunk": "chunk-1",
+  "checked": 6,
+  "verified": [
+    {"id": "G-K01", "source": "UCL News (2015, Halliday and Goswami study); PMC review of mammal diversification across the K-Pg boundary", "significant": true},
+    {"id": "G-K04", "source": "Smithsonian National Museum of Natural History whale evolution animation (Pakicetus about 48 million years ago); PBS Evolution Library (Basilosaurus fully aquatic by about 40 million years ago); Natural History Museum London", "significant": true}
+  ],
+  "findings": [
+    {"id": "G-K02", "severity": "imprecise", "field": "desc",
+     "current": "A sudden global warming lasts about 180,000 years, and the first modern-type primates and hoofed mammals appear across the northern continents.",
+     "suggested": "A sudden global warming lasts about 200,000 years, and the earliest modern-type primates and hoofed mammals spread quickly across the northern continents.",
+     "confidence": "medium",
+     "reason": "Duration estimates run from about 150,000 to 220,000 years (Roehl et al. 2007 about 170 kyr; Westerhold et al. 2018, Climate of the Past, 200 kyr for the carbon isotope excursion), so 180,000 is inside the range but not a cited figure. PNAS and PMC papers show that euprimates, artiodactyls and perissodactyls first appear in the northern fossil record at the PETM as a rapid dispersal, so 'spread' is safer than implying they originate then."},
+    {"id": "G-K03", "severity": "unsure", "field": "remove",
+     "current": "Archicebus, the oldest known primate skeleton",
+     "suggested": "remove",
+     "confidence": "low",
+     "reason": "The facts are correct (Ni et al. 2013, Nature 498; AMNH: about 55 million years old, basal tarsiiform near the tarsier and anthropoid split). But it is a single fossil find, and G-K02 already marks the appearance of modern-type primates; general references name the rise of primates, not this specimen, so keep it only if the timeline wants named fossils."},
+    {"id": "G-K05", "severity": "imprecise", "field": "desc",
+     "current": "Fossils from Tanzania, about 25 million years old, show that the ape and Old World monkey lineages have already separated.",
+     "suggested": "Fossil jaws from Tanzania, about 25 million years old, suggest that the ape and Old World monkey lineages have already separated.",
+     "confidence": "medium",
+     "reason": "Stevens et al. 2013 (Nature) date Rukwapithecus and Nsungwepithecus firmly to 25.2 million years ago by volcanic ash, and molecular estimates of a 25 to 30 million year split agree. But each species rests on a single partial jaw, and placing them in the two crown lineages depends on a few dental features, so 'suggest' fits the evidence better than 'show'."},
+    {"id": "G-K06", "severity": "imprecise", "field": "desc",
+     "current": "As the climate cools and dries, grasslands spread widely, and many hoofed mammals, including horses, adapt to graze.",
+     "suggested": "Over millions of years, grasslands spread as climates cool and dry, and many hoofed mammals, including horses, evolve high-crowned teeth suited to grazing.",
+     "confidence": "medium",
+     "reason": "The 20 to 5 million year span is a fair simplification: open grasslands exist in North America by about 22 million years ago (Stroemberg 2005, PNAS), and C4 grasslands expand in the late Miocene about 8 to 3 million years ago (Fox et al. 2018). Janis and Stroemberg show that horse hypsodonty does not track grassland onset closely, so the line should present a gradual association, not a simple lockstep adaptation."}
+  ]
+}

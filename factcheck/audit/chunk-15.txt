@@ -1,0 +1,35 @@
+03:8 | F | 1517/10/31 | - | 31 Oct 1517 | Luther's Ninety-five Theses | Martin Luther's challenge to the Church starts the Protestant Reformation.
+03:10 | W | 1519 | 1521 | 1519 – 1521 | Cortés conquers the Aztec Empire | Spanish forces and Indigenous allies take Tenochtitlan in August 1521.
+03:12 | X | 1519/9/20 | 1522/9/6 | 20 Sep 1519 – 6 Sep 1522 | Magellan-Elcano circumnavigation | The first voyage around the world; Magellan dies in the Philippines and Elcano completes it.
+03:11 | D | 1520 | 1600 | 1520 – 1600 | Old World diseases devastate the Americas | Smallpox, measles and other diseases kill a large share of Indigenous peoples.
+03:9 | P | 1520 | 1566 | 1520 – 1566 | Suleiman the Magnificent | The Ottoman sultan rules at the height of imperial power, expanding into Hungary and North Africa.
+03:167 | R | 1524 | 1525 | 1524 – 1525 | The German Peasants' War | The largest popular uprising in Europe before the French Revolution is crushed by the nobles.
+03:70 | P | ~1526 | 1857 | c. 1526 – 1857 | Mughal Empire | Babur founds the empire; Akbar, Shah Jahan and Aurangzeb rule at its height.
+03:148 | W | 1526/8/29 | - | 29 Aug 1526 | Battle of Mohács | The Ottomans destroy a Hungarian army, King Louis II dies, and Hungary is split.
+03:179 | W | 1529/3/9 | 1543/2/21 | 9 Mar 1529 – 21 Feb 1543 | The Ethiopian-Adal War | Imam Ahmad ibn Ibrahim of Adal conquers much of Ethiopia until Ethiopian and Portuguese forces defeat him at Wayna Daga.
+03:149 | W | 1529/9 | - | Sep 1529 | The first Siege of Vienna | Suleiman the Magnificent besieges Vienna but fails to take it.
+03:13 | W | 1532 | 1533 | 1532 – 1533 | Pizarro conquers the Inca Empire | Spanish troops capture Atahualpa at Cajamarca in November 1532.
+03:158 | X | 1534 | - | 1534 | Cartier explores the St Lawrence | Jacques Cartier sails into the Gulf of St Lawrence and claims the land for France.
+03:16 | F | 1534 | - | 1534 | English Reformation | The Act of Supremacy makes Henry VIII head of the Church of England.
+03:17 | F | 1536 | - | 1536 | Calvin's Institutes | John Calvin publishes his systematic Protestant theology in Basel.
+03:18 | F | 1540 | - | 1540 | Jesuits approved | Pope Paul III approves the Society of Jesus, a key force of the Catholic Counter-Reformation.
+03:173 | R | 1542/11/20 | - | 20 Nov 1542 | Spain issues the New Laws of the Indies | Charles V issues laws to limit the forced labour of Indigenous people under the encomienda system in Spanish America.
+03:19 | S | 1543 | - | 1543 | Copernicus's Sun-centred model | On the Revolutions of the Heavenly Spheres puts the Sun, not Earth, at the centre.
+03:20 | S | 1543 | - | 1543 | Vesalius's anatomy | De humani corporis fabrica corrects ancient errors using human dissection.
+03:174 | D | 1545 | 1548 | 1545 – 1548 | Cocoliztli epidemic in New Spain | An epidemic kills an estimated 5 to 15 million people in Mexico; historians still debate its cause and its toll.
+03:21 | E | 1545 | - | 1545 | Silver is found at Potosí | Bolivia's silver mountain funds Spain's empire and feeds the global economy.
+03:156 | F | 1545/12/13 | - | 13 Dec 1545 | The Council of Trent | The Catholic Church meets to answer the Reformation and to set doctrine and reforms.
+03:151 | P | 1547/1/16 | - | 16 Jan 1547 | Ivan the Terrible becomes tsar | Ivan IV is crowned the first Tsar of Russia.
+03:163 | T | ~1550 | - | c. 1550 | The Benin Bronzes | The Kingdom of Benin makes cast brass plaques and heads of great skill.
+03:22 | D | 1556/1/23 | - | 23 Jan 1556 | Shaanxi earthquake | Believed to be the deadliest earthquake in history, it kills an estimated 830,000 people in China.
+03:152 | P | 1556 | - | 1556 | Akbar takes the Mughal throne | Akbar expands the Mughal Empire and promotes religious tolerance during his long reign.
+03:23 | E | 1565 | - | 1565 | Manila galleons link Asia and the Americas | Silver flows across the Pacific to buy Chinese goods.
+03:24 | R | 1568 | 1648 | 1568 – 1648 | Dutch Revolt | The Netherlands rebel against Spanish rule and found the Dutch Republic.
+03:25 | S | 1569 | - | 1569 | Mercator projection | The Flemish cartographer's map helps sailors steer by constant compass bearings.
+03:26 | W | 1571/10/7 | - | 7 Oct 1571 | Battle of Lepanto | A Holy League fleet defeats the Ottoman navy.
+03:27 | S | 1572 | - | 1572 | Tycho Brahe's supernova | A new star shows that the heavens are not unchanging.
+03:175 | P | 1572/9/24 | - | 24 Sep 1572 | Túpac Amaru, the last Inca ruler, is executed | Spanish authorities execute Túpac Amaru in Cusco and end the independent Neo-Inca state of Vilcabamba.
+03:176 | C | ~1577 | - | c. 1577 | The Florentine Codex is completed | The friar Bernardino de Sahagún and Nahua scholars complete a 12-book record of Aztec life in Nahuatl and Spanish.
+03:30 | X | ~1582 | - | c. 1582 | Russia begins to conquer Siberia | Yermak's campaign opens the way for Russian expansion to the Pacific.
+03:28 | T | 1582/10/15 | - | 15 Oct 1582 | The Gregorian calendar | Pope Gregory XIII's reformed calendar takes effect; Spain, Portugal, Poland and most Italian states skip ten days after 4 October.
+03:29 | W | 1588 | - | 1588 | The Spanish Armada is defeated | English and Dutch ships and storms defeat Philip II's invasion fleet.

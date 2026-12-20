@@ -1,0 +1,5 @@
+ID | STATUS | LANE | RAW_DATE | DISPLAYED_DATE | TITLE | DESCRIPTION
+G-I04 | CORRECTED AFTER FIRST CHECK | Science & Discovery | ~-3500000000 | c. 3.5 billion years ago | Earliest widely accepted evidence of life | Stromatolites in Western Australia show that microbial life exists at least about 3.5 billion years ago.
+G-I12 | CORRECTED AFTER FIRST CHECK | Disasters & Pandemics | ~-252000000 | c. 252 million years ago | The Great Dying | The Permian-Triassic extinction, linked to Siberian Traps eruptions, kills an estimated 81 to 96 percent of marine species.
+G-I18 | CORRECTED AFTER FIRST CHECK | Science & Discovery | ~-135000000 | c. 135 million years ago | The first flowering plants | The earliest widely accepted fossil pollen of flowering plants dates from about 140 to 130 million years ago, in the Early Cretaceous.
+G-I20 | CORRECTED AFTER FIRST CHECK | Exploration & Geography | ~-50000000 | c. 50 million years ago | India collides with Asia | The Indian plate meets the Eurasian plate about 50 million years ago, though estimates vary, and the collision starts the rise of the Himalayas.

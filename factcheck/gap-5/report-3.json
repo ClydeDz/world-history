@@ -1,0 +1,17 @@
+{
+  "chunk": "chunk-3",
+  "checked": 10,
+  "verified": [
+    {"id": "G-J03", "source": "Natural History Museum, London; Linda Hall Library; Biodiversity Heritage Library"},
+    {"id": "G-J04", "source": "Linda Hall Library; Bromley Council; UCL Science blog"},
+    {"id": "G-J05", "source": "Natural History Museum, London; Scientific American; EBSCO Research Starters"},
+    {"id": "G-J06", "source": "National Geographic; PBS American Experience"},
+    {"id": "G-J07", "source": "Hildebrand et al. 1991, Geology 19: 867-871 (University of Arizona record)"},
+    {"id": "G-J08", "source": "The Numbers; Box Office Mojo; filmsite.org"},
+    {"id": "G-J09", "source": "NASA NSSDC; NASA Goddard Scientific Visualization Studio"},
+    {"id": "G-J10", "source": "Australian Museum; Natural History Museum, London; Smithsonian (Ji and Ji 1996 translation)"},
+    {"id": "G-J11", "source": "NASA JPL CNEOS; National Geographic; Planetary Society"},
+    {"id": "G-J12", "source": "NASA; NASA JPL (2024 orbit study)"}
+  ],
+  "findings": []
+}

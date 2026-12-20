@@ -1,0 +1,35 @@
+04:293 | P | 1916/5/16 | - | 16 May 1916 | The Sykes-Picot Agreement | Britain and France secretly agree to divide the Ottoman Arab lands into zones of influence.
+04:284 | W | 1916/7/1 | - | 1 Jul 1916 | Battle of the Somme | British and French forces attack on the Somme, and the battle costs more than a million casualties.
+04:126 | R | 1917/3/8 | 1917/11/7 | 8 Mar 1917 – 7 Nov 1917 | Russian Revolution | The tsar falls in March (February in the old calendar) and the Bolsheviks take power in the October Revolution.
+04:294 | P | 1917/11/2 | - | 2 Nov 1917 | The Balfour Declaration | Britain says that it supports a Jewish national home in Palestine.
+04:301 | R | 1918/2/6 | - | 6 Feb 1918 | Votes for some British women | The Representation of the People Act gives the vote to women over 30 who meet property rules, and to almost all men over 21.
+04:127 | W | 1918 | 1922 | 1918 – 1922 | Russian Civil War | The Red Army defeats the White forces and their foreign backers.
+04:128 | D | 1918 | 1920 | 1918 – 1920 | The Spanish flu | The influenza pandemic kills an estimated 20 to 50 million people or more.
+04:231 | S | 1918 | - | 1918 | Noether's theorem | Emmy Noether proves that every continuous symmetry in physics gives a conserved quantity, such as energy.
+04:129 | W | 1918/11/11 | - | 11 Nov 1918 | The Armistice | Fighting ends on the Western Front.
+04:401 | E | 1919/2/5 | - | 5 Feb 1919 | United Artists is founded | Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W. Griffith found United Artists so that film artists control their own work.
+04:201 | R | 1919/4/13 | - | 13 Apr 1919 | Amritsar Massacre | British-led troops fire on a crowd at Jallianwala Bagh, killing hundreds and strengthening the Indian independence movement.
+04:202 | R | 1919/5/4 | - | 4 May 1919 | May Fourth Movement | Student protests in Beijing against the Versailles terms spark a Chinese nationalist and cultural movement.
+04:232 | S | 1919/5/29 | - | 29 May 1919 | Eddington confirms general relativity | Starlight bends around the Sun during a solar eclipse, as Einstein predicted, which makes him world famous.
+04:130 | P | 1919/6/28 | - | 28 Jun 1919 | Treaty of Versailles | The treaty ends World War I with Germany and sets harsh terms.
+04:131 | C | 1919 | - | 1919 | The Bauhaus is founded | The German design school shapes modern architecture and design.
+04:132 | R | 1919 | 1921 | 1919 – 1921 | Irish War of Independence | Irish forces fight the British; the Irish Free State follows.
+04:396 | E | 1919 | - | 1919 | The International Labour Organization | The Treaty of Versailles creates the ILO to set international standards for working conditions and labour rights.
+04:133 | P | 1920/1/10 | - | 10 Jan 1920 | League of Nations | The first worldwide intergovernmental organisation for peace.
+04:142 | C | ~1920 | ~1930 | c. 1920 – c. 1930 | Harlem Renaissance and the Jazz Age | African American art, literature and music flourish.
+04:134 | R | 1920/8/18 | - | 18 Aug 1920 | 19th Amendment | US women win the right to vote.
+04:270 | T | 1920/11/2 | - | 2 Nov 1920 | KDKA begins radio broadcasting | Station KDKA in Pittsburgh broadcasts the US presidential election results, an early landmark of mass radio.
+04:319 | D | 1920/12/16 | - | 16 Dec 1920 | The Haiyuan earthquake | A magnitude 8 earthquake in northern China kills about 200,000 people.
+04:135 | S | 1921 | - | 1921 | Insulin is discovered | Banting, Best and colleagues in Toronto find a treatment for diabetes.
+04:320 | D | 1921 | 1922 | 1921 – 1922 | The Russian famine | Drought, civil war and grain requisitioning cause a famine in the Volga region that kills an estimated five million people.
+04:402 | C | 1921 | - | 1921 | Chaplin's The Kid | Chaplin writes, directs and stars in The Kid, his first feature-length film, with the child actor Jackie Coogan.
+04:138 | C | 1922/2/2 | - | 2 Feb 1922 | Joyce's Ulysses | The modernist novel is published in Paris.
+04:136 | P | 1922/10/28 | - | 28 Oct 1922 | Mussolini's March on Rome | The Fascist leader becomes Italy's prime minister.
+04:295 | P | 1922/11/1 | - | 1 Nov 1922 | The Ottoman sultanate is abolished | Turkey's new parliament abolishes the sultanate, which ends more than 600 years of Ottoman rule.
+04:137 | P | 1922/12/30 | - | 30 Dec 1922 | The Soviet Union is founded | Russia and three other republics form the USSR.
+04:140 | E | 1923 | - | 1923 | German hyperinflation | The mark collapses and savings are wiped out.
+04:141 | D | 1923/9/1 | - | 1 Sep 1923 | Great Kantō earthquake | It destroys Tokyo and Yokohama and kills more than 100,000 people.
+04:139 | P | 1923/10/29 | - | 29 Oct 1923 | Republic of Turkey proclaimed | Atatürk becomes president and begins sweeping reforms.
+04:375 | R | 1924/6/2 | - | 2 Jun 1924 | US Indian Citizenship Act | The act grants US citizenship to all Native Americans born in the country, though some states bar them from voting for decades.
+04:233 | S | 1924 | - | 1924 | Hubble finds galaxies beyond the Milky Way | Edwin Hubble shows that the Andromeda "nebula" lies far outside our own galaxy.
+04:329 | S | 1924 | - | 1924 | The Taung Child is found | Quarry workers find the Taung Child skull, which Raymond Dart describes in 1925 as an early human relative from Africa.

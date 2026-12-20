@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-26",
+  "checked": 35,
+  "verified": [
+    {"id": "04:338", "source": "Bayer history pages; Sneader, BMJ 2000 (PMC1119266)"},
+    {"id": "04:90", "source": "Fermilab timeline; APS News; Science History Institute"},
+    {"id": "04:91", "source": "Jewish Virtual Library; Swiss National Museum blog"},
+    {"id": "04:281", "source": "US State Department Office of the Historian; treaty text (govinfo.gov)"},
+    {"id": "04:265", "source": "PBS Tesla Master of Lightning; Nikola Tesla Museum"},
+    {"id": "04:92", "source": "Nobel Prize site; APS News"},
+    {"id": "04:93", "source": "Harvard CHSI exhibition; historyofinformation.com"},
+    {"id": "04:94", "source": "National Army Museum; World History Encyclopedia"},
+    {"id": "04:95", "source": "MIT Visualizing Cultures"},
+    {"id": "04:225", "source": "NHGRI genome.gov; Nature Scitable; PMC5068835"},
+    {"id": "04:266", "source": "EBSCO Research Starters; Guinness World Records; Swiss National Museum blog"},
+    {"id": "04:317", "source": "NOAA; National Park Service"},
+    {"id": "04:96", "source": "MacTutor (St Andrews); Royal Society of Chemistry"},
+    {"id": "04:292", "source": "National Archives of Australia; Parliamentary Education Office"},
+    {"id": "04:226", "source": "Nobel Prize site; PMC6077641"},
+    {"id": "04:267", "source": "PBS Tesla; Smithsonian Magazine"},
+    {"id": "04:308", "source": "Nobel Prize site"},
+    {"id": "04:97", "source": "IEEE ETHW Milestones; The Canadian Encyclopedia"},
+    {"id": "04:98", "source": "EBSCO Research Starters; AMNH; Springer chapter (range 26,000 to 36,000)"},
+    {"id": "04:227", "source": "Nobel Prize site biography"},
+    {"id": "04:339", "source": "Carrier Corporation history"},
+    {"id": "04:408", "source": "History Today; EBSCO Research Starters; Encyclopaedia Universalis"},
+    {"id": "04:101", "source": "US State Department Office of the Historian; Encyclopedia.com"},
+    {"id": "04:199", "source": "Cambridge World History of Genocide; CUNY KHC"},
+    {"id": "04:268", "source": "EBSCO Research Starters; Encyclopaedia Universalis"},
+    {"id": "04:100", "source": "Physics World; University of Pittsburgh (J. D. Norton)"},
+    {"id": "04:102", "source": "Encyclopaedia Britannica"},
+    {"id": "04:383", "source": "Iliffe, Journal of African History (Cambridge); Encyclopedia.com; Deutsches Historisches Museum"},
+    {"id": "04:303", "source": "EBSCO Research Starters; Christian History Institute; Christian Century"},
+    {"id": "04:103", "source": "USGS"},
+    {"id": "04:393", "source": "Parliament of Finland (eduskunta.fi); EBSCO Research Starters"},
+    {"id": "04:104", "source": "Museum of Modern Art (MoMA)"},
+    {"id": "04:269", "source": "American Chemical Society landmark; Guinness World Records; Science History Institute"},
+    {"id": "04:318", "source": "NASA Earth Observatory; EBSCO Research Starters; Space.com"}
+  ],
+  "findings": [
+    {"id": "04:99", "severity": "imprecise", "field": "desc", "current": "The first controlled, powered, heavier-than-air flight, at Kitty Hawk.", "suggested": "The first controlled, powered, heavier-than-air flight, at Kill Devil Hills near Kitty Hawk, North Carolina.", "confidence": "low", "reason": "NASA and the Smithsonian confirm the date and the first claim, but NASA places the flight at Kill Devil Hills near Kitty Hawk, not in Kitty Hawk itself."}
+  ]
+}

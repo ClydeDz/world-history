@@ -1,0 +1,35 @@
+05:521 | T | 2022/9/26 | - | 26 Sep 2022 | DART changes an asteroid's orbit | NASA's DART spacecraft hits the asteroid Dimorphos and shortens its orbit by about 33 minutes, the first test of planetary defence.
+05:170 | X | 2022/11/15 | - | 15 Nov 2022 | World population reaches 8 billion | UN estimates mark the milestone.
+05:171 | T | 2022/11/30 | - | 30 Nov 2022 | ChatGPT is released | Generative AI reaches a mass audience.
+05:169 | S | 2022/12/5 | - | 5 Dec 2022 | Fusion ignition at the NIF | A US lab produces more fusion energy than the laser energy that triggers it.
+05:495 | C | 2022/12/18 | - | 18 Dec 2022 | Argentina and Messi win the World Cup | Argentina beats France on penalties after a 3-3 draw in Lusail, Qatar, and Lionel Messi wins his first World Cup.
+05:172 | D | 2023/2/6 | - | 6 Feb 2023 | Turkey-Syria earthquakes | Two quakes kill about 59,000 people.
+05:227 | T | 2023/3/14 | - | 14 Mar 2023 | GPT-4 is released | OpenAI releases GPT-4, a large AI model that accepts both text and images.
+05:505 | C | 2023/3/17 | - | 17 Mar 2023 | Taylor Swift's Eras Tour | Taylor Swift starts the tour, and by December 2023 it becomes the first concert tour to earn more than one billion US dollars.
+05:233 | W | 2023/4/15 | - | 15 Apr 2023 | War in Sudan | Fighting between the army and the Rapid Support Forces starts in Khartoum and creates a major humanitarian crisis.
+05:511 | C | 2023/7/21 | - | 21 Jul 2023 | Barbie and Oppenheimer open together | The two films open on the same day, and the Barbenheimer trend helps them earn about 235 million US dollars in their first US weekend.
+05:173 | X | 2023/8/23 | - | 23 Aug 2023 | Chandrayaan-3 lands near the Moon's south pole | India becomes the fourth country to soft-land on the Moon.
+05:272 | D | 2023/9/11 | - | 11 Sep 2023 | The Derna dam floods | Storm Daniel breaks two dams, and floods in Derna, Libya, kill thousands of people.
+05:174 | W | 2023/10/7 | - | 7 Oct 2023 | Attack on Israel and the Gaza war | A Hamas-led attack on Israel starts a major war in Gaza.
+05:308 | D | 2024/1/1 | - | 1 Jan 2024 | The Noto Peninsula earthquake | A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 600 people, including later disaster-related deaths.
+05:310 | T | 2024/1/29 | - | 29 Jan 2024 | First Neuralink brain implant in a human | Neuralink announces that its first human patient has received its wireless brain-computer interface implant.
+05:311 | X | 2024/2/22 | - | 22 Feb 2024 | Odysseus lands on the Moon | Intuitive Machines' Odysseus becomes the first commercial spacecraft to soft-land on the Moon, near the lunar south pole.
+05:312 | S | 2024/3/16 | - | 16 Mar 2024 | Pig kidney transplanted into a living patient | Surgeons at Massachusetts General Hospital transplant a genetically edited pig kidney into a living person for the first time.
+05:313 | W | 2024/3/22 | - | 22 Mar 2024 | Crocus City Hall attack | Gunmen attack a concert hall near Moscow and kill at least 143 people, and the Islamic State group claims the attack.
+05:314 | T | 2024/5/13 | - | 13 May 2024 | GPT-4o is released | OpenAI releases GPT-4o, a model that works with text, audio and images in real time.
+05:315 | P | 2024/5/19 | - | 19 May 2024 | Iran's President Raisi dies in a crash | Iranian President Ebrahim Raisi and Foreign Minister Hossein Amir-Abdollahian die in a helicopter crash in northwestern Iran.
+05:316 | X | 2024/6/1 | 2024/6/25 | 1 Jun 2024 – 25 Jun 2024 | Chang'e-6 returns far-side Moon samples | China's Chang'e-6 lands on the Moon's far side and returns the first samples from that side to Earth.
+05:317 | P | 2024/6/2 | - | 2 Jun 2024 | Claudia Sheinbaum wins in Mexico | Claudia Sheinbaum wins the Mexican presidential election and becomes the first woman elected president of Mexico.
+05:318 | P | 2024/6/4 | - | 4 Jun 2024 | Modi wins a third term in India | The NDA alliance led by Narendra Modi wins India's general election, but the BJP loses its single-party majority.
+05:319 | F | 2024/6/14 | 2024/6/19 | 14 Jun 2024 – 19 Jun 2024 | Heat deaths during the Hajj | Saudi authorities report that 1,301 people die during the Hajj pilgrimage as temperatures reach about 52°C.
+05:320 | E | 2024/6/18 | - | 18 Jun 2024 | Nvidia becomes the most valuable company | Demand for AI chips makes Nvidia the world's most valuable listed company, with a value of about 3.3 trillion dollars.
+05:321 | R | 2024/6/25 | - | 25 Jun 2024 | Protesters storm Kenya's parliament | Youth-led protesters against a finance bill storm Kenya's parliament, and President Ruto withdraws the bill the next day.
+05:309 | S | 2024 | - | 2024 | 2024 is the hottest year on record | Copernicus finds 2024 is the warmest year on record and the first calendar year more than 1.5°C above pre-industrial levels.
+05:322 | P | 2024/7/4 | - | 4 Jul 2024 | Labour wins the UK general election | The Labour Party under Keir Starmer wins the UK general election and ends 14 years of Conservative government.
+05:323 | C | 2024/7/14 | - | 14 Jul 2024 | Spain wins Euro 2024 | Spain beats England 2-1 in Berlin and wins a record fourth European Championship.
+05:324 | T | 2024/7/19 | - | 19 Jul 2024 | The CrowdStrike global IT outage | A faulty CrowdStrike software update crashes about 8.5 million Windows computers and disrupts airlines, banks and hospitals worldwide.
+05:325 | S | 2024/7/24 | - | 24 Jul 2024 | Lenacapavir HIV prevention trial results | Full PURPOSE 1 results show zero HIV infections among young women given twice-yearly lenacapavir injections in South Africa and Uganda.
+05:326 | C | 2024/7/26 | 2024/8/11 | 26 Jul 2024 – 11 Aug 2024 | Paris Summer Olympics | Paris hosts the Summer Olympic Games, and the United States and China each win 40 gold medals.
+05:327 | R | 2024/8/5 | - | 5 Aug 2024 | Sheikh Hasina leaves Bangladesh | Prime Minister Sheikh Hasina resigns and flees to India after weeks of student-led protests in which the UN estimates up to 1,400 people die.
+05:328 | W | 2024/8/6 | - | 6 Aug 2024 | Ukrainian forces enter Russia's Kursk region | Ukrainian troops start a cross-border ground offensive into Russia's Kursk region, the largest attack on Russian territory since World War II.
+05:329 | D | 2024/8/14 | - | 14 Aug 2024 | Mpox global health emergency | The WHO declares a new mpox surge in Central Africa a public health emergency of international concern.

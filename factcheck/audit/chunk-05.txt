@@ -1,0 +1,35 @@
+01:88 | R | -508 | - | 508 BCE | Athenian democracy | Cleisthenes' reforms create one of the first democracies, with an assembly of citizens.
+01:213 | T | ~-500 | - | c. 500 BCE | Iron smelting in sub-Saharan Africa | African smiths, as in the Nok culture, make iron tools that help farming and the spread of Bantu-speaking peoples.
+01:224 | C | ~-500 | - | c. 500 BCE | Nok terracotta sculptures | The Nok culture of Nigeria makes some of the earliest known large figurative sculptures in sub-Saharan Africa.
+01:256 | P | ~-500 | - | c. 500 BCE | Monte Albán is founded | The Zapotec build a hilltop city in the Oaxaca Valley of Mexico that stays a regional capital for over a thousand years.
+01:92 | C | ~-500 | - | c. 500 BCE | Sun Tzu's The Art of War | The Chinese military treatise, traditionally credited to Sun Tzu, is still widely read.
+01:89 | W | -499 | -449 | 499 – 449 BCE | Greco-Persian Wars | Greek city-states resist Persian invasion, including at Marathon, Thermopylae and Salamis.
+01:90 | W | -490 | - | 490 BCE | Battle of Marathon | Athenians defeat the first Persian invasion force.
+01:91 | W | -480 | - | 480 BCE | Thermopylae and Salamis | A Greek force holds Thermopylae against Persia; the Greek fleet wins at Salamis.
+01:94 | W | -475 | -221 | 475 – 221 BCE | Warring States period | Seven Chinese states fight for supremacy until Qin unifies China.
+01:93 | C | -472 | - | 472 BCE | Aeschylus's The Persians | The oldest surviving Greek play, performed in 472 BCE.
+01:96 | C | -447 | -432 | 447 – 432 BCE | The Parthenon is built | The temple to Athena on the Acropolis, a masterpiece of classical architecture.
+01:259 | C | ~-435 | - | c. 435 BCE | Phidias completes Statue of Zeus at Olympia | Phidias completes a gold and ivory statue of Zeus for the temple at Olympia; it is lost in late antiquity, possibly in a Constantinople fire.
+01:97 | W | -431 | -404 | 431 – 404 BCE | Peloponnesian War | Athens and Sparta fight for supremacy in Greece; Sparta wins.
+01:185 | S | ~-430 | - | c. 430 BCE | Democritus proposes atoms | The Greek philosopher Democritus argues that all matter consists of tiny, indivisible particles moving in empty space.
+01:98 | D | -430 | -426 | 430 – 426 BCE | Plague of Athens | An epidemic kills a large share of Athens' people during the Peloponnesian War.
+01:99 | C | ~-430 | - | c. 430 BCE | Herodotus writes the Histories | Often called the first major work of history in the Western tradition.
+01:100 | S | ~-400 | - | c. 400 BCE | Hippocrates and rational medicine | Greek physicians treat illness as a natural process, not a divine punishment.
+01:101 | F | -399 | - | 399 BCE | Death of Socrates | Athens sentences the philosopher to death; Plato's writings preserve his method of questioning.
+01:102 | F | ~-387 | - | c. 387 BCE | Plato founds the Academy | A philosophical school in Athens that lasts for centuries.
+01:103 | F | -384 | -322 | 384 – 322 BCE | Aristotle | Tutor of Alexander; his works on logic, biology, ethics and politics dominate thought for centuries.
+01:253 | P | ~-377 | 1017 | c. 377 BCE – 1017 | Anuradhapura Kingdom in Sri Lanka | Anuradhapura, founded by tradition in the 4th century BCE, serves as the main Sri Lankan capital until Chola invasions end its rule around 1017.
+01:260 | T | ~-353 | ~1522 | c. 353 BCE – c. 1522 | Mausoleum at Halicarnassus | The tomb of Mausolus, built about 350 BCE, falls into ruin; the Knights of St John reuse its stones, mainly from 1494 to 1522.
+01:203 | F | ~-350 | - | c. 350 BCE | The Daodejing | A short text, traditionally credited to Laozi, founds Daoism and teaches life in harmony with the Dao.
+01:186 | S | ~-340 | - | c. 340 BCE | Aristotle founds biology and logic | Aristotle describes many animal species and sets out formal logic, which scholars use for nearly two thousand years.
+01:105 | P | -336 | -323 | 336 – 323 BCE | Alexander the Great | The Macedonian king conquers the Persian Empire and reaches India, spreading Greek culture.
+01:106 | W | -331 | - | 331 BCE | Battle of Gaugamela | Alexander defeats Darius III, deciding the fall of the Persian Empire.
+01:255 | W | -329 | -327 | 329 – 327 BCE | Alexander in Bactria and Sogdiana | Alexander the Great fights a long campaign against local resistance in Central Asia and marries Roxana, a noblewoman from Sogdiana or Bactria.
+01:104 | X | ~-325 | - | c. 325 BCE | Pytheas sails to Britain and beyond | The Greek explorer from Massalia describes Britain and a northern land he calls Thule.
+01:107 | P | -323 | -30 | 323 – 30 BCE | Hellenistic period | Alexander's successors rule Egypt, Syria and Asia Minor; Greek culture mixes with local traditions.
+01:109 | P | ~-322 | -185 | c. 322 – 185 BCE | Mauryan Empire | Chandragupta Maurya unites northern India; under Ashoka, from about 268 BCE, the empire covers most of the subcontinent.
+01:108 | T | -312 | - | 312 BCE | Rome builds its first aqueduct and the Appian Way | Roman roads and aqueducts begin to link and supply the growing city.
+01:110 | S | ~-300 | - | c. 300 BCE | Euclid's Elements | Geometry set out from axioms and proofs; it remains a textbook for some 2,000 years.
+01:178 | P | ~-300 | ~350 | c. 300 BCE – c. 350 CE | Kingdom of Kush at Meroe | The Nubian kingdom of Kush rules from Meroe, builds pyramids, smelts iron and develops the Meroitic script.
+01:207 | S | ~-300 | - | c. 300 BCE | Sushruta Samhita describes surgery | An Indian medical text, with a core from the last centuries BCE, describes hundreds of surgical procedures and instruments, including early plastic surgery of the nose.
+01:223 | C | ~-300 | - | c. 300 BCE | Valmiki's Ramayana | This Sanskrit epic, traditionally credited to Valmiki, shapes the art, drama and religion of South and Southeast Asia.

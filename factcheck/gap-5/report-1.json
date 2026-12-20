@@ -1,0 +1,36 @@
+{
+  "chunk": "chunk-1",
+  "checked": 12,
+  "verified": [
+    {"id": "G-I01", "source": "NASA Science; NASA StarChild (WMAP 13.77 Gyr, Planck 13.8 Gyr)"},
+    {"id": "G-I02", "source": "USGS, Age of the Earth (4.54 billion years, uncertainty under 1 percent)"},
+    {"id": "G-I03", "source": "University of Chicago explainer; Space.com (giant impact is the favoured hypothesis, about 4.5 billion years ago)"},
+    {"id": "G-I05", "source": "Lyons et al. 2014, Nature; University of Waterloo (GOE about 2.4 billion years ago, cyanobacterial oxygen)"},
+    {"id": "G-I06", "source": "Flinders University VAMP; Annual Reviews of Earth and Planetary Sciences (Avalon assemblage from about 575 Ma, first large complex organisms)"},
+    {"id": "G-I07", "source": "ICS chart via Cambrian references (base of Cambrian 538.8 +/- 0.2 Ma); Discover Wildlife"},
+    {"id": "G-I08", "source": "Rubinstein et al. 2010, New Phytologist (liverwort-like cryptospores from Argentina, 473 to 471 Ma)"},
+    {"id": "G-I09", "source": "Sam Noble Museum, University of Oklahoma; University of Copenhagen 2016 (about 85 percent of marine species, Hirnantian glaciation)"},
+    {"id": "G-I10", "source": "Harvard Gazette 2006; UC Berkeley Understanding Evolution; Daeschler et al. 2006, Nature (about 375 Ma)"},
+    {"id": "G-I11", "source": "McGhee review via PMC; Discover (Kellwasser main pulse about 372 Ma, about 50 percent of genera)"}
+  ],
+  "findings": [
+    {
+      "id": "G-I04",
+      "severity": "imprecise",
+      "field": "title",
+      "current": "Earliest evidence of life on Earth",
+      "suggested": "Earliest widely accepted evidence of life on Earth",
+      "confidence": "high",
+      "reason": "Older claims exist, for example 3.7-billion-year-old Isua stromatolites in Greenland, but they are contested. Nature and Science News call the Pilbara stromatolites the oldest widely accepted evidence."
+    },
+    {
+      "id": "G-I12",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "The Permian-Triassic extinction, linked to Siberian Traps eruptions, kills an estimated 80 to 90 percent of marine species.",
+      "suggested": "The Permian-Triassic extinction, linked to Siberian Traps eruptions, kills an estimated 81 to 96 percent of marine species.",
+      "confidence": "medium",
+      "reason": "A 2022 Nature Reviews Earth and Environment review gives 81 to 94 percent, and NASA gives up to 96 percent. The range in the line stops below these published upper estimates."
+    }
+  ]
+}

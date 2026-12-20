@@ -1,0 +1,35 @@
+01:262 | T | ~-300 | ~1323 | c. 300 BCE – c. 1323 | Lighthouse of Alexandria | Begun under Ptolemy I and completed under Ptolemy II about 280 BCE, the lighthouse on Pharos stands until 14th-century earthquakes ruin it.
+01:261 | T | ~-292 | ~-226 | c. 292 – c. 226 BCE | Colossus of Rhodes | Chares of Lindos builds a bronze statue of Helios at Rhodes about 292 to 280 BCE; an earthquake topples it about 226 BCE.
+01:112 | S | ~-287 | -212 | c. 287 – 212 BCE | Archimedes | The Greek mathematician and inventor of Syracuse works on levers, buoyancy and early calculus ideas.
+01:111 | C | ~-285 | - | c. 285 BCE | Library of Alexandria | The Ptolemies found a great library and research centre in Egypt.
+01:187 | S | ~-280 | - | c. 280 BCE | Anatomy in Alexandria | Herophilus and Erasistratus study the human body by dissection and describe the brain, nerves and blood vessels.
+01:113 | S | ~-270 | - | c. 270 BCE | Aristarchus proposes a Sun-centred model | The Greek astronomer argues that Earth orbits the Sun, anticipating Copernicus by 1,800 years.
+01:196 | T | ~-270 | - | c. 270 BCE | Ctesibius and the water clock | Ctesibius of Alexandria is credited with an improved water clock and with the force pump.
+01:116 | W | -264 | -146 | 264 – 146 BCE | Punic Wars | Rome and Carthage fight three wars; Rome becomes the dominant Mediterranean power.
+01:115 | F | ~-261 | - | c. 261 BCE | Ashoka embraces Buddhism | After the bloody Kalinga war, Ashoka promotes non-violence and sends Buddhist missions abroad.
+01:214 | T | ~-256 | - | c. 256 BCE | The Dujiangyan irrigation system | Li Bing's river-control works, built without a dam, still irrigate the Sichuan plain today.
+01:114 | P | ~-247 | 224 | c. 247 BCE – 224 CE | Parthian Empire | An Iranian empire that rivals Rome and controls the Silk Road trade.
+01:254 | F | ~-247 | - | c. 247 BCE | Buddhism reaches Sri Lanka | By tradition, the monk Mahinda, son of Ashoka, converts King Devanampiya Tissa, and Theravada Buddhism becomes the main religion of the island.
+01:119 | S | ~-240 | - | c. 240 BCE | Eratosthenes measures the Earth | He calculates Earth's circumference from the Sun's angle at two Egyptian cities.
+01:188 | S | -240 | - | 240 BCE | Halley's Comet is recorded | Chinese chroniclers record a comet in 240 BCE, the earliest firmly dated sighting of the one later named for Edmond Halley.
+01:120 | P | -221 | -206 | 221 – 206 BCE | Qin dynasty unifies China | Qin Shi Huang standardises writing, weights and currency, and rules as China's first emperor.
+01:117 | W | -218 | - | 218 BCE | Hannibal crosses the Alps | The Carthaginian general invades Italy with war elephants.
+01:118 | W | -216 | - | 216 BCE | Battle of Cannae | Hannibal destroys a much larger Roman army by double envelopment.
+01:121 | T | ~-214 | - | c. 214 BCE | Qin links walls into a Great Wall | Qin links earlier walls into a northern defence; the brick wall seen today is mostly Ming.
+01:122 | C | -210 | - | 210 BCE | Terracotta Army | Thousands of life-size clay soldiers guard the tomb of Qin Shi Huang, who died in 210 BCE.
+01:123 | P | -202 | 220 | 202 BCE – 220 CE | Han dynasty | Han China expands west, opens the Silk Road and builds a civil service.
+01:217 | W | -202 | - | 202 BCE | Battle of Zama | Scipio defeats Hannibal in North Africa, and Rome becomes the leading power of the western Mediterranean.
+01:127 | T | ~-200 | - | c. 200 BCE | Roman concrete | Builders mix lime with volcanic ash to make strong, water-resistant concrete.
+01:204 | F | ~-200 | - | c. 200 BCE | The Bhagavad Gita | This dialogue between the prince Arjuna and the god Krishna becomes a central text of Hinduism.
+01:225 | C | ~-200 | - | c. 200 BCE | The Nazca lines | People in Peru draw huge figures and lines on the desert floor.
+01:124 | C | -196 | - | 196 BCE | The Rosetta Stone is inscribed | A decree in hieroglyphic, Demotic and Greek; it later lets scholars decipher Egyptian writing.
+01:126 | T | ~-150 | - | c. 150 BCE | Antikythera mechanism | A Greek geared device that predicts eclipses and planetary positions.
+01:125 | W | -146 | - | 146 BCE | Destruction of Carthage | Rome razes Carthage and sacks Corinth in the same year.
+01:263 | C | ~-140 | - | c. 140 BCE | Antipater of Sidon lists Seven Wonders | The Greek poet Antipater of Sidon names the Seven Wonders in an epigram, one of the earliest surviving lists of them.
+01:220 | X | -138 | - | 138 BCE | Zhang Qian's mission to the West | A Han envoy travels to Central Asia and opens Chinese contact with the lands to the west.
+01:128 | S | ~-130 | - | c. 130 BCE | Hipparchus catalogues the stars | The Greek astronomer compiles a star catalogue and discovers the precession of the equinoxes.
+01:129 | E | ~-130 | - | c. 130 BCE | The Silk Road opens | Envoy Zhang Qian's missions west lead to regular trade across Asia.
+01:153 | P | ~-100 | ~550 | c. 100 BCE – c. 550 CE | Teotihuacan | Mesoamerica's greatest city of its age, with the Pyramids of the Sun and Moon.
+01:182 | C | ~-100 | ~500 | c. 100 BCE – c. 500 CE | Hopewell culture | Peoples of eastern North America build large earthworks and trade copper, shell and obsidian across the continent.
+01:198 | T | ~-100 | - | c. 100 BCE | Watermills | Watermills for grinding grain spread across the Mediterranean world and later power many other crafts.
+01:130 | C | ~-94 | - | c. 94 BCE | Sima Qian completes the Shiji | The Records of the Grand Historian, China's first great general history.

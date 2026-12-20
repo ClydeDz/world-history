@@ -1,0 +1,27 @@
+02:171 | P | 668 | - | 668 CE | Silla unifies Korea | Silla, allied with Tang China, defeats Baekje and Goguryeo, then expels Tang forces by 676 and rules most of the peninsula.
+02:20 | F | 680/10/10 | - | 10 Oct 680 CE | Battle of Karbala | Husayn ibn Ali is killed, deepening the split between Sunni and Shia Muslims.
+02:172 | C | 683 | - | 683 CE | Tomb of Pakal at Palenque | The Maya king K'inich Janaab Pakal dies and is buried in the Temple of the Inscriptions with a carved sarcophagus and jade mask.
+02:121 | P | 690 | 705 | 690 – 705 CE | Wu Zetian rules China | Wu Zetian proclaims her own Zhou dynasty and becomes the only woman to rule China as emperor in her own name.
+02:151 | C | 691 | - | 691 CE | The Dome of the Rock | Caliph Abd al-Malik completes this domed shrine in Jerusalem, one of the oldest surviving Islamic monuments.
+02:13 | P | 618 | 907 | 618 – 907 CE | Tang dynasty | A golden age of Chinese poetry, trade and cosmopolitan culture centred on Chang'an.
+02:175 | R | 869 | 883 | 869 – 883 CE | Zanj Rebellion | Enslaved East African workers and others revolt in southern Iraq against the Abbasid Caliphate, and the war kills many thousands.
+02:176 | D | 869 | - | 869 CE | Jōgan earthquake and tsunami | A large earthquake off northeast Japan causes a tsunami that floods the Sendai plain far inland.
+02:40 | P | 882 | 1240 | 882 CE – 1240 | Kievan Rus' | A federation of East Slavic principalities led from Kyiv; the Mongols end it in 1240.
+02:39 | X | 874 | - | 874 CE | Norse settle Iceland | The first permanent settlers arrive; the Althing, a national assembly, follows in 930.
+02:130 | S | ~900 | - | c. 900 CE | Al-Razi's medicine | The Persian physician al-Razi describes smallpox and measles as separate diseases and writes a huge medical encyclopedia.
+02:166 | F | 1095 | - | 1095 | Al-Ghazali's Incoherence of the Philosophers | Al-Ghazali attacks the Aristotelian philosophers of Islam, and his later work brings Sufism into mainstream Sunni thought.
+02:55 | W | 1066/10/14 | - | 14 Oct 1066 | Battle of Hastings | William of Normandy defeats King Harold II; the Norman Conquest of England follows.
+02:56 | W | 1071 | - | 1071 | Battle of Manzikert | Seljuks defeat the Byzantines and open Anatolia to Turkish settlement.
+02:60 | W | 1096 | 1099 | 1096 – 1099 | First Crusade | Western Christian armies capture Jerusalem in July 1099.
+02:43 | P | 960 | 1279 | 960 CE – 1279 | Song dynasty | China sees great advances in printing, paper money, navigation and urban life.
+02:132 | S | ~1242 | - | c. 1242 | Ibn al-Nafis describes lung circulation | The physician Ibn al-Nafis writes that blood passes from the heart through the lungs, centuries before William Harvey.
+02:163 | C | ~1250 | - | c. 1250 | The moai of Rapa Nui | The islanders carve and move hundreds of large stone statues.
+02:195 | P | 1250 | - | 1250 | The Mamluk Sultanate in Egypt | Mamluk soldiers take power in Egypt and found a sultanate that rules Egypt and Syria until the Ottoman conquest.
+02:70 | D | 1257 | - | 1257 | Samalas eruption | A massive eruption of Mount Samalas on Lombok, Indonesia, cools the global climate.
+02:74 | W | 1258/2/10 | - | 10 Feb 1258 | Mongols sack Baghdad | Hulagu Khan destroys the Abbasid capital and ends the caliphate there.
+02:133 | S | ~1260 | - | c. 1260 | The Maragha observatory | Nasir al-Din al-Tusi builds a large observatory in Maragha, where astronomers refine models of planetary motion.
+02:153 | C | ~1260 | - | c. 1260 | Rumi's poetry | Rumi writes the Masnavi and thousands of lyric poems that make him one of the world's best-loved poets.
+02:125 | W | 1260/9/3 | - | 3 Sep 1260 | Battle of Ain Jalut | The Mamluks of Egypt defeat a Mongol army in Palestine and stop the Mongol advance into Egypt.
+02:75 | F | 1265 | 1274 | 1265 – 1274 | Aquinas's Summa Theologica | Thomas Aquinas blends Aristotle and Christian doctrine; the work stays unfinished at his death in 1274.
+02:134 | S | 1267 | - | 1267 | Roger Bacon champions experiment | The English friar Roger Bacon sends the Pope his Opus Majus, which urges experiment and mathematics as the basis of knowledge.
+02:196 | P | 1270 | - | 1270 | Solomonic dynasty takes the Ethiopian throne | Yekuno Amlak overthrows the Zagwe dynasty and founds the Solomonic line, which rules Ethiopia until 1974.

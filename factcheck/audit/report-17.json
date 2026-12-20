@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-17",
+  "checked": 35,
+  "verified": [
+    {"id": "03:116", "source": "National Diet Library (Japan-Netherlands exchange); University of Pittsburgh Japan essays"},
+    {"id": "03:138", "source": "MacTutor History of Mathematics (St Andrews); Lemelson-MIT"},
+    {"id": "03:157", "source": "Rijksmuseum collection record SK-C-5"},
+    {"id": "03:53", "source": "EBSCO Research Starters; National Army Museum; History.com"},
+    {"id": "03:123", "source": "APS News; Physics Today (AIP)"},
+    {"id": "03:55", "source": "Britannica (Qing dynasty, via copy); Claremont Pressbooks"},
+    {"id": "03:57", "source": "Lumen Learning world history (SUNY)"},
+    {"id": "03:54", "source": "Royal Museums Greenwich; UK National Archives blog"},
+    {"id": "03:170", "source": "Stanford Encyclopedia of Philosophy (Hobbes's Moral and Political Philosophy)"},
+    {"id": "03:117", "source": "South African History Online"},
+    {"id": "03:124", "source": "APS News; EBSCO Research Starters; University of York history of statistics"},
+    {"id": "03:139", "source": "Physics Today (AIP); DESY vacuum history page"},
+    {"id": "03:125", "source": "ESA (Christiaan Huygens, Discoverer of Titan); NASA Science"},
+    {"id": "03:59", "source": "APS News; Science Museum Group; Metropolitan Museum of Art"},
+    {"id": "03:60", "source": "Royal Society (History of the Royal Society)"},
+    {"id": "03:153", "source": "Chateau de Versailles (Versailles and the royal court)"},
+    {"id": "03:127", "source": "UC Museum of Paleontology (Berkeley); British Library"},
+    {"id": "03:61", "source": "Royal Museums Greenwich (about 100,000 deaths, one fifth of the population)"},
+    {"id": "03:128", "source": "The Newton Project (University of Oxford); National Trust (Woolsthorpe Manor)"},
+    {"id": "03:62", "source": "London Fire Brigade Museum; Royal Museums Greenwich"},
+    {"id": "03:177", "source": "The Canadian Encyclopedia (Hudson's Bay Company; Rupert's Land)"},
+    {"id": "03:118", "source": "Incredible India (Government of India); News on AIR"},
+    {"id": "03:178", "source": "World History Encyclopedia (King Philip's War timeline)"},
+    {"id": "03:129", "source": "American Museum of Natural History (Ole Roemer and the Speed of Light)"},
+    {"id": "03:63", "source": "UC Museum of Paleontology (Berkeley); Lane 2015, Phil. Trans. R. Soc. B (PMC)"},
+    {"id": "03:64", "source": "National Park Service; Library of Congress blog; US National Library of Medicine"},
+    {"id": "03:66", "source": "German History in Documents and Images (GHI); EBSCO Research Starters; History Today"},
+    {"id": "03:130", "source": "HistoryofInformation.com; MAA; Museo Galileo Garden of Archimedes"},
+    {"id": "03:72", "source": "Encyclopedia.com; Cambridge University Press sample chapter"},
+    {"id": "03:65", "source": "APS News (July 2000); Stanford Encyclopedia of Philosophy (Isaac Newton)"},
+    {"id": "03:67", "source": "Britannica summary (Glorious Revolution); World History Encyclopedia; History.com"},
+    {"id": "03:68", "source": "Stanford Encyclopedia of Philosophy (Locke's Political Philosophy); National Constitution Center"},
+    {"id": "03:69", "source": "Bank of England (Our History; museum blog)"}
+  ],
+  "findings": [
+    {"id": "03:52", "severity": "imprecise", "field": "desc", "current": "The Dutch navigator's voyage shows the outline of the southern lands.", "suggested": "The Dutch navigator reaches Tasmania and New Zealand, and his voyage puts parts of their coasts on European maps.", "confidence": "low", "reason": "Te Ara confirms Tasman reached Tasmania on 24 November 1642 and sighted New Zealand on 13 December 1642, but he charted only parts of these coasts and did not see mainland Australia on this voyage, so 'shows the outline of the southern lands' overstates the result."},
+    {"id": "03:126", "severity": "imprecise", "field": "desc", "current": "Robert Boyle shows that the pressure of a gas rises as its volume falls, when the temperature stays the same.", "suggested": "Robert Boyle publishes measurements that show the pressure of trapped air rises as its volume falls.", "confidence": "medium", "reason": "The Science History Institute states that Boyle's 1662 appendix gives a table with the inverse pressure-volume relation, but Edme Mariotte (1676) was the first to state that it holds only at constant temperature."}
+  ]
+}

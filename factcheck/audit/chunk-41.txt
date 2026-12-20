@@ -1,0 +1,35 @@
+05:137 | E | 2008/9/15 | - | 15 Sep 2008 | Lehman Brothers collapses | The bank's bankruptcy turns the credit crunch into a full global financial crisis.
+05:481 | T | 2008/10/7 | - | 7 Oct 2008 | Spotify launches | The Swedish music streaming service Spotify launches in Sweden and several other European countries, with paid subscriptions open to all and free accounts by invitation.
+05:238 | P | 2008/11/4 | - | 4 Nov 2008 | Barack Obama is elected | Obama wins the US presidency and becomes the first Black president of the United States.
+05:138 | E | 2009/1/3 | - | 3 Jan 2009 | Bitcoin begins | The first cryptocurrency network starts.
+05:268 | D | 2009/4 | 2010/8 | Apr 2009 – Aug 2010 | The swine flu pandemic | A new H1N1 influenza virus spreads worldwide.
+05:482 | C | 2009/6/25 | - | 25 Jun 2009 | Michael Jackson dies | Michael Jackson dies in Los Angeles aged 50 from acute propofol intoxication, and his doctor is later convicted of involuntary manslaughter.
+05:483 | C | 2009/8/16 | - | 16 Aug 2009 | Usain Bolt runs 100 m in 9.58 seconds | At the World Championships in Berlin, Jamaica's Usain Bolt sets a 100 m world record of 9.58 seconds.
+05:510 | C | 2009/12/18 | - | 18 Dec 2009 | Avatar opens | The 3D science-fiction film by James Cameron opens, and in January 2010 it passes Titanic as the highest-grossing film worldwide.
+05:139 | D | 2010/1/12 | - | 12 Jan 2010 | Haiti earthquake | A quake kills well over 100,000 people.
+05:140 | D | 2010/4/20 | - | 20 Apr 2010 | Deepwater Horizon oil spill | An offshore rig explodes in the Gulf of Mexico and releases an estimated 3 to 5 million barrels of oil.
+05:251 | E | 2010/5 | - | May 2010 | The eurozone debt crisis | Greece receives its first bailout, and debt worries spread to Ireland, Portugal, Spain and Italy.
+05:141 | R | 2010/12/17 | - | 17 Dec 2010 | The Arab Spring begins | A Tunisian street vendor's self-immolation sparks uprisings across the Arab world.
+05:307 | D | 2011/2/22 | - | 22 Feb 2011 | The Christchurch earthquake | The earthquake kills 185 people and destroys much of the city centre.
+05:143 | D | 2011/3/11 | - | 11 Mar 2011 | Tōhoku earthquake, tsunami and Fukushima | Japan suffers its strongest recorded earthquake and a nuclear accident.
+05:142 | W | 2011/3/15 | - | 15 Mar 2011 | The Syrian civil war begins | Protests turn into a long and deadly war.
+05:500 | C | 2011/4/17 | - | 17 Apr 2011 | Game of Thrones premieres | HBO broadcasts the first episode of Game of Thrones, a fantasy drama series based on the novels of George R. R. Martin.
+05:442 | P | 2011/7/9 | - | 9 Jul 2011 | South Sudan becomes independent | After a referendum, South Sudan separates from Sudan and becomes the world's newest internationally recognised state.
+05:484 | C | 2011/11/18 | - | 18 Nov 2011 | Minecraft is fully released | Mojang releases the full version of Minecraft, which later becomes the best-selling video game of all time.
+05:146 | S | 2012 | - | 2012 | CRISPR gene editing | Doudna and Charpentier show how to use CRISPR-Cas9 to edit DNA.
+05:285 | T | 2012 | - | 2012 | AlexNet starts the deep-learning boom | A neural network wins the ImageNet contest by a wide margin and begins the modern era of AI.
+05:145 | S | 2012/7/4 | - | 4 Jul 2012 | The Higgs boson is found | CERN announces a particle linked to the Higgs field, which gives many elementary particles their mass.
+05:258 | X | 2012/8/6 | - | 6 Aug 2012 | Curiosity lands on Mars | NASA's rover starts to explore Gale Crater and finds that the area once could have supported microbes.
+05:144 | X | 2012/8/25 | - | 25 Aug 2012 | Voyager 1 enters interstellar space | The first human-made object to leave the heliosphere.
+05:239 | P | 2012/11/15 | - | 15 Nov 2012 | Xi Jinping takes power in China | Xi Jinping becomes general secretary of the Chinese Communist Party and later ends the limit on presidential terms.
+05:248 | C | 2012/12 | - | Dec 2012 | Gangnam Style | Psy's video becomes the first on YouTube to pass a billion views and brings K-pop to the world.
+05:520 | D | 2013/2/15 | - | 15 Feb 2013 | The Chelyabinsk meteor | An asteroid about 18 metres wide explodes over Chelyabinsk in Russia, and broken glass injures about 1,500 people.
+05:147 | F | 2013/3/13 | - | 13 Mar 2013 | Pope Francis is elected | The first pope from the Americas and the first Jesuit.
+05:269 | D | 2013/11/8 | - | 8 Nov 2013 | Typhoon Haiyan | One of the strongest tropical cyclones ever to hit land devastates the Philippines.
+05:149 | P | 2014/3/18 | - | 18 Mar 2014 | Russia annexes Crimea | Russia absorbs the peninsula from Ukraine, a move not recognised by most countries.
+05:232 | W | 2014/6/29 | - | 29 Jun 2014 | The Islamic State declares a caliphate | After taking Mosul, the group ISIS proclaims a caliphate across parts of Iraq and Syria.
+05:148 | D | 2014 | 2016 | 2014 – 2016 | West African Ebola epidemic | The worst Ebola outbreak kills more than 11,000 people.
+05:300 | X | 2014/9/24 | - | 24 Sep 2014 | India's Mars Orbiter Mission | India reaches Mars orbit on its first attempt.
+05:301 | X | 2014/11/12 | - | 12 Nov 2014 | Rosetta's probe lands on a comet | Philae makes the first soft landing on a comet.
+05:270 | D | 2015/4/25 | - | 25 Apr 2015 | The Nepal earthquake | An earthquake near Kathmandu kills about 9,000 people.
+05:455 | R | 2015/6/26 | - | 26 Jun 2015 | Obergefell v. Hodges | The US Supreme Court rules that the Constitution guarantees same-sex couples the right to marry in all states.

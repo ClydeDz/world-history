@@ -1,0 +1,33 @@
+{
+  "chunk": "chunk-06",
+  "checked": 22,
+  "verified": [
+    {"id": "01:262", "source": "World History Encyclopedia; Wikipedia (pointer) - begun under Ptolemy I c. 300 BCE, finished under Ptolemy II, ruined by earthquakes of 1303 and 1323"},
+    {"id": "01:261", "source": "National Geographic; World History Encyclopedia; EBSCO - Chares of Lindos, c. 292-280 BCE, earthquake c. 226 BCE"},
+    {"id": "01:112", "source": "MacTutor History of Mathematics (St Andrews); Archimedes Palimpsest project"},
+    {"id": "01:111", "source": "World History Encyclopedia; Live Science - Ptolemaic foundation under Ptolemy I or II, c. 285 BCE"},
+    {"id": "01:187", "source": "Bibliotheca Alexandrina SCIplanet; Karger European Neurology 'The Neuroanatomy of Herophilus'"},
+    {"id": "01:113", "source": "MacTutor History of Mathematics; Britannica text (repost)"},
+    {"id": "01:196", "source": "Encyclopedia.com (fl. 270 BCE); EBSCO Research Starters"},
+    {"id": "01:116", "source": "World History Encyclopedia; EBSCO; History.com - 264-146 BCE, three wars"},
+    {"id": "01:115", "source": "World History Encyclopedia; PBS Story of India - Kalinga war c. 261 BCE, Rock Edict XIII"},
+    {"id": "01:214", "source": "UNESCO World Heritage nomination dossier (site 1001) - Li Bing, 256 BCE, no dam, still in use"},
+    {"id": "01:114", "source": "World History Encyclopedia; UNESCO Silk Roads Programme; Livius - 247 BCE to 224 CE"},
+    {"id": "01:254", "source": "EBSCO Research Starters; Encyclopedia.com - Mahavamsa tradition, modified chronology 247 BCE"},
+    {"id": "01:119", "source": "APS News 'This Month in Physics History' (c. 240 BCE); MacTutor"},
+    {"id": "01:188", "source": "Astronomy.com; ESA - Shiji record of 240 BCE, earliest confirmed sighting"},
+    {"id": "01:120", "source": "Lumen Learning Boundless World History; Wikipedia (pointer)"},
+    {"id": "01:117", "source": "History.com; National Geographic - autumn 218 BCE crossing with elephants"},
+    {"id": "01:118", "source": "War on the Rocks; Wikipedia (pointer) - 2 August 216 BCE, double envelopment of a larger Roman army"},
+    {"id": "01:121", "source": "World History Encyclopedia; History.com - Meng Tian links walls c. 214 BCE; surviving wall mostly Ming"},
+    {"id": "01:122", "source": "World History Encyclopedia; National Geographic; UNESCO site 441"},
+    {"id": "01:123", "source": "University of Washington Silk Road Seattle 'The Han Empire'; Lumen Learning"},
+    {"id": "01:217", "source": "World History Encyclopedia; EBSCO; Encyclopaedia Universalis - Zama 202 BCE"},
+    {"id": "01:127", "source": "Smithsonian Magazine; Macquarie University ancient history blog (earliest example 193 BCE, widespread from c. 150 BCE)"}
+  ],
+  "findings": [],
+  "unchecked": {
+    "reason": "The shared web search budget (200 searches per turn, shared by every audit agent) ran out after 21 searches. Direct fetches to Britannica, UNESCO and the British Museum failed (blocked or HTTP 403). These lines were NOT verified and need a later audit run.",
+    "ids": ["01:204", "01:225", "01:124", "01:126", "01:125", "01:263", "01:220", "01:128", "01:129", "01:153", "01:182", "01:198", "01:130"]
+  }
+}

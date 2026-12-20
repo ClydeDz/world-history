@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-22",
+  "checked": 35,
+  "verified": [
+    {"id": "04:387", "source": "MoneyWeek (21 December 1844: The Rochdale Pioneers open for business); Historic England list entry 31 Toad Lane"},
+    {"id": "04:33", "source": "UK Parliament Living Heritage (The Great Famine); History.com; Economic History Association (Cormac O Grada)"},
+    {"id": "04:34", "source": "Royal Museums Greenwich; Parks Canada (Franklin's 1845 expedition)"},
+    {"id": "04:346", "source": "Te Ara Encyclopedia of New Zealand; Te Puni Kokiri (The New Zealand Wars)"},
+    {"id": "04:352", "source": "Liberal History (On this day 25.6.1846); The National Archives (The Corn Laws)"},
+    {"id": "04:195", "source": "US National Archives (Treaty of Guadalupe Hidalgo); National Park Service Palo Alto Battlefield (Peace and After)"},
+    {"id": "04:248", "source": "Smithsonian NMAH (1846 Elias Howe Jr.'s Sewing Machine Patent Model, US Patent 4,750)"},
+    {"id": "04:35", "source": "NASA History (175 years ago astronomers discover Neptune); APS News"},
+    {"id": "04:36", "source": "Massachusetts General Hospital Russell Museum (Ether Dome); NYU Medical Humanities"},
+    {"id": "04:215", "source": "Science History Institute (Ignaz Semmelweis); PMC/NIH articles on Semmelweis"},
+    {"id": "04:379", "source": "Library of Congress blog (Liberia, Africa's oldest independent and democratic republic); Teachers College Columbia library"},
+    {"id": "04:38", "source": "History.com (Marx publishes manifesto, 21 February 1848); historyofinformation.com"},
+    {"id": "04:37", "source": "EBSCO Research Starters (European Revolutions of 1848); LibreTexts Western Civilization"},
+    {"id": "04:40", "source": "National Museum of Australia (Gold rushes); University of Oxford History (How gold rushes helped make the modern world)"},
+    {"id": "04:39", "source": "National Park Service, Women's Rights NHP (The First Women's Rights Convention)"},
+    {"id": "04:42", "source": "JSTOR Daily (Taiping: China's nineteenth-century civil war); History.com"},
+    {"id": "04:41", "source": "Victoria and Albert Museum (The Great Exhibition of 1851); London Museum"},
+    {"id": "04:43", "source": "University of Nottingham Manuscripts and Special Collections (Florence Nightingale: Crimean War)"},
+    {"id": "04:196", "source": "US Office of the Historian, history.state.gov (Opening to Japan); MIT Visualizing Cultures (Black Ships and Samurai)"},
+    {"id": "04:216", "source": "London Museum (John Snow: Cholera and the Broad Street pump); Royal College of Surgeons of England"},
+    {"id": "04:217", "source": "Computer History Museum (Digital logic); University College Cork George Boole 200"},
+    {"id": "04:249", "source": "ASME (Elisha Graves Otis); Guinness World Records (First safety elevator)"},
+    {"id": "04:413", "source": "Linda Hall Library (Hawkins Crystal Palace restorations, 1854); Victorian Web (The Dinosaur Court)"},
+    {"id": "04:44", "source": "History Today (David Livingstone reaches the Victoria Falls); National Museums Scotland"},
+    {"id": "04:323", "source": "Smithsonian Human Origins (Feldhofer 1); Neanderthal Museum (History of the discovery)"},
+    {"id": "04:45", "source": "Lemelson-MIT (Henry Bessemer); ASME (Henry Bessemer)"},
+    {"id": "04:46", "source": "MIT Visualizing Cultures (Opium Wars II); National Army Museum (Second China War)"},
+    {"id": "04:47", "source": "UK Parliament Living Heritage (East India Company and Raj 1785-1858); House Divided, Dickinson College"},
+    {"id": "04:48", "source": "Lumen Learning World History (The British Raj); UK Parliament Living Heritage"},
+    {"id": "04:51", "source": "PBS American Experience (The Great Transatlantic Cable)"},
+    {"id": "04:218", "source": "Linda Hall Library (Scientist of the Day: Gustav Kirchhoff); Chemistry World; University of Waterloo"}
+  ],
+  "findings": [
+    {"id": "04:322", "severity": "imprecise", "field": "desc", "current": "The law explains why heat flows only from hot to cold bodies and limits the efficiency of all heat engines.", "suggested": "The law explains why heat flows on its own only from hot to cold bodies and limits the efficiency of all heat engines.", "confidence": "medium", "reason": "Clausius's statement is that heat cannot of itself (without other change) pass from a colder to a hotter body; heat pumps move heat from cold to hot with work. St Andrews MacTutor and the 1911 Britannica text via Wikisource confirm the 1850 paper and the 'of itself' qualifier."},
+    {"id": "04:315", "severity": "imprecise", "field": "end", "current": "1960", "suggested": "1959", "confidence": "low", "reason": "Accounts citing the World Health Organization say the pandemic was considered active until 1959, when worldwide deaths fell to about 200 a year; 1960 appears in Wikipedia's infobox. Only Wikipedia-derived pages were found for the end year, so the end date needs a second source either way."},
+    {"id": "04:250", "severity": "imprecise", "field": "desc", "current": "William Perkin makes the first synthetic dye by accident, which starts the chemical dye industry.", "suggested": "William Perkin makes mauveine, the first commercially successful synthetic dye, by accident, which starts the chemical dye industry.", "confidence": "medium", "reason": "Science History Institute and Royal Society of Chemistry describe mauveine as the first commercial synthetic dye, made while Perkin tried to synthesise quinine; earlier synthetic colourants such as picric acid existed but were not commercial dyes."},
+    {"id": "04:355", "severity": "imprecise", "field": "date", "current": "1858/7/30", "suggested": "1858", "confidence": "low", "reason": "EBSCO Research Starters confirm Speke reached and named the lake in 1858 after leaving Tabora in late June, but no read source confirmed 30 July. Speke's own accounts give 30 July for a first sighting of a creek and 3 August 1858 for reaching the main lake at Mwanza; Britannica could not be fetched."}
+  ]
+}

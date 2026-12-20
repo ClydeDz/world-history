@@ -1,0 +1,42 @@
+{
+  "chunk": "chunk-43",
+  "checked": 35,
+  "verified": [
+    {"id": "05:521", "source": "NASA / JPL news releases on DART"},
+    {"id": "05:170", "source": "UN DESA Day of Eight Billion page; UNFPA press release"},
+    {"id": "05:171", "source": "History.com; VentureBeat"},
+    {"id": "05:169", "source": "LLNL; US Department of Energy"},
+    {"id": "05:495", "source": "ESPN match report; Olympics.com"},
+    {"id": "05:172", "source": "EBSCO Research Starters; AP via PBS"},
+    {"id": "05:227", "source": "Quartz; DataCamp; OpenAI announcement coverage"},
+    {"id": "05:505", "source": "Pollstar via CBS News and NBC News; Guinness World Records"},
+    {"id": "05:233", "source": "CFR; UN News; Amnesty International"},
+    {"id": "05:173", "source": "NPR; Scientific American; The Planetary Society"},
+    {"id": "05:272", "source": "NPR; Al Jazeera; PBS NewsHour"},
+    {"id": "05:311", "source": "NASA; NPR; Scientific American"},
+    {"id": "05:312", "source": "Massachusetts General Hospital press release; Harvard Gazette"},
+    {"id": "05:313", "source": "The Moscow Times; Al Jazeera"},
+    {"id": "05:314", "source": "OpenAI Hello GPT-4o page; TechCrunch"},
+    {"id": "05:315", "source": "Al Jazeera; RFE/RL"},
+    {"id": "05:316", "source": "Chinese Academy of Sciences; Eos; PBS NewsHour"},
+    {"id": "05:317", "source": "CBC; Fortune; Al Jazeera"},
+    {"id": "05:318", "source": "Journal of Democracy Election Watch"},
+    {"id": "05:319", "source": "Eyewitness News (Saudi health minister figures); News24; Dawn"},
+    {"id": "05:320", "source": "Fortune; Al Jazeera; Bloomberg"},
+    {"id": "05:321", "source": "NPR; PBS NewsHour; NBC News"},
+    {"id": "05:309", "source": "Copernicus Climate Change Service Global Climate Highlights 2024; ECMWF"},
+    {"id": "05:322", "source": "PBS NewsHour; NPR"},
+    {"id": "05:323", "source": "UEFA.com; ESPN"},
+    {"id": "05:324", "source": "Microsoft via TechCrunch and Bloomberg; TechTarget"},
+    {"id": "05:325", "source": "New England Journal of Medicine (PubMed 39046157); Pharmacy Times"},
+    {"id": "05:326", "source": "NPR; NBC Olympics"},
+    {"id": "05:327", "source": "UN Geneva (OHCHR fact-finding report); UN News"},
+    {"id": "05:328", "source": "Kyiv Independent; Bloomberg; RFE/RL"},
+    {"id": "05:329", "source": "World Health Organization news release, 14 August 2024"}
+  ],
+  "findings": [
+    {"id": "05:511", "severity": "imprecise", "field": "desc", "current": "The two films open on the same day, and the Barbenheimer trend helps them earn about 235 million US dollars in their first US weekend.", "suggested": "The two films open on the same day, and the Barbenheimer trend helps them earn about 244 million US dollars in their first US weekend.", "confidence": "medium", "reason": "235.5 million dollars was the early studio estimate (NPR, Variety). Box Office Mojo lists final opening grosses of about 162.0 million (Barbie) and 82.5 million (Oppenheimer), about 244 million combined."},
+    {"id": "05:308", "severity": "imprecise", "field": "desc", "current": "A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 600 people, including later disaster-related deaths.", "suggested": "A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 500 people, including later disaster-related deaths.", "confidence": "medium", "reason": "Nippon.com gives 489 deaths (228 direct, 261 disaster-related) as of 24 December 2024, and the Cabinet Office 2025 Disaster Management White Paper gives 581 dead. No source found confirms more than 600. JMA magnitude is 7.6 (Mw 7.5), so 7.5 is acceptable."},
+    {"id": "05:310", "severity": "imprecise", "field": "desc", "current": "Neuralink announces that its first human patient has received its wireless brain-computer interface implant.", "suggested": "Elon Musk announces that Neuralink's first human patient has received its wireless brain-computer interface implant.", "confidence": "medium", "reason": "PBS NewsHour, Bloomberg and CBC report that Musk made the announcement in a post on X on 29 January 2024. Neuralink only reposted it and issued no statement of its own."}
+  ]
+}

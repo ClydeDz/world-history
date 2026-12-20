@@ -1,0 +1,35 @@
+02:137 | S | 1424 | - | 1424 | Al-Kashi computes pi | Jamshid al-Kashi calculates pi to 16 decimal places in Samarkand, a record not beaten until the late 1500s.
+02:102 | P | 1428 | 1521 | 1428 – 1521 | Aztec Empire | The Triple Alliance of Tenochtitlan, Texcoco and Tlacopan dominates central Mexico.
+02:101 | W | 1429/5/8 | - | 8 May 1429 | Joan of Arc lifts the siege of Orléans | The French teenager's victory turns the tide of the Hundred Years' War.
+02:104 | X | 1434 | - | 1434 | Portuguese pass Cape Bojador | Gil Eanes rounds the cape on Africa's west coast, opening Atlantic exploration.
+02:103 | P | 1438 | 1533 | 1438 – 1533 | Inca Empire | The largest pre-Columbian empire in the Americas, ruled from Cusco with a vast road network.
+02:145 | T | ~1440 | - | c. 1440 | The caravel | Portuguese shipbuilders perfect the caravel, a light ship with triangular sails that suits voyages along the African coast.
+02:127 | C | 1446 | - | 1446 | Hangul is promulgated | King Sejong the Great publishes the Korean alphabet so that ordinary people can read and write their language.
+02:105 | T | ~1450 | - | c. 1450 | Gutenberg's printing press | Movable metal type and the press spread knowledge across Europe; the Gutenberg Bible follows about 1455.
+02:106 | T | ~1450 | - | c. 1450 | Machu Picchu | The Inca build the mountain estate in Peru.
+02:187 | P | ~1450 | - | c. 1450 | Haudenosaunee (Iroquois) Confederacy forms | Five nations unite under the Great Law of Peace; most scholars date this to the 15th century, some to 1142.
+02:107 | W | 1453/5/29 | - | 29 May 1453 | Fall of Constantinople | Mehmed II's Ottoman army takes the Byzantine capital, ending the Byzantine Empire.
+02:108 | W | 1455 | 1487 | 1455 – 1487 | Wars of the Roses | A dynastic civil war between York and Lancaster ends with Tudor rule.
+02:109 | P | 1464 | 1591 | 1464 – 1591 | Songhai Empire | A West African empire from Gao that takes over Mali's trade routes; Timbuktu flourishes.
+02:199 | T | 1477 | 1479 | 1477 – 1479 | Citadel of Qaitbay built on Pharos site | Mamluk Sultan Qaitbay builds a fortress at Alexandria on the site of the ruined lighthouse, reusing some of its stone.
+02:111 | X | 1488 | - | 1488 | Dias rounds the Cape of Good Hope | Bartolomeu Dias finds the sea route from the Atlantic to the Indian Ocean.
+02:112 | P | 1492/1/2 | - | 2 Jan 1492 | Fall of Granada | Ferdinand and Isabella take the last Muslim kingdom in Iberia.
+02:114 | X | 1492/10/12 | - | 12 Oct 1492 | Columbus reaches the Americas | The Genoese navigator sailing for Spain lands in the Bahamas.
+02:197 | P | 1493 | - | 1493 | Askia Muhammad takes the Songhai throne | Askia Muhammad seizes power in Songhai, expands the empire and promotes Islamic scholarship in Timbuktu and Gao.
+03:15 | E | ~1493 | - | c. 1493 | The Columbian Exchange | Crops, animals, people and diseases move between the Americas and the Old World.
+02:116 | P | 1494/6/7 | - | 7 Jun 1494 | Treaty of Tordesillas | Spain and Portugal divide the non-European world between them.
+02:115 | E | 1494 | - | 1494 | Double-entry bookkeeping is published | Luca Pacioli's textbook explains the accounting method used by merchants.
+02:117 | X | 1497 | - | 1497 | John Cabot reaches North America | The Italian explorer sailing for England lands in North America, probably in Newfoundland or Cape Breton.
+02:118 | X | 1498/5/20 | - | 20 May 1498 | Vasco da Gama reaches India | The Portuguese sea route to Asia opens, ending at Calicut.
+02:119 | F | ~1499 | - | c. 1499 | Guru Nanak and Sikhism | Nanak begins preaching in Punjab and founds the Sikh faith.
+03:3 | X | 1500/4/22 | - | 22 Apr 1500 | Cabral reaches Brazil | A Portuguese fleet lands on the coast of Brazil and claims it for Portugal.
+03:14 | E | ~1500 | 1867 | c. 1500 – 1867 | Transatlantic slave trade | About 12.5 million Africans are shipped to the Americas; roughly 10.7 million survive the voyage.
+03:71 | P | 1501 | 1736 | 1501 – 1736 | Safavid Empire | The Persian dynasty makes Twelver Shia Islam Iran's state religion.
+03:6 | C | ~1503 | ~1519 | c. 1503 – c. 1519 | Leonardo paints the Mona Lisa | Leonardo da Vinci works on the portrait now in the Louvre.
+03:172 | X | ~1505 | - | c. 1505 | Portuguese reach Ceylon | A Portuguese fleet under Lourenço de Almeida reaches Colombo in 1505 or 1506, which begins a period of Portuguese power on the coast.
+03:4 | X | 1507 | - | 1507 | Waldseemüller map names America | The German map is the first to label the New World as America.
+03:7 | C | 1508 | 1512 | 1508 – 1512 | Michelangelo paints the Sistine Chapel ceiling | The fresco cycle includes The Creation of Adam.
+03:113 | X | 1511 | - | 1511 | Portugal captures Malacca | Afonso de Albuquerque takes the Malacca Sultanate, giving Portugal control of the key strait for the Asian spice trade.
+03:5 | X | 1513 | - | 1513 | Balboa sights the Pacific | Vasco Núñez de Balboa crosses Panama and becomes the first European to see the Pacific from the Americas.
+03:114 | W | 1514/8/23 | - | 23 Aug 1514 | Battle of Chaldiran | Ottoman guns defeat the Safavid army of Shah Ismail I and start a long rivalry between Sunni Ottomans and Shia Iran.
+03:115 | P | 1517 | - | 1517 | Ottomans conquer Mamluk Egypt | Selim I defeats the Mamluk Sultanate, taking Syria in 1516 and Egypt in 1517, and gains the Hejaz with Mecca and Medina.

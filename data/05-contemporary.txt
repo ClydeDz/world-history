@@ -18,8 +18,8 @@ X|1953/5/29||2|First ascent of Everest|Edmund Hillary and Tenzing Norgay reach t
 T|1954/6/27||2|First grid-connected nuclear power plant|The Soviet plant at Obninsk supplies electricity to the grid.
 S|1955/4/12||1|Salk's polio vaccine is announced|The vaccine begins to end a feared childhood disease.
 R|1955/12/5|1956/12/20|2|Montgomery bus boycott|After Rosa Parks' arrest, Black residents of Montgomery, Alabama, boycott the city buses, led by Martin Luther King Jr.
-W|1955/11/1|1975/4/30|1|Vietnam War|North Vietnam and the communist south fight the US-backed south; Saigon falls in 1975.
-E|1956/4/26||2|First container ship voyage|The Ideal X begins the age of containerised shipping.
+W|~1955|1975/4/30|1|Vietnam War|North Vietnam and the communist south fight the US-backed south; Saigon falls in 1975.
+E|1956/4/26||2|The Ideal X container voyage|The Ideal X begins the age of containerised shipping.
 T|1956||2|The Dartmouth workshop|The summer workshop founds artificial intelligence as a field; McCarthy coined the term in the 1955 proposal for it.
 W|1956/10/29|1956/11/7|3|Suez Crisis|Britain, France and Israel invade Egypt; US and Soviet pressure forces them out.
 P|1957/3/6||1|Ghana becomes independent|Usually called the first sub-Saharan colony to win independence from European rule; wider African decolonisation follows.
@@ -72,7 +72,7 @@ C|1973/8/11||2|Hip hop is born|DJ Kool Herc's party in the Bronx is often cited 
 X|1974||3|World population reaches 4 billion|UN estimates put the milestone in 1974.
 D|1976/7/28||2|Tangshan earthquake|The quake kills at least 240,000 people in northern China.
 X|1976/7/20||3|Viking 1 lands on Mars|The first successful US Mars lander.
-X|1977/8/20||2|Voyager probes launch|Voyager 2 and Voyager 1 explore the outer planets and leave the heliosphere.
+X|1977/8/20||2|Voyager probes launch|Voyager 2 launches on 20 August and Voyager 1 on 5 September; both explore the outer planets and later leave the heliosphere.
 C|1977/5/25||3|Star Wars|The film launches a global pop-culture franchise.
 S|1978/7/25||2|First IVF baby|Louise Brown is born in England.
 F|1978/10/16||3|John Paul II is elected Pope|The first non-Italian pope in 455 years.
@@ -81,7 +81,7 @@ R|1978|1979|1|Iranian Revolution|The Shah is overthrown and an Islamic Republic 
 W|1979/12/24|1989/2/15|2|Soviet-Afghan War|The USSR invades Afghanistan and fights mujahideen rebels.
 S|1980/5/8||1|Smallpox is eradicated|The WHO declares the first human disease wiped out by vaccination.
 R|1980/8/14||2|Solidarity in Poland|Strikes at Gdańsk lead to the first independent trade union in the Eastern bloc.
-W|1980/9/22|1988/8/20|2|Iran-Iraq War|A long war of attrition with about a million casualties.
+W|1980/9/22|1988/8/20|2|Iran-Iraq War|A long war of attrition in which estimates of total casualties range from about one to two million.
 T|1981/8/12||2|The IBM PC|IBM's personal computer sets the standard for business PCs and for the many compatible clones that follow.
 X|1981/4/12||2|First Space Shuttle flight|Columbia is the first reusable crewed spacecraft to reach orbit.
 D|1981/6/5||1|AIDS pandemic is recognised|US health officials report the first cases of the disease later known as AIDS.
@@ -136,14 +136,14 @@ D|2008/5/12||3|Wenchuan earthquake|A quake in Sichuan kills about 87,000 people.
 T|2008/9/10||2|Large Hadron Collider starts|The particle accelerator at CERN starts up.
 E|2008/9/15||1|Lehman Brothers collapses|The bank's bankruptcy turns the credit crunch into a full global financial crisis.
 E|2009/1/3||2|Bitcoin begins|The first cryptocurrency network starts.
-D|2010/1/12||2|Haiti earthquake|A quake kills well over 100,000 people.
+D|2010/1/12||2|Haiti earthquake|A quake kills a disputed number of people, with estimates from below 100,000 to more than 300,000.
 D|2010/4/20||3|Deepwater Horizon oil spill|An offshore rig explodes in the Gulf of Mexico and releases an estimated 3 to 5 million barrels of oil.
 R|2010/12/17||1|The Arab Spring begins|A Tunisian street vendor's self-immolation sparks uprisings across the Arab world.
 W|2011/3/15||2|The Syrian civil war begins|Protests turn into a long and deadly war.
 D|2011/3/11||1|Tōhoku earthquake, tsunami and Fukushima|Japan suffers its strongest recorded earthquake and a nuclear accident.
 X|2012/8/25||3|Voyager 1 enters interstellar space|The first human-made object to leave the heliosphere.
 S|2012/7/4||1|The Higgs boson is found|CERN announces a particle linked to the Higgs field, which gives many elementary particles their mass.
-S|2012||1|CRISPR gene editing|Doudna and Charpentier show how to use CRISPR-Cas9 to edit DNA.
+S|2012||1|CRISPR gene editing|Doudna and Charpentier show that CRISPR-Cas9 can be programmed to cut chosen DNA sequences, the basis of gene editing.
 F|2013/3/13||3|Pope Francis is elected|The first pope from the Americas and the first Jesuit.
 D|2014|2016|2|West African Ebola epidemic|The worst Ebola outbreak kills more than 11,000 people.
 P|2014/3/18||3|Russia annexes Crimea|Russia absorbs the peninsula from Ukraine, a move not recognised by most countries.
@@ -156,7 +156,7 @@ T|2017/6||2|The Transformer architecture|The "Attention Is All You Need" paper u
 R|2017/10||3|The #MeToo movement|A global campaign against sexual harassment and assault.
 S|2019/4/10||2|First image of a black hole|The Event Horizon Telescope images the black hole in galaxy M87.
 X|2019/1/3||3|Chang'e-4 lands on the Moon's far side|The first soft landing on the far side.
-D|2019/4/15||3|Notre-Dame fire|The cathedral's roof and spire are destroyed.
+D|2019/4/15||3|Notre-Dame fire|Most of the cathedral's roof and its spire are destroyed.
 P|2020/1/31||3|The UK leaves the EU|Britain formally exits the European Union.
 D|2020/1/30|2023/5/5|1|COVID-19 pandemic|The WHO declares a global health emergency; millions die; the emergency ends in May 2023.
 C|2020/2/9||3|Parasite wins Best Picture|The first non-English-language film to win the Oscar for best picture.
@@ -193,7 +193,7 @@ S|1954/12/23||3|The first successful kidney transplant|The surgeon Joseph Murray
 S|1956||3|The neutrino is detected|Clyde Cowan and Frederick Reines detect the neutrino, a particle that Wolfgang Pauli had proposed in 1930.
 S|1964||3|Quarks are proposed|Murray Gell-Mann and George Zweig propose that protons and neutrons contain smaller particles called quarks.
 S|1967||3|Pulsars are discovered|Jocelyn Bell Burnell finds regular radio pulses from space, which come from spinning neutron stars.
-S|1973||3|Recombinant DNA|Stanley Cohen and Herbert Boyer splice genes from different species, which begins genetic engineering.
+S|1973||3|Recombinant DNA|Stanley Cohen and Herbert Boyer join DNA from different plasmids and put it into bacteria, which begins genetic engineering.
 S|1974||3|Hawking radiation|Stephen Hawking shows that black holes should emit faint radiation and slowly lose mass.
 S|1974/11/24||3|Lucy is found|Donald Johanson's team finds Lucy, a 3.2-million-year-old skeleton of Australopithecus afarensis, in Ethiopia.
 S|1974||3|The Standard Model is established|The discovery of the charm quark confirms the quark theory, and the Standard Model becomes physics' main theory of particles.
@@ -225,7 +225,7 @@ T|2005/2/14||3|YouTube is founded|Three former PayPal employees found YouTube, a
 T|2008||3|The Tesla Roadster|Tesla's Roadster shows that an electric car can be fast and have a long range, thanks to lithium-ion batteries.
 T|2019/10/23||3|Quantum supremacy claim|Google says that its Sycamore chip finishes in minutes a task that would take a supercomputer thousands of years, and rivals dispute the claim.
 T|2023/3/14||3|GPT-4 is released|OpenAI releases GPT-4, a large AI model that accepts both text and images.
-W|1967/7/6|1970/1/15|3|The Nigerian Civil War|The Biafran secession leads to a war and a famine that kill an estimated 500,000 to 2 million people.
+W|1967/7/6|1970/1/15|3|The Nigerian Civil War|The Biafran secession leads to a war and a famine that kill an estimated one million or more people, though estimates vary widely.
 W|1968/1/30||3|The Tet Offensive|North Vietnamese and Viet Cong forces attack cities across South Vietnam, and US opinion turns against the war.
 W|1975/4/13|1990|3|The Lebanese Civil War|Fighting between rival militias and outside forces tears Lebanon apart for 15 years.
 W|1975/4/30||3|The fall of Saigon|North Vietnamese forces take Saigon, and the Vietnam War ends.
@@ -235,7 +235,7 @@ P|1965/8/9||3|Singapore becomes independent|Singapore leaves Malaysia and become
 P|1973/9/11||3|The Chilean coup|A military coup under Augusto Pinochet topples President Salvador Allende.
 P|1985/3/11||2|Gorbachev leads the Soviet Union|Mikhail Gorbachev takes power and starts the reforms of glasnost and perestroika.
 P|1993/9/13||3|The Oslo Accords|Israel and the PLO sign a framework for peace and limited Palestinian self-rule.
-P|2008/11/4||3|Barack Obama is elected|Obama wins the US presidency and becomes the first Black president of the United States.
+P|2008/11/4||3|Barack Obama is elected|Obama wins the US presidential election and becomes the first Black person elected president of the United States.
 P|2012/11/15||3|Xi Jinping takes power in China|Xi Jinping becomes general secretary of the Chinese Communist Party and later ends the limit on presidential terms.
 P|2021/8/15||3|The Taliban retake Kabul|As US forces withdraw, the Taliban take Kabul and regain power in Afghanistan.
 F|1943||3|Sartre's Being and Nothingness|Jean-Paul Sartre's book sets out existentialism, the view that people make their own meaning.
@@ -245,7 +245,7 @@ C|1954/7||3|Rock and roll breaks through|Elvis Presley records "That's All Right
 C|1972||3|Pong|Atari releases Pong, the first hit arcade video game, and a new industry begins.
 C|1981/8/1||3|MTV launches|The music video channel starts in the United States and changes how pop music is sold.
 C|1995/11/22||3|Toy Story|Pixar releases the first feature film made entirely with computer animation.
-C|2012/12||3|Gangnam Style|Psy's video becomes the first on YouTube to pass a billion views and brings K-pop to the world.
+C|2012/12||3|Gangnam Style|Psy's video becomes the first on YouTube to pass a billion views and brings K-pop to a much wider global audience.
 E|1960/9||3|OPEC is founded|Five oil-exporting countries form OPEC in Baghdad to coordinate their oil policy.
 E|2000/3||3|The dot-com bubble bursts|Technology share prices crash after a boom in internet companies.
 E|2010/5||3|The eurozone debt crisis|Greece receives its first bailout, and debt worries spread to Ireland, Portugal, Spain and Italy.
@@ -268,7 +268,7 @@ D|2002/11|2003/7|3|The SARS outbreak|A new coronavirus spreads from China to mor
 D|2009/4|2010/8|3|The swine flu pandemic|A new H1N1 influenza virus spreads worldwide.
 D|2013/11/8||3|Typhoon Haiyan|One of the strongest tropical cyclones ever to hit land devastates the Philippines.
 D|2015/4/25||3|The Nepal earthquake|An earthquake near Kathmandu kills about 9,000 people.
-D|2019/9|2020/3|3|Australia's Black Summer|Huge bushfires burn about 18 million hectares of Australia.
+D|2019/9|2020/3|3|Australia's Black Summer|Huge bushfires burn an estimated 24 to 34 million hectares of Australia, though estimates vary by method.
 D|2023/9/11||3|The Derna dam floods|Storm Daniel breaks two dams, and floods in Derna, Libya, kill thousands of people.
 S|1949||2|Radiocarbon dating|Willard Libby's method gives absolute dates to archaeology and recent geology.
 S|1957||3|Elements are shown to form in stars|The B2FH paper explains how stars make almost every chemical element.
@@ -281,8 +281,8 @@ T|1957||3|FORTRAN, an early high-level programming language|Programmers can writ
 T|1970||3|The Aswan High Dam is completed|Egypt controls the Nile floods and makes electricity, with large social and environmental costs.
 T|1971||3|The CT scanner|Computed tomography lets doctors see inside the body in cross-section.
 T|1974/6/26||3|The first barcode is scanned|A pack of chewing gum is scanned at a supermarket in Ohio, and barcodes go on to transform retail and shipping.
-T|2006||3|The Three Gorges Dam is completed|The dam, the world's largest power station, reshapes the Yangtze River.
-T|2012||3|AlexNet starts the deep-learning boom|A neural network wins the ImageNet contest by a wide margin and begins the modern era of AI.
+T|2006||3|The Three Gorges Dam wall is completed|The dam, the world's largest power station, reshapes the Yangtze River.
+T|2012||3|AlexNet starts the deep-learning boom|A neural network wins the ImageNet contest by a wide margin and helps start the modern deep-learning era of AI.
 P|1948/5/15||2|The First Arab-Israeli War|Israel survives, and about 700,000 Palestinians flee or are expelled, an event known as the Nakba.
 W|1954/5/7||2|Battle of Dien Bien Phu|A Viet Minh victory leads to the Geneva Accords, which end French rule in Indochina.
 R|1952/7/23||3|The Egyptian Revolution|Nasser and the Free Officers overthrow the monarchy and inspire Arab nationalism.
@@ -299,15 +299,15 @@ E|2007/3||3|M-Pesa launches in Kenya|Mobile money brings banking to millions of 
 X|1971/4/19||3|Salyut 1, the first space station|The Soviet Union launches the first space station.
 X|2014/9/24||3|India's Mars Orbiter Mission|India reaches Mars orbit on its first attempt.
 X|2014/11/12||3|Rosetta's probe lands on a comet|Philae makes the first soft landing on a comet.
-D|1970/5/31||3|The Ancash earthquake in Peru|The earthquake and an avalanche kill about 70,000 people.
+D|1970/5/31||3|The Ancash earthquake in Peru|The earthquake and an avalanche kill an estimated 66,000 to 70,000 people.
 D|1975/8||3|The Banqiao Dam failure|A typhoon causes the collapse of dams in China, one of the deadliest dam failures in history.
-D|1983|1985|2|The Ethiopian famine|Drought and war cause a famine that kills hundreds of thousands of people and leads to Live Aid.
+D|1983|1985|2|The Ethiopian famine|Drought, war and government policy cause a famine that kills an estimated 300,000 to over a million people and leads to Live Aid.
 D|1985/9/19||3|The Mexico City earthquake|The earthquake kills thousands of people and starts a citizen relief movement.
 D|2008/5/2||3|Cyclone Nargis|The cyclone is Myanmar's deadliest recorded disaster and kills about 140,000 people.
 D|2011/2/22||3|The Christchurch earthquake|The earthquake kills 185 people and destroys much of the city centre.
-D|2024/1/1||3|The Noto Peninsula earthquake|A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 600 people, including later disaster-related deaths.
+D|2024/1/1||3|The Noto Peninsula earthquake|A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 500 people, including later disaster-related deaths.
 S|2024||2|2024 is the hottest year on record|Copernicus finds 2024 is the warmest year on record and the first calendar year more than 1.5°C above pre-industrial levels.
-T|2024/1/29||3|First Neuralink brain implant in a human|Neuralink announces that its first human patient has received its wireless brain-computer interface implant.
+T|2024/1/29||3|First Neuralink brain implant in a human|Elon Musk announces that Neuralink's first human patient has received its wireless brain-computer interface implant.
 X|2024/2/22||3|Odysseus lands on the Moon|Intuitive Machines' Odysseus becomes the first commercial spacecraft to soft-land on the Moon, near the lunar south pole.
 S|2024/3/16||3|Pig kidney transplanted into a living patient|Surgeons at Massachusetts General Hospital transplant a genetically edited pig kidney into a living person for the first time.
 W|2024/3/22||3|Crocus City Hall attack|Gunmen attack a concert hall near Moscow and kill at least 143 people, and the Islamic State group claims the attack.
@@ -346,7 +346,7 @@ F|2025/1/13|2025/2/26|3|Maha Kumbh Mela in Prayagraj|India reports more than 600
 P|2025/1/20||2|Trump returns as US president|Donald Trump starts his second term and signs orders to withdraw the USA from the WHO and the Paris Agreement.
 T|2025/1/20||3|DeepSeek releases its R1 model|The Chinese company DeepSeek releases the low-cost R1 reasoning model, and Nvidia shares fall about 17 percent on 27 January.
 P|2025/2/23||3|CDU/CSU wins the German election|The CDU/CSU alliance wins the German federal election, the AfD comes second, and Friedrich Merz becomes chancellor on 6 May.
-X|2025/3/2||3|Blue Ghost lands on the Moon|Firefly Aerospace's Blue Ghost lander touches down in Mare Crisium, the first fully successful lunar landing by a private company.
+X|2025/3/2||3|Blue Ghost lands on the Moon|Firefly Aerospace's Blue Ghost lander touches down upright in Mare Crisium, a landing widely described as the first fully successful one by a private company.
 D|2025/3/28||3|Myanmar earthquake|A magnitude 7.7 earthquake near Mandalay kills more than 3,700 people in Myanmar and causes deaths in Bangkok, Thailand.
 E|2025/4/2||2|US "Liberation Day" tariffs|The USA announces a 10 percent minimum tariff on most imports plus higher country rates, and world stock markets fall sharply.
 F|2025/4/21||3|Pope Francis dies|Pope Francis, the first pope from Latin America, dies at the Vatican at the age of 88 on Easter Monday.
@@ -375,7 +375,7 @@ D|2025/10/28||3|Hurricane Melissa hits Jamaica|Hurricane Melissa makes landfall 
 E|2025/10/29||3|Nvidia reaches $5 trillion value|The chipmaker Nvidia becomes the first company with a stock market value of $5 trillion.
 C|2025/11/1||3|Grand Egyptian Museum opens|Egypt opens the Grand Egyptian Museum near the Giza pyramids, with the full Tutankhamun collection on display.
 C|2025/11/2||3|India wins Women's Cricket World Cup|India beats South Africa by 52 runs in Navi Mumbai to win its first Women's Cricket World Cup.
-D|2025/11/26||3|Wang Fuk Court fire in Hong Kong|A fire spreads through seven residential towers at Wang Fuk Court in Tai Po and kills more than 160 people.
+D|2025/11/26||3|Wang Fuk Court fire in Hong Kong|A fire spreads through seven residential towers at Wang Fuk Court in Tai Po and kills 168 people.
 P|2025/12/14||3|Kast wins the Chilean election|José Antonio Kast wins the presidential run-off in Chile with about 58 percent of the vote.
 D|2026/1/1||3|Fire at a Crans-Montana ski resort bar|A New Year's fire at a bar in the Swiss resort of Crans-Montana kills about 40 people and injures more than 100.
 W|2026/1/3||2|US strikes Venezuela and captures Maduro|US forces strike northern Venezuela and capture President Nicolas Maduro and Cilia Flores, who are flown to New York to face charges.
@@ -393,12 +393,12 @@ F|2026/5/25||3|Pope Leo XIV's encyclical on AI|Pope Leo XIV publishes his first 
 E|2026/6/12||3|SpaceX makes the largest IPO in history|SpaceX starts trading on Nasdaq after an initial public offering that raises about 75 billion dollars.
 P|2026/6/21||3|De la Espriella wins the Colombian election|Abelardo de la Espriella wins the presidential runoff in Colombia with about 49.7 percent of the vote.
 D|2026/6/24||2|Twin earthquakes in Venezuela|Earthquakes of magnitude 7.2 and 7.5 strike Venezuela 39 seconds apart and kill more than 6,000 people.
-S|2026/6/29||3|Rubin Observatory starts its sky survey|The Vera C. Rubin Observatory in Chile starts its ten-year Legacy Survey of Space and Time.
+S|2026/6/30||3|Rubin Observatory starts its sky survey|The Vera C. Rubin Observatory in Chile starts its ten-year Legacy Survey of Space and Time.
 C|2026/7/19||3|Spain wins the first 48-team World Cup|Spain beats Argentina 1-0 after extra time in the final of the World Cup in the USA, Canada and Mexico.
 P|2026/7/20||3|Andy Burnham becomes UK prime minister|Andy Burnham becomes UK prime minister after Keir Starmer resigns as Labour leader.
 S|2026/8/5||3|First mRNA flu vaccine is approved|The US FDA approves mFLUSIVA from Moderna, the first mRNA vaccine against seasonal influenza, for adults aged 50 and older.
 D|2026/8/10||3|Earthquake in western Colombia|A magnitude 7.4 earthquake strikes western Colombia and kills more than 260 people.
-D|2026/8/26||3|Flood on the Nepal-China border|A rock and ice slide causes a flash flood on the Nepal-China border that kills at least 900 people.
+D|2026/8/26||3|Flood on the Nepal-China border|A suspected rock and ice slide causes a flash flood on the Nepal-China border that kills more than 1,400 people.
 S|2026/8/26||3|First RAS-targeted pancreatic cancer drug|The US FDA approves daraxonrasib for metastatic pancreatic cancer after a trial in which it doubled median survival.
 X|2026/8/30||3|Roman Space Telescope launches|NASA launches the Nancy Grace Roman Space Telescope on a Falcon Heavy rocket to survey dark energy and exoplanets.
 S|2026/9/17||3|A new wild cat species is described|Scientists describe Leopardus tilcayo from Bolivia, the first new living cat species named in more than a century.
@@ -413,7 +413,7 @@ X|2026/12/5||3|Tianwen-2 samples an asteroid|The Chinese probe Tianwen-2 collect
 P|2026/12/10||3|Eisenkot replaces Netanyahu|Gadi Eisenkot becomes prime minister of Israel after his government wins a Knesset confidence vote by 58 to 50.
 P|1948/2/4||2|Ceylon becomes independent|Ceylon becomes an independent dominion within the Commonwealth after about 150 years of British rule; it takes the name Sri Lanka in 1972.
 P|1960/7/21||3|World's first woman prime minister|Sirimavo Bandaranaike becomes Prime Minister of Ceylon, the first woman in the world to lead a government as an elected prime minister.
-W|1983/7|2009/5/18|2|Sri Lankan Civil War|Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; a 2009 UN estimate puts total deaths at 80,000 to 100,000.
+W|1983/7|2009/5/18|2|Sri Lankan Civil War|Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; estimates of total deaths range from at least 70,000 to 100,000.
 T|1949/8/29|1991/8/29|3|Semipalatinsk nuclear test site|The Soviet Union tests its first atomic bomb in Kazakhstan and carries out more than 450 tests there before Kazakhstan closes the site.
 D|~1960||3|The Aral Sea begins to shrink|Soviet irrigation projects divert the Amu Darya and Syr Darya rivers, and the Aral Sea loses most of its volume in later decades.
 W|1965/10|1966|2|Indonesian mass killings|After a failed coup attempt, the army and allied groups kill an estimated 500,000 to one million suspected communists and others.
@@ -481,7 +481,7 @@ T|2007/1||2|Netflix begins online streaming|Netflix starts its Watch Now streami
 T|2008/10/7||3|Spotify launches|The Swedish music streaming service Spotify launches in Sweden and several other European countries, with paid subscriptions open to all and free accounts by invitation.
 C|2009/6/25||3|Michael Jackson dies|Michael Jackson dies in Los Angeles aged 50 from acute propofol intoxication, and his doctor is later convicted of involuntary manslaughter.
 C|2009/8/16||3|Usain Bolt runs 100 m in 9.58 seconds|At the World Championships in Berlin, Jamaica's Usain Bolt sets a 100 m world record of 9.58 seconds.
-C|2011/11/18||3|Minecraft is fully released|Mojang releases the full version of Minecraft, which later becomes the best-selling video game of all time.
+C|2011/11/18||3|Minecraft is fully released|Mojang releases the full version of Minecraft at MineCon in Las Vegas.
 C|2018/5/27||3|BTS top the Billboard 200|BTS's Love Yourself: Tear becomes the first K-pop album to reach number one on the US Billboard 200 album chart.
 T|2018/8/2||3|Musical.ly merges into TikTok|ByteDance merges Musical.ly into TikTok, the international version of Douyin, its short-video app launched in China in 2016.
 C|1954/5/6||2|Bannister runs the first sub-four-minute mile|At Iffley Road in Oxford, Roger Bannister runs a mile in 3 minutes 59.4 seconds, the first time under four minutes.
@@ -501,15 +501,21 @@ C|2011/4/17||3|Game of Thrones premieres|HBO broadcasts the first episode of Gam
 C|2021/9/17||3|Squid Game launches on Netflix|The South Korean series by Hwang Dong-hyuk starts on Netflix and records 1.65 billion viewing hours in its first 28 days.
 C|1991/9/24||3|Nirvana releases Nevermind|The US band Nirvana releases its album Nevermind on DGC Records, and it brings grunge and alternative rock to a mass audience.
 T|1999/6||3|Napster launches|Shawn Fanning and Sean Parker launch Napster, a peer-to-peer service that lets millions share music files and brings legal action from the music industry.
-C|2016/10/13||3|Bob Dylan wins the Nobel Prize in Literature|The Swedish Academy gives the prize to Bob Dylan for new poetic expressions within the American song tradition, the first award to a songwriter.
+C|2016/10/13||3|Bob Dylan wins the Nobel Prize in Literature|The Swedish Academy gives Bob Dylan the prize for new poetic expressions within the American song tradition, widely called the first award to a songwriter.
 C|2023/3/17||3|Taylor Swift's Eras Tour|Taylor Swift starts the tour, and by December 2023 it becomes the first concert tour to earn more than one billion US dollars.
 C|1963/1/1||3|Astro Boy starts on Japanese television|Fuji TV broadcasts Astro Boy by Osamu Tezuka, often called the first Japanese TV anime series with a weekly continuing format.
 C|1975/8/15||3|Sholay opens in India|The Hindi action film by Ramesh Sippy opens slowly, then becomes one of the most successful and most quoted films in Indian cinema.
 C|1995/10/20||3|Dilwale Dulhania Le Jayenge opens|The Hindi romance film starring Shah Rukh Khan and Kajol opens, and it plays daily at Mumbai's Maratha Mandir cinema for decades.
 C|2004/2/29||3|Return of the King wins 11 Oscars|The final Lord of the Rings film by Peter Jackson wins all 11 of its nominations, which equals the record of Ben-Hur and Titanic.
 C|2009/12/18||3|Avatar opens|The 3D science-fiction film by James Cameron opens, and in January 2010 it passes Titanic as the highest-grossing film worldwide.
-C|2023/7/21||3|Barbie and Oppenheimer open together|The two films open on the same day, and the Barbenheimer trend helps them earn about 235 million US dollars in their first US weekend.
+C|2023/7/21||3|Barbie and Oppenheimer open together|The two films open on the same day, and the Barbenheimer trend helps them earn about 244 million US dollars in their first US weekend.
 C|1978||3|Space Invaders is released|Taito in Japan releases the arcade game Space Invaders by Tomohiro Nishikado, which helps start the golden age of arcade video games.
 C|1984/6||3|Tetris is created|Alexey Pajitnov, a Soviet computer scientist in Moscow, creates the puzzle game Tetris, which later becomes one of the best-selling video games.
 C|1986/2/21||3|The Legend of Zelda is released|Nintendo releases The Legend of Zelda in Japan for the Famicom Disk System, an adventure game designed by Shigeru Miyamoto and Takashi Tezuka.
 C|1996/2/27||3|Pokémon launches in Japan|Game Freak and Nintendo release Pocket Monsters Red and Green for the Game Boy, which starts the Pokémon media franchise.
+S|1991||2|Chicxulub crater linked to the extinction|Alan Hildebrand and colleagues identify the buried Chicxulub crater in Mexico as a possible impact site for the dinosaur extinction.
+C|1993/6/11||3|Jurassic Park opens in cinemas|Steven Spielberg's dinosaur film opens and becomes the highest-grossing film of all time until Titanic overtakes it in 1998.
+S|1994/7/16|1994/7/22|3|Comet Shoemaker-Levy 9 hits Jupiter|More than 20 fragments of a comet strike Jupiter, the first observed collision of two bodies in the Solar System.
+S|1996||3|Sinosauropteryx is found in China|Scientists describe Sinosauropteryx from Liaoning, the first non-bird dinosaur found with evidence of feathers.
+D|2013/2/15||3|The Chelyabinsk meteor|An asteroid about 18 metres wide explodes over Chelyabinsk in Russia, and broken glass injures about 1,500 people.
+T|2022/9/26||2|DART changes an asteroid's orbit|NASA's DART spacecraft hits the asteroid Dimorphos and shortens its orbit by about 33 minutes, the first test of planetary defence.

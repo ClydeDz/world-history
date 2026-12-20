@@ -14,7 +14,7 @@ const dir = path.join(root, 'factcheck', dirName || '');
 const LANES = 'PWRSTXDCFE';
 const LANE_NAMES = { P: 'Politics & Empires', W: 'Wars & Conflicts', R: 'Revolutions & Reform', S: 'Science & Discovery', T: 'Technology & Engineering', X: 'Exploration & Geography', D: 'Disasters & Pandemics', C: 'Culture & Arts', F: 'Religion & Philosophy', E: 'Economy & Trade' };
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const DATE_RE = /^~?-?\d{1,5}(\/\d{1,2}(\/\d{1,2})?)?$/;
+const DATE_RE = /^~?-?\d{1,11}(\/\d{1,2}(\/\d{1,2})?)?$/;
 
 function parse(raw) {
   let s = (raw || '').trim();
@@ -25,7 +25,14 @@ function parse(raw) {
   return { y, m: m || 0, d: d || 0, approx };
 }
 const num = (n) => n.toLocaleString('en-US');
+// Same "million years ago" wording as build.mjs, so checkers see the label that readers will see.
+const isAgo = (p) => p.y <= -1e6 && !p.m;
+function ago(n) {
+  const big = n >= 1e9;
+  return { v: parseFloat((n / (big ? 1e9 : 1e6)).toPrecision(3)).toLocaleString('en-US'), unit: big ? 'billion' : 'million' };
+}
 function one(p, era = true) {
+  if (isAgo(p)) { const A = ago(-p.y); return (p.approx ? 'c. ' : '') + A.v + ' ' + A.unit + ' years ago'; }
   let s = '';
   if (p.m) s += (p.d ? p.d + ' ' : '') + MONTHS[p.m - 1] + ' ';
   s += p.y < 0 ? num(-p.y) : String(p.y);
@@ -34,6 +41,10 @@ function one(p, era = true) {
 }
 function label(a, b) {
   if (!b) return one(a);
+  if (isAgo(a) && isAgo(b)) {
+    const A = ago(-a.y), B = ago(-b.y);
+    return (a.approx || b.approx ? 'c. ' : '') + (A.unit === B.unit ? A.v : A.v + ' ' + A.unit) + ' – ' + B.v + ' ' + B.unit + ' years ago';
+  }
   const same = (a.y < 0) === (b.y < 0);
   return one(a, !(same && (a.y < 0 || b.y < 1000))) + ' – ' + one(b);
 }
@@ -126,7 +137,7 @@ function finalize() {
   for (const e of byId.values()) {
     const line = [e.lane, e.date, e.end || '', e.imp, e.title, e.desc].join('|');
     if (line.split('|').length !== 6) { console.error('bad line', e.id); continue; }
-    adds.push({ add: line, file: fileFor(parse(e.date).y), why: `gap-2 round ${round} ${e.id}` });
+    adds.push({ add: line, file: fileFor(parse(e.date).y), why: `${dirName} round ${round} ${e.id}` });
   }
   fs.writeFileSync(path.join(dir, 'add-fixes.json'), JSON.stringify(adds, null, 1));
   console.log(`dropped ${dropped.length}: ${dropped.join(', ')}`);

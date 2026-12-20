@@ -1,0 +1,35 @@
+04:180 | W | 1942/6/4 | 1942/6/7 | 4 Jun 1942 – 7 Jun 1942 | Battle of Midway | The US Navy sinks four Japanese carriers.
+04:351 | R | 1942/8/8 | - | 8 Aug 1942 | The Quit India Movement | Gandhi's mass campaign demands an immediate end to British rule.
+04:181 | W | 1942/8/23 | 1943/2/2 | 23 Aug 1942 – 2 Feb 1943 | Battle of Stalingrad | The Soviet victory turns the tide on the Eastern Front.
+04:182 | T | 1942/12/2 | - | 2 Dec 1942 | First controlled nuclear chain reaction | Enrico Fermi's team achieves a controlled reaction in Chicago Pile-1.
+04:183 | D | 1943 | 1944 | 1943 – 1944 | Bengal famine | A famine kills about two to three million people in British India.
+05:241 | F | 1943 | - | 1943 | Sartre's Being and Nothingness | Jean-Paul Sartre's book sets out existentialism, the view that people make their own meaning.
+04:288 | W | 1943/7/5 | - | 5 Jul 1943 | Battle of Kursk | The Red Army stops Germany's last major strategic offensive in the east and then drives it back.
+04:275 | T | 1943/12 | - | Dec 1943 | Colossus | Engineers build Colossus, an early programmable electronic computer, to help break German Lorenz ciphers at Bletchley Park.
+04:184 | W | 1944/6/6 | - | 6 Jun 1944 | D-Day | Allied forces land in Normandy.
+04:185 | T | 1944/6/20 | - | 20 Jun 1944 | V-2 rocket reaches space | The first human-made object to cross the edge of space.
+04:186 | E | 1944/7/1 | 1944/7/22 | 1 Jul 1944 – 22 Jul 1944 | Bretton Woods Conference | Allied nations design the postwar monetary system and found the IMF and World Bank.
+04:241 | S | 1944 | - | 1944 | DNA is shown to carry heredity | Oswald Avery, Colin MacLeod and Maclyn McCarty show that DNA, not protein, carries genetic information in bacteria.
+04:289 | W | 1944/12/16 | - | 16 Dec 1944 | Battle of the Bulge | Germany's last major offensive in the west fails in the Ardennes.
+04:187 | P | 1945/2/4 | 1945/2/11 | 4 Feb 1945 – 11 Feb 1945 | Yalta Conference | Churchill, Roosevelt and Stalin plan the postwar order.
+04:188 | W | 1945/5/8 | - | 8 May 1945 | Victory in Europe Day | Germany's surrender ends the war in Europe.
+04:189 | S | 1945/7/16 | - | 16 Jul 1945 | The Trinity test | The first nuclear weapon is detonated in New Mexico.
+04:190 | W | 1945/8/6 | - | 6 Aug 1945 | Atomic bombs on Hiroshima and Nagasaki | The US drops nuclear weapons on 6 and 9 August.
+04:296 | P | 1945/8/17 | - | 17 Aug 1945 | Indonesia declares independence | Sukarno and Hatta proclaim independence from Dutch rule.
+04:191 | W | 1945/9/2 | - | 2 Sep 1945 | Japan formally surrenders | The ceremony aboard USS Missouri ends World War II.
+04:297 | P | 1945/9/2 | - | 2 Sep 1945 | Vietnam declares independence | Ho Chi Minh proclaims the Democratic Republic of Vietnam in Hanoi.
+04:192 | P | 1945/10/24 | - | 24 Oct 1945 | The United Nations is founded | The UN Charter comes into force.
+04:399 | P | 1945/11/20 | 1946/10/1 | 20 Nov 1945 – 1 Oct 1946 | The Nuremberg trials | An international military tribunal tries leading Nazi officials for war crimes, crimes against humanity and crimes against peace, and sentences twelve to death.
+05:3 | T | 1946/2/14 | - | 14 Feb 1946 | ENIAC is unveiled | The first general-purpose electronic digital computer.
+05:4 | P | 1946/3/5 | - | 5 Mar 1946 | Churchill's "Iron Curtain" speech | Churchill warns of a divide across Europe, in Fulton, Missouri.
+05:422 | T | 1946/7/1 | 1958 | 1 Jul 1946 – 1958 | Nuclear tests at Bikini Atoll | The United States moves the people of Bikini Atoll and carries out 23 nuclear tests there between 1946 and 1958.
+05:457 | C | 1946/9/20 | - | 20 Sep 1946 | The first Cannes Film Festival | The first Cannes Film Festival opens in France, after the war stopped the planned 1939 festival.
+05:5 | P | 1947/3/12 | - | 12 Mar 1947 | The Truman Doctrine | The US pledges to support countries resisting communism.
+05:458 | R | 1947/4/15 | - | 15 Apr 1947 | Jackie Robinson breaks baseball's colour line | Jackie Robinson plays for the Brooklyn Dodgers and becomes the first Black player in Major League Baseball in the modern era.
+05:7 | P | 1947 | 1991 | 1947 – 1991 | The Cold War | The US and the USSR compete for global influence without direct war between them.
+05:6 | P | 1947/8/15 | - | 15 Aug 1947 | India and Pakistan become independent | British India is partitioned; Pakistan becomes independent on 14 August and India on 15 August, and millions are displaced.
+05:294 | E | 1947/10/30 | - | 30 Oct 1947 | GATT is signed | The trade agreement lowers tariffs after the war and later leads to the WTO.
+05:207 | T | 1947/12 | - | Dec 1947 | The transistor is invented | At Bell Labs, John Bardeen and Walter Brattain build the first transistor in William Shockley's group, the building block of modern electronics.
+05:414 | P | 1948/2/4 | - | 4 Feb 1948 | Ceylon becomes independent | Ceylon becomes an independent dominion within the Commonwealth after about 150 years of British rule; it takes the name Sri Lanka in 1972.
+05:8 | E | 1948/4/3 | - | 3 Apr 1948 | The Marshall Plan | The US funds the rebuilding of Western Europe.
+05:9 | P | 1948/5/14 | - | 14 May 1948 | Israel is declared a state | The state is proclaimed as the British Mandate ends; the first Arab-Israeli war follows.

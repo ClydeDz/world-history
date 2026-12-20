@@ -1,0 +1,35 @@
+03:95 | S | 1774 | - | 1774 | Oxygen is isolated | Joseph Priestley isolates the gas in 1774; Carl Scheele had found it earlier, and Lavoisier later names it and explains combustion.
+03:96 | W | 1775 | 1783 | 1775 – 1783 | American Revolutionary War | The thirteen colonies defeat Britain with French help.
+03:98 | E | 1776 | - | 1776 | Adam Smith's The Wealth of Nations | The book lays out the principles of free markets and the division of labour.
+03:97 | R | 1776/7/4 | - | 4 Jul 1776 | American Declaration of Independence | The thirteen colonies proclaim their independence from Britain.
+03:99 | R | 1780 | 1781 | 1780 – 1781 | Túpac Amaru II rebellion | An Indigenous uprising against Spanish rule in Peru.
+03:100 | S | 1781 | - | 1781 | Herschel discovers Uranus | The first planet found with a telescope.
+03:101 | F | 1781 | - | 1781 | Kant's Critique of Pure Reason | Immanuel Kant examines the limits and structure of human knowledge.
+03:144 | T | 1781 | - | 1781 | The Iron Bridge | The first large cast-iron bridge opens over the River Severn in England, a sign of the new age of iron.
+03:103 | D | 1783 | - | 1783 | Laki eruption | An Icelandic fissure eruption poisons livestock, causes famine and sends a haze over Europe.
+03:102 | T | 1783/11/21 | - | 21 Nov 1783 | First free human flight | A Montgolfier hot-air balloon carries two men over Paris.
+03:145 | T | 1785 | - | 1785 | Cartwright's power loom | Edmund Cartwright patents a loom driven by power, which later mechanises weaving.
+03:155 | R | 1787/9/17 | - | 17 Sep 1787 | The US Constitution is signed | Delegates in Philadelphia sign a new frame of government, which takes effect in 1789.
+03:105 | X | 1788/1/26 | - | 26 Jan 1788 | The First Fleet reaches Sydney Cove | British ships land convicts to found the colony in Australia.
+03:134 | S | 1788 | - | 1788 | Hutton and deep time | James Hutton publishes his Theory of the Earth, which argues that slow processes shape the land over immense ages.
+03:135 | S | 1789 | - | 1789 | Lavoisier founds modern chemistry | Antoine Lavoisier's Elementary Treatise on Chemistry sets out the conservation of mass and a new list of elements.
+03:106 | R | 1789/7/14 | - | 14 Jul 1789 | French Revolution begins | The storming of the Bastille becomes the symbol of the Revolution.
+03:107 | R | 1789/8/26 | - | 26 Aug 1789 | Declaration of the Rights of Man and of the Citizen | The French Assembly proclaims liberty and equality before the law.
+03:108 | R | 1791 | 1804 | 1791 – 1804 | Haitian Revolution | Enslaved people rebel, defeat French forces and found Haiti, the first nation founded by formerly enslaved people.
+03:169 | C | 1791 | - | 1791 | Dream of the Red Chamber is printed | This novel is often called the greatest work of Chinese fiction.
+03:184 | E | 1792/5/17 | - | 17 May 1792 | The Buttonwood Agreement | Twenty-four New York brokers sign an agreement on trading rules and commissions, the origin of the New York Stock Exchange.
+03:109 | R | 1792 | - | 1792 | Wollstonecraft's Vindication of the Rights of Woman | An early landmark of feminist thought.
+03:111 | T | 1793 | - | 1793 | The cotton gin | Eli Whitney's machine speeds the cleaning of cotton and fuels the expansion of slavery in the US.
+03:110 | R | 1793/9/5 | 1794/7/27 | 5 Sep 1793 – 27 Jul 1794 | Reign of Terror | Revolutionary France executes thousands of suspected enemies, including Queen Marie Antoinette.
+03:146 | T | 1794 | - | 1794 | Chappe's optical telegraph | A chain of semaphore towers designed by Claude Chappe carries messages from Paris to Lille in minutes.
+03:147 | T | 1795 | - | 1795 | France adopts the metric system | France introduces the metre and kilogram, a decimal system of measures that most of the world later adopts.
+03:112 | S | 1796/5/14 | - | 14 May 1796 | Jenner's smallpox vaccine | Edward Jenner shows that cowpox inoculation protects against smallpox.
+03:136 | S | 1798 | - | 1798 | Cavendish weighs the Earth | Henry Cavendish measures the pull between lead balls with a torsion balance and so finds the density of the Earth.
+03:160 | E | 1799 | - | 1799 | Britain introduces income tax | William Pitt the Younger brings in income tax to pay for the war against France.
+03:165 | X | 1799 | 1804 | 1799 – 1804 | Humboldt's American expedition | Alexander von Humboldt's travels in Latin America help to found modern geography and ecology.
+04:205 | S | 1800 | - | 1800 | Herschel finds infrared light | William Herschel measures heat beyond the red end of the spectrum, which shows that invisible light exists.
+04:3 | T | 1800 | - | 1800 | Volta's electric battery | Alessandro Volta invents the first chemical battery.
+04:206 | S | 1801/1 | - | Jan 1801 | Ceres is discovered | Giuseppe Piazzi finds Ceres, the first asteroid, in the gap between Mars and Jupiter.
+04:207 | S | 1801 | - | 1801 | Gauss's number theory | Carl Friedrich Gauss publishes Disquisitiones Arithmeticae, which makes number theory a modern branch of mathematics.
+04:208 | S | ~1801 | - | c. 1801 | Young's double-slit experiment | Thomas Young's experiment makes light waves interfere, strong evidence that light behaves as a wave.
+04:4 | P | 1803 | - | 1803 | Louisiana Purchase | The United States buys territory from France and doubles in size.

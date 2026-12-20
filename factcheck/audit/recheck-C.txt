@@ -1,0 +1,27 @@
+04:214 | S | 1843 | - | 1843 | Joule measures the mechanical equivalent of heat | James Joule shows that work and heat are equivalent, a key step towards the law of conservation of energy.
+05:361 | S | 2025/6/23 | - | 23 Jun 2025 | Rubin Observatory releases first images | The Vera C. Rubin Observatory in Chile releases its first images before it starts a ten-year survey of the sky.
+01:107 | P | -323 | -30 | 323 – 30 BCE | Hellenistic period | Alexander's successors rule Egypt, Syria and Asia Minor; Greek culture mixes with local traditions.
+05:174 | W | 2023/10/7 | - | 7 Oct 2023 | Attack on Israel and the Gaza war | A Hamas-led attack on Israel starts a major war in Gaza.
+01:21 | T | ~-14000 | - | c. 14,000 BCE | Dogs are domesticated | The first domesticated animal; dog DNA from Pinarbasi in Turkiye is about 15,800 years old, and domestication may be earlier.
+01:146 | P | ~100 | ~800 | c. 100 – c. 800 CE | Kingdom of Aksum | An Ethiopian trading empire on the Red Sea; it adopted Christianity in the 4th century.
+01:212 | T | ~-3500 | - | c. 3,500 BCE | Silk production begins in China | Farmers raise silkworms for thread, which gives China a luxury product that drives long-distance trade for thousands of years.
+04:152 | D | 1930 | 1939 | 1930 – 1939 | The Dust Bowl | Drought and poor farming turn the US southern plains into dust storms.
+04:142 | C | ~1920 | ~1935 | c. 1920 – c. 1935 | Harlem Renaissance and the Jazz Age | African American art, literature and music flourish.
+04:315 | D | 1855 | 1959 | 1855 – 1959 | The third plague pandemic | Plague spreads from Yunnan, China, around the world and kills millions of people.
+04:361 | D | 1930 | 1933 | 1930 – 1933 | The Kazakh famine | Soviet collectivisation and forced settlement of nomads cause a famine in Kazakhstan that kills an estimated 1.5 million or more people.
+04:161 | W | 1934/10/16 | 1935/10/19 | 16 Oct 1934 – 19 Oct 1935 | The Long March | The Chinese Red Army retreats across a distance traditionally given as about 10,000 km, though estimates vary.
+04:319 | D | 1920/12/16 | - | 16 Dec 1920 | The Haiyuan earthquake | An earthquake of about magnitude 8 in northern China kills an estimated 200,000 people or more.
+05:271 | D | 2019/9 | 2020/3 | Sep 2019 – Mar 2020 | Australia's Black Summer | Huge bushfires burn an estimated 24 to 34 million hectares of Australia, though estimates vary by method.
+05:511 | C | 2023/7/21 | - | 21 Jul 2023 | Barbie and Oppenheimer open together | The two films open on the same day, and the Barbenheimer trend helps them earn about 244 million US dollars in their first US weekend.
+05:308 | D | 2024/1/1 | - | 1 Jan 2024 | The Noto Peninsula earthquake | A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 500 people, including later disaster-related deaths.
+05:302 | D | 1970/5/31 | - | 31 May 1970 | The Ancash earthquake in Peru | The earthquake and an avalanche kill an estimated 66,000 to 70,000 people.
+05:416 | W | 1983/7 | 2009/5/18 | Jul 1983 – 18 May 2009 | Sri Lankan Civil War | Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; estimates of total deaths range from at least 70,000 to 100,000.
+05:401 | D | 2026/8/26 | - | 26 Aug 2026 | Flood on the Nepal-China border | A suspected rock and ice slide causes a flash flood on the Nepal-China border that kills more than 1,400 people.
+05:396 | S | 2026/6/30 | - | 30 Jun 2026 | Rubin Observatory starts its sky survey | The Vera C. Rubin Observatory in Chile starts its ten-year Legacy Survey of Space and Time.
+05:378 | D | 2025/11/26 | - | 26 Nov 2025 | Wang Fuk Court fire in Hong Kong | A fire spreads through seven residential towers at Wang Fuk Court in Tai Po and kills 168 people.
+02:199 | T | 1477 | ~1479 | 1477 – c. 1479 | Citadel of Qaitbay built on Pharos site | Mamluk Sultan Qaitbay builds a fortress at Alexandria on the site of the ruined lighthouse, reusing some of its stone.
+04:355 | X | 1858 | - | 1858 | Speke reaches Lake Victoria | John Hanning Speke names the lake that he believes is the source of the Nile.
+02:179 | X | ~985 | - | c. 985 CE | Erik the Red settles Greenland | Erik the Red leads Norse settlers from Iceland to southwest Greenland; according to the Book of Settlements, 14 of 25 ships arrive.
+05:228 | W | 1967/7/6 | 1970/1/15 | 6 Jul 1967 – 15 Jan 1970 | The Nigerian Civil War | The Biafran secession leads to a war and a famine that kill an estimated one million or more people, though estimates vary widely.
+05:304 | D | 1983 | 1985 | 1983 – 1985 | The Ethiopian famine | Drought, war and government policy cause a famine that kills an estimated 300,000 to over a million people and leads to Live Aid.
+05:139 | D | 2010/1/12 | - | 12 Jan 2010 | Haiti earthquake | A quake kills a disputed number of people, with estimates from below 100,000 to more than 300,000.

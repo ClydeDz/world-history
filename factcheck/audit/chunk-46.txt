@@ -1,0 +1,14 @@
+05:400 | D | 2026/8/10 | - | 10 Aug 2026 | Earthquake in western Colombia | A magnitude 7.4 earthquake strikes western Colombia and kills more than 260 people.
+05:401 | D | 2026/8/26 | - | 26 Aug 2026 | Flood on the Nepal-China border | A rock and ice slide causes a flash flood on the Nepal-China border that kills at least 900 people.
+05:402 | S | 2026/8/26 | - | 26 Aug 2026 | First RAS-targeted pancreatic cancer drug | The US FDA approves daraxonrasib for metastatic pancreatic cancer after a trial in which it doubled median survival.
+05:403 | X | 2026/8/30 | - | 30 Aug 2026 | Roman Space Telescope launches | NASA launches the Nancy Grace Roman Space Telescope on a Falcon Heavy rocket to survey dark energy and exoplanets.
+05:404 | S | 2026/9/17 | - | 17 Sep 2026 | A new wild cat species is described | Scientists describe Leopardus tilcayo from Bolivia, the first new living cat species named in more than a century.
+05:408 | R | 2026/9/29 | - | 29 Sep 2026 | Morocco appoints its first woman prime minister | King Mohammed VI appoints Fatima Ezzahra El Mansouri as the first woman prime minister of Morocco.
+05:405 | S | 2026/10/5 | - | 5 Oct 2026 | Nobel Prizes in the sciences | Nobel Prizes go to optogenetics, the IceCube neutrino observatory and asymmetric autocatalysis.
+05:406 | C | 2026/10 | - | Oct 2026 | Anne Carson wins the Nobel Prize in Literature | The Canadian poet and classicist Anne Carson receives the Nobel Prize in Literature.
+05:407 | T | 2026/10/15 | - | 15 Oct 2026 | Magic state cultivation on a quantum chip | Google Quantum AI demonstrates magic state cultivation on its Willow processor and reduces errors about 40 times.
+05:409 | P | 2026/10/25 | - | 25 Oct 2026 | Lula wins a fourth term in Brazil | Luiz Inacio Lula da Silva wins the presidential runoff in Brazil against Flavio Bolsonaro with about 51.8 percent of the vote.
+05:410 | P | 2026/11/3 | - | 3 Nov 2026 | US midterm elections | The Democratic Party wins control of both the House of Representatives and the Senate in the US midterm elections.
+05:411 | X | 2026/11/18 | - | 18 Nov 2026 | Voyager 1 is one light-day from Earth | Voyager 1 becomes the first human-made object to reach one light-day, about 25.9 billion km, from Earth.
+05:412 | X | 2026/12/5 | - | 5 Dec 2026 | Tianwen-2 samples an asteroid | The Chinese probe Tianwen-2 collects samples from the asteroid Kamo'oalewa, and China becomes the third country to sample an asteroid.
+05:413 | P | 2026/12/10 | - | 10 Dec 2026 | Eisenkot replaces Netanyahu | Gadi Eisenkot becomes prime minister of Israel after his government wins a Knesset confidence vote by 58 to 50.

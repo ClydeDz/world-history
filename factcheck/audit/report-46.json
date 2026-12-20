@@ -1,0 +1,26 @@
+{
+  "chunk": "chunk-46",
+  "checked": 14,
+  "verified": [
+    {"id": "05:400", "source": "Local10 / News Tribune / Rio Times (official tolls of 265 to 294 dead after the 10 Aug 2026 M7.4 quake near San Jose del Palmar, Choco)"},
+    {"id": "05:402", "source": "US FDA press announcement and AACR (approval 26 Aug 2026; RASolute 302 median OS 13.2 vs 6.7 months)"},
+    {"id": "05:403", "source": "NASA (launch 30 Aug 2026, 7:26 a.m. EDT, Falcon Heavy from LC-39A)"},
+    {"id": "05:404", "source": "Mongabay and Al Jazeera (Current Biology paper of 17 Sep 2026; first living cat species described since 1923)"},
+    {"id": "05:408", "source": "Al Jazeera / PBS NewsHour (appointment on 29 Sep 2026)"},
+    {"id": "05:405", "source": "Nobelprize.org via Elsevier and MDPI summaries (Deisseroth, Hegemann, Nagel; Halzen for IceCube; Kagan and Soai)"},
+    {"id": "05:406", "source": "Nobelprize.org and Al Jazeera (announced 8 Oct 2026)"},
+    {"id": "05:407", "source": "Google blog and Neowin (15 Oct 2026, about 40-fold error reduction on Willow, published in Science)"},
+    {"id": "05:409", "source": "Al Jazeera / Latin Times (25 Oct 2026 runoff, 51.79 percent to 48.21 percent)"},
+    {"id": "05:410", "source": "NPR via OPB and AP (Democrats win both chambers, 3 Nov 2026)"},
+    {"id": "05:411", "source": "NASA news release and EarthSky (18 Nov 2026, about 25.9 billion km)"},
+    {"id": "05:412", "source": "The Planetary Society and EarthSky (sample collected 5 Dec 2026; third country after Japan and the US)"},
+    {"id": "05:413", "source": "Times of Israel and Ynetnews (sworn in 10 Dec 2026 after 58-50 confidence vote)"}
+  ],
+  "findings": [
+    {"id": "05:401", "severity": "imprecise", "field": "desc",
+     "current": "A rock and ice slide causes a flash flood on the Nepal-China border that kills at least 900 people.",
+     "suggested": "A suspected rock and ice slide causes a flash flood on the Nepal-China border that kills more than 1,400 people.",
+     "confidence": "medium",
+     "reason": "Onlinekhabar (9 Nov 2026) cites NDRRMA figures of 1,464 dead and 5,285 missing, so 'at least 900' understates the toll. ICIMOD says an ice and rock avalanche likely caused the flood, and scientists still investigate it."}
+  ]
+}

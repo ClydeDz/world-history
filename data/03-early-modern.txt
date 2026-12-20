@@ -26,7 +26,7 @@ S|1569||2|Mercator projection|The Flemish cartographer's map helps sailors steer
 W|1571/10/7||2|Battle of Lepanto|A Holy League fleet defeats the Ottoman navy.
 S|1572||3|Tycho Brahe's supernova|A new star shows that the heavens are not unchanging.
 T|1582/10/15||2|The Gregorian calendar|Pope Gregory XIII's reformed calendar takes effect; Spain, Portugal, Poland and most Italian states skip ten days after 4 October.
-W|1588||2|The Spanish Armada is defeated|English and Dutch ships and storms defeat Philip II's invasion fleet.
+W|1588||2|The Spanish Armada is defeated|English ships and storms defeat Philip II's invasion fleet.
 X|~1582||3|Russia begins to conquer Siberia|Yermak's campaign opens the way for Russian expansion to the Pacific.
 C|~1590|~1613|1|Shakespeare's plays|England's greatest dramatist writes Hamlet, Macbeth, King Lear and some three dozen other plays.
 W|1592|1598|3|Imjin War|Japan invades Korea twice; Admiral Yi Sun-sin's ships defeat Japanese fleets.
@@ -49,7 +49,7 @@ W|1618|1648|1|Thirty Years' War|A religious and political war devastates Central
 S|1628||1|Harvey explains blood circulation|William Harvey shows that the heart pumps blood around the body.
 E|1637||2|Tulip mania|Dutch speculation drives tulip bulb prices to extreme highs before a crash in February 1637.
 F|1637||2|Descartes's Discourse on the Method|René Descartes argues for reason and doubt as the basis of knowledge: "I think, therefore I am."
-X|1642||3|Abel Tasman sights Tasmania and New Zealand|The Dutch navigator's voyage shows the outline of the southern lands.
+X|1642||3|Abel Tasman sights Tasmania and New Zealand|The Dutch navigator reaches Tasmania and New Zealand, and his voyage puts parts of their coasts on European maps.
 W|1642|1651|2|English Civil Wars|Parliament defeats the king; England briefly becomes a republic.
 R|1649/1/30||2|Charles I is executed|England's king is tried and beheaded by Parliament.
 P|1644|1912|1|Qing dynasty|Manchu rulers expand China to its largest extent; the last imperial dynasty.
@@ -87,7 +87,7 @@ C|1756|1791|2|Wolfgang Amadeus Mozart|The Austrian composer's lifetime is shown.
 F|1762||2|Rousseau's The Social Contract|Argues that legitimate government rests on the will of the people.
 T|1764||2|The spinning jenny|James Hargreaves' machine multiplies the output of cotton spinners.
 T|1769||1|Watt's improved steam engine|A separate condenser makes steam engines efficient and drives the Industrial Revolution.
-E|1760|1840|1|The Industrial Revolution|Mechanised factories, coal and steam transform Britain and then the world.
+E|~1760|1840|1|The Industrial Revolution|Mechanised factories, coal and steam transform Britain and then the world.
 D|1769|1770|2|Great Bengal famine|Famine kills perhaps a third of Bengal's population.
 X|1768|1779|1|Cook's Pacific voyages|James Cook maps Pacific coasts, lands at Botany Bay in 1770 and is killed in Hawaii in 1779.
 P|1772|1795|2|Partitions of Poland|Russia, Prussia and Austria divide Poland between them until it vanishes from the map.
@@ -123,7 +123,7 @@ S|1637||3|Descartes joins algebra and geometry|In La Géométrie, René Descarte
 S|1643||3|Torricelli invents the barometer|Evangelista Torricelli shows that air has weight by making a vacuum in a tube of mercury.
 S|1654||3|Pascal and Fermat found probability theory|Letters between Blaise Pascal and Pierre de Fermat about games of chance start the mathematics of probability.
 S|1655||3|Huygens discovers Titan|Christiaan Huygens discovers Saturn's largest moon, Titan, and soon after explains Saturn's odd shape as a ring.
-S|1662||3|Boyle's law|Robert Boyle shows that the pressure of a gas rises as its volume falls, when the temperature stays the same.
+S|1662||3|Boyle's law|Robert Boyle publishes measurements that show the pressure of trapped air rises as its volume falls.
 S|1665||2|Hooke's Micrographia|Robert Hooke publishes detailed microscope drawings and uses the word "cell" for the tiny chambers he sees in cork.
 S|~1666||3|Newton's plague years|While plague closes Cambridge, Isaac Newton works out early calculus, the nature of colour and ideas about gravity.
 S|1676||3|Rømer measures the speed of light|Ole Rømer sees that eclipses of Jupiter's moons run late when Jupiter is far away, which shows that light has a finite speed.
@@ -134,7 +134,7 @@ S|1766||3|Cavendish discovers hydrogen|Henry Cavendish isolates a flammable gas 
 S|1788||3|Hutton and deep time|James Hutton publishes his Theory of the Earth, which argues that slow processes shape the land over immense ages.
 S|1789||2|Lavoisier founds modern chemistry|Antoine Lavoisier's Elementary Treatise on Chemistry sets out the conservation of mass and a new list of elements.
 S|1798||3|Cavendish weighs the Earth|Henry Cavendish measures the pull between lead balls with a torsion balance and so finds the density of the Earth.
-T|~1600||3|The compound microscope|Dutch spectacle makers build the first compound microscopes, which open a new world of tiny things to science.
+T|~1600||3|The compound microscope|Dutch spectacle makers are usually credited with the first compound microscopes, which open a new world of tiny things to science.
 T|1642||3|Pascal's mechanical calculator|Blaise Pascal builds a gear-driven machine that adds and subtracts, to help his father collect taxes.
 T|1654||3|Von Guericke's vacuum pump|Otto von Guericke builds an air pump around 1650 and shows with his Magdeburg hemispheres in 1654 that air pressure is very strong.
 T|1698||3|Savery's steam pump|Thomas Savery patents a steam-driven pump to drain mines, an early step towards the steam engine.
@@ -168,7 +168,7 @@ R|1524|1525|3|The German Peasants' War|The largest popular uprising in Europe be
 C|~1592||3|Journey to the West|This Ming novel becomes one of the four great classical novels of China.
 C|1791||3|Dream of the Red Chamber is printed|This novel is often called the greatest work of Chinese fiction.
 F|1651||2|Hobbes's Leviathan|Thomas Hobbes's book founds modern social contract theory.
-F|1744||3|Wahhabism and the first Saudi alliance|A pact between the preacher al-Wahhab and Muhammad ibn Saud shapes Arabian Islam and the future Saudi state.
+F|1744||3|Wahhabism and the first Saudi alliance|A pact, traditionally dated 1744, between the preacher al-Wahhab and Muhammad ibn Saud shapes Arabian Islam and the future Saudi state.
 X|~1505||3|Portuguese reach Ceylon|A Portuguese fleet under Lourenço de Almeida reaches Colombo in 1505 or 1506, which begins a period of Portuguese power on the coast.
 R|1542/11/20||3|Spain issues the New Laws of the Indies|Charles V issues laws to limit the forced labour of Indigenous people under the encomienda system in Spanish America.
 D|1545|1548|3|Cocoliztli epidemic in New Spain|An epidemic kills an estimated 5 to 15 million people in Mexico; historians still debate its cause and its toll.
@@ -176,9 +176,9 @@ P|1572/9/24||3|Túpac Amaru, the last Inca ruler, is executed|Spanish authoritie
 C|~1577||3|The Florentine Codex is completed|The friar Bernardino de Sahagún and Nahua scholars complete a 12-book record of Aztec life in Nahuatl and Spanish.
 E|1670/5/2||3|Hudson's Bay Company is chartered|An English royal charter gives the company trade rights over the Hudson Bay drainage basin, a base of the North American fur trade.
 W|1675/6/20|1678/4/12|3|King Philip's War|New England colonists fight Native peoples led by the Wampanoag leader Metacom, who dies in 1676; fighting in the north ends in 1678.
-W|1529/3/9|1543/2/21|3|The Ethiopian-Adal War|Imam Ahmad ibn Ibrahim of Adal conquers much of Ethiopia until Ethiopian and Portuguese forces defeat him at Wayna Daga.
+W|1529/3|1543/2|3|The Ethiopian-Adal War|Imam Ahmad ibn Ibrahim of Adal conquers much of Ethiopia until Ethiopian and Portuguese forces defeat him at Wayna Daga.
 W|1591/3/13||3|Battle of Tondibi|A Moroccan army with firearms defeats the Songhai army, which leads to the collapse of the Songhai Empire.
 P|1624|1663|3|Queen Nzinga of Ndongo and Matamba|Nzinga rules Ndongo and later Matamba, and she resists Portuguese expansion in Angola through war and diplomacy.
 C|~1603||3|Okuni begins kabuki in Kyoto|Izumo no Okuni and her troupe perform dances on the Kamo River bed in Kyoto, which is the usual origin given for kabuki theatre.
 E|1609/1/31||3|The Bank of Amsterdam is founded|The city of Amsterdam sets up the Wisselbank to give merchants a stable money of account and to settle payments between accounts.
-E|1792/5/17||3|The Buttonwood Agreement|Twenty-four New York brokers sign an agreement on trading rules and commissions, the origin of the New York Stock Exchange.
+E|1792/5/17||3|The Buttonwood Agreement|Twenty-four New York brokers sign an agreement on trading preference and commissions, traditionally seen as the origin of the New York Stock Exchange.

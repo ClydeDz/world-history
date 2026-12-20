@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-37",
+  "checked": 35,
+  "verified": [
+    {"id": "05:81", "source": "HISTORY.com (Soviet tanks roll into Afghanistan); History Answers (final Soviet troops leave Afghanistan)"},
+    {"id": "05:491", "source": "HISTORY.com; MNopedia (Minnesota Historical Society); Sports Illustrated"},
+    {"id": "05:437", "source": "Jamaica Observer; Al Jazeera (Mugabe prime minister, independence 18 April 1980)"},
+    {"id": "05:469", "source": "Al Jazeera (When Bob Marley serenaded Zimbabweans celebrating independence); Quartz"},
+    {"id": "05:82", "source": "WHO (history of smallpox vaccination); ANU Press (WHA resolution 33.3, 8 May 1980)"},
+    {"id": "05:262", "source": "USGS (Volcano Watch; volcanic ash health page)"},
+    {"id": "05:470", "source": "MoneyWeek (22 May 1980: Pac-Man hits the arcades); Smithsonian Magazine; Fox News (Guinness most successful coin-operated game)"},
+    {"id": "05:278", "source": "Lawrence Berkeley National Laboratory news center; NASA NTRS (Alvarez et al., Science 1980)"},
+    {"id": "05:83", "source": "MoneyWeek (14 August 1980: Gdansk shipyard strike begins); RFE/RL; ILO"},
+    {"id": "05:86", "source": "NASA (40 years ago Columbia takes flight; APPEL STS-1)"},
+    {"id": "05:87", "source": "CDC MMWR (Pneumocystis Pneumonia - Los Angeles, 5 June 1981)"},
+    {"id": "05:246", "source": "HISTORY.com (MTV launches, 1 August 1981)"},
+    {"id": "05:85", "source": "Computer History Museum (This Day in History: August 12); Computerworld"},
+    {"id": "05:88", "source": "Imperial War Museums (A short history of the Falklands conflict)"},
+    {"id": "05:219", "source": "Sound & Vision (Flashback 1982: World's First CD Player Arrives); NBC News; Tom's Hardware"},
+    {"id": "05:471", "source": "Guinness World Records (Best-selling album, 67,000,000 units)"},
+    {"id": "05:90", "source": "Internet Society (30th anniversary press release, 1 January 2013); The Register"},
+    {"id": "05:472", "source": "Rolling Stone (Inside Michael Jackson's iconic first moonwalk onstage); Mental Floss"},
+    {"id": "05:492", "source": "ESPNcricinfo (India vs West Indies, Final, 25 Jun 1983); ICC; Business Standard"},
+    {"id": "05:201", "source": "Nobel Prize (Kary B. Mullis Nobel lecture); Embryo Project Encyclopedia (Arizona State University)"},
+    {"id": "05:296", "source": "Nobel Prize (Grameen Bank speed read; Yunus Nobel lecture)"},
+    {"id": "05:89", "source": "Institut Pasteur (Nobel Prize in Medicine 2008 press release)"},
+    {"id": "05:220", "source": "Computer History Museum (A Computer for the Rest of Us); PBS NewsHour"},
+    {"id": "05:513", "source": "Guinness World Records (Most successful puzzle videogame); MoneyWeek (6 June 1984: Tetris is launched)"},
+    {"id": "05:91", "source": "UK Health and Safety Executive (Union Carbide India Ltd, Bhopal, 3 December 1984); Smithsonian Magazine"},
+    {"id": "05:236", "source": "HISTORY.com (Mikhail Gorbachev picked to succeed Chernenko); CVCE (perestroika and glasnost)"},
+    {"id": "05:94", "source": "UKRI (The story behind the discovery of the ozone hole); Nature (Farman, Gardiner and Shanklin 1985)"},
+    {"id": "05:424", "source": "NZHistory (Rainbow Warrior sunk in Auckland); New Zealand Police; Greenpeace Aotearoa"},
+    {"id": "05:92", "source": "HISTORY.com (Live Aid concert, 13 July 1985); Irish Times archive"},
+    {"id": "05:93", "source": "Woods Hole Oceanographic Institution (1985 discovery of RMS Titanic)"},
+    {"id": "05:473", "source": "Guinness World Records (Best-selling platform videogame); CBS News"},
+    {"id": "05:305", "source": "EBSCO Research Starters (Earthquake devastates Mexico City); Global Voices; AP via news4jax"}
+  ],
+  "findings": [
+    {"id": "05:84", "severity": "imprecise", "field": "desc", "current": "A long war of attrition with about a million casualties.", "suggested": "A long war of attrition in which estimates of total casualties range from about one to two million.", "confidence": "medium", "reason": "Casualty estimates vary widely: summaries cite 1 to 2 million total casualties and roughly 500,000 or more deaths (GlobalSecurity; Kurzman, University of North Carolina). A single figure of about a million needs a qualifier."},
+    {"id": "05:304", "severity": "imprecise", "field": "desc", "current": "Drought and war cause a famine that kills hundreds of thousands of people and leads to Live Aid.", "suggested": "Drought, war and government policy cause a famine that kills an estimated 300,000 to over a million people and leads to Live Aid.", "confidence": "medium", "reason": "Death estimates range from about 300,000 to 1.2 million, with a UN figure of one million often quoted. Human Rights Watch (Evil Days, 1991) attributes much of the mortality to government policy, not only drought and war (Environment & Society Portal, Rachel Carson Center)."},
+    {"id": "05:416", "severity": "imprecise", "field": "desc", "current": "Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; a 2009 UN estimate puts total deaths at 80,000 to 100,000.", "suggested": "Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; estimates of total deaths range from at least 70,000 to 100,000.", "confidence": "low", "reason": "The Elders confirms 1983 to 2009 and gives at least 70,000 deaths. The 2009 UN estimate of 80,000 to 100,000 appears only in Wikipedia and its mirrors in my searches: no second source found for that specific figure."}
+  ]
+}

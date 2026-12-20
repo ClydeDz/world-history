@@ -1,0 +1,35 @@
+05:209 | T | 1962/7/23 | - | 23 Jul 1962 | Telstar relays live television | Telstar 1 relays the first public live television broadcast across the Atlantic.
+05:42 | R | 1962/9/27 | - | 27 Sep 1962 | Silent Spring | Rachel Carson's book helps launch the environmental movement.
+05:43 | F | 1962/10/11 | 1965/12/8 | 11 Oct 1962 – 8 Dec 1965 | Second Vatican Council | The Catholic Church modernises its liturgy and its relations with other faiths.
+05:41 | P | 1962/10/16 | 1962/10/28 | 16 Oct 1962 – 28 Oct 1962 | Cuban Missile Crisis | The US and USSR come close to nuclear war over Soviet missiles in Cuba.
+05:506 | C | 1963/1/1 | - | 1 Jan 1963 | Astro Boy starts on Japanese television | Fuji TV broadcasts Astro Boy by Osamu Tezuka, often called the first Japanese TV anime series with a weekly continuing format.
+05:180 | P | 1963/5/25 | - | 25 May 1963 | Organisation of African Unity is founded | Thirty-two independent African states found the OAU in Addis Ababa, the forerunner of the African Union.
+05:252 | X | 1963/6/16 | - | 16 Jun 1963 | First woman in space | Valentina Tereshkova orbits the Earth in Vostok 6.
+05:275 | S | 1963 | - | 1963 | Lorenz discovers chaos | Edward Lorenz shows that tiny changes make weather unpredictable, the start of chaos theory.
+05:46 | R | 1963/8/28 | - | 28 Aug 1963 | March on Washington | Martin Luther King Jr. gives his "I have a dream" speech.
+05:48 | C | 1964/2/9 | - | 9 Feb 1964 | The Beatles on The Ed Sullivan Show | The band begins its American breakthrough before an audience of about 73 million.
+05:194 | S | 1964 | - | 1964 | Quarks are proposed | Murray Gell-Mann and George Zweig propose that protons and neutrons contain smaller particles called quarks.
+05:47 | R | 1964/7/2 | - | 2 Jul 1964 | US Civil Rights Act | Segregation and employment discrimination are outlawed.
+05:210 | T | 1964/10/1 | - | 1 Oct 1964 | Japan's Shinkansen opens | The first bullet train line connects Tokyo and Osaka at speeds up to 210 kilometres per hour.
+05:253 | X | 1965/3/18 | - | 18 Mar 1965 | First spacewalk | Alexei Leonov leaves his spacecraft in orbit.
+05:211 | T | 1965 | - | 1965 | Moore's law | Gordon Moore predicts that the number of components on a chip will double every year, a pace that later slows to about two years.
+05:51 | S | 1965 | - | 1965 | Cosmic microwave background | Penzias and Wilson detect the afterglow of the Big Bang.
+05:49 | R | 1965/8/6 | - | 6 Aug 1965 | US Voting Rights Act | Federal law ends barriers to voting for Black Americans.
+05:234 | P | 1965/8/9 | - | 9 Aug 1965 | Singapore becomes independent | Singapore leaves Malaysia and becomes a sovereign state.
+05:419 | W | 1965/10 | 1966 | Oct 1965 – 1966 | Indonesian mass killings | After a failed coup attempt, the army and allied groups kill an estimated 500,000 to one million suspected communists and others.
+05:52 | R | 1966 | 1976 | 1966 – 1976 | Cultural Revolution | Mao Zedong's campaign upends Chinese society and politics.
+05:488 | C | 1967/1/15 | - | 15 Jan 1967 | First Super Bowl | The Green Bay Packers beat the Kansas City Chiefs 35-10 in Los Angeles in the first AFL-NFL championship game.
+05:423 | R | 1967/5/27 | - | 27 May 1967 | Australia's 1967 referendum | More than 90 percent of Australian voters approve changes that let Aboriginal people be counted in the census and covered by federal laws.
+05:54 | W | 1967/6/5 | 1967/6/10 | 5 Jun 1967 – 10 Jun 1967 | Six-Day War | Israel takes Sinai, Gaza, the West Bank and the Golan Heights.
+05:195 | S | 1967 | - | 1967 | Pulsars are discovered | Jocelyn Bell Burnell finds regular radio pulses from space, which come from spinning neutron stars.
+05:50 | S | ~1967 | - | c. 1967 | Plate tectonics is accepted | Seafloor spreading evidence shows that the continents move.
+05:55 | C | 1967 | - | 1967 | One Hundred Years of Solitude | Gabriel García Márquez's novel is a landmark of magical realism.
+05:228 | W | 1967/7/6 | 1970/1/15 | 6 Jul 1967 – 15 Jan 1970 | The Nigerian Civil War | The Biafran secession leads to a war and a famine that kill an estimated 500,000 to 2 million people.
+05:420 | P | 1967/8/8 | - | 8 Aug 1967 | ASEAN is founded | Indonesia, Malaysia, the Philippines, Singapore and Thailand sign the Bangkok Declaration and found the Association of Southeast Asian Nations.
+05:53 | S | 1967/12/3 | - | 3 Dec 1967 | First human heart transplant | Christiaan Barnard operates in Cape Town.
+05:291 | R | 1968/1/5 | 1968/8/21 | 5 Jan 1968 – 21 Aug 1968 | The Prague Spring | Czechoslovak reforms end when Warsaw Pact forces invade.
+05:229 | W | 1968/1/30 | - | 30 Jan 1968 | The Tet Offensive | North Vietnamese and Viet Cong forces attack cities across South Vietnam, and US opinion turns against the war.
+05:56 | R | 1968/5 | - | May 1968 | May 1968 | Student and worker protests shake France.
+05:242 | F | 1968/8 | - | Aug 1968 | Liberation theology | At Medellín, Latin American bishops commit the Church to the poor, and liberation theology grows.
+05:212 | T | 1968/12/9 | - | 9 Dec 1968 | The Mother of All Demos | Douglas Engelbart shows a mouse, hypertext, windows and video conferencing in one live demonstration.
+05:254 | X | 1968/12/24 | - | 24 Dec 1968 | Apollo 8 orbits the Moon | The crew become the first people to orbit the Moon and photograph Earthrise.

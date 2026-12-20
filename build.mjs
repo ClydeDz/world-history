@@ -43,8 +43,17 @@ function parseDate(raw, ref) {
 
 const num = (n) => n.toLocaleString('en-US');
 
+// Dates 1 million years or more before the common era read "66 million years ago" instead of "66,000,000 BCE".
+const isAgo = (p) => !p.now && p.y <= -1e6 && !p.m;
+function fmtAgo(n) {
+  const big = n >= 1e9;
+  const v = parseFloat((n / (big ? 1e9 : 1e6)).toPrecision(3));
+  return { v: v.toLocaleString('en-US'), unit: big ? 'billion' : 'million' };
+}
+
 function fmtOne(p, withEra = true) {
   if (p.now) return 'present';
+  if (isAgo(p)) { const A = fmtAgo(-p.y); return (p.approx ? 'c. ' : '') + A.v + ' ' + A.unit + ' years ago'; }
   let s = '';
   if (p.m) s += (p.d ? p.d + ' ' : '') + MONTHS[p.m - 1] + ' ';
   s += p.y < 0 ? num(-p.y) : String(p.y);
@@ -55,6 +64,10 @@ function fmtOne(p, withEra = true) {
 function fmtRange(a, b) {
   if (!b) return fmtOne(a);
   if (b.now) return fmtOne(a) + ' – present';
+  if (isAgo(a) && isAgo(b)) {
+    const A = fmtAgo(-a.y), B = fmtAgo(-b.y);
+    return (a.approx || b.approx ? 'c. ' : '') + (A.unit === B.unit ? A.v : A.v + ' ' + A.unit) + ' – ' + B.v + ' ' + B.unit + ' years ago';
+  }
   const aBce = a.y < 0;
   const bBce = b.y < 0;
   const same = aBce === bBce;

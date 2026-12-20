@@ -1,0 +1,35 @@
+04:234 | S | 1925 | 1926 | 1925 – 1926 | Quantum mechanics is formulated | Heisenberg's matrix mechanics and Schrödinger's wave equation give physics a working theory of atoms.
+04:330 | S | 1925 | - | 1925 | Cecilia Payne shows that stars are mostly hydrogen | Her thesis reveals the true composition of stars and of the universe.
+04:304 | F | 1925/7 | - | Jul 1925 | The Scopes trial | A Tennessee teacher is tried for teaching evolution, and the case becomes a symbol of the clash between science and faith.
+04:271 | T | 1926/1 | - | Jan 1926 | Baird demonstrates television | John Logie Baird shows moving television pictures in London with a mechanical system.
+04:272 | T | 1926/3/16 | - | 16 Mar 1926 | Goddard's liquid-fuel rocket | Robert Goddard launches the first liquid-fuel rocket in Massachusetts, and it rises about 12 metres.
+04:143 | X | 1927/5/20 | - | 20 May 1927 | Lindbergh's solo flight across the Atlantic | The first solo non-stop transatlantic flight from New York to Paris.
+04:146 | S | 1927 | - | 1927 | Heisenberg's uncertainty principle | Position and momentum cannot both be known exactly.
+04:147 | S | 1927 | - | 1927 | Lemaître proposes an expanding universe | The Belgian priest-physicist's idea becomes the Big Bang theory.
+04:285 | W | 1927 | 1949 | 1927 – 1949 | The Chinese Civil War | Nationalists and Communists fight for control of China, with a pause during the war against Japan.
+04:145 | T | 1927/9/7 | - | 7 Sep 1927 | First electronic television image | Philo Farnsworth transmits a television picture.
+04:144 | C | 1927/10/6 | - | 6 Oct 1927 | The Jazz Singer | The first feature film with synchronised dialogue begins the sound era.
+04:331 | S | 1928 | - | 1928 | The Raman effect is discovered | C. V. Raman's work on light scattering wins the first Nobel Prize in a science for an Asian scientist.
+04:148 | S | 1928/9 | - | Sep 1928 | Fleming discovers penicillin | Alexander Fleming notices that a Penicillium mould kills bacteria; Florey and Chain later develop penicillin, the first widely used antibiotic.
+04:354 | E | 1928/10 | - | Oct 1928 | The first Soviet five-year plan | Stalin's planned economy drives rapid industrialisation at great human cost.
+04:403 | C | 1928/11/18 | - | 18 Nov 1928 | Steamboat Willie premieres | Disney's Steamboat Willie, the first Mickey Mouse cartoon released with synchronised sound, opens at the Colony Theater in New York.
+04:404 | C | 1929/5/16 | - | 16 May 1929 | The first Academy Awards | The first Academy Awards ceremony takes place at the Hollywood Roosevelt Hotel, and the war film Wings wins the top film award.
+04:149 | S | 1929 | - | 1929 | Hubble shows the universe is expanding | Edwin Hubble finds that distant galaxies recede faster the farther away they are.
+04:151 | E | 1929 | 1939 | 1929 – 1939 | The Great Depression | A worldwide economic slump brings mass unemployment.
+04:150 | E | 1929/10/29 | - | 29 Oct 1929 | Wall Street Crash | The stock market collapse marks the start of the Great Depression; economists see it as one trigger among several.
+04:154 | S | 1930/2/18 | - | 18 Feb 1930 | Pluto is discovered | Clyde Tombaugh finds the ninth planet; it was reclassified as a dwarf planet in 2006.
+04:153 | R | 1930/3/12 | - | 12 Mar 1930 | Gandhi's Salt March | A 24-day march to the sea defies the British salt tax.
+04:397 | E | 1930/6/17 | - | 17 Jun 1930 | The Smoot-Hawley Tariff Act | The United States raises tariffs on many imports, and trade partners retaliate as world trade falls in the Great Depression.
+04:152 | D | 1930 | 1936 | 1930 – 1936 | The Dust Bowl | Drought and poor farming turn the US southern plains into dust storms.
+04:235 | S | 1930 | - | 1930 | The Chandrasekhar limit | Subrahmanyan Chandrasekhar calculates the largest mass a white dwarf star can have, above which it collapses further.
+04:361 | D | 1930 | 1933 | 1930 – 1933 | The Kazakh famine | Soviet collectivisation and forced settlement of nomads cause a famine in Kazakhstan that kills an estimated 1.5 to 2.3 million people.
+04:155 | C | 1930/7/13 | - | 13 Jul 1930 | First FIFA World Cup | Uruguay hosts and wins the first tournament.
+04:273 | T | 1931/5/1 | - | 1 May 1931 | The Empire State Building opens | The 102-storey tower in New York is the tallest building in the world for almost 40 years.
+04:156 | D | 1931 | - | 1931 | Central China floods | Floods on the Yangtze, Huai and Yellow rivers kill an estimated several hundred thousand to four million people.
+04:236 | S | 1931 | - | 1931 | Gödel's incompleteness theorems | Kurt Gödel proves that any consistent formal system strong enough for basic arithmetic contains true statements that it cannot prove.
+04:203 | W | 1931/9/18 | - | 18 Sep 1931 | Mukden Incident | Japan stages a railway bombing as a pretext to invade Manchuria and later sets up the puppet state Manchukuo.
+04:157 | D | 1932 | 1933 | 1932 – 1933 | The Holodomor | Soviet policies cause a famine in Ukraine that kills millions.
+04:158 | S | 1932 | - | 1932 | Chadwick discovers the neutron | The missing piece of the atomic nucleus.
+04:237 | S | 1932 | - | 1932 | The positron is discovered | Carl Anderson finds the positron, the first known antimatter particle, which Paul Dirac had predicted.
+04:159 | P | 1933/1/30 | - | 30 Jan 1933 | Hitler becomes German chancellor | The Nazi regime begins.
+04:160 | E | 1933 | 1939 | 1933 – 1939 | The New Deal | President Franklin Roosevelt's programmes respond to the Depression.

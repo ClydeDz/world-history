@@ -1,0 +1,35 @@
+05:474 | C | 1992 | - | 1992 | Living in Bondage and the rise of Nollywood | The Nigerian home-video film Living in Bondage becomes a hit and is widely credited with starting the Nollywood video-film boom.
+05:517 | C | 1993/6/11 | - | 11 Jun 1993 | Jurassic Park opens in cinemas | Steven Spielberg's dinosaur film opens and becomes the highest-grossing film of all time until 1997.
+05:222 | T | 1993 | - | 1993 | The Mosaic web browser | Mosaic gives the web a simple graphical interface and brings it to ordinary users.
+05:237 | P | 1993/9/13 | - | 13 Sep 1993 | The Oslo Accords | Israel and the PLO sign a framework for peace and limited Palestinian self-rule.
+05:110 | P | 1993/11/1 | - | 1 Nov 1993 | The European Union is established | The Maastricht Treaty takes effect.
+05:297 | E | 1994/1/1 | - | 1 Jan 1994 | NAFTA comes into force | A free-trade area joins the United States, Canada and Mexico.
+05:428 | R | 1994/1/1 | - | 1 Jan 1994 | Zapatista uprising in Chiapas | The Zapatista Army of National Liberation, mostly Indigenous Maya, rises in Chiapas, Mexico, on the day NAFTA comes into force.
+05:112 | W | 1994/4/7 | 1994/7/15 | 7 Apr 1994 – 15 Jul 1994 | Rwandan genocide | About 800,000 people, mostly Tutsi, are killed in about 100 days.
+05:111 | R | 1994/4/27 | - | 27 Apr 1994 | South Africa's first multiracial election | Nelson Mandela becomes president.
+05:279 | S | 1994 | - | 1994 | Wiles proves Fermat's Last Theorem | A 350-year-old problem in mathematics is solved.
+05:518 | S | 1994/7/16 | 1994/7/22 | 16 Jul 1994 – 22 Jul 1994 | Comet Shoemaker-Levy 9 hits Jupiter | More than 20 fragments of a comet strike Jupiter, the first observed collision of two bodies in the Solar System.
+05:475 | T | 1994/12/3 | - | 3 Dec 1994 | Sony launches the PlayStation | Sony releases the PlayStation games console in Japan, and it later becomes the first console to sell more than 100 million units.
+05:113 | E | 1995/1/1 | - | 1 Jan 1995 | The World Trade Organization is founded | It replaces the GATT as the body governing world trade.
+05:266 | D | 1995/1/17 | - | 17 Jan 1995 | The Kobe earthquake | An earthquake kills about 6,400 people in Japan's Hanshin region.
+05:114 | T | 1995/4/27 | - | 27 Apr 1995 | GPS is fully operational | The satellite navigation system reaches full capability.
+05:476 | C | 1995/6/24 | - | 24 Jun 1995 | Mandela at the Rugby World Cup final | After South Africa wins the Rugby World Cup in Johannesburg, President Mandela, in a Springbok jersey, gives the trophy to captain Francois Pienaar.
+05:115 | S | 1995/10/6 | - | 6 Oct 1995 | First exoplanet around a Sun-like star | 51 Pegasi b is announced.
+05:508 | C | 1995/10/20 | - | 20 Oct 1995 | Dilwale Dulhania Le Jayenge opens | The Hindi romance film starring Shah Rukh Khan and Kajol opens, and it plays daily at Mumbai's Maratha Mandir cinema for decades.
+05:247 | C | 1995/11/22 | - | 22 Nov 1995 | Toy Story | Pixar releases the first feature film made entirely with computer animation.
+05:515 | C | 1996/2/27 | - | 27 Feb 1996 | Pokémon launches in Japan | Game Freak and Nintendo release Pocket Monsters Red and Green for the Game Boy, which starts the Pokémon media franchise.
+05:440 | R | 1996/4/15 | - | 15 Apr 1996 | Truth and Reconciliation Commission hearings | South Africa's Truth and Reconciliation Commission, chaired by Desmond Tutu, holds its first public hearing on apartheid-era crimes.
+05:519 | S | 1996 | - | 1996 | Sinosauropteryx is found in China | Scientists describe Sinosauropteryx from Liaoning, the first non-bird dinosaur found with evidence of feathers.
+05:116 | S | 1996/7/5 | - | 5 Jul 1996 | Dolly the sheep is born | The first mammal cloned from an adult cell.
+05:117 | T | 1997/5/11 | - | 11 May 1997 | Deep Blue beats Kasparov | A computer defeats the world chess champion.
+05:119 | C | 1997/6/26 | - | 26 Jun 1997 | Harry Potter and the Philosopher's Stone | J. K. Rowling's novel begins a publishing phenomenon.
+05:118 | P | 1997/7/1 | - | 1 Jul 1997 | Hong Kong is handed to China | Britain returns the territory after 156 years.
+05:184 | E | 1997/7/2 | - | 2 Jul 1997 | Asian financial crisis begins | Thailand floats the baht, and a currency and debt crisis spreads across East and Southeast Asia.
+05:257 | X | 1997/7/4 | - | 4 Jul 1997 | Pathfinder lands on Mars | Mars Pathfinder lands, and its Sojourner rover becomes the first wheeled rover on Mars.
+05:452 | P | 1997/12/11 | - | 11 Dec 1997 | The Kyoto Protocol | Countries adopt a protocol in Kyoto that sets binding greenhouse gas emission targets for industrialised nations; it comes into force in 2005.
+05:120 | P | 1998/4/10 | - | 10 Apr 1998 | Good Friday Agreement | It largely ends the Troubles in Northern Ireland and sets up shared government.
+05:187 | W | 1998/5/11 | - | 11 May 1998 | India and Pakistan test nuclear weapons | India tests at Pokhran in May 1998, and Pakistan answers with its own tests weeks later.
+05:204 | S | 1998 | - | 1998 | Dark energy is discovered | Two teams of astronomers find that the expansion of the universe is speeding up.
+05:185 | W | 1998/8/2 | 2003/7/18 | 2 Aug 1998 – 18 Jul 2003 | Second Congo War | Nine African countries fight in the Congo; millions die, mostly from disease and hunger.
+05:121 | T | 1998/9/4 | - | 4 Sep 1998 | Google is founded | The search company is incorporated.
+05:122 | X | 1998/11/20 | - | 20 Nov 1998 | International Space Station begins | The first module is launched; crews live aboard continuously from 2000.

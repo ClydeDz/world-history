@@ -1,0 +1,28 @@
+{
+  "chunk": "chunk-2",
+  "checked": 12,
+  "verified": [
+    {"id": "G-I13", "source": "UCMP Berkeley (Ischigualasto, Eoraptor); Paul Sereno, University of Chicago; AMNH"},
+    {"id": "G-I14", "source": "Natural History Museum, London (When did dinosaurs live; The Triassic period)"},
+    {"id": "G-I15", "source": "MIT News (2013, 76 percent of species); Sam Noble Museum; University of Southampton"},
+    {"id": "G-I16", "source": "Live Science; Maricopa open geology text (rifting about 200 million years ago, Central Atlantic first)"},
+    {"id": "G-I17", "source": "Natural History Museum, London Dino Directory; Museum fuer Naturkunde Berlin"},
+    {"id": "G-I19", "source": "Nature Reviews Earth and Environment (Morgan et al. 2022); NSF"},
+    {"id": "G-I21", "source": "Galeotti et al. 2016, Science (University of Southampton eprints); Yale News"},
+    {"id": "G-I22", "source": "Smithsonian Human Origins; Brunet et al. 2002, Nature"},
+    {"id": "G-J01", "source": "Natural History Museum, London; Oxford University Museum of Natural History; Linda Hall Library"},
+    {"id": "G-J02", "source": "UCL Museums blog; Natural History Museum, London (The discovery of Iguanodon); Linda Hall Library"}
+  ],
+  "findings": [
+    {"id": "G-I18", "severity": "imprecise", "field": "desc",
+     "current": "The earliest known fossil pollen of flowering plants dates from about 130 million years ago, in the Early Cretaceous.",
+     "suggested": "The earliest widely accepted fossil pollen of flowering plants dates from about 140 to 130 million years ago, in the Early Cretaceous.",
+     "confidence": "medium",
+     "reason": "Reviews (Friis et al.; PMC review of angiosperm origins) place the first unequivocal angiosperm pollen in the Valanginian to Hauterivian, about 140 to 130 million years ago, with late Valanginian grains from Italy and Israel older than 130 Ma. Older Triassic claims are not accepted, so a qualifier is needed."},
+    {"id": "G-I20", "severity": "imprecise", "field": "desc",
+     "current": "The Indian plate meets the Eurasian plate about 50 million years ago, and the collision starts the rise of the Himalayas.",
+     "suggested": "The Indian plate meets the Eurasian plate about 50 million years ago, though estimates vary, and the collision starts the rise of the Himalayas.",
+     "confidence": "medium",
+     "reason": "USGS (This Dynamic Earth) gives 40 to 50 million years ago, and an MIT-led 2013 study argues for about 40 million years ago. The date is contested, so the line needs a qualifier."}
+  ]
+}

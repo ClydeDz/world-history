@@ -1,0 +1,35 @@
+04:387 | E | 1844/12/21 | - | 21 Dec 1844 | The Rochdale Pioneers open their store | A society of Rochdale weavers and tradesmen opens a shop on Toad Lane, and its principles become the model for consumer cooperatives.
+04:33 | D | 1845 | 1852 | 1845 – 1852 | The Great Irish Famine | Potato blight kills about a million people and drives another million to emigrate.
+04:34 | X | 1845 | 1848 | 1845 – 1848 | Franklin's lost expedition | Two British ships vanish while searching for the Northwest Passage.
+04:346 | W | 1845 | 1872 | 1845 – 1872 | The New Zealand Wars | Wars between Māori and colonial forces decide control of land in New Zealand.
+04:352 | E | 1846/6/25 | - | 25 Jun 1846 | Repeal of the Corn Laws | Britain turns to free trade, which shapes the world economy of the 19th century.
+04:195 | W | 1846 | 1848 | 1846 – 1848 | Mexican-American War | The United States defeats Mexico and takes about half of Mexico's territory, including California.
+04:248 | T | 1846 | - | 1846 | Howe's sewing machine | Elias Howe patents a lockstitch sewing machine, which speeds up the making of clothes.
+04:35 | S | 1846/9/23 | - | 23 Sep 1846 | Neptune is discovered | Predicted from mathematics, the planet is found at the predicted place.
+04:36 | S | 1846/10/16 | - | 16 Oct 1846 | Ether anaesthesia is demonstrated | William Morton shows ether can make surgery painless.
+04:215 | S | 1847 | - | 1847 | Semmelweis and handwashing | Ignaz Semmelweis shows that doctors who wash their hands with chlorinated lime cut deaths from childbed fever in a Vienna hospital.
+04:379 | P | 1847/7/26 | - | 26 Jul 1847 | Liberia declares independence | Liberia, settled by freed African Americans, declares independence and becomes Africa's first modern republic.
+04:38 | F | 1848/2 | - | Feb 1848 | The Communist Manifesto | Karl Marx and Friedrich Engels publish their call for working-class revolution.
+04:37 | R | 1848 | 1849 | 1848 – 1849 | Revolutions of 1848 | Liberal and nationalist uprisings sweep across Europe.
+04:40 | E | 1848 | 1855 | 1848 – 1855 | The gold rushes | Gold in California (1848) and Australia (1851) draws migrants from around the world.
+04:39 | R | 1848/7/19 | - | 19 Jul 1848 | Seneca Falls Convention | The first US women's rights convention calls for votes for women.
+04:322 | S | 1850 | - | 1850 | Clausius states the second law of thermodynamics | The law explains why heat flows only from hot to cold bodies and limits the efficiency of all heat engines.
+04:42 | W | 1850 | 1864 | 1850 – 1864 | Taiping Rebellion | A civil war in China among the deadliest in history, with perhaps 20 to 30 million dead.
+04:41 | E | 1851 | - | 1851 | The Great Exhibition | Britain shows its industry in the Crystal Palace in London.
+04:43 | W | 1853 | 1856 | 1853 – 1856 | Crimean War | Britain, France and the Ottomans fight Russia; the war highlights modern nursing.
+04:196 | P | 1853/7/8 | - | 8 Jul 1853 | Perry's fleet arrives in Japan | US warships under Commodore Perry force Japan to open its ports and end its long isolation.
+04:216 | S | 1854 | - | 1854 | John Snow traces cholera to a water pump | John Snow links London cholera deaths to the Broad Street pump, a founding case of epidemiology.
+04:217 | S | 1854 | - | 1854 | Boole's Laws of Thought | George Boole publishes an algebra of logic that later underpins digital circuits.
+04:249 | T | 1854 | - | 1854 | Otis and the safety elevator | Elisha Otis shows a brake that stops a lift from falling if its rope breaks, which makes tall buildings practical.
+04:413 | C | 1854 | - | 1854 | Crystal Palace dinosaur sculptures open | Life-size dinosaur models by Benjamin Waterhouse Hawkins open to the public in the Crystal Palace park in south London.
+04:315 | D | 1855 | 1960 | 1855 – 1960 | The third plague pandemic | Plague spreads from Yunnan, China, around the world and kills millions of people.
+04:44 | X | 1855 | - | 1855 | Livingstone reaches Victoria Falls | The Scottish missionary names the falls for the British queen.
+04:250 | T | 1856 | - | 1856 | Perkin's mauve dye | William Perkin makes the first synthetic dye by accident, which starts the chemical dye industry.
+04:323 | S | 1856 | - | 1856 | Neanderthal fossils are found | Workers find bones in the Neander Valley that later define the first recognised extinct human species.
+04:45 | T | 1856 | - | 1856 | The Bessemer process | Cheap steel can now be made in large quantities.
+04:46 | W | 1856 | 1860 | 1856 – 1860 | Second Opium War | Britain and France force new trade concessions from Qing China.
+04:47 | R | 1857 | 1858 | 1857 – 1858 | Indian Rebellion of 1857 | A mutiny of soldiers shakes British rule; the Crown takes over from the East India Company.
+04:48 | P | 1858 | 1947 | 1858 – 1947 | British Raj | Direct British rule over India.
+04:51 | T | 1858 | 1866 | 1858 – 1866 | The transatlantic telegraph cable | A first cable works briefly in 1858; a lasting link follows in 1866.
+04:355 | X | 1858/7/30 | - | 30 Jul 1858 | Speke reaches Lake Victoria | John Hanning Speke names the lake that he believes is the source of the Nile.
+04:218 | S | 1859 | - | 1859 | Spectroscopy reveals what stars are made of | Gustav Kirchhoff and Robert Bunsen show that each element has a unique spectrum, so light can reveal the chemistry of the Sun and stars.

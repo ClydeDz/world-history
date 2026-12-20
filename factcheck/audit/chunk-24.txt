@@ -1,0 +1,35 @@
+04:67 | W | 1870 | 1871 | 1870 – 1871 | Franco-Prussian War | Prussia defeats France and German unification follows.
+04:84 | E | ~1870 | ~1914 | c. 1870 – c. 1914 | Second Industrial Revolution | Steel, electricity, chemicals and mass production transform economies.
+04:68 | P | 1871/1/18 | - | 18 Jan 1871 | The German Empire is proclaimed | Wilhelm I is declared Kaiser at Versailles.
+04:69 | R | 1871 | - | 1871 | Paris Commune | Radicals briefly rule Paris before the government crushes them.
+04:70 | D | 1871/10/8 | - | 8 Oct 1871 | Great Chicago Fire | A fire destroys much of the city and leaves 100,000 people homeless.
+04:390 | R | 1872/3/1 | - | 1 Mar 1872 | Yellowstone, the first national park | The United States Congress sets aside Yellowstone as a public park, generally considered the first national park in the world.
+04:353 | E | 1873 | - | 1873 | The Panic of 1873 | A global financial crisis starts a long period of slow growth known as the Long Depression.
+04:71 | C | 1874/4/15 | - | 15 Apr 1874 | First Impressionist exhibition | Monet, Renoir, Degas and others show in Paris.
+04:219 | S | 1874 | - | 1874 | Cantor and set theory | Georg Cantor proves that some infinite sets are larger than others, which begins modern set theory.
+04:72 | T | 1876/3/7 | - | 7 Mar 1876 | Alexander Graham Bell patents the telephone | Voice is carried over wires.
+04:370 | P | 1876/4/12 | - | 12 Apr 1876 | Canada passes the Indian Act | The act gives the federal government wide control over First Nations status, land, government and culture.
+04:371 | W | 1876/6/25 | - | 25 Jun 1876 | Battle of the Little Bighorn | Lakota, Northern Cheyenne and Arapaho warriors defeat the US 7th Cavalry in Montana; about 268 soldiers, scouts and civilians die, including Custer.
+04:255 | T | 1876 | - | 1876 | Otto's four-stroke engine | Nikolaus Otto builds the four-stroke internal combustion engine, which later powers cars.
+04:356 | D | 1876 | 1879 | 1876 – 1879 | The global famines of 1876 to 1879 | El Niño drought, made worse by colonial and state policies, causes famines that kill many millions of people in India, China and Brazil.
+04:256 | T | 1877 | - | 1877 | Edison's phonograph | Thomas Edison records and plays back sound on a tinfoil cylinder, the first machine to do both.
+04:415 | S | 1877 | 1892 | 1877 – 1892 | The Bone Wars between Cope and Marsh | Edward Drinker Cope and Othniel Charles Marsh compete fiercely to find and name dinosaur fossils in the American West.
+04:407 | C | 1877/7/9 | 1877/7/19 | 9 Jul 1877 – 19 Jul 1877 | First Wimbledon Championships | The All England Club holds its first lawn tennis championship in London, and Spencer Gore wins the final on 19 July.
+04:280 | W | 1879/1/22 | - | 22 Jan 1879 | The Anglo-Zulu War | Zulu warriors destroy a British column at Isandlwana, but Britain wins the war and ends Zulu independence.
+04:220 | S | 1879 | - | 1879 | The first psychology laboratory | Wilhelm Wundt opens a laboratory in Leipzig, often seen as the start of experimental psychology.
+04:348 | W | 1879 | 1884 | 1879 – 1884 | The War of the Pacific | Chile defeats Peru and Bolivia, and Bolivia loses its coast.
+04:73 | T | 1879 | - | 1879 | Edison's practical light bulb | Thomas Edison and others develop a long-lasting incandescent lamp.
+04:75 | S | 1882/3/24 | - | 24 Mar 1882 | Koch identifies the tuberculosis bacterium | Robert Koch proves that a microbe causes TB.
+04:391 | P | 1882/5/6 | - | 6 May 1882 | The Chinese Exclusion Act | The United States bans the immigration of Chinese labourers, the first major US law to restrict immigration by ethnicity; it stays until 1943.
+04:302 | F | 1882 | - | 1882 | Nietzsche and the death of God | In The Gay Science, Friedrich Nietzsche argues that belief in God is fading in modern Europe.
+04:74 | T | 1882/9/4 | - | 4 Sep 1882 | Pearl Street Station | Edison opens a commercial central power station in New York, the first in the United States to supply incandescent electric lighting.
+04:257 | T | 1882/9/30 | - | 30 Sep 1882 | The Appleton hydroelectric plant | The Vulcan Street Plant in Appleton, Wisconsin, starts to generate power from falling water and lights nearby buildings.
+04:372 | P | 1883 | 1996 | 1883 – 1996 | Canada's residential school system | Canada expands state-funded, church-run schools; about 150,000 Indigenous children attend before the last federally run school closes in 1996.
+04:76 | D | 1883/8/27 | - | 27 Aug 1883 | Krakatoa erupts | The eruption and tsunamis kill about 36,000 people; the sound is heard thousands of kilometres away.
+04:258 | T | 1884 | - | 1884 | Parsons's steam turbine | Charles Parsons invents the steam turbine, which later drives power stations and ships.
+04:78 | X | 1884/10/13 | - | 13 Oct 1884 | Prime meridian set at Greenwich | The International Meridian Conference adopts it for time and maps.
+04:77 | P | 1884/11 | 1885/2 | Nov 1884 – Feb 1885 | Berlin Conference | European powers set rules for the colonisation of Africa during the Scramble for Africa.
+04:381 | W | 1885/1/26 | - | 26 Jan 1885 | Mahdist forces take Khartoum | Forces of the Mahdi capture Khartoum and kill the British general Charles Gordon, and a Mahdist state rules Sudan until 1898.
+04:373 | W | 1885/3/26 | 1885/7 | 26 Mar 1885 – Jul 1885 | North-West Resistance | Métis forces under Louis Riel and Gabriel Dumont, with some Cree bands, fight Canadian troops in Saskatchewan; Riel is hanged for treason in November.
+04:259 | T | 1885 | - | 1885 | The first skyscraper | Chicago's Home Insurance Building, held up by a metal frame of iron and steel, is often called the first skyscraper.
+04:336 | T | 1885 | - | 1885 | The safety bicycle | John Kemp Starley's chain-driven Rover gives cheap personal transport to millions.

@@ -1,0 +1,6 @@
+S|~-66000000|~-56000000|2|Mammals diversify after the dinosaurs|After the non-bird dinosaurs die out, mammals fill the empty niches and diversify rapidly over about ten million years.
+D|~-56000000||2|The Paleocene-Eocene Thermal Maximum|A sudden global warming lasts about 180,000 years, and the first modern-type primates and hoofed mammals appear across the northern continents.
+S|~-55000000||3|Archicebus, the oldest known primate skeleton|A tiny tree-living primate from China, about 55 million years old, lives close to the split between tarsiers and the ancestors of monkeys.
+S|~-50000000|~-40000000|2|Whales evolve from land mammals|Land-living whale ancestors such as Pakicetus give rise, over about ten million years, to fully aquatic whales such as Basilosaurus.
+S|~-25000000||2|Apes and Old World monkeys diverge|Fossils from Tanzania, about 25 million years old, show that the ape and Old World monkey lineages have already separated.
+S|~-20000000|~-5000000|3|Grasslands spread and grazing mammals rise|As the climate cools and dries, grasslands spread widely, and many hoofed mammals, including horses, adapt to graze.

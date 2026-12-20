@@ -1,0 +1,27 @@
+[
+ {
+  "add": "S|~-66000000|~-56000000|2|Mammals diversify after the dinosaurs|After the non-bird dinosaurs die out, mammals fill the empty niches and diversify rapidly over about ten million years.",
+  "file": "01",
+  "why": "gap-6 round 13 G-K01"
+ },
+ {
+  "add": "D|~-56000000||2|The Paleocene-Eocene Thermal Maximum|A sudden global warming lasts about 200,000 years, and the earliest modern-type primates and hoofed mammals spread quickly across the northern continents.",
+  "file": "01",
+  "why": "gap-6 round 13 G-K02"
+ },
+ {
+  "add": "S|~-50000000|~-40000000|2|Whales evolve from land mammals|Land-living whale ancestors such as Pakicetus give rise, over about ten million years, to fully aquatic whales such as Basilosaurus.",
+  "file": "01",
+  "why": "gap-6 round 13 G-K04"
+ },
+ {
+  "add": "S|~-25000000||2|Apes and Old World monkeys diverge|Fossil jaws from Tanzania, about 25 million years old, suggest that the ape and Old World monkey lineages have already separated.",
+  "file": "01",
+  "why": "gap-6 round 13 G-K05"
+ },
+ {
+  "add": "S|~-20000000|~-5000000|3|Grasslands spread and grazing mammals rise|Over millions of years, grasslands spread as climates cool and dry, and many hoofed mammals, including horses, evolve high-crowned teeth suited to grazing.",
+  "file": "01",
+  "why": "gap-6 round 13 G-K06"
+ }
+]

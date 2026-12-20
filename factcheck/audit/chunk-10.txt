@@ -1,0 +1,35 @@
+02:139 | T | ~700 | - | c. 700 CE | The heavy plough | The heavy wheeled plough opens the clay soils of northern Europe to farming.
+02:21 | W | 711 | - | 711 CE | Muslim armies enter Iberia | Umayyad forces defeat the Visigoths and begin Al-Andalus.
+02:22 | W | 717 | 718 | 717 – 718 CE | Arab siege of Constantinople | The Byzantines repel the Umayyad attack on their capital.
+02:113 | W | 718 | 1492 | 718 CE – 1492 | Reconquista | Christian kingdoms recapture the Iberian peninsula from Muslim rule over nearly eight centuries.
+02:173 | C | 731 | - | 731 CE | Bede's Ecclesiastical History | The monk Bede completes his Ecclesiastical History of the English People, a main source for early English history.
+02:23 | W | 732 | - | 732 CE | Battle of Tours | Charles Martel stops a Muslim raid into Gaul, boosting Frankish power.
+02:157 | P | ~750 | - | c. 750 CE | The Ghana Empire | The first great West African empire grows rich on the trans-Saharan gold trade.
+02:24 | P | 750 | 1258 | 750 CE – 1258 | Abbasid Caliphate | Caliphs rule from Baghdad during the Islamic Golden Age until the Mongols destroy the city.
+02:28 | C | ~750 | - | c. 750 CE | Golden age of Tang poetry | Li Bai and Du Fu write verse that Chinese readers still know by heart.
+02:25 | W | 751 | - | 751 CE | Battle of Talas | Abbasid and Tang armies clash in Central Asia; papermaking is said to have spread west afterwards.
+02:27 | W | 755 | 763 | 755 – 763 CE | An Lushan Rebellion | A general's revolt devastates Tang China and weakens the dynasty for good.
+02:26 | P | 762 | - | 762 CE | Baghdad is founded | Caliph al-Mansur builds the Round City, which grows into a world centre of learning and trade.
+02:152 | C | 785 | - | 785 CE | The Great Mosque of Córdoba | Abd al-Rahman I begins the mosque, and its horseshoe arches become a symbol of Moorish Spain.
+02:30 | W | 793/6/8 | - | 8 Jun 793 CE | Vikings raid Lindisfarne | The attack on an English monastery marks the start of the Viking Age.
+02:29 | X | 793 | 1066 | 793 CE – 1066 | The Viking Age | Norse raiders, traders and settlers reach Britain, Russia, Iceland, Greenland and North America.
+02:122 | P | ~800 | ~950 | c. 800 – c. 950 CE | Classic Maya collapse | Many lowland Maya cities stop building monuments and lose most of their population.
+02:149 | E | ~800 | - | c. 800 CE | Trans-Saharan gold trade | Camel caravans carry West African gold and salt across the Sahara, and make the states of the Sahel rich.
+02:165 | F | ~800 | - | c. 800 CE | Adi Shankara and Advaita Vedanta | Shankara's philosophy of non-duality becomes one of the most influential schools of Hindu thought.
+02:31 | P | 800/12/25 | - | 25 Dec 800 CE | Charlemagne is crowned emperor | Pope Leo III crowns the Frankish king in Rome, reviving the imperial title in the West.
+02:32 | P | 802 | 1431 | 802 CE – 1431 | Khmer Empire | Based at Angkor, one of the great states of Southeast Asia.
+02:174 | E | ~810 | - | c. 810 CE | Flying money in Tang China | Tang merchants and officials use paper certificates called flying money to transfer funds without moving heavy coins.
+02:188 | F | ~815 | - | c. 815 CE | Al-Shafi'i's Risala on Islamic law | Al-Shafi'i writes the Risala, the oldest surviving Arabic work on the principles of Islamic jurisprudence; he dies in 820.
+02:34 | S | ~820 | - | c. 820 CE | Al-Khwarizmi and algebra | The Baghdad scholar writes the book that gives algebra its name; the word algorithm comes from his own name.
+02:33 | C | ~825 | - | c. 825 CE | Borobudur | The world's largest Buddhist temple is built in Java, Indonesia.
+02:35 | S | ~830 | - | c. 830 CE | The House of Wisdom | Under Caliph al-Ma'mun, Baghdad becomes a centre for translating and extending Greek, Persian and Indian science.
+02:38 | P | 843 | - | 843 CE | Treaty of Verdun | Charlemagne's empire is split among his three grandsons, foreshadowing France and Germany.
+02:186 | T | ~850 | ~1150 | c. 850 CE – c. 1150 | Chaco Canyon great houses | Ancestral Puebloans build multistorey great houses such as Pueblo Bonito in New Mexico, linked by roads to over 150 regional sites.
+02:36 | T | ~850 | - | c. 850 CE | Gunpowder is invented in China | Daoist alchemists find the explosive mixture; the first written formula dates to 1044.
+02:37 | C | 859 | - | 859 CE | Al-Qarawiyyin is founded in Fez | Fatima al-Fihri founds what is often called the oldest continuously operating university.
+02:156 | T | 868 | - | 868 CE | The Diamond Sutra is printed | This Chinese woodblock-printed scroll is the oldest dated printed book.
+02:175 | R | 869 | 883 | 869 – 883 CE | Zanj Rebellion | Enslaved East African workers and others revolt in southern Iraq against the Abbasid Caliphate, and the war kills many thousands.
+02:176 | D | 869 | - | 869 CE | Jōgan earthquake and tsunami | A large earthquake off northeast Japan causes a tsunami that floods the Sendai plain far inland.
+02:39 | X | 874 | - | 874 CE | Norse settle Iceland | The first permanent settlers arrive; the Althing, a national assembly, follows in 930.
+02:40 | P | 882 | 1240 | 882 CE – 1240 | Kievan Rus' | A federation of East Slavic principalities led from Kyiv; the Mongols end it in 1240.
+02:130 | S | ~900 | - | c. 900 CE | Al-Razi's medicine | The Persian physician al-Razi describes smallpox and measles as separate diseases and writes a huge medical encyclopedia.

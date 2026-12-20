@@ -1,0 +1,62 @@
+[
+ {
+  "id": "G-K01",
+  "area": "K",
+  "lane": "S",
+  "date": "~-66000000",
+  "end": "~-56000000",
+  "imp": 2,
+  "title": "Mammals diversify after the dinosaurs",
+  "desc": "After the non-bird dinosaurs die out, mammals fill the empty niches and diversify rapidly over about ten million years."
+ },
+ {
+  "id": "G-K02",
+  "area": "K",
+  "lane": "D",
+  "date": "~-56000000",
+  "end": "",
+  "imp": 2,
+  "title": "The Paleocene-Eocene Thermal Maximum",
+  "desc": "A sudden global warming lasts about 180,000 years, and the first modern-type primates and hoofed mammals appear across the northern continents."
+ },
+ {
+  "id": "G-K03",
+  "area": "K",
+  "lane": "S",
+  "date": "~-55000000",
+  "end": "",
+  "imp": 3,
+  "title": "Archicebus, the oldest known primate skeleton",
+  "desc": "A tiny tree-living primate from China, about 55 million years old, lives close to the split between tarsiers and the ancestors of monkeys."
+ },
+ {
+  "id": "G-K04",
+  "area": "K",
+  "lane": "S",
+  "date": "~-50000000",
+  "end": "~-40000000",
+  "imp": 2,
+  "title": "Whales evolve from land mammals",
+  "desc": "Land-living whale ancestors such as Pakicetus give rise, over about ten million years, to fully aquatic whales such as Basilosaurus."
+ },
+ {
+  "id": "G-K05",
+  "area": "K",
+  "lane": "S",
+  "date": "~-25000000",
+  "end": "",
+  "imp": 2,
+  "title": "Apes and Old World monkeys diverge",
+  "desc": "Fossils from Tanzania, about 25 million years old, show that the ape and Old World monkey lineages have already separated."
+ },
+ {
+  "id": "G-K06",
+  "area": "K",
+  "lane": "S",
+  "date": "~-20000000",
+  "end": "~-5000000",
+  "imp": 3,
+  "title": "Grasslands spread and grazing mammals rise",
+  "desc": "As the climate cools and dries, grasslands spread widely, and many hoofed mammals, including horses, adapt to graze."
+ }
+]

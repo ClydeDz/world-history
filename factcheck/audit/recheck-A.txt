@@ -1,0 +1,36 @@
+01:204 | F | ~-200 | - | c. 200 BCE | The Bhagavad Gita | This dialogue between the prince Arjuna and the god Krishna becomes a central text of Hinduism.
+01:225 | C | ~-200 | - | c. 200 BCE | The Nazca lines | People in Peru draw huge figures and lines on the desert floor.
+01:124 | C | -196 | - | 196 BCE | The Rosetta Stone is inscribed | A decree in hieroglyphic, Demotic and Greek; it later lets scholars decipher Egyptian writing.
+01:126 | T | ~-150 | - | c. 150 BCE | Antikythera mechanism | A Greek geared device that predicts eclipses and planetary positions.
+01:125 | W | -146 | - | 146 BCE | Destruction of Carthage | Rome razes Carthage and sacks Corinth in the same year.
+01:263 | C | ~-140 | - | c. 140 BCE | Antipater of Sidon lists Seven Wonders | The Greek poet Antipater of Sidon names the Seven Wonders in an epigram, one of the earliest surviving lists of them.
+01:220 | X | -138 | - | 138 BCE | Zhang Qian's mission to the West | A Han envoy travels to Central Asia and opens Chinese contact with the lands to the west.
+01:128 | S | ~-130 | - | c. 130 BCE | Hipparchus catalogues the stars | The Greek astronomer compiles a star catalogue and discovers the precession of the equinoxes.
+01:129 | E | ~-130 | - | c. 130 BCE | The Silk Road opens | Envoy Zhang Qian's missions west lead to regular trade across Asia.
+01:153 | P | ~-100 | ~550 | c. 100 BCE – c. 550 CE | Teotihuacan | Mesoamerica's greatest city of its age, with the Pyramids of the Sun and Moon.
+01:182 | C | ~-100 | ~500 | c. 100 BCE – c. 500 CE | Hopewell culture | Peoples of eastern North America build large earthworks and trade copper, shell and obsidian across the continent.
+01:198 | T | ~-100 | - | c. 100 BCE | Watermills | Watermills for grinding grain spread across the Mediterranean world and later power many other crafts.
+01:130 | C | ~-94 | - | c. 94 BCE | Sima Qian completes the Shiji | The Records of the Grand Historian, China's first great general history.
+01:142 | W | 70 | - | 70 CE | Destruction of the Second Temple | Rome crushes the Jewish revolt and destroys the Temple in Jerusalem.
+01:143 | D | 79 | - | 79 CE | Vesuvius buries Pompeii | The eruption covers Pompeii and Herculaneum in ash and preserves them.
+01:144 | T | 80 | - | 80 CE | The Colosseum opens | A huge amphitheatre in Rome that holds tens of thousands of spectators.
+01:146 | P | ~100 | ~940 | c. 100 – c. 940 CE | Kingdom of Aksum | An Ethiopian trading empire on the Red Sea; it adopted Christianity in the 4th century.
+01:147 | T | 105 | - | 105 CE | Cai Lun and papermaking | A Han court official reports an improved paper made from bark, rags and fishnets.
+01:148 | P | 117 | - | 117 CE | Roman Empire at its greatest extent | Under Trajan, Rome spans from Britain to Mesopotamia.
+01:149 | T | 132 | - | 132 CE | Zhang Heng's seismoscope | The Chinese polymath builds a device to detect distant earthquakes.
+01:181 | P | ~100 | ~800 | c. 100 – c. 800 CE | Moche civilisation | On Peru's north coast, the Moche build adobe pyramids and irrigation canals and make fine ceramics and metalwork.
+01:190 | S | 77 | - | 77 CE | Pliny's Natural History | Pliny the Elder dedicates his 37-book encyclopedia of the natural world to Titus, and dies two years later at Vesuvius.
+01:242 | W | 132 | 136 | 132 – 136 CE | Bar Kokhba revolt | A Jewish revolt in Judea led by Simon bar Kokhba ends in Roman victory, heavy losses and the expulsion of Jews from Jerusalem.
+01:200 | D | 365/7/21 | - | 21 Jul 365 CE | The Crete earthquake and tsunami | A huge earthquake near Crete sends a tsunami across the eastern Mediterranean and devastates Alexandria.
+01:164 | W | 378 | - | 378 CE | Battle of Adrianople | Goths destroy a Roman army and kill Emperor Valens, a blow to Roman power.
+01:251 | P | 378 | - | 378 CE | Teotihuacan intervention at Tikal | The warlord Siyaj K'ak', linked to Teotihuacan, arrives at Tikal on the day its king dies, and a new dynasty follows.
+01:252 | X | 399 | 412 | 399 – 412 CE | Faxian's journey to India | The Chinese monk Faxian travels overland to India for Buddhist texts and returns by sea, then writes an account of his journey.
+01:226 | C | ~400 | - | c. 400 CE | Kalidasa's poetry and drama | Kalidasa writes plays and poems such as Shakuntala and Meghaduta, and is widely regarded as the greatest classical Sanskrit writer.
+01:168 | W | 410 | - | 410 CE | Visigoths sack Rome | Alaric's army enters the city, a shock to the ancient world.
+01:167 | S | 415 | - | 415 CE | Hypatia is murdered | The Alexandrian mathematician and philosopher is killed by a mob.
+01:228 | F | 426 | - | 426 CE | Augustine's City of God | Augustine completes his book on the two cities, which shapes Western Christian thought for a thousand years.
+01:165 | F | 380 | - | 380 CE | Christianity becomes the Roman state religion | Theodosius I's Edict of Thessalonica makes Nicene Christianity the empire's faith.
+01:166 | P | 395 | 1453 | 395 CE – 1453 | Byzantine Empire | The eastern Roman Empire outlives the West by nearly a thousand years.
+01:186 | S | ~-340 | - | c. 340 BCE | Aristotle founds biology and logic | Aristotle describes many animal species and sets out formal logic, which scholars use for nearly two thousand years.
+01:107 | P | -323 | -30 | 323 – 30 BCE | Hellenistic period | Alexander's successors rule Egypt, Syria and Asia Minor; Greek culture mixes with local traditions.
+01:223 | C | ~-300 | - | c. 300 BCE | Valmiki's Ramayana | This Sanskrit epic, traditionally credited to Valmiki, shapes the art, drama and religion of South and Southeast Asia.

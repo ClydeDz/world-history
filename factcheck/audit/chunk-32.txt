@@ -1,0 +1,35 @@
+05:286 | P | 1948/5/15 | - | 15 May 1948 | The First Arab-Israeli War | Israel survives, and about 700,000 Palestinians flee or are expelled, an event known as the Nakba.
+05:11 | P | 1948 | 1994 | 1948 – 1994 | Apartheid in South Africa | A system of legal racial segregation is imposed and later dismantled.
+05:189 | S | 1948 | - | 1948 | Shannon founds information theory | Claude Shannon's paper defines the bit and sets the limits of how much data a channel can carry.
+05:444 | W | 1948 | 1949 | 1948 – 1949 | The 1948 Palestinian exodus | An estimated 700,000 to 750,000 Palestinian Arabs flee or are expelled during the war of 1948, an event Palestinians call the Nakba.
+05:10 | R | 1948/12/10 | - | 10 Dec 1948 | Universal Declaration of Human Rights | The UN General Assembly adopts the first global statement of human rights.
+05:13 | P | 1949/4/4 | - | 4 Apr 1949 | NATO is founded | Twelve countries form a North Atlantic military alliance.
+05:12 | F | 1949 | - | 1949 | De Beauvoir's The Second Sex | A landmark text of feminist philosophy.
+05:273 | S | 1949 | - | 1949 | Radiocarbon dating | Willard Libby's method gives absolute dates to archaeology and recent geology.
+05:445 | P | 1949/8/12 | - | 12 Aug 1949 | The four Geneva Conventions | States adopt four Geneva Conventions that protect wounded soldiers, shipwrecked sailors, prisoners of war and civilians in armed conflict.
+05:417 | T | 1949/8/29 | 1991/8/29 | 29 Aug 1949 – 29 Aug 1991 | Semipalatinsk nuclear test site | The Soviet Union tests its first atomic bomb in Kazakhstan and carries out more than 450 tests there before Kazakhstan closes the site.
+05:14 | P | 1949/10/1 | - | 1 Oct 1949 | The People's Republic of China is proclaimed | Mao Zedong declares the new state after the communist victory in the civil war.
+05:15 | W | 1950/6/25 | 1953/7/27 | 25 Jun 1950 – 27 Jul 1953 | Korean War | North Korea invades the South; the war ends in an armistice and the peninsula stays divided.
+05:63 | T | ~1950 | ~1970 | c. 1950 – c. 1970 | The Green Revolution | High-yield crops, led by Norman Borlaug, help avert famine in Asia and Latin America.
+05:190 | S | 1951 | - | 1951 | HeLa cells | Cells taken from Henrietta Lacks without her knowledge become the first immortal human cell line, used in research worldwide.
+05:446 | P | 1951/7/28 | - | 28 Jul 1951 | The Refugee Convention | A UN conference adopts the Convention Relating to the Status of Refugees, which defines a refugee and forbids return to persecution.
+05:459 | C | 1951/9 | - | Sep 1951 | Rashomon wins the Golden Lion | Akira Kurosawa's Rashomon wins the top prize at the Venice Film Festival and brings Japanese cinema to international audiences.
+05:496 | C | 1951/10/15 | - | 15 Oct 1951 | I Love Lucy premieres | The CBS comedy series starring Lucille Ball and Desi Arnaz starts, and it becomes the most watched US show for four seasons.
+05:288 | R | 1952/7/23 | - | 23 Jul 1952 | The Egyptian Revolution | Nasser and the Free Officers overthrow the monarchy and inspire Arab nationalism.
+05:289 | R | 1952/10 | 1960 | Oct 1952 – 1960 | The Mau Mau uprising | Kenya's revolt against British rule speeds up decolonisation in East Africa.
+05:175 | D | 1952/12/5 | 1952/12/9 | 5 Dec 1952 – 9 Dec 1952 | Great Smog of London | Coal smoke and fog kill thousands in London.
+05:16 | S | 1953/4/25 | - | 25 Apr 1953 | The structure of DNA | Watson, Crick, Franklin and Wilkins reveal the double helix.
+05:17 | X | 1953/5/29 | - | 29 May 1953 | First ascent of Everest | Edmund Hillary and Tenzing Norgay reach the summit.
+05:191 | S | 1953 | - | 1953 | The Miller-Urey experiment | Stanley Miller makes amino acids from simple gases and sparks, which shows how the chemistry of life might begin.
+05:208 | T | 1954/4/25 | - | 25 Apr 1954 | The silicon solar cell | Bell Labs unveils the first practical silicon solar cell, which can power ordinary equipment.
+05:487 | C | 1954/5/6 | - | 6 May 1954 | Bannister runs the first sub-four-minute mile | At Iffley Road in Oxford, Roger Bannister runs a mile in 3 minutes 59.4 seconds, the first time under four minutes.
+05:287 | W | 1954/5/7 | - | 7 May 1954 | Battle of Dien Bien Phu | A Viet Minh victory leads to the Geneva Accords, which end French rule in Indochina.
+05:18 | T | 1954/6/27 | - | 27 Jun 1954 | First grid-connected nuclear power plant | The Soviet plant at Obninsk supplies electricity to the grid.
+05:243 | C | 1954 | - | 1954 | Seven Samurai | Akira Kurosawa's epic film shapes action cinema worldwide.
+05:244 | C | 1954/7 | - | Jul 1954 | Rock and roll breaks through | Elvis Presley records "That's All Right" at Sun Studio in Memphis, an early milestone of rock and roll.
+05:179 | W | 1954/11/1 | 1962/3/19 | 1 Nov 1954 – 19 Mar 1962 | Algerian War of Independence | The FLN fights French rule in a brutal war; Algeria becomes independent in July 1962.
+05:192 | S | 1954/12/23 | - | 23 Dec 1954 | The first successful kidney transplant | The surgeon Joseph Murray transplants a kidney between identical twins in Boston.
+05:19 | S | 1955/4/12 | - | 12 Apr 1955 | Salk's polio vaccine is announced | The vaccine begins to end a feared childhood disease.
+05:178 | P | 1955/4/18 | 1955/4/24 | 18 Apr 1955 – 24 Apr 1955 | Bandung Conference | Twenty-nine Asian and African states meet in Indonesia and lay the base for the Non-Aligned Movement.
+05:295 | E | 1955 | 1973 | 1955 – 1973 | Japan's economic miracle | Rapid growth makes Japan the second-largest capitalist economy by 1968.
+05:21 | W | 1955/11/1 | 1975/4/30 | 1 Nov 1955 – 30 Apr 1975 | Vietnam War | North Vietnam and the communist south fight the US-backed south; Saigon falls in 1975.

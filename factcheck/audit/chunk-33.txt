@@ -1,0 +1,35 @@
+05:20 | R | 1955/12/5 | 1956/12/20 | 5 Dec 1955 – 20 Dec 1956 | Montgomery bus boycott | After Rosa Parks' arrest, Black residents of Montgomery, Alabama, boycott the city buses, led by Martin Luther King Jr.
+05:22 | E | 1956/4/26 | - | 26 Apr 1956 | First container ship voyage | The Ideal X begins the age of containerised shipping.
+05:193 | S | 1956 | - | 1956 | The neutrino is detected | Clyde Cowan and Frederick Reines detect the neutrino, a particle that Wolfgang Pauli had proposed in 1930.
+05:23 | T | 1956 | - | 1956 | The Dartmouth workshop | The summer workshop founds artificial intelligence as a field; McCarthy coined the term in the 1955 proposal for it.
+05:290 | R | 1956/10/23 | - | 23 Oct 1956 | The Hungarian Revolution | Soviet tanks crush a national uprising against communist rule.
+05:24 | W | 1956/10/29 | 1956/11/7 | 29 Oct 1956 – 7 Nov 1956 | Suez Crisis | Britain, France and Israel invade Egypt; US and Soviet pressure forces them out.
+05:25 | P | 1957/3/6 | - | 6 Mar 1957 | Ghana becomes independent | Usually called the first sub-Saharan colony to win independence from European rule; wider African decolonisation follows.
+05:26 | P | 1957/3/25 | - | 25 Mar 1957 | Treaty of Rome | Six countries create the European Economic Community.
+05:274 | S | 1957 | - | 1957 | Elements are shown to form in stars | The B2FH paper explains how stars make almost every chemical element.
+05:280 | T | 1957 | - | 1957 | FORTRAN, an early high-level programming language | Programmers can write formulas instead of machine code.
+05:27 | X | 1957/10/4 | - | 4 Oct 1957 | Sputnik 1 | The USSR launches the first artificial satellite and the Space Race begins.
+05:460 | C | 1958/6/29 | - | 29 Jun 1958 | Brazil and Pelé win the World Cup | Brazil beats Sweden 5-2 in Solna for its first World Cup title, and Pelé, aged 17, scores twice in the final.
+05:176 | S | 1958 | - | 1958 | The Keeling Curve begins | Charles Keeling starts measuring atmospheric carbon dioxide at Mauna Loa.
+05:28 | C | 1958 | - | 1958 | Achebe's Things Fall Apart | A landmark novel of African literature.
+05:29 | T | 1958/9/12 | - | 12 Sep 1958 | The integrated circuit | Jack Kilby demonstrates the first working chip.
+05:31 | R | 1959/1/1 | - | 1 Jan 1959 | Cuban Revolution | Batista flees Cuba and Fidel Castro's rebels take power; they enter Havana in the following days.
+05:32 | F | 1959/3/17 | - | 17 Mar 1959 | The Dalai Lama flees Tibet | The Tibetan leader goes into exile in India after an uprising in Lhasa.
+05:461 | C | 1959/5/4 | - | 4 May 1959 | The first Grammy Awards | The first Grammy Awards, for recordings of 1958, take place in Beverly Hills and New York, and Henry Mancini wins Album of the Year.
+05:30 | D | 1959 | 1961 | 1959 – 1961 | Great Chinese Famine | Policies of the Great Leap Forward lead to famine, with estimates of deaths from 15 to 55 million.
+05:33 | X | 1959/12/1 | - | 1 Dec 1959 | The Antarctic Treaty | Twelve countries agree to keep Antarctica for peaceful and scientific use.
+05:36 | X | 1960/1/23 | - | 23 Jan 1960 | Trieste dives to Challenger Deep | Two men reach the deepest point of the ocean.
+05:183 | R | 1960/3/21 | - | 21 Mar 1960 | Sharpeville massacre | South African police kill 69 protesters against pass laws, and the ANC and PAC are banned soon after.
+05:34 | S | 1960/5/9 | - | 9 May 1960 | The birth control pill is approved | The US FDA approves the first oral contraceptive.
+05:35 | T | 1960/5/16 | - | 16 May 1960 | The first laser | Theodore Maiman demonstrates a working laser.
+05:37 | D | 1960/5/22 | - | 22 May 1960 | Valdivia earthquake | The strongest earthquake ever recorded, magnitude 9.5, strikes Chile.
+05:38 | R | 1960 | - | 1960 | The Year of Africa | Seventeen African countries gain independence.
+05:418 | D | ~1960 | - | c. 1960 | The Aral Sea begins to shrink | Soviet irrigation projects divert the Amu Darya and Syr Darya rivers, and the Aral Sea loses most of its volume in later decades.
+05:415 | P | 1960/7/21 | - | 21 Jul 1960 | World's first woman prime minister | Sirimavo Bandaranaike becomes Prime Minister of Ceylon, the first woman in the world to lead a government as an elected prime minister.
+05:462 | C | 1960/8/5 | - | 5 Aug 1960 | Mughal-e-Azam is released | K. Asif's Mughal-e-Azam, an epic Hindi film about the Mughal prince Salim and the courtesan Anarkali, is released after a long production.
+05:249 | E | 1960/9 | - | Sep 1960 | OPEC is founded | Five oil-exporting countries form OPEC in Baghdad to coordinate their oil policy.
+05:432 | P | 1961/1/17 | - | 17 Jan 1961 | Patrice Lumumba is killed | Congo's first prime minister, Patrice Lumumba, is executed in Katanga by secessionist forces with Belgian involvement.
+05:39 | X | 1961/4/12 | - | 12 Apr 1961 | Yuri Gagarin orbits Earth | The first human in space.
+05:40 | P | 1961/8/13 | - | 13 Aug 1961 | The Berlin Wall is built | East Germany seals the border in Berlin.
+05:44 | F | 1962 | - | 1962 | Kuhn's The Structure of Scientific Revolutions | Introduces the idea of paradigm shifts.
+05:45 | C | 1962 | - | 1962 | Warhol's Campbell's Soup Cans | A landmark of pop art.

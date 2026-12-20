@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-14",
+  "checked": 35,
+  "verified": [
+    {"id": "02:137", "source": "MacTutor History of Mathematics (St Andrews), al-Kashi biography"},
+    {"id": "02:102", "source": "National Geographic Education; Mexico City government historical timeline"},
+    {"id": "02:101", "source": "History.com; EBSCO Research Starters"},
+    {"id": "02:104", "source": "Oxford Reference; Encyclopedia.com"},
+    {"id": "02:103", "source": "World History Encyclopedia; Lumen Learning world history"},
+    {"id": "02:145", "source": "World History Encyclopedia, Caravel"},
+    {"id": "02:127", "source": "Korea.net; Chinese Text Project"},
+    {"id": "02:105", "source": "Library of Congress; National Geographic Education"},
+    {"id": "02:106", "source": "New7Wonders; UNESCO listing via archaeological guides"},
+    {"id": "02:187", "source": "The Canadian Encyclopedia; World History Encyclopedia"},
+    {"id": "02:107", "source": "Lumen Learning Western Civilization; World History Edu"},
+    {"id": "02:109", "source": "EBSCO Research Starters; Encyclopaedia Africana"},
+    {"id": "02:111", "source": "EBSCO Research Starters; South African History Online"},
+    {"id": "02:112", "source": "The Muslim Post; Epoch Institute (Treaty of Granada)"},
+    {"id": "02:114", "source": "National Geographic Education; Adam Smith Institute"},
+    {"id": "02:197", "source": "EBSCO Research Starters; Study.com"},
+    {"id": "03:15", "source": "World History Encyclopedia; Bill of Rights Institute"},
+    {"id": "02:115", "source": "ICAEW Library; Library of Congress research guide"},
+    {"id": "02:117", "source": "History.com; EBSCO Research Starters"},
+    {"id": "02:118", "source": "Oxford University Press blog; History.com"},
+    {"id": "02:119", "source": "sikhs.org (Guru Nanak page); Sultanpur Lodhi accounts"},
+    {"id": "03:3", "source": "Encyclopedia.com (Cabral entry)"},
+    {"id": "03:14", "source": "Encyclopedia Virginia; PBS (SlaveVoyages database figures)"},
+    {"id": "03:71", "source": "Persian Heritage; Surfiran (Safavid dynasty 1501 to 1736)"},
+    {"id": "03:6", "source": "Louvre dating as reported by museum guides (1503 to 1519)"},
+    {"id": "03:172", "source": "Universidade Nova de Lisboa EVE encyclopedia, Ceylon"},
+    {"id": "03:4", "source": "Library of Congress"},
+    {"id": "03:7", "source": "Vatican Museums guides; thesistinechapel.org"},
+    {"id": "03:113", "source": "EBSCO Research Starters, Melaka Falls to the Portuguese"},
+    {"id": "03:5", "source": "Study.com; HistoryCentral"},
+    {"id": "03:114", "source": "EBSCO Research Starters, Battle of Caldiran; WarHistory.org"},
+    {"id": "03:115", "source": "Islam.wiki Ottoman conquest of Egypt; Osmanli Tarihi"}
+  ],
+  "findings": [
+    {"id": "02:108", "severity": "imprecise", "field": "desc", "current": "A dynastic civil war between York and Lancaster ends with Tudor rule.", "suggested": "A dynastic civil war between York and Lancaster ends with Tudor rule; historians end it at Bosworth in 1485 or at Stoke in 1487.", "confidence": "medium", "reason": "Britannica (as quoted in search results) dates the wars 1455 to 1485 and notes that only some historians end them at Stoke Field in 1487, so the 1487 end needs a qualifier."},
+    {"id": "02:116", "severity": "imprecise", "field": "desc", "current": "Spain and Portugal divide the non-European world between them.", "suggested": "Spain and Portugal divide newly found lands outside Europe between them along a line west of the Cape Verde Islands.", "confidence": "low", "reason": "National Geographic Education and World History Encyclopedia describe a line 370 leagues west of Cape Verde that divides newly discovered lands; other powers ignored it, so 'the non-European world' overstates it."},
+    {"id": "02:199", "severity": "imprecise", "field": "end", "current": "1479", "suggested": "~1479", "confidence": "low", "reason": "Construction start in 1477 on the Pharos site with reused lighthouse stone is consistent, but available sources (Atlas Obscura, Egypt travel guides) give completion as 1479 or 1480; no non-tourism source was reachable to settle it."}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-21",
+  "checked": 35,
+  "verified": [
+    {"id": "04:343", "source": "US National Archives (Milestone Documents); Yale Avalon Project"},
+    {"id": "04:410", "source": "Natural History Museum London; Oxford University Museum of Natural History"},
+    {"id": "04:20", "source": "Eastman School of Music (Beethoven Symphony Basics); Musikverein Wien; HISTORY.com"},
+    {"id": "04:210", "source": "APS News (June 12, 1824: Sadi Carnot Publishes Treatise on Heat Engines)"},
+    {"id": "04:411", "source": "Oxford University Museum of Natural History (200 Years of Iguanodon); Linda Hall Library"},
+    {"id": "04:21", "source": "Institution of Civil Engineers; Newcastle University Co-Curate; Stockton Council heritage"},
+    {"id": "04:211", "source": "Smithsonian Libraries; MacTutor (St Andrews)"},
+    {"id": "04:22", "source": "Linda Hall Library (Rainhill Trials); IET; Grace's Guide"},
+    {"id": "04:321", "source": "MacTutor (St Andrews) Lobachevsky biography; historyofinformation.com"},
+    {"id": "04:24", "source": "Joseph Smith Papers; Church History (churchofjesuschrist.org)"},
+    {"id": "04:367", "source": "National Constitution Center; US House History; US State Department Office of the Historian"},
+    {"id": "04:345", "source": "Musee de l'Armee (Paris); Library of Congress Country Studies (Algeria)"},
+    {"id": "04:23", "source": "University of Chicago Press; EBSCO Research Starters"},
+    {"id": "04:298", "source": "EBSCO Research Starters (July Revolution); Lumen Learning world history"},
+    {"id": "04:25", "source": "APS News (Faraday and electromagnetism); Computer History Museum"},
+    {"id": "04:26", "source": "Royal Museums Greenwich; UK National Archives; Darwin Correspondence Project"},
+    {"id": "04:305", "source": "Metropolitan Museum of Art (ca. 1830-32); LACMA; Art Institute of Chicago"},
+    {"id": "04:299", "source": "UK Parliament Living Heritage (Reform Act 1832)"},
+    {"id": "04:27", "source": "UK National Archives; legislation.gov.uk (Slavery Abolition Act 1833 text)"},
+    {"id": "04:385", "source": "Copenhagen Business School research; Deutsches Historisches Museum (LeMO); Encyclopedia.com"},
+    {"id": "04:386", "source": "Victorian Web (Patten); historyofinformation.com; Wake Forest ZSR Library"},
+    {"id": "04:213", "source": "Harvard EPS course material on Agassiz; Agassiz Life and Correspondence (Project Gutenberg)"},
+    {"id": "04:29", "source": "Marine Biological Laboratory; Linda Hall Library; ASU Embryo Project"},
+    {"id": "04:368", "source": "US National Park Service (Trail of Tears); New Georgia Encyclopedia; TeachingHistory.org"},
+    {"id": "04:28", "source": "Metropolitan Museum of Art (Daguerre and the Invention of Photography)"},
+    {"id": "04:31", "source": "National Army Museum; MIT Visualizing Cultures; UK National Archives"},
+    {"id": "04:193", "source": "TDV Islam Ansiklopedisi (Tanzimat); EBSCO Research Starters; Encyclopedia.com"},
+    {"id": "04:194", "source": "NZHistory (Manatu Taonga); Waitangi Tribunal; Te Ara"},
+    {"id": "04:30", "source": "Smithsonian National Postal Museum; Guinness World Records; The Postal Museum"},
+    {"id": "04:412", "source": "Natural History Museum London (200 years of dinosaur discoveries); Linda Hall Library"},
+    {"id": "04:333", "source": "Computer History Museum (Ada Lovelace)"},
+    {"id": "04:32", "source": "Library of Congress (Today in History: May 24; Samuel Morse Papers); US Senate history"}
+  ],
+  "findings": [
+    {"id": "04:247", "severity": "imprecise", "field": "desc", "current": "Joseph Aspdin patents Portland cement, a strong binder that later becomes the base of modern concrete.", "suggested": "Joseph Aspdin patents Portland cement, an early binder that later producers develop into the base of modern concrete.", "confidence": "medium", "reason": "Grace's Guide and cementkilns.co.uk confirm the patent of 21 October 1824, but describe Aspdin's product as a fast-setting proto-Portland cement for mortars and stucco that differs from modern Portland cement, which his son William and others developed later."},
+    {"id": "04:212", "severity": "imprecise", "field": "desc", "current": "Friedrich Wöhler makes urea from inorganic chemicals, which undermines the idea that living things need a special \"vital force\".", "suggested": "Friedrich Wöhler makes urea from inorganic chemicals, which later writers cite against the idea that living things need a special \"vital force\".", "confidence": "low", "reason": "The 1828 synthesis is confirmed (Memorial University; McGill OSS), but historians (McKie, Nature 1944; McGill OSS) say its role against vitalism is exaggerated and that it did not end vitalism at a stroke."},
+    {"id": "04:214", "severity": "unsure", "field": "remove", "current": "James Joule shows that work and heat are equivalent, a key step towards the law of conservation of energy.", "suggested": "remove", "confidence": "low", "reason": "no second source found. The search budget ran out before this line was searched, and the Britannica, APS, MacTutor, Linda Hall and Science History Institute pages tried by WebFetch were unavailable."}
+  ]
+}

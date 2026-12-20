@@ -1,0 +1,35 @@
+04:50 | F | 1859 | - | 1859 | Mill's On Liberty | John Stuart Mill defends individual freedom of thought and action.
+04:251 | T | 1859/8 | - | Aug 1859 | Drake's oil well | Edwin Drake strikes oil at Titusville, Pennsylvania, in a well often called the first commercial oil well in the United States.
+04:49 | S | 1859/11/24 | - | 24 Nov 1859 | Darwin's On the Origin of Species | Darwin presents evolution by natural selection.
+04:54 | R | 1861/3/3 | - | 3 Mar 1861 | Emancipation of the Russian serfs | Tsar Alexander II frees about 23 million serfs.
+04:53 | P | 1861/3/17 | - | 17 Mar 1861 | Kingdom of Italy proclaimed | Most of Italy is unified under Victor Emmanuel II; Venetia and Rome join later.
+04:52 | W | 1861/4/12 | 1865/4/9 | 12 Apr 1861 – 9 Apr 1865 | American Civil War | The Union defeats the Confederacy; slavery is ended.
+04:414 | S | 1861 | - | 1861 | First Archaeopteryx skeleton is found | Quarry workers in Bavaria find a feathered skeleton that becomes a key fossil link between dinosaurs and birds.
+04:55 | S | ~1862 | - | c. 1862 | Germ theory of disease | Louis Pasteur's swan-neck flask experiments disprove spontaneous generation and prepare the way for the germ theory of disease.
+04:56 | R | 1863/1/1 | - | 1 Jan 1863 | Emancipation Proclamation | Lincoln declares enslaved people in Confederate territory free.
+04:334 | T | 1863/1/10 | - | 10 Jan 1863 | The London Underground opens | The first underground railway sets the model for city metro systems.
+04:388 | R | 1863/2/17 | - | 17 Feb 1863 | The Red Cross movement begins | Henri Dunant and four other citizens of Geneva form a committee to aid wounded soldiers, which becomes the International Committee of the Red Cross.
+04:347 | W | 1863/7/1 | - | 1 Jul 1863 | Battle of Gettysburg | The Union victory, with the fall of Vicksburg, is often called the turning point of the American Civil War.
+04:57 | F | 1863 | - | 1863 | Bahá'u'lláh declares his mission | The founder of the Bahá'í Faith makes his announcement in Baghdad.
+04:197 | W | 1864 | 1870 | 1864 – 1870 | Paraguayan War | Brazil, Argentina and Uruguay defeat Paraguay in South America's deadliest war, which destroys much of Paraguay's population.
+04:252 | T | 1864 | - | 1864 | Pasteurisation | Louis Pasteur shows that gentle heating kills the microbes that spoil wine, a method later used for milk.
+04:389 | P | 1864/8/22 | - | 22 Aug 1864 | The first Geneva Convention | Twelve states sign a treaty in Geneva that protects wounded soldiers and medical staff in war and adopts the red cross emblem.
+04:369 | W | 1864/11/29 | - | 29 Nov 1864 | Sand Creek massacre | US volunteer soldiers attack a Cheyenne and Arapaho camp in Colorado and kill an estimated 150 to 230 people, mostly women, children and elderly.
+04:360 | W | 1865/6 | - | Jun 1865 | Russia captures Tashkent | Russian forces under Mikhail Chernyayev take Tashkent, a key step in the Russian conquest of Central Asia and the creation of Russian Turkestan.
+04:59 | S | 1865 | - | 1865 | Maxwell's equations | James Clerk Maxwell unifies electricity, magnetism and light.
+04:58 | R | 1865/12/6 | - | 6 Dec 1865 | The 13th Amendment | The US Constitution is amended to abolish slavery.
+04:335 | T | 1866 | - | 1866 | The self-excited dynamo | Siemens and others build the practical generator that powers the electrical age.
+04:60 | S | 1866 | - | 1866 | Mendel's laws of inheritance | Gregor Mendel's pea experiments reveal the basic rules of heredity.
+04:253 | T | 1867 | - | 1867 | Nobel invents dynamite | Alfred Nobel patents dynamite, a stable explosive that transforms mining, building and war.
+04:290 | P | 1867 | - | 1867 | Austria-Hungary is created | The Compromise of 1867 makes Hungary an equal partner in a dual monarchy under the Habsburgs.
+04:291 | P | 1867/7/1 | - | 1 Jul 1867 | Canadian Confederation | Canada becomes a self-governing dominion within the British Empire.
+04:61 | S | 1867 | - | 1867 | Lister's antiseptic surgery | Joseph Lister uses carbolic acid to prevent surgical infection.
+04:62 | F | 1867 | - | 1867 | Marx's Das Kapital | Volume I analyses capitalism and shapes socialist movements.
+04:254 | T | 1868 | - | 1868 | The typewriter | Christopher Sholes patents a practical typewriter, and Remington begins to make it in 1873.
+04:63 | R | 1868 | 1912 | 1868 – 1912 | Meiji Restoration and era | Japan ends the shogunate and modernises rapidly under Emperor Meiji.
+04:65 | T | 1869/5/10 | - | 10 May 1869 | US transcontinental railroad | The last spike is driven at Promontory Summit, Utah.
+04:306 | C | 1869 | - | 1869 | Tolstoy's War and Peace | Leo Tolstoy completes his huge novel of Russia during the Napoleonic Wars.
+04:324 | S | 1869 | - | 1869 | Miescher discovers DNA | Friedrich Miescher isolates "nuclein", the substance that is later shown to carry heredity.
+04:66 | S | 1869 | - | 1869 | Mendeleev's periodic table | Dmitri Mendeleev arranges the elements by atomic weight and predicts new ones.
+04:64 | T | 1869/11/17 | - | 17 Nov 1869 | The Suez Canal opens | A sea route links the Mediterranean to the Red Sea.
+04:312 | E | 1870/1 | - | Jan 1870 | Standard Oil is founded | John D. Rockefeller's company grows to control most US oil refining.

@@ -1,0 +1,35 @@
+01:150 | S | ~150 | - | c. 150 CE | Ptolemy's Almagest | The Greek astronomer's Earth-centred model of the heavens dominates astronomy for some 1,400 years.
+01:227 | F | ~150 | - | c. 150 CE | Nagarjuna and Mahayana Buddhism | The philosopher Nagarjuna develops the Madhyamaka school of Mahayana Buddhism, the main form of Buddhism in East Asia.
+01:152 | D | 165 | 180 | 165 – 180 CE | Antonine Plague | An epidemic, perhaps smallpox, spreads through the Roman Empire and kills millions.
+01:243 | X | 166 | - | 166 CE | Roman envoys reach Han China | Chinese records state that envoys from the Roman ruler Andun, probably Marcus Aurelius, reach the Han court by sea.
+01:151 | S | ~170 | - | c. 170 CE | Galen's medicine | The Greek physician in Rome shapes medical thought for about 1,300 years.
+01:244 | R | 184 | 205 | 184 – 205 CE | Yellow Turban Rebellion | A peasant uprising led by the Daoist Zhang Jue spreads across Han China and greatly weakens the dynasty.
+01:206 | F | ~200 | - | c. 200 CE | The Mishnah is written down | Rabbi Judah the Prince records Jewish oral law in the Mishnah, a base for rabbinic Judaism.
+01:179 | W | 208 | - | 208 CE | Battle of Red Cliffs | Allied southern forces defeat Cao Cao on the Yangtze, preventing reunification and leading to the Three Kingdoms.
+01:245 | R | 212 | - | 212 CE | Roman citizenship for all free men | The Constitutio Antoniniana of Emperor Caracalla gives Roman citizenship to almost all free inhabitants of the empire.
+01:154 | P | 220 | - | 220 CE | The Han dynasty falls | China splits into the Three Kingdoms of Wei, Shu and Wu.
+01:155 | W | 220 | 280 | 220 – 280 CE | Three Kingdoms period | Wei, Shu and Wu fight for China; the era is later romanticised in literature.
+01:156 | P | 224 | 651 | 224 – 651 CE | Sasanian Empire | A Persian empire that rivals Rome and Byzantium until the Arab conquest.
+01:157 | P | 235 | 284 | 235 – 284 CE | Crisis of the Third Century | Plague, civil war and invasions nearly break the Roman Empire apart.
+01:246 | D | 249 | 262 | 249 – 262 CE | Plague of Cyprian | An epidemic of unknown cause spreads across the Roman Empire and kills large numbers of people during the Crisis of the Third Century.
+01:158 | P | ~250 | ~900 | c. 250 – c. 900 CE | Classic Maya civilisation | City-states such as Tikal and Calakmul build pyramids and refine Maya writing, astronomy and the Long Count calendar.
+01:247 | S | 263 | - | 263 CE | Liu Hui's commentary on mathematics | The Chinese mathematician Liu Hui writes a commentary on the Nine Chapters and calculates pi as about 3.1416 with polygons.
+01:159 | P | 293 | - | 293 CE | Diocletian's Tetrarchy | The Roman Empire is divided among four rulers to improve government.
+01:248 | E | 301 | - | 301 CE | Diocletian's Edict on Maximum Prices | Emperor Diocletian fixes maximum prices and wages across the Roman Empire to stop inflation, but the edict largely fails.
+01:249 | E | ~309 | - | c. 309 CE | Constantine introduces the solidus | Constantine introduces the gold solidus, a stable coin used in the Byzantine Empire and beyond for about 700 years.
+01:160 | F | 313 | - | 313 CE | Edict of Milan | Constantine and Licinius grant religious toleration, ending the persecution of Christians.
+01:161 | P | 320 | ~550 | 320 – c. 550 CE | Gupta Empire | India's classical age of mathematics, astronomy and art.
+01:162 | F | 325 | - | 325 CE | Council of Nicaea | The first ecumenical Christian council defines core doctrine in the Nicene Creed.
+01:163 | P | 330 | - | 330 CE | Constantinople is founded | Constantine dedicates a new capital on the Bosphorus; it later becomes the Byzantine capital.
+01:250 | F | ~333 | - | c. 333 CE | Aksum adopts Christianity | King Ezana of Aksum adopts Christianity, probably through the Syrian Frumentius, and his coins replace pagan symbols with the cross.
+01:215 | T | ~350 | - | c. 350 CE | Sugar is crystallised in India | Gupta-era India learns to make granulated sugar, which later reshapes world trade.
+01:200 | D | 365/7/21 | - | 21 Jul 365 CE | The Crete earthquake and tsunami | A huge earthquake near Crete sends a tsunami across the eastern Mediterranean and devastates Alexandria.
+01:164 | W | 378 | - | 378 CE | Battle of Adrianople | Goths destroy a Roman army and kill Emperor Valens, a blow to Roman power.
+01:251 | P | 378 | - | 378 CE | Teotihuacan intervention at Tikal | The warlord Siyaj K'ak', linked to Teotihuacan, arrives at Tikal on the day its king dies, and a new dynasty follows.
+01:165 | F | 380 | - | 380 CE | Christianity becomes the Roman state religion | Theodosius I's Edict of Thessalonica makes Nicene Christianity the empire's faith.
+01:166 | P | 395 | 1453 | 395 CE – 1453 | Byzantine Empire | The eastern Roman Empire outlives the West by nearly a thousand years.
+01:252 | X | 399 | 412 | 399 – 412 CE | Faxian's journey to India | The Chinese monk Faxian travels overland to India for Buddhist texts and returns by sea, then writes an account of his journey.
+01:226 | C | ~400 | - | c. 400 CE | Kalidasa's poetry and drama | Kalidasa writes plays and poems such as Shakuntala and Meghaduta, and is widely regarded as the greatest classical Sanskrit writer.
+01:168 | W | 410 | - | 410 CE | Visigoths sack Rome | Alaric's army enters the city, a shock to the ancient world.
+01:167 | S | 415 | - | 415 CE | Hypatia is murdered | The Alexandrian mathematician and philosopher is killed by a mob.
+01:228 | F | 426 | - | 426 CE | Augustine's City of God | Augustine completes his book on the two cities, which shapes Western Christian thought for a thousand years.

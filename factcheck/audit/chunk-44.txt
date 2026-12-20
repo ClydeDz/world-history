@@ -1,0 +1,35 @@
+05:330 | D | 2024/9/26 | - | 26 Sep 2024 | Hurricane Helene | Hurricane Helene makes landfall in Florida and causes flooding across the southeastern United States, with about 250 deaths.
+05:331 | S | 2024/10/8 | - | 8 Oct 2024 | Nobel Prize for machine learning | John Hopfield and Geoffrey Hinton win the Nobel Prize in Physics for foundational work on artificial neural networks.
+05:332 | S | 2024/10/9 | - | 9 Oct 2024 | Nobel Prize for protein design and prediction | David Baker, Demis Hassabis and John Jumper win the Nobel Prize in Chemistry for protein design and structure prediction.
+05:333 | C | 2024/10/10 | - | 10 Oct 2024 | Han Kang wins the Nobel Prize in Literature | South Korean author Han Kang wins the Nobel Prize in Literature for prose that confronts historical traumas.
+05:334 | T | 2024/10/13 | - | 13 Oct 2024 | Starship booster caught by its tower | On Starship's fifth test flight, the launch tower's arms catch the returning Super Heavy booster for the first time.
+05:335 | X | 2024/10/14 | - | 14 Oct 2024 | Europa Clipper launches | NASA launches Europa Clipper on a Falcon Heavy to study whether Jupiter's moon Europa could support life.
+05:336 | D | 2024/10/29 | - | 29 Oct 2024 | The Valencia floods | Flash floods from extreme rainfall hit the Valencia region of Spain and kill about 230 people, most of them in Valencia.
+05:337 | P | 2024/11/5 | - | 5 Nov 2024 | Donald Trump wins the US election | Donald Trump wins the US presidential election with 312 electoral votes and becomes the 47th president.
+05:338 | W | 2024/11/27 | - | 27 Nov 2024 | Israel-Hezbollah ceasefire | A ceasefire brokered by the US and France takes effect between Israel and Hezbollah after about 14 months of fighting.
+05:339 | P | 2024/12/3 | - | 3 Dec 2024 | Martial law crisis in South Korea | President Yoon Suk Yeol declares martial law, parliament reverses it within hours, and lawmakers impeach him on 14 December.
+05:340 | E | 2024/12/5 | - | 5 Dec 2024 | Bitcoin passes 100,000 dollars | The price of bitcoin rises above 100,000 dollars for the first time.
+05:341 | F | 2024/12/7 | - | 7 Dec 2024 | Notre-Dame de Paris reopens | Notre-Dame Cathedral in Paris reopens for worship five years after the 2019 fire.
+05:342 | W | 2024/12/8 | - | 8 Dec 2024 | Fall of the Assad government | Rebel forces take Damascus after an 11-day offensive, Bashar al-Assad flees to Moscow, and five decades of Assad family rule end.
+05:343 | T | 2024/12/9 | - | 9 Dec 2024 | Google's Willow quantum chip | Google announces Willow, a 105-qubit chip whose error rate falls as more qubits are added for error correction.
+05:344 | D | 2025/1/7 | 2025/1/31 | 7 Jan 2025 – 31 Jan 2025 | Los Angeles wildfires | The Palisades and Eaton fires destroy more than 16,000 structures in Los Angeles County and kill about 30 people.
+05:345 | F | 2025/1/13 | 2025/2/26 | 13 Jan 2025 – 26 Feb 2025 | Maha Kumbh Mela in Prayagraj | India reports more than 600 million visits to the Hindu festival at Prayagraj, where a crowd crush on 29 January kills dozens.
+05:346 | P | 2025/1/20 | - | 20 Jan 2025 | Trump returns as US president | Donald Trump starts his second term and signs orders to withdraw the USA from the WHO and the Paris Agreement.
+05:347 | T | 2025/1/20 | - | 20 Jan 2025 | DeepSeek releases its R1 model | The Chinese company DeepSeek releases the low-cost R1 reasoning model, and Nvidia shares fall about 17 percent on 27 January.
+05:348 | P | 2025/2/23 | - | 23 Feb 2025 | CDU/CSU wins the German election | The CDU/CSU alliance wins the German federal election, the AfD comes second, and Friedrich Merz becomes chancellor on 6 May.
+05:349 | X | 2025/3/2 | - | 2 Mar 2025 | Blue Ghost lands on the Moon | Firefly Aerospace's Blue Ghost lander touches down in Mare Crisium, the first fully successful lunar landing by a private company.
+05:350 | D | 2025/3/28 | - | 28 Mar 2025 | Myanmar earthquake | A magnitude 7.7 earthquake near Mandalay kills more than 3,700 people in Myanmar and causes deaths in Bangkok, Thailand.
+05:351 | E | 2025/4/2 | - | 2 Apr 2025 | US "Liberation Day" tariffs | The USA announces a 10 percent minimum tariff on most imports plus higher country rates, and world stock markets fall sharply.
+05:352 | F | 2025/4/21 | - | 21 Apr 2025 | Pope Francis dies | Pope Francis, the first pope from Latin America, dies at the Vatican at the age of 88 on Easter Monday.
+05:354 | W | 2025/5/7 | 2025/5/10 | 7 May 2025 – 10 May 2025 | India-Pakistan military conflict | After an attack at Pahalgam kills 26 people, India and Pakistan exchange strikes for four days until a ceasefire on 10 May.
+05:353 | F | 2025/5/8 | - | 8 May 2025 | Leo XIV becomes pope | The conclave elects Cardinal Robert Prevost, who takes the name Leo XIV and becomes the first pope from the United States.
+05:355 | S | 2025/5/15 | - | 15 May 2025 | First personalised gene-editing therapy | Doctors in Philadelphia report that a custom base-editing therapy treated baby KJ Muldoon, who has a rare CPS1 deficiency.
+05:356 | X | 2025/5/29 | - | 29 May 2025 | China launches Tianwen-2 | China launches Tianwen-2 to collect samples from the near-Earth asteroid Kamo'oalewa and then to study a comet.
+05:357 | P | 2025/6/3 | - | 3 Jun 2025 | Lee Jae-myung wins in South Korea | Lee Jae-myung wins the snap presidential election that follows the removal of Yoon Suk Yeol after his martial-law attempt.
+05:358 | D | 2025/6/12 | - | 12 Jun 2025 | Air India Flight 171 crash | A Boeing 787 crashes after takeoff in Ahmedabad, killing 241 of the 242 people on board and others on the ground.
+05:359 | W | 2025/6/13 | 2025/6/24 | 13 Jun 2025 – 24 Jun 2025 | Israel-Iran war | Israel strikes Iranian military and nuclear sites, Iran fires missiles at Israel, the USA bombs three sites, and a ceasefire follows.
+05:360 | S | 2025/6/18 | - | 18 Jun 2025 | FDA approves lenacapavir for HIV prevention | The US FDA approves lenacapavir (Yeztugo), an injection given every six months to prevent HIV infection.
+05:361 | S | 2025/6/23 | - | 23 Jun 2025 | Rubin Observatory releases first images | The Vera C. Rubin Observatory in Chile releases its first images before it starts a ten-year survey of the sky.
+05:362 | S | 2025/7/1 | - | 1 Jul 2025 | Interstellar comet 3I/ATLAS discovered | The ATLAS telescope in Chile finds 3I/ATLAS, the third known object to enter the solar system from interstellar space.
+05:363 | T | 2025/7/21 | - | 21 Jul 2025 | AI reaches gold standard at the IMO | AI models from Google DeepMind and OpenAI each score 35 of 42 points on IMO problems, but only DeepMind's result is officially certified.
+05:364 | T | 2025/8/7 | - | 7 Aug 2025 | OpenAI releases GPT-5 | OpenAI releases GPT-5, its new main model for ChatGPT, to all users, including free accounts.

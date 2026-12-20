@@ -1,0 +1,35 @@
+04:5 | W | 1803 | 1815 | 1803 – 1815 | Napoleonic Wars | France under Napoleon fights coalitions of European powers.
+04:243 | T | 1804/2/21 | - | 21 Feb 1804 | The first railway steam locomotive | Richard Trevithick's engine hauls iron and passengers along a Welsh tramway at Penydarren.
+04:242 | T | ~1804 | - | c. 1804 | The Jacquard loom | Joseph Marie Jacquard's loom uses punched cards to weave patterns, an idea later used in early computers.
+04:341 | P | 1804 | - | 1804 | The Sokoto Caliphate is founded | Usman dan Fodio's jihad creates one of the largest states in 19th-century Africa.
+04:7 | X | 1804 | 1806 | 1804 – 1806 | Lewis and Clark expedition | The first US overland expedition to the Pacific coast and back.
+04:8 | X | ~1804 | - | c. 1804 | World population reaches 1 billion | By common estimates, humanity first passes one billion around 1804.
+04:6 | P | 1804/12/2 | - | 2 Dec 1804 | Napoleon is crowned emperor | Napoleon Bonaparte crowns himself Emperor of the French in Notre-Dame.
+04:377 | P | 1805 | 1848 | 1805 – 1848 | Muhammad Ali rules Egypt | Muhammad Ali becomes Ottoman governor of Egypt and builds a modern army, state industries and a dynasty that lasts until 1952.
+04:276 | W | 1805/10/21 | - | 21 Oct 1805 | Battle of Trafalgar | Nelson's fleet destroys a French and Spanish fleet off Spain, which secures British control of the seas, but Nelson dies.
+04:277 | W | 1805/12/2 | - | 2 Dec 1805 | Battle of Austerlitz | Napoleon defeats the Russian and Austrian emperors in his most famous victory.
+04:350 | R | 1807/3/25 | - | 25 Mar 1807 | Britain abolishes the slave trade | The Slave Trade Act bans the British Atlantic slave trade, and the navy enforces the ban.
+04:244 | T | 1807 | - | 1807 | Fulton's Clermont steamboat | Robert Fulton's steamboat makes a commercial run up the Hudson River, which begins the age of steam on rivers.
+04:10 | R | 1808 | 1826 | 1808 – 1826 | Latin American wars of independence | Bolívar, San Martín and others free most of Spanish America; Brazil separates from Portugal.
+04:9 | S | 1808 | - | 1808 | Dalton's atomic theory | John Dalton proposes that each element is made of its own kind of atom.
+04:278 | W | 1812/6/24 | - | 24 Jun 1812 | Napoleon invades Russia | The Grande Armée crosses the Niemen and takes Moscow, then loses most of its men in the retreat.
+04:384 | C | 1813/1/28 | - | 28 Jan 1813 | Jane Austen's Pride and Prejudice | Jane Austen's novel of manners about Elizabeth Bennet and Mr Darcy is published anonymously in London.
+04:279 | W | 1813/10/16 | - | 16 Oct 1813 | Battle of Leipzig | Allied armies defeat Napoleon in the largest battle in Europe before 1914.
+04:14 | P | 1814/9 | 1815/6 | Sep 1814 – Jun 1815 | Congress of Vienna | Europe's great powers redraw the map and aim to restore balance after Napoleon.
+04:359 | P | 1815/3/2 | - | 2 Mar 1815 | The Kandyan Convention | Kandyan chiefs sign a treaty that ends the Kingdom of Kandy and places the whole of Ceylon under British rule.
+04:11 | D | 1815/4/10 | - | 10 Apr 1815 | Tambora erupts | The largest eruption in recorded history kills tens of thousands and cools the global climate.
+04:13 | W | 1815/6/18 | - | 18 Jun 1815 | Battle of Waterloo | Wellington and Blücher defeat Napoleon, ending the Napoleonic Wars.
+04:12 | D | 1816 | - | 1816 | The Year Without a Summer | Cold and crop failures across the Northern Hemisphere follow the Tambora eruption.
+04:378 | P | 1816 | - | 1816 | Shaka becomes Zulu king | Shaka takes the Zulu throne and builds a powerful military kingdom in southern Africa during a time of wide upheaval.
+04:16 | D | 1817 | 1824 | 1817 – 1824 | First cholera pandemic | Cholera spreads from the Ganges delta across Asia.
+04:245 | T | 1817 | - | 1817 | The draisine | Karl von Drais shows his two-wheeled "running machine", the ancestor of the bicycle.
+04:15 | C | 1818 | - | 1818 | Frankenstein | Mary Shelley publishes a novel often seen as an early work of science fiction.
+04:362 | E | 1819/2/6 | - | 6 Feb 1819 | Raffles founds British Singapore | Stamford Raffles signs a treaty with local rulers that lets the British East India Company build a trading post at Singapore.
+04:17 | X | 1820/1/27 | - | 27 Jan 1820 | Antarctica is first sighted | A Russian expedition under Bellingshausen and Lazarev sights an Antarctic ice shelf; Bransfield's British party sights the peninsula days later.
+04:209 | S | 1820 | - | 1820 | Ørsted links electricity and magnetism | Hans Christian Ørsted finds that an electric current deflects a compass needle, which unites two forces of nature.
+04:18 | R | 1821 | 1832 | 1821 – 1832 | Greek War of Independence | Greeks rebel against Ottoman rule and win independence with the help of European powers.
+04:19 | E | 1821 | - | 1821 | Britain restores gold convertibility | The pound is again tied to gold, a model for later international systems.
+04:246 | T | 1821 | - | 1821 | Faraday's electric motor | Michael Faraday shows that a wire carrying current can rotate around a magnet, the first electric motor.
+04:366 | P | 1821/9/27 | - | 27 Sep 1821 | Mexico wins independence from Spain | The Army of the Three Guarantees enters Mexico City and ends eleven years of war for independence from Spain.
+04:332 | T | 1822 | - | 1822 | Babbage's Difference Engine | Charles Babbage designs an automatic mechanical calculating machine.
+04:342 | P | 1822/9/7 | - | 7 Sep 1822 | Brazil declares independence | Brazil becomes an independent empire, the largest state in South America.

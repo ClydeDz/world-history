@@ -1,0 +1,35 @@
+05:450 | E | 1985/9/22 | - | 22 Sep 1985 | The Plaza Accord | Five major economies agree in New York to act together to lower the value of the US dollar against other currencies.
+05:263 | D | 1985/11/13 | - | 13 Nov 1985 | Nevado del Ruiz erupts | A small eruption melts glacier ice, and mudflows bury the town of Armero in Colombia and kill about 23,000 people.
+05:96 | D | 1986/1/28 | - | 28 Jan 1986 | Challenger disaster | The space shuttle breaks up 73 seconds after launch.
+05:256 | X | 1986/2 | - | Feb 1986 | The Mir space station | The Soviet Union launches the core of Mir, the first modular space station, which orbits until 2001.
+05:293 | R | 1986/2 | - | Feb 1986 | The People Power Revolution | Peaceful protests in the Philippines end the dictatorship of Ferdinand Marcos.
+05:514 | C | 1986/2/21 | - | 21 Feb 1986 | The Legend of Zelda is released | Nintendo releases The Legend of Zelda in Japan for the Famicom Disk System, an adventure game designed by Shigeru Miyamoto and Takashi Tezuka.
+05:95 | D | 1986/4/26 | - | 26 Apr 1986 | The Chernobyl disaster | A reactor explodes in Soviet Ukraine, one of the two worst nuclear accidents on record (INES level 7).
+05:493 | C | 1986/6/22 | - | 22 Jun 1986 | Maradona's two goals against England | In a World Cup quarter-final in Mexico City, Diego Maradona scores a handball goal and then a solo goal as Argentina beats England 2-1.
+05:202 | S | 1986 | - | 1986 | High-temperature superconductors | Georg Bednorz and Alex Müller find a ceramic that conducts electricity without resistance at a record high temperature.
+05:421 | E | 1986/12 | - | Dec 1986 | Vietnam's Doi Moi reforms | The Communist Party of Vietnam begins market-oriented reforms that open the economy to private business and foreign investment.
+05:97 | P | 1987/9/16 | - | 16 Sep 1987 | Montreal Protocol | Countries agree to phase out ozone-depleting chemicals.
+05:438 | C | 1988 | - | 1988 | Naguib Mahfouz wins the Nobel Prize | The Egyptian novelist Naguib Mahfouz becomes the first Arabic-language writer to win the Nobel Prize in Literature.
+05:177 | S | 1988/11 | - | Nov 1988 | IPCC is founded | The UN climate science panel is set up.
+05:100 | T | 1989/3/12 | - | 12 Mar 1989 | The World Wide Web is proposed | Tim Berners-Lee proposes the system that makes the internet easy to use.
+05:264 | D | 1989/3/24 | - | 24 Mar 1989 | The Exxon Valdez oil spill | A tanker runs aground in Alaska and spills tens of thousands of tonnes of crude oil.
+05:99 | R | 1989/6/4 | - | 4 Jun 1989 | Tiananmen Square protests end | The Chinese army clears pro-democracy protesters from the square.
+05:102 | R | 1989 | - | 1989 | Revolutions of 1989 | Communist governments fall across Eastern Europe.
+05:101 | P | 1989/11/9 | - | 9 Nov 1989 | The Berlin Wall falls | East Germany opens its border; the Cold War is nearly over.
+05:499 | C | 1989/12/17 | - | 17 Dec 1989 | The Simpsons premieres as a series | Fox broadcasts the first full episode of the animated series The Simpsons, created by Matt Groening, which becomes a long-running US show.
+05:103 | R | 1990/2/11 | - | 11 Feb 1990 | Nelson Mandela is released | Mandela walks free after 27 years in prison.
+05:439 | P | 1990/3/21 | - | 21 Mar 1990 | Namibia becomes independent | Namibia gains independence from South African rule after a long liberation war and a UN-supervised election.
+05:105 | X | 1990/4/24 | - | 24 Apr 1990 | Hubble Space Telescope | Launched into orbit, it transforms astronomy.
+05:106 | W | 1990/8/2 | 1991/2/28 | 2 Aug 1990 – 28 Feb 1991 | Gulf War | A US-led coalition drives Iraq out of Kuwait.
+05:104 | P | 1990/10/3 | - | 3 Oct 1990 | German reunification | East and West Germany become one state.
+05:265 | D | 1991/6/15 | - | 15 Jun 1991 | Mount Pinatubo erupts | The huge eruption of the Philippine volcano cools the world by about half a degree for two years.
+05:108 | W | 1991 | 2001 | 1991 – 2001 | Yugoslav Wars | Yugoslavia breaks apart amid war and ethnic cleansing.
+05:109 | T | 1991 | - | 1991 | Lithium-ion batteries | Sony commercialises the battery used in phones and electric cars.
+05:516 | S | 1991 | - | 1991 | Chicxulub crater linked to the extinction | Alan Hildebrand and colleagues identify the buried Chicxulub crater in Mexico as a possible impact site for the dinosaur extinction.
+05:186 | E | 1991/7/24 | - | 24 Jul 1991 | India's economic liberalisation | A balance-of-payments crisis leads India to open its economy, starting decades of fast growth.
+05:221 | T | 1991/8/25 | - | 25 Aug 1991 | Linux is announced | Linus Torvalds announces a free operating system kernel that later runs most web servers and Android phones.
+05:502 | C | 1991/9/24 | - | 24 Sep 1991 | Nirvana releases Nevermind | The US band Nirvana releases its album Nevermind on DGC Records, and it brings grunge and alternative rock to a mass audience.
+05:107 | P | 1991/12/26 | - | 26 Dec 1991 | The Soviet Union is dissolved | Fifteen independent republics emerge.
+05:425 | R | 1992/6/3 | - | 3 Jun 1992 | The Mabo decision | The High Court of Australia recognises native title and rejects the doctrine that Australia was terra nullius before British settlement.
+05:451 | P | 1992/6/3 | 1992/6/14 | 3 Jun 1992 – 14 Jun 1992 | The Rio Earth Summit | The UN Conference on Environment and Development in Rio de Janeiro opens the climate change and biological diversity conventions for signature.
+05:203 | S | 1992 | - | 1992 | The first exoplanets are confirmed | Aleksander Wolszczan and Dale Frail find planets around a pulsar, the first confirmed worlds beyond the solar system.

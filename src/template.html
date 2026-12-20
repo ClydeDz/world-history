@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Long Timeline: World History</title>
-<meta name="description" content="A horizontally scrolling timeline of world history, from the first stone tools to today, in ten colour-coded swimlanes.">
+<title>World History: from the Big Bang to today</title>
+<meta name="description" content="A horizontally scrolling timeline of world history, from the Big Bang to today, in ten colour-coded swimlanes.">
 <style>
 :root{
   --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --label-w: 172px;
-  --axis-h: 64px;
+  --axis-h: 48px;
   --bg:#0a0f17; --panel:#0e1521; --panel-2:#141d2c; --ink:#e9edf4; --ink-2:#aab5c6; --muted:#7b879a;
   --line:rgba(255,255,255,.07); --line-2:rgba(255,255,255,.14); --lane-alt:rgba(255,255,255,.024);
   --grid:rgba(255,255,255,.055); --shadow:0 14px 44px rgba(0,0,0,.5); --accent:#f5c542;
@@ -78,12 +78,12 @@ main{flex:1;min-height:0;position:relative}
 @media (prefers-reduced-motion:no-preference){#scroller{scroll-behavior:auto}}
 #canvas{position:relative;min-height:100%}
 .axis{position:sticky;top:0;z-index:20;height:var(--axis-h);background:var(--bg);border-bottom:1px solid var(--line-2)}
-.axis .corner{position:sticky;left:0;z-index:30;width:var(--label-w);height:100%;background:var(--panel);border-right:1px solid var(--line-2);padding:10px 12px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.axis .corner{position:sticky;left:0;z-index:30;width:var(--label-w);height:100%;background:var(--panel);border-right:1px solid var(--line-2);padding:6px 12px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
 .axis .corner b{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);font-weight:600}
 .axis .corner small{font-size:10.5px;color:var(--muted);line-height:1.3}
-.era{position:absolute;top:0;height:26px;border-left:1px solid var(--line-2);background:linear-gradient(90deg,hsl(var(--h) 45% 55%/.30),hsl(var(--h) 45% 55%/.12))}
-.era span{position:sticky;left:calc(var(--label-w) + 10px);display:inline-block;max-width:calc(100% - 12px);padding:5px 0 0 0;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
-.tick{position:absolute;top:28px;height:34px;border-left:1px solid var(--line-2);padding:3px 0 0 5px;font-size:11px;color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.era{position:absolute;top:0;height:22px;padding-left:10px;border-left:1px solid var(--line-2);background:linear-gradient(90deg,hsl(var(--h) 45% 55%/.30),hsl(var(--h) 45% 55%/.12))}
+.era span{position:sticky;left:calc(var(--label-w) + 10px);display:inline-block;max-width:calc(100% - 12px);padding:4px 0 0 0;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+.tick{position:absolute;top:22px;height:26px;border-left:1px solid var(--line-2);padding:3px 0 0 5px;font-size:11px;color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
 .grid{position:absolute;left:0;right:0;top:var(--axis-h);bottom:0;pointer-events:none;z-index:0}
 .grid i{position:absolute;top:0;bottom:0;width:1px;background:var(--grid)}
 .grid .today{position:absolute;top:0;bottom:0;width:0;border-left:1.5px dashed var(--accent);opacity:.8}
@@ -137,9 +137,6 @@ main{flex:1;min-height:0;position:relative}
 #card .x{position:absolute;top:8px;right:10px;border:0;background:none;color:var(--muted);font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
 #card .x:hover{color:var(--ink)}
 #readout{position:absolute;left:calc(var(--label-w) + 14px);bottom:14px;z-index:45;padding:5px 11px;border-radius:999px;background:color-mix(in srgb,var(--panel-2) 88%,transparent);border:1px solid var(--line-2);font-size:12px;color:var(--ink-2);backdrop-filter:blur(6px);pointer-events:none;font-variant-numeric:tabular-nums}
-#hint{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);z-index:55;max-width:min(560px,calc(100% - 28px));padding:11px 16px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;box-shadow:var(--shadow);transition:opacity .4s}
-#hint.off{opacity:0;pointer-events:none}
-#hint b{font-weight:650}
 dialog{max-width:620px;width:calc(100% - 32px);border:1px solid var(--line-2);border-radius:16px;background:var(--panel-2);color:var(--ink);padding:24px 26px;box-shadow:var(--shadow)}
 dialog::backdrop{background:rgba(0,0,0,.55)}
 dialog h2{margin:0 0 10px;font-family:var(--serif);font-size:22px}
@@ -159,7 +156,7 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
 <body>
 <header class="top">
   <div class="row row1">
-    <h1>The Long Timeline<span>World history from the first stone tools to today</span></h1>
+    <h1>World History<span>From the Big Bang to today</span></h1>
     <div class="tools">
       <label class="search">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -200,7 +197,6 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
     <div class="dur" id="cdur"></div>
     <div class="foot"><button class="btn" id="cprev">◀ Earlier</button><button class="btn" id="cnext">Later ▶</button><a id="cwiki" target="_blank" rel="noopener noreferrer">Search Wikipedia ↗</a></div>
   </aside>
-  <div id="hint"><b>Drag, scroll or press ← → to travel through time.</b> Hover an event for a summary, click for details. The scale is not linear: recent centuries get more room than deep prehistory.</div>
 </main>
 <div id="tip" role="tooltip"></div>
 <dialog id="dlg">
@@ -208,10 +204,11 @@ dialog kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--line-2)
   <h2>About this timeline</h2>
   <p id="dmeta"></p>
   <ul>
+    <li><b>Move:</b> drag, scroll or press <kbd>←</kbd> <kbd>→</kbd> to travel through time. Hover an event for a summary and click it for details.</li>
     <li><b>Lanes:</b> ten colour-coded swimlanes. Click a chip to hide or show a lane; shift-click to show only that lane. Fewer lanes means more room for detail in the rest.</li>
-    <li><b>Scale:</b> the time axis is piecewise linear. Each stretch has its own pixels-per-year, so the 3 million years of prehistory take about as much room as the last century.</li>
+    <li><b>Scale:</b> the time axis is piecewise linear. Each stretch has its own pixels-per-year. Deep time (13.8 billion years) and prehistory are squeezed together, and recent centuries get more room.</li>
     <li><b>Detail:</b> landmark events always show first. Use zoom or the detail switch to reveal more. A lane label shows how many of its events are visible.</li>
-    <li><b>Dates:</b> "c." marks an approximate date. Bars show spans such as empires and wars. Dates are in BCE and CE, and very early dates are scholarly estimates.</li>
+    <li><b>Dates:</b> "c." marks an approximate date. Bars show spans such as empires and wars. Dates are in BCE and CE. Events older than one million years show as "years ago". Very early dates are scholarly estimates.</li>
     <li><b>Keys:</b> <kbd>←</kbd> <kbd>→</kbd> pan, <kbd>+</kbd> <kbd>−</kbd> zoom, <kbd>/</kbd> search, <kbd>F</kbd> hide or show the header and filters, <kbd>Esc</kbd> close. Hold <kbd>Ctrl</kbd> or <kbd>⌘</kbd> and scroll to zoom. Hold <kbd>Shift</kbd> and scroll to move between lanes.</li>
   </ul>
   <p id="dfc"></p>
@@ -238,6 +235,8 @@ const LANES = [
 ];
 const LANE = Object.fromEntries(LANES.map(l=>[l.k,l]));
 const ERAS = [
+  {n:'Deep Time', a:-14000000000, b:-66000000, h:275},
+  {n:'Age of Mammals', s:'Mammals', a:-66000000, b:-3300000, h:95},
   {n:'Stone Age', a:-3300000, b:-3000, h:32},
   {n:'Bronze & Iron Age', a:-3000, b:-500, h:18},
   {n:'Classical Antiquity', a:-500, b:500, h:200},
@@ -249,12 +248,12 @@ const ERAS = [
   {n:'Global Age', a:1991, b:2030, h:168}
 ];
 /* [start year, end year, px per year at zoom 1] */
-const SEGS = [[-3300000,-300000,0.0002],[-300000,-50000,0.0032],[-50000,-10000,0.025],[-10000,-3000,0.2],[-3000,-500,1],[-500,500,2.5],[500,1000,3],[1000,1500,5],[1500,1800,10],[1800,1914,25],[1914,1945,60],[1945,1991,45],[1991,2030,55]];
+const SEGS = [[-14000000000,-600000000,0.000000044],[-600000000,-66000000,0.00000155],[-66000000,-3300000,0.000022],[-3300000,-300000,0.0002],[-300000,-50000,0.0032],[-50000,-10000,0.025],[-10000,-3000,0.2],[-3000,-500,1],[-500,500,2.5],[500,1000,3],[1000,1500,5],[1500,1800,10],[1800,1914,25],[1914,1945,60],[1945,1991,45],[1991,2030,55]];
 let acc = 0; for (const s of SEGS){ s.x0 = acc; acc += (s[1]-s[0])*s[2]; }
 const TOTAL = acc;
 const NOW = 2026.96;
 const LABEL_W = () => parseInt(getComputedStyle(document.documentElement).getPropertyValue('--label-w')) || 172;
-const AXIS_H = 64, ROW_H = 25, LANE_PAD = 14, RIGHT_PAD = 260;
+const AXIS_H = 48, ROW_H = 25, LANE_PAD = 14, RIGHT_PAD = 260;
 
 const bx = y => { if (y <= SEGS[0][0]) return 0; for (const s of SEGS){ if (y <= s[1]) return s.x0 + (y - s[0])*s[2]; } return TOTAL; };
 const by = x => { x = Math.max(0, Math.min(TOTAL, x)); for (const s of SEGS){ const w = (s[1]-s[0])*s[2]; if (x <= s.x0 + w) return s[0] + (x - s.x0)/s[2]; } return SEGS[SEGS.length-1][1]; };
@@ -264,7 +263,6 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 
 const EV = EVENTS.map((e,i) => ({id:i, l:e[0], a:e[1], b:e[2], i:e[3], t:e[4], d:e[5], s:e[6], m:true}));
 const S = { zoom:0.8, detail:2, off:new Set(), q:'', sel:null, shown:[], hits:[], hitIdx:-1, dragged:false };
-try { const th = localStorage.getItem('tl-theme'); if (th) document.documentElement.dataset.theme = th; } catch(e){}
 
 const scroller = $('#scroller'), canvas = $('#canvas'), axisEl = $('#axis'), gridEl = $('#grid'), lanesEl = $('#lanes');
 const X = y => PAD_L() + bx(y)*S.zoom;
@@ -286,12 +284,16 @@ function textW(e){
 function fmtYear(t){
   if (t === 0) return '1 CE';
   const n = Math.abs(t);
-  let s;
-  if (n >= 1e6) s = (n/1e6).toFixed(n % 1e6 ? 1 : 0).replace(/\.0$/,'') + 'M';
-  else s = t < 0 ? n.toLocaleString('en-US') : String(n);
+  if (t < 0 && n >= 1e6) return parseFloat((n / (n >= 1e9 ? 1e9 : 1e6)).toPrecision(3)) + (n >= 1e9 ? 'B' : 'M') + ' yrs ago';
+  const s = t < 0 ? n.toLocaleString('en-US') : String(n);
   return t < 0 ? s + ' BCE' : (t < 1000 ? s + ' CE' : s);
 }
-const NICE = [1,2,5,10,20,25,50,100,200,250,500,1000,2000,2500,5000,10000,20000,25000,50000,100000,200000,250000,500000,1000000];
+function fmtSpan(n){
+  if (n >= 1e9) return parseFloat((n/1e9).toPrecision(3)) + ' billion years';
+  if (n >= 1e6) return parseFloat((n/1e6).toPrecision(3)) + ' million years';
+  return Math.max(1, Math.round(n)).toLocaleString('en-US') + ' years';
+}
+const NICE = [1,2,5,10,20,25,50,100,200,250,500,1000,2000,2500,5000,10000,20000,25000,50000,100000,200000,250000,500000,1000000,2000000,2500000,5000000,1e7,2e7,2.5e7,5e7,1e8,2e8,2.5e8,5e8,1e9,2e9,2.5e9,5e9];
 
 /* ---------- chips ---------- */
 const counts = META.counts || {};
@@ -356,9 +358,9 @@ function render(){
   canvas.style.width = W + 'px';
 
   /* axis */
-  let ah = `<div class="corner"><b>Time</b><small>Non-linear scale. Zoom in for detail.</small></div>`;
+  let ah = `<div class="corner"><b>Time</b><small>Zoom in for detail.</small></div>`;
   for (const e of ERAS){
-    const x0 = X(e.a), x1 = X(e.b);
+    const x0 = e.a <= SEGS[0][0] ? LABEL_W() : X(e.a), x1 = X(e.b); /* the first era starts at the label edge, with no gap */
     ah += `<div class="era" style="left:${x0}px;width:${x1-x0}px;--h:${e.h}"><span>${e.n}</span></div>`;
   }
   let gh = '', lastX = -1e9;
@@ -370,7 +372,7 @@ function render(){
       if (t === s[1] && si < SEGS.length-1) continue;
       const astro = t < 0 ? t + 1 : (t === 0 ? 1 : t);
       const x = X(astro);
-      if (x - lastX < 66) continue;
+      if (x - lastX < (t <= -1e6 ? 96 : 66)) continue; /* "100M yrs ago" labels are wider */
       lastX = x;
       ah += `<div class="tick" style="left:${x}px">${fmtYear(t)}</div>`;
       gh += `<i style="left:${x}px"></i>`;
@@ -418,7 +420,8 @@ function drawOV(){
     const x0 = bx(e.a)*sx, x1 = bx(e.b)*sx;
     octx.fillStyle = `hsla(${e.h},45%,55%,.30)`; octx.fillRect(x0, 0, Math.max(0, x1 - x0 - 1), 13);
     octx.fillStyle = cs.getPropertyValue('--ink-2');
-    const nm = e.n.toUpperCase(); if (octx.measureText(nm).width + 8 < x1 - x0) octx.fillText(nm, x0 + 4, 7);
+    const nm = [e.n, e.s].filter(Boolean).map(t => t.toUpperCase()).find(t => octx.measureText(t).width + 8 < x1 - x0);
+    if (nm) octx.fillText(nm, x0 + 4, 7);
   }
   const vis = LANES.filter(l => !S.off.has(l.k));
   if (!vis.length) return;
@@ -473,11 +476,11 @@ $('#zo').addEventListener('click', () => setZoom(S.zoom/1.25));
 let raf = 0;
 scroller.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; updateView(); }); }, {passive:true});
 scroller.addEventListener('wheel', e => {
-  if (e.ctrlKey || e.metaKey){ e.preventDefault(); setZoom(S.zoom * (e.deltaY < 0 ? 1.12 : 1/1.12), e.clientX); dismissHint(); return; }
+  if (e.ctrlKey || e.metaKey){ e.preventDefault(); setZoom(S.zoom * (e.deltaY < 0 ? 1.12 : 1/1.12), e.clientX); return; }
   const canV = scroller.scrollHeight > scroller.clientHeight + 2;
   const overAxis = e.target.closest && e.target.closest('.axis');
   if (e.shiftKey){ e.preventDefault(); scroller.scrollTop += (e.deltaY || e.deltaX); return; }
-  if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && (!canV || overAxis)){ e.preventDefault(); scroller.scrollLeft += e.deltaY; dismissHint(); }
+  if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && (!canV || overAxis)){ e.preventDefault(); scroller.scrollLeft += e.deltaY; }
 }, {passive:false});
 let drag = null;
 scroller.addEventListener('pointerdown', e => {
@@ -487,7 +490,7 @@ scroller.addEventListener('pointerdown', e => {
 window.addEventListener('pointermove', e => {
   if (!drag) return;
   const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
-  if (!drag.moved && Math.hypot(dx, dy) > 4){ drag.moved = true; scroller.classList.add('drag'); hideTip(); dismissHint(); }
+  if (!drag.moved && Math.hypot(dx, dy) > 4){ drag.moved = true; scroller.classList.add('drag'); hideTip(); }
   if (drag.moved){ scroller.scrollLeft = drag.sl - dx; scroller.scrollTop = drag.st - dy; }
 });
 window.addEventListener('pointerup', () => { if (drag && drag.moved){ S.dragged = true; setTimeout(() => S.dragged = false, 0); } drag = null; scroller.classList.remove('drag'); });
@@ -522,7 +525,7 @@ function select(id, center){
   card.style.setProperty('--c', `var(--c-${e.l})`);
   card.hidden = false; hideTip();
   $('#ck').textContent = LANE[e.l].name; $('#ct').textContent = e.t; $('#cw').textContent = e.s; $('#cd').textContent = e.d;
-  $('#cdur').textContent = e.b !== null ? 'Span: about ' + Math.max(1, Math.round(e.b - e.a)).toLocaleString('en-US') + ' years' : '';
+  $('#cdur').textContent = e.b !== null ? 'Span: about ' + fmtSpan(e.b - e.a) : '';
   $('#cwiki').href = 'https://en.wikipedia.org/wiki/Special:Search?search=' + encodeURIComponent(e.t);
   if (center){
     const lw = LABEL_W(), x = X(e.a), vl = scroller.scrollLeft + lw + 40, vr = scroller.scrollLeft + scroller.clientWidth - 420;
@@ -579,7 +582,7 @@ document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click'
 $('#today').addEventListener('click', () => scroller.scrollTo({left: scroller.scrollWidth, behavior:'smooth'}));
 $('#theme').addEventListener('click', () => {
   const d = document.documentElement, n = d.dataset.theme === 'dark' ? 'light' : 'dark';
-  d.dataset.theme = n; try { localStorage.setItem('tl-theme', n); } catch(e){}
+  d.dataset.theme = n;
   drawOV();
 });
 /* focus mode: hide the header and filters so the timeline fills the page */
@@ -595,7 +598,7 @@ $('#focus').addEventListener('click', () => setFocus(true));
 $('#unfocus').addEventListener('click', () => setFocus(false));
 const dlg = $('#dlg');
 function fillAbout(){
-  $('#dmeta').textContent = `This page shows ${META.total || EV.length} events across ten lanes, from about 3.3 million years ago to 2026. It is a curated overview, not a complete record.`;
+  $('#dmeta').textContent = `This page shows ${META.total || EV.length} events across ten lanes, from about 13.8 billion years ago to 2026. It is a curated overview, not a complete record.`;
   const f = META.factcheck;
   $('#dfc').textContent = f ? `Fact-check: ${f.summary}` : 'Fact-check: not yet run.';
 }
@@ -603,13 +606,11 @@ $('#about').addEventListener('click', () => { fillAbout(); dlg.showModal(); });
 $('#dx').addEventListener('click', () => dlg.close());
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 
-function dismissHint(){ $('#hint').classList.add('off'); }
-setTimeout(dismissHint, 14000);
 window.addEventListener('keydown', e => {
   if (e.target === qi || dlg.open) return;
   const lw = LABEL_W();
-  if (e.key === 'ArrowRight'){ scroller.scrollBy({left: e.shiftKey ? 1200 : 420, behavior:'smooth'}); dismissHint(); e.preventDefault(); }
-  else if (e.key === 'ArrowLeft'){ scroller.scrollBy({left: e.shiftKey ? -1200 : -420, behavior:'smooth'}); dismissHint(); e.preventDefault(); }
+  if (e.key === 'ArrowRight'){ scroller.scrollBy({left: e.shiftKey ? 1200 : 420, behavior:'smooth'}); e.preventDefault(); }
+  else if (e.key === 'ArrowLeft'){ scroller.scrollBy({left: e.shiftKey ? -1200 : -420, behavior:'smooth'}); e.preventDefault(); }
   else if (e.key === 'Home'){ scroller.scrollTo({left:0, behavior:'smooth'}); }
   else if (e.key === 'End'){ scroller.scrollTo({left:scroller.scrollWidth, behavior:'smooth'}); }
   else if (e.key === '+' || e.key === '='){ setZoom(S.zoom*1.25); }

@@ -1,0 +1,35 @@
+04:238 | S | 1933 | - | 1933 | Zwicky and dark matter | Fritz Zwicky finds that galaxies in the Coma Cluster move as if far more mass is present than we can see.
+04:161 | W | 1934/10/16 | 1935/10/22 | 16 Oct 1934 – 22 Oct 1935 | The Long March | The Chinese Red Army retreats across about 9,000 km.
+04:162 | T | 1935 | - | 1935 | Radar is demonstrated | Robert Watson-Watt shows radio detection of aircraft.
+04:239 | S | 1935 | - | 1935 | The Richter scale | Charles Richter introduces a scale to compare the sizes of earthquakes.
+04:274 | T | 1935 | - | 1935 | Nylon | Wallace Carothers and his team at DuPont make nylon, the first commercially successful fully synthetic fibre.
+04:163 | P | 1935/9/15 | - | 15 Sep 1935 | Nuremberg Laws | Nazi Germany strips Jews of citizenship rights.
+04:204 | W | 1935/10/3 | 1936/5/5 | 3 Oct 1935 – 5 May 1936 | Italian invasion of Ethiopia | Fascist Italy invades and occupies Ethiopia, exposing the weakness of the League of Nations.
+04:313 | E | 1936/2 | - | Feb 1936 | Keynes's General Theory | John Maynard Keynes argues that governments should spend to fight unemployment, which shapes economic policy for decades.
+04:164 | S | 1936 | - | 1936 | Turing's paper on computable numbers | Alan Turing describes the idea of a universal computing machine.
+04:340 | T | 1936 | - | 1936 | The Hoover Dam is completed | A huge concrete dam on the Colorado River shows large-scale hydroelectric power and water control.
+04:165 | W | 1936/7/17 | 1939/4/1 | 17 Jul 1936 – 1 Apr 1939 | Spanish Civil War | Franco's Nationalists defeat the Republic, with German and Italian help.
+04:405 | C | 1936/8/3 | 1936/8/9 | 3 Aug 1936 – 9 Aug 1936 | Jesse Owens wins four Olympic gold medals | At the Berlin Olympics, the African American athlete Jesse Owens wins gold in the 100 m, 200 m, long jump and 4x100 m relay.
+04:409 | T | 1936/11/2 | - | 2 Nov 1936 | BBC starts regular high-definition television | The BBC starts a regular public television service from Alexandra Palace in London, often called the first regular high-definition service.
+04:168 | C | 1937 | - | 1937 | Picasso's Guernica | The painting protests the bombing of the Spanish town.
+04:240 | S | 1937 | - | 1937 | The Krebs cycle | Hans Krebs describes the chain of chemical reactions that cells use to release energy from food.
+04:166 | W | 1937/7/7 | 1945/9/2 | 7 Jul 1937 – 2 Sep 1945 | Second Sino-Japanese War | Japan invades China; the war merges into World War II.
+04:167 | W | 1937/12/13 | - | 13 Dec 1937 | Nanjing Massacre | Japanese troops kill many civilians and prisoners in the Chinese capital.
+04:398 | C | 1937/12/21 | - | 21 Dec 1937 | Snow White and the Seven Dwarfs | Walt Disney's film premieres in Los Angeles as the first full-length cel-animated feature film from a US studio.
+04:376 | E | 1938/3/18 | - | 18 Mar 1938 | Mexico nationalises its oil industry | President Lázaro Cárdenas expropriates foreign oil companies, and the state company Pemex is created later that year.
+04:169 | P | 1938/9/30 | - | 30 Sep 1938 | Munich Agreement | Britain and France allow Germany to annex the Sudetenland.
+04:170 | W | 1938/11/9 | - | 9 Nov 1938 | Kristallnacht | Nazi pogroms destroy Jewish shops and synagogues in Germany.
+04:171 | S | 1938/12 | - | Dec 1938 | Nuclear fission is discovered | Hahn and Strassmann split uranium; Meitner and Frisch explain it.
+04:172 | T | 1939/8/27 | - | 27 Aug 1939 | First jet aircraft flight | The Heinkel He 178 flies in Germany.
+04:173 | W | 1939/9/1 | 1945/9/2 | 1 Sep 1939 – 2 Sep 1945 | World War II | The deadliest conflict in history, with an estimated 70 to 85 million dead.
+04:286 | W | 1940/5/26 | - | 26 May 1940 | The Dunkirk evacuation | Small ships and navy vessels rescue about 338,000 Allied troops from the beaches of Dunkirk.
+04:174 | W | 1940/6/22 | - | 22 Jun 1940 | Fall of France | France signs an armistice with Germany.
+04:175 | W | 1940/7/10 | 1940/10/31 | 10 Jul 1940 – 31 Oct 1940 | Battle of Britain | The RAF defeats the German air assault on Britain.
+04:406 | C | 1940/10/15 | - | 15 Oct 1940 | Chaplin's The Great Dictator | Chaplin's first full talking picture, a satire of Hitler and Nazism in which he plays a dictator and a Jewish barber, opens in New York.
+04:177 | W | 1941/6/22 | - | 22 Jun 1941 | Operation Barbarossa | Germany invades the Soviet Union.
+04:176 | T | 1941 | - | 1941 | Zuse's Z3 | Konrad Zuse builds the first working programmable digital computer.
+04:179 | W | 1941 | 1945 | 1941 – 1945 | The Holocaust | Nazi Germany and its allies murder about six million Jews and millions of others.
+04:311 | C | 1941 | - | 1941 | Citizen Kane | Orson Welles's film changes how cinema tells stories, with deep focus and shifting time.
+04:287 | W | 1941/9/8 | 1944/1/27 | 8 Sep 1941 – 27 Jan 1944 | Siege of Leningrad | German forces besiege Leningrad for about 870 days, and hundreds of thousands of civilians die of hunger and cold.
+04:178 | W | 1941/12/7 | - | 7 Dec 1941 | Attack on Pearl Harbor | Japan strikes the US Pacific Fleet; the US enters the war.
+04:364 | W | 1942/2/15 | - | 15 Feb 1942 | The fall of Singapore | British Commonwealth forces surrender Singapore to Japan, and about 80,000 Allied troops become prisoners of war.

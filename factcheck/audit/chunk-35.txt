@@ -1,0 +1,35 @@
+05:213 | T | 1969/2/9 | - | 9 Feb 1969 | The Boeing 747 first flight | The jumbo jet makes its first flight, and makes air travel cheaper for millions.
+05:59 | R | 1969/6/28 | - | 28 Jun 1969 | The Stonewall uprising | Protests in New York help launch the modern LGBT rights movement.
+05:497 | C | 1969/7/20 | - | 20 Jul 1969 | World watches the Moon landing on television | An estimated 500 to 650 million people watch the Apollo 11 moonwalk live on television, one of the largest audiences of the time.
+05:58 | X | 1969/7/20 | - | 20 Jul 1969 | Apollo 11 lands on the Moon | Neil Armstrong and Buzz Aldrin walk on the Moon.
+05:60 | C | 1969/8/15 | 1969/8/18 | 15 Aug 1969 – 18 Aug 1969 | Woodstock | A music festival that becomes a symbol of the counterculture.
+05:433 | P | 1969/9/1 | - | 1 Sep 1969 | Gaddafi takes power in Libya | Army officers led by Muammar Gaddafi overthrow King Idris of Libya; Gaddafi rules until 2011.
+05:57 | T | 1969/10/29 | - | 29 Oct 1969 | The first ARPANET message | The forerunner of the internet links two computers.
+05:498 | C | 1969/11/10 | - | 10 Nov 1969 | Sesame Street premieres | The educational children's series from the Children's Television Workshop starts on US public television and is later shown in many countries.
+05:427 | R | 1969/11/20 | 1971/6/11 | 20 Nov 1969 – 11 Jun 1971 | Occupation of Alcatraz | The group Indians of All Tribes occupies Alcatraz Island for 19 months and draws national attention to Native rights.
+05:62 | R | 1970/4/22 | - | 22 Apr 1970 | The first Earth Day | About 20 million Americans take part in environmental demonstrations.
+05:302 | D | 1970/5/31 | - | 31 May 1970 | The Ancash earthquake in Peru | The earthquake and an avalanche kill about 70,000 people.
+05:281 | T | 1970 | - | 1970 | The Aswan High Dam is completed | Egypt controls the Nile floods and makes electricity, with large social and environmental costs.
+05:61 | D | 1970/11/12 | - | 12 Nov 1970 | Bhola cyclone | A storm kills at least 300,000 people in East Pakistan.
+05:181 | W | 1971/3/26 | 1971/12/16 | 26 Mar 1971 – 16 Dec 1971 | Bangladesh Liberation War | East Pakistan breaks away after mass killings and Indian intervention, and Bangladesh becomes independent.
+05:299 | X | 1971/4/19 | - | 19 Apr 1971 | Salyut 1, the first space station | The Soviet Union launches the first space station.
+05:214 | T | 1971 | - | 1971 | Email is sent between computers | Ray Tomlinson sends the first email between computers on a network and chooses the @ sign for addresses.
+05:282 | T | 1971 | - | 1971 | The CT scanner | Computed tomography lets doctors see inside the body in cross-section.
+05:66 | F | 1971 | - | 1971 | Rawls's A Theory of Justice | A landmark of political philosophy.
+05:65 | E | 1971/8/15 | - | 15 Aug 1971 | The Nixon shock | The US ends the convertibility of the dollar to gold.
+05:64 | T | 1971/11/15 | - | 15 Nov 1971 | The Intel 4004 | The first commercial microprocessor.
+05:67 | P | 1972/2/21 | - | 21 Feb 1972 | Nixon visits China | The visit opens relations between the US and China.
+05:463 | C | 1972/3/14 | - | 14 Mar 1972 | The Godfather premieres | Francis Ford Coppola's The Godfather premieres in New York and becomes the highest-grossing film released up to that time.
+05:464 | R | 1972/6/23 | - | 23 Jun 1972 | Title IX is signed into law | US President Nixon signs Title IX, which bans sex discrimination in federally funded education, including school and college sport.
+05:245 | C | 1972 | - | 1972 | Pong | Atari releases Pong, the first hit arcade video game, and a new industry begins.
+05:276 | S | 1972 | - | 1972 | Tu Youyou isolates artemisinin | A drug from Chinese traditional medicine becomes the main treatment for malaria and saves millions of lives.
+05:255 | X | 1972/12 | - | Dec 1972 | Apollo 17 | The last crewed Moon landing of the Apollo programme.
+05:70 | T | 1973/4/3 | - | 3 Apr 1973 | First mobile phone call | Martin Cooper calls from a handheld Motorola prototype.
+05:196 | S | 1973 | - | 1973 | Recombinant DNA | Stanley Cohen and Herbert Boyer splice genes from different species, which begins genetic engineering.
+05:447 | R | 1973 | - | 1973 | The Chipko movement | Villagers in the Chamoli district of northern India hug trees to stop commercial logging, in a well-known nonviolent forest protest.
+05:465 | C | 1973/7/20 | - | 20 Jul 1973 | Bruce Lee dies | The martial artist and actor Bruce Lee dies in Hong Kong aged 32 from a brain oedema, six days before Enter the Dragon premieres there.
+05:466 | C | 1973/8 | - | Aug 1973 | Enter the Dragon opens in the US | Enter the Dragon, starring Bruce Lee, opens in the United States in August after its Hong Kong premiere in July.
+05:71 | C | 1973/8/11 | - | 11 Aug 1973 | Hip hop is born | DJ Kool Herc's party in the Bronx is often cited as the start.
+05:235 | P | 1973/9/11 | - | 11 Sep 1973 | The Chilean coup | A military coup under Augusto Pinochet topples President Salvador Allende.
+05:489 | R | 1973/9/20 | - | 20 Sep 1973 | Battle of the Sexes tennis match | Billie Jean King beats Bobby Riggs in straight sets at the Houston Astrodome before a crowd of about 30,000 and a large television audience.
+05:69 | W | 1973/10/6 | 1973/10/25 | 6 Oct 1973 – 25 Oct 1973 | Yom Kippur War | Egypt and Syria attack Israel.

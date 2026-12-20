@@ -1,0 +1,35 @@
+04:343 | P | 1823/12/2 | - | 2 Dec 1823 | The Monroe Doctrine | The United States declares the Americas closed to new European colonisation.
+04:410 | S | 1824/2/20 | - | 20 Feb 1824 | Buckland names Megalosaurus | William Buckland describes Megalosaurus to the Geological Society of London, the first scientific description of a dinosaur.
+04:20 | C | 1824/5/7 | - | 7 May 1824 | Beethoven's Ninth Symphony | The first major symphony to include voices, ending with the "Ode to Joy".
+04:210 | S | 1824 | - | 1824 | Carnot and thermodynamics | Sadi Carnot analyses the limits of heat engines, which starts the science of thermodynamics.
+04:247 | T | 1824 | - | 1824 | Portland cement | Joseph Aspdin patents Portland cement, a strong binder that later becomes the base of modern concrete.
+04:411 | S | 1825/2/10 | - | 10 Feb 1825 | Mantell describes Iguanodon | Gideon Mantell presents Iguanodon to the Royal Society, the second dinosaur to receive a scientific description.
+04:21 | T | 1825/9/27 | - | 27 Sep 1825 | The first public steam railway | The Stockton and Darlington Railway opens in England.
+04:211 | S | 1827 | - | 1827 | Ohm's law | Georg Ohm publishes the law that links voltage, current and resistance in a circuit.
+04:212 | S | 1828 | - | 1828 | Wöhler makes urea | Friedrich Wöhler makes urea from inorganic chemicals, which undermines the idea that living things need a special "vital force".
+04:22 | T | 1829 | - | 1829 | Stephenson's Rocket | The locomotive wins the Rainhill trials and sets the pattern for steam engines.
+04:321 | S | 1829 | - | 1829 | Lobachevsky publishes non-Euclidean geometry | Geometry without Euclid's parallel postulate later becomes part of the mathematics of general relativity.
+04:24 | F | 1830/4/6 | - | 6 Apr 1830 | Joseph Smith organises the Church of Christ | The church, organised in New York in 1830, is renamed the Church of Jesus Christ of Latter-day Saints in 1838.
+04:367 | P | 1830/5/28 | - | 28 May 1830 | US Indian Removal Act | The act lets the US president negotiate the removal of Native nations in the southeast to lands west of the Mississippi.
+04:345 | W | 1830/6/14 | - | 14 Jun 1830 | France invades Algeria | The conquest begins 132 years of French colonial rule in North Africa.
+04:23 | S | 1830 | - | 1830 | Lyell's Principles of Geology | Charles Lyell argues that Earth is shaped by slow processes over vast time.
+04:298 | R | 1830/7/27 | - | 27 Jul 1830 | The July Revolution | Parisians overthrow King Charles X in three days, and Louis-Philippe takes the throne.
+04:25 | S | 1831 | - | 1831 | Faraday discovers electromagnetic induction | The principle behind electric generators and transformers.
+04:26 | S | 1831 | 1836 | 1831 – 1836 | Darwin's voyage on the Beagle | Charles Darwin collects the evidence that leads to his theory of evolution.
+04:305 | C | ~1831 | - | c. 1831 | Hokusai's Great Wave | Katsushika Hokusai prints The Great Wave off Kanagawa, which later inspires artists around the world.
+04:299 | R | 1832/6/7 | - | 7 Jun 1832 | The Great Reform Act | Britain widens the vote and removes seats from tiny "rotten boroughs".
+04:27 | R | 1833/8/28 | - | 28 Aug 1833 | Slavery Abolition Act | The British Parliament abolishes slavery across most of the empire from 1834.
+04:385 | E | 1834/1/1 | - | 1 Jan 1834 | The German Zollverein begins | A customs union of 18 German states under Prussian leadership, without Austria, removes internal tariffs and prepares the economic ground for German unification.
+04:386 | C | 1836/3/31 | 1837/11 | 31 Mar 1836 – Nov 1837 | Dickens's The Pickwick Papers | Charles Dickens's first novel appears in monthly parts and its success makes serial publication of novels popular in Britain.
+04:213 | S | 1837 | - | 1837 | Agassiz proposes ice ages | Louis Agassiz argues that a great ice age once covered much of Europe with ice sheets.
+04:29 | S | 1838 | 1839 | 1838 – 1839 | Cell theory | Schleiden and Schwann propose that all living things are made of cells.
+04:368 | W | 1838 | 1839 | 1838 – 1839 | The Trail of Tears | The US Army forces more than 15,000 Cherokee west; an estimated 4,000 die from disease, exposure and hunger.
+04:28 | T | 1839 | - | 1839 | Photography is announced | The daguerreotype process is made public in Paris.
+04:31 | W | 1839 | 1842 | 1839 – 1842 | First Opium War | Britain defeats Qing China; the Treaty of Nanking cedes Hong Kong.
+04:193 | P | 1839/11/3 | - | 3 Nov 1839 | Tanzimat reforms begin | The Edict of Gülhane starts a period of legal and administrative modernisation in the Ottoman Empire.
+04:194 | P | 1840/2/6 | - | 6 Feb 1840 | Treaty of Waitangi | British officials and Māori chiefs sign the treaty that leads to British sovereignty over New Zealand.
+04:30 | T | 1840/5/1 | - | 1 May 1840 | The Penny Black | The world's first adhesive postage stamp is issued in Britain.
+04:412 | S | 1842 | - | 1842 | Richard Owen coins the word dinosaur | Richard Owen names the group Dinosauria, meaning "terrible lizards", in a report on British fossil reptiles.
+04:214 | S | 1843 | - | 1843 | Joule measures the mechanical equivalent of heat | James Joule shows that work and heat are equivalent, a key step towards the law of conservation of energy.
+04:333 | T | 1843 | - | 1843 | Ada Lovelace publishes an early computer program | Lovelace writes an algorithm for Babbage's Analytical Engine and foresees general-purpose computing.
+04:32 | T | 1844/5/24 | - | 24 May 1844 | Morse's telegraph message | "What hath God wrought" travels from Washington to Baltimore.

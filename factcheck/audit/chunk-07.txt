@@ -1,0 +1,35 @@
+01:131 | R | -73 | -71 | 73 – 71 BCE | Spartacus leads a slave revolt | Gladiators and slaves defeat Roman armies before they are crushed.
+01:132 | W | -58 | -50 | 58 – 50 BCE | Gallic Wars | Julius Caesar conquers Gaul and extends Rome to the Atlantic and the Rhine.
+01:177 | W | -53 | - | 53 BCE | Battle of Carrhae | Parthian horse archers and cataphracts destroy a Roman army under Crassus, who is killed at a parley after the battle; Roman expansion east of the Euphrates halts.
+01:197 | T | ~-50 | - | c. 50 BCE | Glassblowing | Craftsmen in the Roman-ruled Levant invent glassblowing, which makes glass vessels cheap and common.
+01:133 | W | -49/1/10 | - | 10 Jan 49 BCE | Caesar crosses the Rubicon | He marches on Rome, starting a civil war that ends the Republic.
+01:135 | T | -45/1/1 | - | 1 Jan 45 BCE | The Julian calendar begins | Caesar reforms the calendar to a 365-day year with a leap day every four years.
+01:134 | P | -44/3/15 | - | 15 Mar 44 BCE | Julius Caesar is assassinated | Senators stab Caesar on the Ides of March.
+01:208 | S | ~-36 | - | c. 36 BCE | The Mesoamerican Long Count and zero | A place-value calendar called the Long Count is in use by 36 BCE, and later inscriptions use a zero, invented independently of the Old World.
+01:136 | W | -31/9/2 | - | 2 Sep 31 BCE | Battle of Actium | Octavian defeats Mark Antony and Cleopatra; Egypt falls to Rome the next year.
+01:137 | P | -27 | 476 | 27 BCE – 476 CE | Roman Empire | From Augustus to the deposition of Romulus Augustulus in the West; it rules the whole Mediterranean world.
+01:138 | P | -27 | 180 | 27 BCE – 180 CE | Pax Romana | About two centuries of relative peace and prosperity inside the Roman Empire.
+01:237 | C | ~8 | - | c. 8 CE | Ovid's Metamorphoses | The Roman poet Ovid completes the Metamorphoses, a long poem of Greek and Roman myths of transformation, about the time of his exile.
+01:180 | P | 9 | 23 | 9 – 23 CE | Wang Mang's Xin dynasty | Wang Mang seizes the Han throne and attempts radical land reforms before rebels kill him and the Han restore power.
+01:219 | W | 9 | - | 9 CE | Battle of the Teutoburg Forest | Germanic tribes destroy three Roman legions and halt Roman expansion east of the Rhine.
+01:238 | D | 11 | - | 11 CE | The Yellow River changes course | The Yellow River breaks its banks and shifts course, causing floods and famine that weaken Wang Mang's Xin dynasty.
+01:139 | F | ~30 | - | c. 30 CE | Crucifixion of Jesus | The Romans execute Jesus of Nazareth in Judea; his followers found Christianity.
+01:140 | P | ~30 | ~375 | c. 30 – c. 375 CE | Kushan Empire | Rules Central Asia and northern India, promoting Buddhism and Silk Road trade.
+01:239 | R | 40 | 43 | 40 – 43 CE | Trưng sisters' revolt | The sisters Trưng Trắc and Trưng Nhị lead a revolt against Han rule in northern Vietnam until Han forces defeat them.
+01:189 | S | ~50 | - | c. 50 CE | The Nine Chapters on the Mathematical Art | A Chinese text collects methods for solving equations and for measuring areas and volumes, and shapes mathematics in East Asia.
+01:205 | F | ~50 | - | c. 50 CE | Paul's missionary journeys | Paul of Tarsus carries Christianity across the eastern Roman world and writes letters later included in the New Testament.
+01:221 | E | ~50 | - | c. 50 CE | Monsoon trade links Rome and India | Ships use the monsoon winds to cross the Indian Ocean, which links the Roman world with India.
+01:145 | T | ~60 | - | c. 60 CE | Hero's steam device | Hero of Alexandria describes the aeolipile, a simple steam-driven device.
+01:240 | S | ~60 | - | c. 60 CE | Dioscorides' De materia medica | The Greek physician Dioscorides describes about 600 medicinal plants, a work used as a standard reference for over 1,500 years.
+01:141 | D | 64/7/19 | - | 19 Jul 64 CE | Great Fire of Rome | A fire destroys much of the city; Nero is blamed by rumour.
+01:142 | W | 70 | - | 70 CE | Destruction of the Second Temple | Rome crushes the Jewish revolt and destroys the Temple in Jerusalem.
+01:190 | S | 77 | - | 77 CE | Pliny's Natural History | Pliny the Elder dedicates his 37-book encyclopedia of the natural world to Titus, and dies two years later at Vesuvius.
+01:143 | D | 79 | - | 79 CE | Vesuvius buries Pompeii | The eruption covers Pompeii and Herculaneum in ash and preserves them.
+01:144 | T | 80 | - | 80 CE | The Colosseum opens | A huge amphitheatre in Rome that holds tens of thousands of spectators.
+01:241 | X | 97 | - | 97 CE | Gan Ying travels towards Rome | The Han envoy Gan Ying travels west towards the Roman Empire but turns back at a western sea, probably the Persian Gulf.
+01:146 | P | ~100 | ~940 | c. 100 – c. 940 CE | Kingdom of Aksum | An Ethiopian trading empire on the Red Sea; it adopted Christianity in the 4th century.
+01:181 | P | ~100 | ~800 | c. 100 – c. 800 CE | Moche civilisation | On Peru's north coast, the Moche build adobe pyramids and irrigation canals and make fine ceramics and metalwork.
+01:147 | T | 105 | - | 105 CE | Cai Lun and papermaking | A Han court official reports an improved paper made from bark, rags and fishnets.
+01:148 | P | 117 | - | 117 CE | Roman Empire at its greatest extent | Under Trajan, Rome spans from Britain to Mesopotamia.
+01:149 | T | 132 | - | 132 CE | Zhang Heng's seismoscope | The Chinese polymath builds a device to detect distant earthquakes.
+01:242 | W | 132 | 136 | 132 – 136 CE | Bar Kokhba revolt | A Jewish revolt in Judea led by Simon bar Kokhba ends in Roman victory, heavy losses and the expulsion of Jews from Jerusalem.

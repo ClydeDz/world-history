@@ -1,0 +1,9 @@
+[
+ {"id":"G-I04","set":{"title":"Earliest widely accepted evidence of life","imp":1},"why":"checker: older claims are contested; landmark"},
+ {"id":"G-I12","set":{"desc":"The Permian-Triassic extinction, linked to Siberian Traps eruptions, kills an estimated 81 to 96 percent of marine species."},"why":"checker: Nature Reviews 81-94 percent, NASA up to 96 percent"},
+ {"id":"G-I18","set":{"date":"~-135000000","desc":"The earliest widely accepted fossil pollen of flowering plants dates from about 140 to 130 million years ago, in the Early Cretaceous."},"why":"checker: earliest accepted pollen is 140-130 Ma"},
+ {"id":"G-I20","set":{"desc":"The Indian plate meets the Eurasian plate about 50 million years ago, though estimates vary, and the collision starts the rise of the Himalayas."},"why":"checker: collision date contested, 40-50 Ma"},
+ {"id":"G-I01","set":{"imp":1},"why":"landmark"},
+ {"id":"G-I02","set":{"imp":1},"why":"landmark"},
+ {"id":"G-I19","set":{"imp":1},"why":"landmark: user asked for the asteroid impact"}
+]

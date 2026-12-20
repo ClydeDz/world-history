@@ -1,0 +1,35 @@
+05:454 | P | 2015 | 2016 | 2015 – 2016 | The European migrant crisis | More than one million refugees and migrants reach Europe by sea in 2015, mostly from Syria, Afghanistan and Iraq.
+05:259 | X | 2015/7/14 | - | 14 Jul 2015 | New Horizons flies past Pluto | The probe sends back the first close-up images of Pluto.
+05:151 | S | 2015/9/14 | - | 14 Sep 2015 | Gravitational waves are detected | LIGO detects ripples in spacetime from merging black holes; the finding was announced in February 2016.
+05:150 | P | 2015/12/12 | - | 12 Dec 2015 | Paris Agreement | Nearly 200 countries commit to limiting global warming.
+05:430 | R | 2015/12/15 | - | 15 Dec 2015 | Canada's Truth and Reconciliation report | The final report records at least 3,200 child deaths in residential schools and describes the system as cultural genocide.
+05:152 | T | 2015/12/21 | - | 21 Dec 2015 | A Falcon 9 booster lands | SpaceX lands the first stage of an orbital rocket for the first time, which opens the way to reuse.
+05:153 | T | 2016/3/9 | - | 9 Mar 2016 | AlphaGo beats Lee Sedol | A computer defeats a world-class Go player.
+05:431 | R | 2016/4 | 2017/2/23 | Apr 2016 – 23 Feb 2017 | Standing Rock pipeline protests | The Standing Rock Sioux and supporters camp in North Dakota to oppose the Dakota Access Pipeline until authorities clear the camp.
+05:154 | P | 2016/6/23 | - | 23 Jun 2016 | Brexit referendum | The UK votes to leave the European Union.
+05:504 | C | 2016/10/13 | - | 13 Oct 2016 | Bob Dylan wins the Nobel Prize in Literature | The Swedish Academy gives the prize to Bob Dylan for new poetic expressions within the American song tradition, the first award to a songwriter.
+05:155 | T | 2017/6 | - | Jun 2017 | The Transformer architecture | The "Attention Is All You Need" paper underpins modern AI language models.
+05:156 | R | 2017/10 | - | Oct 2017 | The #MeToo movement | A global campaign against sexual harassment and assault.
+05:485 | C | 2018/5/27 | - | 27 May 2018 | BTS top the Billboard 200 | BTS's Love Yourself: Tear becomes the first K-pop album to reach number one on the US Billboard 200 album chart.
+05:486 | T | 2018/8/2 | - | 2 Aug 2018 | Musical.ly merges into TikTok | ByteDance merges Musical.ly into TikTok, the international version of Douyin, its short-video app launched in China in 2016.
+05:456 | R | 2018/9/6 | - | 6 Sep 2018 | India decriminalises homosexuality | India's Supreme Court strikes down the part of Section 377 that made consensual sex between adults of the same sex a crime.
+05:206 | S | 2018/11 | - | Nov 2018 | Gene-edited babies | He Jiankui says that he has edited the genes of twin girls, and scientists around the world condemn the act.
+05:158 | X | 2019/1/3 | - | 3 Jan 2019 | Chang'e-4 lands on the Moon's far side | The first soft landing on the far side.
+05:157 | S | 2019/4/10 | - | 10 Apr 2019 | First image of a black hole | The Event Horizon Telescope images the black hole in galaxy M87.
+05:159 | D | 2019/4/15 | - | 15 Apr 2019 | Notre-Dame fire | The cathedral's roof and spire are destroyed.
+05:271 | D | 2019/9 | 2020/3 | Sep 2019 – Mar 2020 | Australia's Black Summer | Huge bushfires burn about 18 million hectares of Australia.
+05:226 | T | 2019/10/23 | - | 23 Oct 2019 | Quantum supremacy claim | Google says that its Sycamore chip finishes in minutes a task that would take a supercomputer thousands of years, and rivals dispute the claim.
+05:161 | D | 2020/1/30 | 2023/5/5 | 30 Jan 2020 – 5 May 2023 | COVID-19 pandemic | The WHO declares a global health emergency; millions die; the emergency ends in May 2023.
+05:160 | P | 2020/1/31 | - | 31 Jan 2020 | The UK leaves the EU | Britain formally exits the European Union.
+05:162 | C | 2020/2/9 | - | 9 Feb 2020 | Parasite wins Best Picture | The first non-English-language film to win the Oscar for best picture.
+05:163 | R | 2020/5/25 | - | 25 May 2020 | George Floyd protests | Killed by police in Minneapolis, Floyd sparks worldwide protests.
+05:260 | X | 2020/5/30 | - | 30 May 2020 | SpaceX Crew Dragon flies astronauts | SpaceX's Dragon carries two NASA astronauts to the International Space Station, the first crewed orbital flight by a private company.
+05:165 | S | 2020/11/30 | - | 30 Nov 2020 | AlphaFold solves protein structure prediction | DeepMind's AI predicts protein shapes with near-experimental accuracy.
+05:164 | S | 2020/12/2 | - | 2 Dec 2020 | The first mRNA vaccine is authorised | The UK approves the Pfizer-BioNTech COVID-19 vaccine.
+05:443 | E | 2021/1/1 | - | 1 Jan 2021 | African free trade area trading starts | Trading begins under the AfCFTA, signed in Kigali in 2018, which aims at a single market across most of Africa.
+05:261 | X | 2021/2/18 | - | 18 Feb 2021 | Perseverance lands on Mars | The rover lands with the Ingenuity helicopter, which makes the first powered flight on another planet in April 2021.
+05:240 | P | 2021/8/15 | - | 15 Aug 2021 | The Taliban retake Kabul | As US forces withdraw, the Taliban take Kabul and regain power in Afghanistan.
+05:501 | C | 2021/9/17 | - | 17 Sep 2021 | Squid Game launches on Netflix | The South Korean series by Hwang Dong-hyuk starts on Netflix and records 1.65 billion viewing hours in its first 28 days.
+05:166 | X | 2021/12/25 | - | 25 Dec 2021 | James Webb Space Telescope launches | The largest space telescope begins to see the early universe.
+05:167 | D | 2022/1/15 | - | 15 Jan 2022 | Hunga Tonga eruption | An underwater volcano erupts in the Pacific with a blast felt worldwide.
+05:168 | W | 2022/2/24 | - | 24 Feb 2022 | Russia invades Ukraine | The largest war in Europe since 1945 begins.

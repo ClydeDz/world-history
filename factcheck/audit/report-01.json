@@ -1,0 +1,51 @@
+{
+  "chunk": "chunk-01",
+  "checked": 35,
+  "verified": [
+    {"id": "01:264", "source": "NASA JPL (Planck mission, 13.8 billion years)"},
+    {"id": "01:265", "source": "USGS (age of the Earth 4.54 billion years); Live Science"},
+    {"id": "01:266", "source": "University of Chicago explainer; Scientific American (giant-impact hypothesis, Theia)"},
+    {"id": "01:267", "source": "PMC review (Strelley Pool 3.43 Ga oldest widely accepted; Dresser 3.48 Ga debated); UNSW"},
+    {"id": "01:268", "source": "Lyons et al., Nature 2014; University of Waterloo"},
+    {"id": "01:269", "source": "Virginia Tech (Avalon explosion, Ediacara biota from 575 million years ago)"},
+    {"id": "01:270", "source": "UC Museum of Paleontology Berkeley; ICS revision to 538.8 Ma"},
+    {"id": "01:271", "source": "Rubinstein et al. 2010, New Phytologist (cryptospores from Argentina, about 471-473 Ma)"},
+    {"id": "01:272", "source": "Sam Noble Museum, University of Oklahoma; Discover Magazine (about 85 percent of marine species)"},
+    {"id": "01:273", "source": "UC Berkeley Understanding Evolution; Daeschler et al., Nature 2006"},
+    {"id": "01:274", "source": "PMC (PMC2890420) and Late Devonian literature (about 50 to 57 percent of genera)"},
+    {"id": "01:275", "source": "Nature Reviews Earth & Environment 2022 (81-94 percent); NASA (up to 96 percent); USGS"},
+    {"id": "01:276", "source": "UC Museum of Paleontology Berkeley; Paul Sereno lab, University of Chicago (Ischigualasto, about 231-228 Ma)"},
+    {"id": "01:277", "source": "UC Museum of Paleontology Berkeley; Ischigualasto and K-Pg dating"},
+    {"id": "01:278", "source": "Tanner, Lucas and Chapman 2004, Earth-Science Reviews (Raup estimate about 76 percent of species); EBSCO"},
+    {"id": "01:279", "source": "PBS; USGS (rifting and CAMP about 201 Ma)"},
+    {"id": "01:280", "source": "Natural History Museum London Dino Directory; Nature Communications (150-million-year-old Solnhofen)"},
+    {"id": "01:281", "source": "Herendeen et al. 2017, Nature Plants; Frontiers in Plant Science (Valanginian to early Hauterivian pollen)"},
+    {"id": "01:282", "source": "Nature Reviews Earth & Environment 2022 (Chicxulub and K-Pg extinction); NSF"},
+    {"id": "01:286", "source": "Upham et al. (Paleocene speciation pulse 66-56 Ma); PMC4936024"},
+    {"id": "01:287", "source": "McInerney and Wing 2011, Annual Review (about 200 kyr duration); Smith et al. 2006, PNAS (primates, artiodactyls, perissodactyls)"},
+    {"id": "01:283", "source": "USGS Open-File Report (Najman, 55-50 Ma); Nature Communications 2023; MIT News"},
+    {"id": "01:288", "source": "Natural History Museum London; University of Maryland Geology (Pakicetus about 50 Ma, basilosaurids about 41-38 Ma)"},
+    {"id": "01:284", "source": "Galeotti et al. 2016, Science; Yale News (about 33.7-34 Ma)"},
+    {"id": "01:289", "source": "Stevens et al. 2013, Nature (Rukwa Rift Basin, 25.2 Ma); National Geographic"},
+    {"id": "01:290", "source": "AMNH; Jardine et al. 2012 (Miocene grassland spread and hypsodonty)"},
+    {"id": "01:285", "source": "Australian Museum; Brunet et al. 2002, Nature; Smithsonian Magazine"},
+    {"id": "01:6", "source": "Harmand et al. 2015, Nature; Smithsonian Magazine; Science News"},
+    {"id": "01:7", "source": "Semaw et al. 1997, Nature (Gona 2.6-2.5 Ma); Smithsonian Magazine"},
+    {"id": "01:8", "source": "Nature (Dmanisi); National Geographic (1.8-million-year-old skulls)"},
+    {"id": "01:209", "source": "Lepre et al. 2011, Nature (Kokiselei 4, 1.76 Ma); Science News"},
+    {"id": "01:9", "source": "Berna et al. 2012, PNAS (Wonderwerk Cave, about 1.0 Ma); Nature News"},
+    {"id": "01:10", "source": "Hublin et al. 2017, Nature; Max Planck Institute for Evolutionary Anthropology"},
+    {"id": "01:11", "source": "The Conversation (about 73,880 years ago); National Geographic (largest eruption in 2 million years)"}
+  ],
+  "findings": [
+    {
+      "id": "01:210",
+      "severity": "imprecise",
+      "field": "desc",
+      "current": "Stone arrowheads at Sibudu Cave show early use of complex projectile weapons.",
+      "suggested": "Small stone points at Sibudu Cave, about 64,000 years old, suggest early use of the bow and arrow.",
+      "confidence": "medium",
+      "reason": "Lombard and Phillipson 2010 (Antiquity) present 'indications' of bow and arrow use, inferred from use-trace and residue analysis of small points. The evidence is indirect, so 'show' overstates it."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-40",
+  "checked": 35,
+  "verified": [
+    {"id": "05:503", "source": "EBSCO Research Starters; Mental Floss; Yahoo News (25 years since Napster launched)"},
+    {"id": "05:477", "source": "Eric Schmidt, Project Syndicate essay (2015), via CNN Style and Good Morning America"},
+    {"id": "05:250", "source": "CBS News Almanac; MoneyWeek; NPR (Nasdaq peak 10 March 2000)"},
+    {"id": "05:124", "source": "HISTORY.com; Columbia Teachers College Library blog"},
+    {"id": "05:125", "source": "The Fact Site (2001 timeline; weak secondary source)"},
+    {"id": "05:478", "source": "Google blog (18 years after Google Images); Good Morning America"},
+    {"id": "05:126", "source": "Al Jazeera timeline (about 3,000 killed)"},
+    {"id": "05:128", "source": "CNBC; PBS NewsHour; HISTORY.com"},
+    {"id": "05:223", "source": "Apple Newsroom press release, 23 Oct 2001"},
+    {"id": "05:127", "source": "China Daily; South China Morning Post archive"},
+    {"id": "05:123", "source": "European Central Bank, 2002 cash changeover"},
+    {"id": "05:188", "source": "UN Africa Renewal; German Law Journal (Cambridge University Press)"},
+    {"id": "05:267", "source": "CDC SARS Response Timeline; PMC review (29 countries)"},
+    {"id": "05:129", "source": "PBS NewsHour timeline; JURIST"},
+    {"id": "05:479", "source": "Guinness World Records; Anime News Network"},
+    {"id": "05:130", "source": "NHGRI (genome.gov) 14 Apr 2003 release; NIH (T2T 2022; Y chromosome Aug 2023)"},
+    {"id": "05:441", "source": "Al Jazeera and Washington Times (UN's John Holmes, April 2008); US Holocaust Memorial Museum"},
+    {"id": "05:131", "source": "Spokesman-Review (internet icons beginnings)"},
+    {"id": "05:509", "source": "Guinness World Records; ABC News"},
+    {"id": "05:132", "source": "USGS (M9.1); Geoscience Australia (over 227,000 killed)"},
+    {"id": "05:224", "source": "Tubefilter; Spokesman-Review"},
+    {"id": "05:133", "source": "NOAA AOML; National Weather Service Mobile"},
+    {"id": "05:429", "source": "Survival International; Reuters via China Daily"},
+    {"id": "05:205", "source": "Nobel Prize press release 2012; Arizona State University Embryo Project"},
+    {"id": "05:480", "source": "Netflix press release, 16 Jan 2007; Quartz"},
+    {"id": "05:134", "source": "HISTORY.com; Fortune; MacRumors"},
+    {"id": "05:298", "source": "Vodafone; Safaricom newsroom (launch 6 March 2007)"},
+    {"id": "05:453", "source": "UN News; UN Digital Library (resolution 61/295, 143-4-11)"},
+    {"id": "05:426", "source": "National Museum of Australia, Defining Moments: National Apology"},
+    {"id": "05:306", "source": "UN News (nearly 140,000 killed); UNDRR"},
+    {"id": "05:135", "source": "UN News (87,476 deaths)"},
+    {"id": "05:225", "source": "Edmunds 2008 Tesla Roadster review; Not a Tesla App"},
+    {"id": "05:494", "source": "Olympics.com; NPR"},
+    {"id": "05:136", "source": "CERN press release and timeline (10 Sep 2008)"}
+  ],
+  "findings": [
+    {"id": "05:284", "severity": "imprecise", "field": "title", "current": "The Three Gorges Dam is completed", "suggested": "The Three Gorges Dam wall is completed", "confidence": "high", "reason": "Structural work on the dam finished on 20 May 2006, but the power station became fully operational only in May or July 2012 (POWER magazine). The 2006 date fits the dam wall, not the whole project."}
+  ]
+}

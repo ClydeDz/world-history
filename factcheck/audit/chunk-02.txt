@@ -1,0 +1,35 @@
+01:12 | X | ~-60000 | - | c. 60,000 BCE | Modern humans spread across Eurasia | The main dispersal of Homo sapiens out of Africa, about 70,000 to 50,000 years ago; the timing is debated.
+01:13 | X | ~-50000 | - | c. 50,000 BCE | Humans reach Australia | People cross to Sahul (Australia and New Guinea); some sites suggest arrival up to 65,000 years ago.
+01:14 | C | ~-49000 | - | c. 49,000 BCE | Earliest known figurative art | A scene of a pig and human-like figures in Leang Karampuang cave, Sulawesi, is at least 51,200 years old.
+01:15 | C | ~-40000 | - | c. 40,000 BCE | Earliest known musical instruments | Bone and ivory flutes from caves in the Swabian Jura, Germany, are about 40,000 years old.
+01:16 | C | ~-33000 | - | c. 33,000 BCE | Chauvet Cave paintings | Animal paintings in a French cave, made in two phases between about 37,000 and 28,000 years ago.
+01:17 | X | ~-21000 | - | c. 21,000 BCE | Last Glacial Maximum | Ice sheets reach their greatest extent about 26,000 to 20,000 years ago; sea level is about 120 m lower.
+01:18 | T | ~-18000 | - | c. 18,000 BCE | Earliest pottery | Fired clay vessels from Xianrendong Cave in China are about 20,000 years old.
+01:20 | X | ~-16000 | - | c. 16,000 BCE | People settle the Americas | Humans spread into the Americas; footprints at White Sands, New Mexico, may be 21,000 to 23,000 years old.
+01:19 | C | ~-15000 | - | c. 15,000 BCE | Lascaux cave paintings | A painted cave in France, about 17,000 years old, famed for its bulls and horses.
+01:21 | T | ~-12000 | - | c. 12,000 BCE | Dogs are domesticated | The first domesticated animal; the oldest clear dog burials are about 14,000 years old, and genetics may point earlier.
+01:222 | D | ~-10900 | ~-9700 | c. 10,900 – c. 9,700 BCE | The Younger Dryas | A sudden return of ice-age cold interrupts the end of the last glaciation for over a thousand years.
+01:22 | X | ~-9700 | - | c. 9,700 BCE | The Ice Age ends and the Holocene begins | The current warm epoch starts about 11,700 years ago; glaciers retreat and seas rise.
+01:23 | F | ~-9500 | - | c. 9,500 BCE | Göbekli Tepe is built | Hunter-gatherers raise carved stone pillar enclosures in southeast Turkey, the oldest known monumental architecture.
+01:24 | T | ~-9500 | - | c. 9,500 BCE | Agriculture begins | Farming starts in the Fertile Crescent with wheat, barley and pulses, the start of the Neolithic Revolution.
+01:25 | P | ~-8000 | - | c. 8,000 BCE | Jericho becomes a walled town | One of the oldest continuously settled places on Earth, with a stone wall and tower.
+01:28 | P | ~-7100 | ~-5700 | c. 7,100 – c. 5,700 BCE | Çatalhöyük | A large Neolithic town in Anatolia; its houses are entered by roof hatches and share walls.
+01:171 | T | ~-7000 | - | c. 7,000 BCE | Farming begins at Mehrgarh | Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle, in one of the earliest known farming villages in South Asia.
+01:26 | T | ~-7000 | - | c. 7,000 BCE | Maize is domesticated | Farmers in southern Mexico breed maize from the wild grass teosinte.
+01:27 | T | ~-7000 | - | c. 7,000 BCE | Rice is domesticated | Rice cultivation develops in the Yangtze River valley in China.
+01:29 | X | ~-6200 | - | c. 6,200 BCE | Doggerland is drowned | Rising seas flood the land that linked Britain to Europe; the Storegga tsunami strikes about the same time.
+01:211 | T | ~-6000 | - | c. 6,000 BCE | The potato is domesticated | Farmers in the Andes domesticate the potato, a crop that later feeds much of the world.
+01:172 | C | ~-5000 | ~-3000 | c. 5,000 – c. 3,000 BCE | Yangshao culture | Neolithic millet farmers along China's Yellow River build villages and make painted pottery.
+01:30 | T | ~-5000 | - | c. 5,000 BCE | Copper smelting begins | Metallurgy appears in the Balkans and the Near East.
+01:191 | T | ~-4000 | - | c. 4,000 BCE | The ox-drawn plough | Farmers in Mesopotamia and Europe harness oxen to simple ploughs, which lets each family work much more land.
+01:31 | X | ~-3500 | - | c. 3,500 BCE | The Green Sahara ends | The African Humid Period ends and grassland gives way to the world's largest hot desert.
+01:33 | T | ~-3500 | - | c. 3,500 BCE | The wheel is invented | Wheeled vehicles appear around Mesopotamia, the Caucasus and Europe; the Ljubljana Marshes wheel dates to about 3150 BCE.
+01:34 | P | ~-3500 | - | c. 3,500 BCE | First cities arise in Sumer | Uruk and other city-states rise in southern Mesopotamia, the first large urban centres.
+01:35 | C | ~-3300 | - | c. 3,300 BCE | Writing emerges in Sumer | Proto-cuneiform tablets from Uruk record goods and rations; with early Egyptian signs, among the earliest known writing.
+01:36 | T | ~-3300 | - | c. 3,300 BCE | The Bronze Age begins | Copper alloyed with arsenic and later tin makes bronze, which spreads widely in the Near East.
+01:37 | P | ~-3300 | ~-1300 | c. 3,300 – c. 1,300 BCE | Indus Valley Civilisation | Harappa and Mohenjo-daro: planned cities with drains; the mature phase is about 2600 to 1900 BCE.
+01:192 | T | ~-3200 | - | c. 3,200 BCE | Sailing boats on the Nile | Boats with sails appear on the Nile, which makes river trade faster and cheaper.
+01:38 | C | ~-3200 | - | c. 3,200 BCE | Egyptian hieroglyphs | The earliest hieroglyphic writing appears in Egypt, for example on tomb labels at Abydos.
+01:39 | P | ~-3100 | - | c. 3,100 BCE | Egypt is unified | Narmer (Menes) joins Upper and Lower Egypt, starting the pharaonic state.
+01:173 | X | ~-3000 | - | c. 3,000 BCE | Austronesian expansion begins | Austronesian-speaking farmers leave Taiwan and start to spread across the Philippines, Indonesia and later the Pacific and Madagascar.
+01:212 | T | ~-3000 | - | c. 3,000 BCE | Silk production begins in China | Farmers raise silkworms for thread, which gives China a luxury product that drives long-distance trade for thousands of years.

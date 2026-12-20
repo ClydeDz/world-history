@@ -1,0 +1,20 @@
+{
+  "chunk": "chunk-recheck",
+  "checked": 4,
+  "verified": [
+    {"id": "G-I12", "source": "Nature Reviews Earth & Environment 2022 review (81-94% marine species); Stanley 2016, PNAS via PMC (about 81% vs frequently quoted 90-96%); Sam Noble Museum"},
+    {"id": "G-I20", "source": "MIT News 2013 (previous estimates about 50 Ma, new estimate 40 Ma); Utrecht University (collision began 52 Ma)"}
+  ],
+  "findings": [
+    {"id": "G-I04", "severity": "imprecise", "field": "desc",
+     "current": "Stromatolites in Western Australia show that microbial life exists at least about 3.5 billion years ago.",
+     "suggested": "Stromatolites in Western Australia show that microbial life exists by about 3.4 to 3.5 billion years ago, though the oldest examples are debated.",
+     "confidence": "medium",
+     "reason": "The Natural History Museum (2022) calls the biological origin of the 3.48 billion year Dresser Formation stromatolites controversial. Live Science and ScienceAlert give the 3.43 billion year Strelley Pool stromatolites as the oldest that scientists agree on, so 'at least about 3.5' overstates the widely accepted figure."},
+    {"id": "G-I18", "severity": "imprecise", "field": "desc",
+     "current": "The earliest widely accepted fossil pollen of flowering plants dates from about 140 to 130 million years ago, in the Early Cretaceous.",
+     "suggested": "The earliest widely accepted fossil pollen of flowering plants dates from about 135 to 130 million years ago, in the Early Cretaceous.",
+     "confidence": "medium",
+     "reason": "Sources place the earliest accepted angiosperm pollen in the late Valanginian to Hauterivian, about 130 Ma (Herendeen et al. 2017, Nature Plants; Friis et al.). The ICS chart (2024) puts the Valanginian base at about 137 Ma, so 140 Ma is too old; the date of about 135 Ma is acceptable."}
+  ]
+}

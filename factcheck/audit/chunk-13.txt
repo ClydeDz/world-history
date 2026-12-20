@@ -1,0 +1,35 @@
+02:76 | P | 1271 | 1368 | 1271 – 1368 | Yuan dynasty | Kublai Khan rules China as a Mongol emperor.
+02:80 | W | 1274 | 1281 | 1274 – 1281 | Mongol invasions of Japan | Two Yuan fleets fail; storms later called kamikaze help the defenders.
+02:77 | X | 1275 | - | 1275 | Marco Polo reaches Kublai Khan's court | The Venetian merchant travels to China; his later account inspires explorers.
+02:78 | X | ~1280 | - | c. 1280 | Polynesians settle New Zealand | Voyagers reach Aotearoa, the last major habitable land to be settled.
+02:143 | T | ~1286 | - | c. 1286 | Spectacles are invented | Eyeglasses with convex lenses appear in northern Italy and let scholars and craftsmen read and work into old age.
+02:183 | P | 1293 | ~1527 | 1293 – c. 1527 | Majapahit Empire | Raden Wijaya founds Majapahit in eastern Java; at its height it claims tributaries from Sumatra to New Guinea, but its real control is debated.
+02:81 | P | ~1299 | 1922 | c. 1299 – 1922 | Ottoman Empire | Osman I founds a state that becomes a world empire and lasts until 1922.
+02:79 | T | ~1300 | - | c. 1300 | Mechanical clocks | Weight-driven clocks appear in the towns of Italy and England.
+02:82 | D | ~1300 | ~1850 | c. 1300 – c. 1850 | Little Ice Age | A cooler period in the Northern Hemisphere; its exact dates and causes are debated.
+02:84 | D | 1315 | 1317 | 1315 – 1317 | Great Famine of 1315 to 1317 | Prolonged cold rain ruins harvests across northern Europe, causing widespread starvation.
+02:85 | C | ~1320 | - | c. 1320 | Dante's Divine Comedy | Dante completes the Italian epic of hell, purgatory and paradise.
+02:87 | E | 1324 | - | 1324 | Mansa Musa's pilgrimage | Mali's emperor travels to Mecca with so much gold that he is said to have depressed Cairo's gold price.
+02:86 | P | ~1325 | - | c. 1325 | Tenochtitlan is founded | The Mexica found their island capital in Lake Texcoco, later the Aztec capital.
+02:88 | X | 1325 | 1354 | 1325 – 1354 | Ibn Battuta travels | The Moroccan scholar journeys more than 100,000 km across the Islamic world, Asia and Africa.
+02:144 | T | ~1326 | - | c. 1326 | Cannons appear in Europe | Written records and drawings show gunpowder cannons in Europe by the 1320s, after earlier use in China.
+02:164 | C | 1327 | - | 1327 | The Djinguereber Mosque in Timbuktu | The mosque helps to make Timbuktu a centre of Islamic scholarship and manuscripts.
+02:89 | W | 1337 | 1453 | 1337 – 1453 | Hundred Years' War | England and France fight on and off for 116 years; France wins.
+02:90 | D | 1347 | 1351 | 1347 – 1351 | The Black Death | Plague kills perhaps a third to a half of Europe's people, and millions elsewhere.
+02:184 | P | 1351 | 1767 | 1351 – 1767 | Ayutthaya Kingdom | King Ramathibodi I founds Ayutthaya, which rules much of present-day Thailand until Burmese forces destroy the city in 1767.
+02:91 | R | 1351 | 1368 | 1351 – 1368 | Red Turban Rebellion | Peasant rebels weaken the Yuan; one leader, Zhu Yuanzhang, founds the Ming.
+02:93 | P | 1368 | 1644 | 1368 – 1644 | Ming dynasty | Han Chinese rule returns; the Great Wall is rebuilt and treasure fleets sail the Indian Ocean.
+02:96 | P | 1370 | 1507 | 1370 – 1507 | Timurid Empire | Timur builds a Central Asian empire and his heirs sponsor arts at Samarkand and Herat.
+02:97 | W | 1370 | 1405 | 1370 – 1405 | Conquests of Timur | Timur's campaigns devastate Persia, India and Anatolia.
+02:198 | C | ~1374 | - | c. 1374 | Noh theatre gains shogunal patronage | Shogun Ashikaga Yoshimitsu sees Kan'ami and his son Zeami perform in Kyoto and becomes their patron, which helps Noh develop as a classical art.
+02:94 | S | 1377 | - | 1377 | Ibn Khaldun's Muqaddimah | The Tunisian scholar's introduction to history sets out a theory of the rise and fall of societies.
+02:135 | S | ~1380 | - | c. 1380 | Madhava and the Kerala school | Madhava of Sangamagrama and his successors in Kerala work out infinite series for sine, cosine and pi, long before Europe.
+02:92 | R | 1381 | - | 1381 | English Peasants' Revolt | Wat Tyler and thousands of rebels march on London against a poll tax and feudal burdens.
+02:95 | C | ~1387 | ~1400 | c. 1387 – c. 1400 | The Canterbury Tales | Chaucer's story collection helps establish English as a literary language.
+02:148 | W | 1389/6/15 | - | 15 Jun 1389 | Battle of Kosovo | Ottoman and Serbian armies clash at Kosovo Polje and both leaders die, and the battle becomes a Serbian national memory.
+02:160 | P | ~1390 | - | c. 1390 | The Kingdom of Kongo | A major Central African state later becomes a key partner and victim of Portuguese trade.
+02:126 | P | 1392 | 1897 | 1392 – 1897 | Joseon dynasty | Yi Seong-gye founds the Joseon dynasty, which rules Korea for five centuries with a Neo-Confucian state.
+02:98 | E | 1397 | - | 1397 | The Medici Bank is founded | Giovanni de' Medici opens the bank that helps finance Florence's rise.
+02:99 | X | 1405 | 1433 | 1405 – 1433 | Zheng He's treasure voyages | The Ming admiral leads seven great fleets across the Indian Ocean as far as East Africa.
+02:100 | W | 1415/10/25 | - | 25 Oct 1415 | Battle of Agincourt | English longbowmen defeat a larger French army.
+02:136 | S | ~1424 | - | c. 1424 | Ulugh Beg's observatory | The Timurid ruler Ulugh Beg builds an observatory at Samarkand, where his team later compiles an accurate star catalogue.

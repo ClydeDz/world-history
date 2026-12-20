@@ -1,0 +1,35 @@
+02:41 | C | ~900 | - | c. 900 CE | The One Thousand and One Nights | Folk tales from Persia, India and Arabia are collected in Arabic over several centuries.
+02:42 | P | 909 | 1171 | 909 CE – 1171 | Fatimid Caliphate | A Shia caliphate that begins in Ifriqiya (Tunisia), conquers Egypt and founds Cairo in 969.
+02:177 | X | 921 | 922 | 921 – 922 CE | Ibn Fadlan's journey to the Volga | The Abbasid envoy Ibn Fadlan travels to the Volga Bulgars and writes an account of the peoples he meets, including the Rus.
+02:182 | P | 939 | - | 939 CE | Vietnam gains independence from China | After Ngô Quyền defeats a Southern Han fleet at the Bạch Đằng River in 938, he becomes king of an independent Vietnamese state.
+02:43 | P | 960 | 1279 | 960 CE – 1279 | Song dynasty | China sees great advances in printing, paper money, navigation and urban life.
+02:44 | P | 962/2/2 | - | 2 Feb 962 CE | Otto I is crowned emperor | The Holy Roman Empire begins; it lasts until 1806.
+02:178 | S | 964 | - | 964 CE | Al-Sufi's Book of Fixed Stars | The Persian astronomer al-Sufi publishes a star catalogue that includes the earliest recorded description of the Andromeda Galaxy.
+02:189 | C | 970 | - | 970 CE | Al-Azhar Mosque is founded in Cairo | The Fatimids begin the al-Azhar Mosque in their new city of Cairo; it later grows into a major centre of Islamic learning.
+02:158 | P | 985 | - | 985 CE | The Chola Empire under Rajaraja I | A South Indian empire becomes a major naval and trading power across the Indian Ocean.
+02:179 | X | ~985 | - | c. 985 CE | Erik the Red settles Greenland | Erik the Red leads Norse settlers from Iceland to southwest Greenland, and according to the sagas 14 of 25 ships arrive.
+02:45 | F | 988 | - | 988 CE | Rus' converts to Christianity | Prince Vladimir of Kyiv is baptised, bringing Orthodox Christianity to the Rus'.
+02:190 | S | ~1000 | - | c. 1000 | Al-Zahrawi's encyclopedia of surgery | In Córdoba, al-Zahrawi completes the Kitab al-Tasrif, a 30-part medical work whose surgery volume illustrates over 200 instruments.
+02:47 | X | ~1000 | - | c. 1000 | Norse reach North America | Leif Erikson's voyages to Vinland; the site at L'Anse aux Meadows in Newfoundland was occupied in 1021.
+02:191 | C | 1010 | - | 1010 | Ferdowsi completes the Shahnameh | The Persian poet Ferdowsi completes the Shahnameh, an epic of about 50,000 couplets on the history and legends of Iran.
+02:48 | C | ~1010 | - | c. 1010 | The Tale of Genji | Murasaki Shikibu writes what is often called the world's first novel.
+02:49 | S | 1011 | 1021 | 1011 – 1021 | Ibn al-Haytham's Book of Optics | The scholar working in Cairo uses experiments to explain vision, a forerunner of the scientific method.
+02:50 | E | ~1023 | - | c. 1023 | First government paper money | Song China issues state-backed jiaozi notes in Sichuan.
+02:123 | W | 1025 | - | 1025 | Chola raid on Srivijaya | The South Indian Chola king Rajendra I sends a naval expedition that attacks the Srivijaya ports in Southeast Asia.
+02:131 | S | ~1025 | - | c. 1025 | Al-Biruni measures the Earth | Al-Biruni estimates the Earth's radius from the height of a mountain and gets a figure close to the modern value.
+02:51 | S | ~1025 | - | c. 1025 | Avicenna's Canon of Medicine | The Persian physician's encyclopedia is used in Europe and Asia for some 600 years.
+02:52 | P | 1037 | 1194 | 1037 – 1194 | Seljuk Empire | A Turkic dynasty rules Persia, Iraq and Syria and revives Sunni power; a branch, the Sultanate of Rum, holds Anatolia.
+02:53 | T | ~1040 | - | c. 1040 | Movable type | Bi Sheng makes reusable ceramic type in China, four centuries before Gutenberg.
+02:159 | P | ~1050 | - | c. 1050 | Cahokia | The largest city north of Mexico becomes the centre of Mississippian culture.
+02:154 | S | 1054 | - | 1054 | Chinese astronomers record a supernova | Song astronomers record the explosion that made the Crab Nebula, a key record for modern astrophysics.
+02:54 | F | 1054 | - | 1054 | East-West Schism | Papal legates and the Patriarch of Constantinople excommunicate each other, a symbolic start of the Catholic-Orthodox split.
+02:55 | W | 1066/10/14 | - | 14 Oct 1066 | Battle of Hastings | William of Normandy defeats King Harold II; the Norman Conquest of England follows.
+02:192 | P | ~1070 | - | c. 1070 | The Almoravids found Marrakesh | The Almoravid dynasty founds Marrakesh as its capital and goes on to rule Morocco, western North Africa and al-Andalus.
+02:56 | W | 1071 | - | 1071 | Battle of Manzikert | Seljuks defeat the Byzantines and open Anatolia to Turkish settlement.
+02:155 | S | 1079 | - | 1079 | Omar Khayyam's cubic equations and calendar | Omar Khayyam solves cubic equations geometrically and helps to build the very accurate Jalali calendar.
+02:57 | P | 1086 | - | 1086 | Domesday Book | William I's survey of England's land and wealth, ordered in 1085, is completed.
+02:140 | T | 1088 | 1092 | 1088 – 1092 | Su Song's astronomical clock tower | Su Song builds a water-driven astronomical clock tower in Kaifeng, China, with an early escapement, and describes it in a treatise of 1092.
+02:58 | C | 1088 | - | 1088 | University of Bologna | Generally regarded as the oldest university in continuous operation in Europe.
+02:59 | T | ~1088 | - | c. 1088 | Shen Kuo describes the magnetic compass | The Song scholar's Dream Pool Essays records a magnetised needle for finding direction.
+02:166 | F | 1095 | - | 1095 | Al-Ghazali's Incoherence of the Philosophers | Al-Ghazali attacks the Aristotelian philosophers of Islam, and his later work brings Sufism into mainstream Sunni thought.
+02:60 | W | 1096 | 1099 | 1096 – 1099 | First Crusade | Western Christian armies capture Jerusalem in July 1099.

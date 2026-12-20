@@ -1,0 +1,1072 @@
+[
+ {
+  "chunk": "chunk-01",
+  "id": "01:210",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Stone arrowheads at Sibudu Cave show early use of complex projectile weapons.",
+  "suggested": "Small stone points at Sibudu Cave, about 64,000 years old, suggest early use of the bow and arrow.",
+  "confidence": "medium",
+  "reason": "Lombard and Phillipson 2010 (Antiquity) present 'indications' of bow and arrow use, inferred from use-trace and residue analysis of small points. The evidence is indirect, so 'show' overstates it."
+ },
+ {
+  "chunk": "chunk-02",
+  "id": "01:21",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "~-12000",
+  "suggested": "~-14000",
+  "confidence": "medium",
+  "reason": "A 2026 Nature study (Oxford and NHM London press releases) gives genetic proof of a domestic dog at Pinarbasi, Turkiye, about 15,800 years ago, so domestication is earlier than about 14,000 years ago."
+ },
+ {
+  "chunk": "chunk-02",
+  "id": "01:21",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The first domesticated animal; the oldest clear dog burials are about 14,000 years old, and genetics may point earlier.",
+  "suggested": "The first domesticated animal; dog DNA from Pinarbasi in Turkiye is about 15,800 years old, and domestication may be earlier.",
+  "confidence": "medium",
+  "reason": "Oxford University and NHM London (March 2026, Nature) report the oldest genetic evidence of dogs at about 15,800 years; Bonn-Oberkassel burial (about 14,200 years) is no longer the oldest clear dog evidence."
+ },
+ {
+  "chunk": "chunk-02",
+  "id": "01:23",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Hunter-gatherers raise carved stone pillar enclosures in southeast Turkey, the oldest known monumental architecture.",
+  "suggested": "Hunter-gatherers raise carved stone pillar enclosures in southeast Turkey, among the oldest known monumental architecture.",
+  "confidence": "medium",
+  "reason": "UNESCO calls the site one of the first manifestations of monumental architecture, and nearby Karahan Tepe is of similar age (The Art Newspaper), so a sole oldest claim is overstated."
+ },
+ {
+  "chunk": "chunk-02",
+  "id": "01:25",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "One of the oldest continuously settled places on Earth, with a stone wall and tower.",
+  "suggested": "One of the oldest settled places on Earth, with a stone wall and tower.",
+  "confidence": "low",
+  "reason": "Tell es-Sultan was abandoned for long periods, for example from the late 15th to the 10th century BCE (World History Encyclopedia, Tell es-Sultan summaries), so continuous settlement is not strictly correct; UNESCO calls it the oldest fortified city."
+ },
+ {
+  "chunk": "chunk-02",
+  "id": "01:171",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle, in one of the earliest known farming villages in South Asia.",
+  "suggested": "Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle; the founding date is debated, from about 7000 to 5000 BCE.",
+  "confidence": "medium",
+  "reason": "Archaeology magazine (2025) reports new radiocarbon dates by Mutin and Zazzo that put the earliest Mehrgarh remains at about 5000 BCE, against the older 7000 BCE date, so the date is contested."
+ },
+ {
+  "chunk": "chunk-02",
+  "id": "01:30",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Metallurgy appears in the Balkans and the Near East.",
+  "suggested": "Smelting of copper from ore appears in the Balkans and the Near East; Belovode in Serbia has the earliest securely dated evidence.",
+  "confidence": "low",
+  "reason": "Belovode smelting dates to about 5000 BCE (UCL Rise of Metallurgy project, Science News), but working of native copper is much older, so metallurgy does not first appear at this date."
+ },
+ {
+  "chunk": "chunk-02",
+  "id": "01:39",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Narmer (Menes) joins Upper and Lower Egypt, starting the pharaonic state.",
+  "suggested": "Narmer, often identified with the traditional founder Menes, is credited with joining Upper and Lower Egypt, starting the pharaonic state.",
+  "confidence": "medium",
+  "reason": "World History Encyclopedia and Menes summaries state that Menes is identified with either Narmer or Hor-Aha, and that the unification may be a gradual process, so the equation needs a qualifier."
+ },
+ {
+  "chunk": "chunk-02",
+  "id": "01:212",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "~-3000",
+  "suggested": "~-3500",
+  "confidence": "low",
+  "reason": "China Daily (Nov 2026) and LiveScience summarize firm silk evidence from Qingtai and Qianshanyang at about 6,000 to 4,000 years ago, plus a 5,300-year-old ivory silkworm, and silk protein traces at Jiahu 8,500 years ago, so production starts before 3000 BCE."
+ },
+ {
+  "chunk": "chunk-03",
+  "id": "01:42",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A palace culture on Crete centred on Knossos; Europe's first advanced Bronze Age society.",
+  "suggested": "A palace culture on Crete centred on Knossos, often regarded as Europe's first advanced Bronze Age society.",
+  "confidence": "medium",
+  "reason": "Sources qualify the claim: Wikipedia says it is 'often regarded as the first civilization in Europe' and History.com says 'widely considered'. The line states it as plain fact."
+ },
+ {
+  "chunk": "chunk-03",
+  "id": "01:48",
+  "severity": "imprecise",
+  "field": "title",
+  "current": "Enheduanna, the first named author",
+  "suggested": "Enheduanna, often called the first named author",
+  "confidence": "medium",
+  "reason": "World History Encyclopedia and EBSCO call her the earliest known named author, but some scholars question whether she wrote the hymns that carry her name, so the claim needs a qualifier."
+ },
+ {
+  "chunk": "chunk-03",
+  "id": "01:50",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Sumerian poems about the king of Uruk, the earliest great work of literature.",
+  "suggested": "Sumerian poems about the king of Uruk, often regarded as the earliest surviving great work of literature.",
+  "confidence": "medium",
+  "reason": "Reference sources (World History Encyclopedia, Columbia World Epics) describe the epic as 'often regarded as the earliest surviving great work of literature'. The line drops both the qualifier and 'surviving'."
+ },
+ {
+  "chunk": "chunk-04",
+  "id": "01:201",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Iranian prophet Zoroaster teaches a faith of one wise god, Ahura Mazda, and a struggle between truth and lie.",
+  "suggested": "The Iranian prophet Zoroaster, whose dates scholars debate, teaches a faith of one wise god, Ahura Mazda, and a struggle between truth and lie.",
+  "confidence": "high",
+  "reason": "Scholars place Zoroaster anywhere from about 1500 to 500 BCE, and EBSCO gives the traditional c. 628-551 BCE; c. 1000 BCE is one common estimate, so the line needs a qualifier (Encyclopedia.com, EBSCO)."
+ },
+ {
+  "chunk": "chunk-04",
+  "id": "01:87",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Rome overthrows its kings and is governed by elected magistrates and the Senate.",
+  "suggested": "By tradition in 509 BCE, Rome overthrows its kings and is governed by elected magistrates and the Senate.",
+  "confidence": "low",
+  "reason": "The 509 BCE start comes from the Varronian chronology, and modern scholars regard the traditional account of the monarchy's fall as largely legendary (World History Encyclopedia, EBSCO)."
+ },
+ {
+  "chunk": "chunk-05",
+  "id": "01:92",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Chinese military treatise, traditionally credited to Sun Tzu, is still widely read.",
+  "suggested": "The Chinese military treatise, traditionally credited to Sun Tzu and dated variously to the 5th or 4th century BCE, is still widely read.",
+  "confidence": "medium",
+  "reason": "The c. 500 BCE date is the traditional date; Encyclopedia.com says most scholars date the text to the Warring States period (about 400-320 BCE), and World History Encyclopedia gives the 5th century BCE."
+ },
+ {
+  "chunk": "chunk-05",
+  "id": "01:178",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Nubian kingdom of Kush rules from Meroe, builds pyramids, smelts iron and develops the Meroitic script.",
+  "suggested": "From about 300 BCE Kush buries its kings at Meroe, its capital since the 6th century BCE, smelts iron and develops the Meroitic script.",
+  "confidence": "medium",
+  "reason": "Meroe became the Kushite capital about 591 BCE; c. 300 BCE marks the move of royal pyramid burials to Meroe, which lasted to about 350 CE (Wikipedia Meroe, citing standard Kushite chronology). The current text implies rule from Meroe begins c. 300 BCE."
+ },
+ {
+  "chunk": "chunk-05",
+  "id": "01:207",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "An Indian medical text, with a core from the last centuries BCE, describes hundreds of surgical procedures and instruments, including early plastic surgery of the nose.",
+  "suggested": "An Indian medical text, with a core from the last centuries BCE, describes many surgical procedures and instruments, including early plastic surgery of the nose.",
+  "confidence": "low",
+  "reason": "The core dating (Meulenbeld) and the cheek-flap rhinoplasty are confirmed, but I could not confirm the 'hundreds' count with a reputable source in this audit (search budget ran out); soften it unless a source confirms about 300 procedures and 120 instruments."
+ },
+ {
+  "chunk": "chunk-07",
+  "id": "01:177",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Parthian horse archers and cataphracts destroy a Roman army under Crassus, who is killed at a parley after the battle; Roman expansion east of the Euphrates halts.",
+  "suggested": "Parthian horse archers and cataphracts destroy a Roman army under Crassus, who dies at a parley after the battle; Roman expansion east stalls for generations.",
+  "confidence": "medium",
+  "reason": "The battle and Crassus's death at a parley are confirmed (World History Encyclopedia, EBSCO). But expansion did not halt permanently: Trajan annexed Mesopotamia in 116 (Wikipedia, Trajan), and the original sentence also exceeds 25 words."
+ },
+ {
+  "chunk": "chunk-07",
+  "id": "01:197",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Craftsmen in the Roman-ruled Levant invent glassblowing, which makes glass vessels cheap and common.",
+  "suggested": "Craftsmen in the Syro-Palestinian region invent glassblowing in the 1st century BCE, which makes glass vessels cheap and common.",
+  "confidence": "low",
+  "reason": "The Metropolitan Museum essay places the invention in the Syro-Palestinian region in the 1st century BCE but does not say it happened under Roman rule; Roman control of the region began only in 64-63 BCE."
+ },
+ {
+  "chunk": "chunk-07",
+  "id": "01:241",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Han envoy Gan Ying travels west towards the Roman Empire but turns back at a western sea, probably the Persian Gulf.",
+  "suggested": "The Han envoy Gan Ying travels west towards the Roman Empire but turns back at a western sea, possibly the Persian Gulf.",
+  "confidence": "low",
+  "reason": "The year 97 and the turn-back are confirmed, but scholars identify the sea as the Persian Gulf, the Black Sea or the eastern Mediterranean (John E. Hill, via Wikipedia, Gan Ying), so 'probably' is stronger than the sources."
+ },
+ {
+  "chunk": "chunk-08",
+  "id": "01:244",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A peasant uprising led by the Daoist Zhang Jue spreads across Han China and greatly weakens the dynasty.",
+  "suggested": "A peasant uprising led by the Daoist Zhang Jue spreads across Han China; crushed by 185, its remnants fight on and greatly weaken the dynasty.",
+  "confidence": "low",
+  "reason": "Wikipedia and EBSCO say the main revolt was quelled within a year and Zhang Jue died in 184; only Wikipedia's infobox gives 205 as an end, for scattered remnants."
+ },
+ {
+  "chunk": "chunk-08",
+  "id": "01:215",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Gupta-era India learns to make granulated sugar, which later reshapes world trade.",
+  "suggested": "India learns to make crystallised sugar, traditionally dated to the Gupta era though some historians place it earlier, which later reshapes world trade.",
+  "confidence": "medium",
+  "reason": "The c. 350 Gupta date is commonly cited, but historian Thomas Trautmann and Arthashastra evidence indicate refined sugar was produced earlier (Wikipedia History of sugar, citing Trautmann)."
+ },
+ {
+  "chunk": "chunk-08",
+  "id": "01:166",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The eastern Roman Empire outlives the West by nearly a thousand years.",
+  "suggested": "The eastern Roman Empire, often dated from the division of 395, outlives the West by nearly a thousand years.",
+  "confidence": "low",
+  "reason": "Historians have no consensus on a start date; 330 and 395 are both used and some prefer the 7th century (Wikipedia, citing Greatrex). The line picks 395 without a qualifier."
+ },
+ {
+  "chunk": "chunk-10",
+  "id": "02:113",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "718",
+  "suggested": "~718",
+  "confidence": "low",
+  "reason": "The start of the Reconquista is traditionally dated to the Battle of Covadonga, which sources give as 718 or 722 (Lumen Learning says most likely 722). The start date needs the approximate marker."
+ },
+ {
+  "chunk": "chunk-10",
+  "id": "02:157",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The first great West African empire grows rich on the trans-Saharan gold trade.",
+  "suggested": "Often called the first great West African empire, Ghana grows rich on the trans-Saharan gold trade.",
+  "confidence": "low",
+  "reason": "The Met and Lumen Learning confirm Ghana and the gold trade, but its origins are disputed (4th to 9th century) and the sources do not state 'first' as a plain fact."
+ },
+ {
+  "chunk": "chunk-10",
+  "id": "02:30",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The attack on an English monastery marks the start of the Viking Age.",
+  "suggested": "The attack on an English monastery traditionally marks the start of the Viking Age.",
+  "confidence": "low",
+  "reason": "English Heritage and History Hit confirm the 8 June 793 raid, but History Hit and others note earlier Viking raids, for example at Portland in about 789. The start of the Viking Age is a convention."
+ },
+ {
+  "chunk": "chunk-10",
+  "id": "02:186",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Ancestral Puebloans build multistorey great houses such as Pueblo Bonito in New Mexico, linked by roads to over 150 regional sites.",
+  "suggested": "Ancestral Puebloans build multistorey great houses such as Pueblo Bonito in New Mexico, the centre of a network of over 150 outlying communities.",
+  "confidence": "medium",
+  "reason": "NPS (Chacoan Roads) confirms over 400 miles of roads but says many road segments at outlying great houses do not run continuously to Chaco Canyon. The figure of about 150 outliers (National Parks Traveler) is not all linked by roads."
+ },
+ {
+  "chunk": "chunk-10",
+  "id": "02:36",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Daoist alchemists find the explosive mixture; the first written formula dates to 1044.",
+  "suggested": "Daoist alchemists find the explosive mixture; the earliest surviving written formula dates to 1044.",
+  "confidence": "low",
+  "reason": "Sources (Wikipedia History of gunpowder, Clemson open textbook) describe the 1044 Wujing Zongyao formula as the earliest surviving formula. Earlier Tang alchemical texts already describe the saltpetre, sulphur and charcoal mixture."
+ },
+ {
+  "chunk": "chunk-10",
+  "id": "02:39",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The first permanent settlers arrive; the Althing, a national assembly, follows in 930.",
+  "suggested": "According to tradition, the first permanent settlers arrive; the Althing, a national assembly, follows in 930.",
+  "confidence": "low",
+  "reason": "The 874 date comes from Islendingabok and Landnamabok, which scholars treat with caution. Archaeology shows some dwellings that predate 870 (Wikipedia, Settlement of Iceland). The date needs a qualifier."
+ },
+ {
+  "chunk": "chunk-10",
+  "id": "02:130",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Persian physician al-Razi describes smallpox and measles as separate diseases and writes a huge medical encyclopedia.",
+  "suggested": "The Persian physician al-Razi describes smallpox and measles as separate diseases, and his notes become the huge medical encyclopedia al-Hawi.",
+  "confidence": "medium",
+  "reason": "Al-Hawi was compiled by his pupils from his working notebooks after his death (Wikipedia, Abu Bakr al-Razi). He did not write it as a finished book. The smallpox and measles claim is confirmed."
+ },
+ {
+  "chunk": "chunk-11",
+  "id": "02:44",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Holy Roman Empire begins; it lasts until 1806.",
+  "suggested": "Pope John XII crowns Otto I emperor, an event often seen as the start of the Holy Roman Empire, which lasts until 1806.",
+  "confidence": "medium",
+  "reason": "The 2 Feb 962 coronation is confirmed (History Today), but historians differ on whether the empire begins with Otto in 962 or Charlemagne in 800 (Lumen Learning, History Today). The line states one side as plain fact."
+ },
+ {
+  "chunk": "chunk-11",
+  "id": "02:179",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Erik the Red leads Norse settlers from Iceland to southwest Greenland, and according to the sagas 14 of 25 ships arrive.",
+  "suggested": "Erik the Red leads Norse settlers from Iceland to southwest Greenland; according to the Book of Settlements, 14 of 25 ships arrive.",
+  "confidence": "high",
+  "reason": "The Canadian Encyclopedia says the figure of 25 ships comes from the Book of Settlements (Landnamabok), while the Saga of Erik the Red gives 35 ships; all agree 14 arrive."
+ },
+ {
+  "chunk": "chunk-11",
+  "id": "02:45",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "988",
+  "suggested": "~988",
+  "confidence": "low",
+  "reason": "988 is the traditional date from the Russian Primary Chronicle, but the year of Vladimir's baptism is disputed (987 to 989 in scholarship), so the date needs an approximate marker."
+ },
+ {
+  "chunk": "chunk-12",
+  "id": "02:162",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Polynesian navigators settle Hawaii and, later, Rapa Nui (Easter Island), the far corners of the Pacific triangle.",
+  "suggested": "Polynesian navigators settle Hawaii and Rapa Nui (Easter Island), the far corners of the Pacific triangle; estimates of the dates vary.",
+  "confidence": "medium",
+  "reason": "A 2011 PNAS radiocarbon meta-analysis (University of Hawaii news) puts settlement of both Hawaii and Rapa Nui at about 1190-1290, while other estimates give Hawaii c. 1000-1200; the dates and their order are contested."
+ },
+ {
+  "chunk": "chunk-12",
+  "id": "02:63",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Minamoto clan's victory starts the era of warrior rule in Japan, which lasts until 1868.",
+  "suggested": "The Minamoto clan's victory starts the Kamakura shogunate, dated to 1185 or 1192, and an era of warrior rule that lasts until 1868.",
+  "confidence": "medium",
+  "reason": "Sources (World History Encyclopedia, EBSCO) state the start year is contested: 1185 is the prevailing view and 1192 the older one; the Kamakura shogunate itself ends in 1333."
+ },
+ {
+  "chunk": "chunk-12",
+  "id": "02:124",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Under King Lalibela of the Zagwe dynasty, Ethiopians carve monolithic churches out of solid rock.",
+  "suggested": "Tradition credits King Lalibela of the Zagwe dynasty with the monolithic churches that Ethiopians carve out of solid rock.",
+  "confidence": "medium",
+  "reason": "UNESCO says the churches are 'attributed to' King Lalibela, and the Met notes the account comes from his hagiography; scholars debate when some churches were built."
+ },
+ {
+  "chunk": "chunk-12",
+  "id": "02:65",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Introduces Hindu-Arabic numerals to Europe's merchants.",
+  "suggested": "Popularizes Hindu-Arabic numerals among Europe's merchants.",
+  "confidence": "medium",
+  "reason": "MacTutor (St Andrews) and the Nature blog describe the book as helping to popularize the numerals; they were known in Europe earlier, and historians such as Hoyrup dispute how much credit Fibonacci deserves."
+ },
+ {
+  "chunk": "chunk-14",
+  "id": "02:108",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A dynastic civil war between York and Lancaster ends with Tudor rule.",
+  "suggested": "A dynastic civil war between York and Lancaster ends with Tudor rule; historians end it at Bosworth in 1485 or at Stoke in 1487.",
+  "confidence": "medium",
+  "reason": "Britannica (as quoted in search results) dates the wars 1455 to 1485 and notes that only some historians end them at Stoke Field in 1487, so the 1487 end needs a qualifier."
+ },
+ {
+  "chunk": "chunk-14",
+  "id": "02:116",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Spain and Portugal divide the non-European world between them.",
+  "suggested": "Spain and Portugal divide newly found lands outside Europe between them along a line west of the Cape Verde Islands.",
+  "confidence": "low",
+  "reason": "National Geographic Education and World History Encyclopedia describe a line 370 leagues west of Cape Verde that divides newly discovered lands; other powers ignored it, so 'the non-European world' overstates it."
+ },
+ {
+  "chunk": "chunk-14",
+  "id": "02:199",
+  "severity": "imprecise",
+  "field": "end",
+  "current": "1479",
+  "suggested": "~1479",
+  "confidence": "low",
+  "reason": "Construction start in 1477 on the Pharos site with reused lighthouse stone is consistent, but available sources (Atlas Obscura, Egypt travel guides) give completion as 1479 or 1480; no non-tourism source was reachable to settle it."
+ },
+ {
+  "chunk": "chunk-15",
+  "id": "03:179",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "1529/3/9",
+  "suggested": "1529/3",
+  "confidence": "medium",
+  "reason": "Sources disagree on the day of the Battle of Shimbra Kure: Wikipedia gives 9 March 1529, but EBSCO Research Starters gives 7 March 1529. Use the month only."
+ },
+ {
+  "chunk": "chunk-15",
+  "id": "03:179",
+  "severity": "imprecise",
+  "field": "end",
+  "current": "1543/2/21",
+  "suggested": "1543/2",
+  "confidence": "medium",
+  "reason": "Sources disagree on the day of the Battle of Wayna Daga: Wikipedia gives 21 February 1543 and notes that sources vary; EBSCO Research Starters gives 22 February 1543."
+ },
+ {
+  "chunk": "chunk-15",
+  "id": "03:29",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "English and Dutch ships and storms defeat Philip II's invasion fleet.",
+  "suggested": "English ships and storms defeat Philip II's invasion fleet.",
+  "confidence": "low",
+  "reason": "HISTORY.com and Royal Museums Greenwich records credit the English fleet and storms; no source read confirms a Dutch role in the defeat (a Dutch blockade of Parma is not confirmed in sources checked)."
+ },
+ {
+  "chunk": "chunk-16",
+  "id": "03:137",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Dutch spectacle makers build the first compound microscopes, which open a new world of tiny things to science.",
+  "suggested": "Dutch spectacle makers are usually credited with the first compound microscopes, which open a new world of tiny things to science.",
+  "confidence": "medium",
+  "reason": "APS News, Florida State University optics timeline and Live Science say the credit to Janssen (or Lippershey) rests on testimony given decades later and is disputed, so the first claim needs a qualifier."
+ },
+ {
+  "chunk": "chunk-17",
+  "id": "03:52",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Dutch navigator's voyage shows the outline of the southern lands.",
+  "suggested": "The Dutch navigator reaches Tasmania and New Zealand, and his voyage puts parts of their coasts on European maps.",
+  "confidence": "low",
+  "reason": "Te Ara confirms Tasman reached Tasmania on 24 November 1642 and sighted New Zealand on 13 December 1642, but he charted only parts of these coasts and did not see mainland Australia on this voyage, so 'shows the outline of the southern lands' overstates the result."
+ },
+ {
+  "chunk": "chunk-17",
+  "id": "03:126",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Robert Boyle shows that the pressure of a gas rises as its volume falls, when the temperature stays the same.",
+  "suggested": "Robert Boyle publishes measurements that show the pressure of trapped air rises as its volume falls.",
+  "confidence": "medium",
+  "reason": "The Science History Institute states that Boyle's 1662 appendix gives a table with the inverse pressure-volume relation, but Edme Mariotte (1676) was the first to state that it holds only at constant temperature."
+ },
+ {
+  "chunk": "chunk-18",
+  "id": "03:171",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A pact between the preacher al-Wahhab and Muhammad ibn Saud shapes Arabian Islam and the future Saudi state.",
+  "suggested": "A pact, traditionally dated 1744, between the preacher al-Wahhab and Muhammad ibn Saud shapes Arabian Islam and the future Saudi state.",
+  "confidence": "medium",
+  "reason": "Sources date the alliance to 1744 or 1745, and a Cambridge University Press study notes doubt about whether a formal pact occurred (Fanack Chronicle; Cambridge Core)."
+ },
+ {
+  "chunk": "chunk-18",
+  "id": "03:90",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "1760",
+  "suggested": "~1760",
+  "confidence": "medium",
+  "reason": "1760-1840 is a common frame, but historians dispute the start and end (Ashton 1760-1830, Hobsbawm 1780s, a 2024 Cambridge study argues for the 17th century), so the span needs a circa mark (World History Encyclopedia)."
+ },
+ {
+  "chunk": "chunk-19",
+  "id": "03:184",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Twenty-four New York brokers sign an agreement on trading rules and commissions, the origin of the New York Stock Exchange.",
+  "suggested": "Twenty-four New York brokers sign an agreement on trading preference and commissions, traditionally seen as the origin of the New York Stock Exchange.",
+  "confidence": "medium",
+  "reason": "The date and 24 signers are confirmed by History.com and CNBC, but an article in Prospects (Cambridge University Press) calls the founding story largely a legend. The agreement set only a minimum commission and mutual preference, not general trading rules."
+ },
+ {
+  "chunk": "chunk-20",
+  "id": "04:17",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A Russian expedition under Bellingshausen and Lazarev sights an Antarctic ice shelf; Bransfield's British party sights the peninsula days later.",
+  "suggested": "A Russian expedition under Bellingshausen and Lazarev sights an Antarctic ice shelf, usually credited as the first sighting; Bransfield's British party sights the peninsula days later.",
+  "confidence": "medium",
+  "reason": "Polar Record (Cambridge) papers support 27 January 1820 and Bransfield on 30 January, but Bulkeley (Polar Record, 2019) argues the first Russian ice-coast sighting came in mid-February, and National Geographic says who discovered Antarctica depends on definition, so the 'first' claim needs a qualifier."
+ },
+ {
+  "chunk": "chunk-20",
+  "id": "04:246",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Michael Faraday shows that a wire carrying current can rotate around a magnet, the first electric motor.",
+  "suggested": "Michael Faraday shows that a wire carrying current can rotate around a magnet, a device often called the first electric motor.",
+  "confidence": "medium",
+  "reason": "The Royal Institution and Lancaster University Davy notebooks project say Faraday called it electro-magnetic rotation and that calling it the first electric motor is something of an exaggeration; IEEE Spectrum and the Science Museum use the label more loosely."
+ },
+ {
+  "chunk": "chunk-21",
+  "id": "04:247",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Joseph Aspdin patents Portland cement, a strong binder that later becomes the base of modern concrete.",
+  "suggested": "Joseph Aspdin patents Portland cement, an early binder that later producers develop into the base of modern concrete.",
+  "confidence": "medium",
+  "reason": "Grace's Guide and cementkilns.co.uk confirm the patent of 21 October 1824, but describe Aspdin's product as a fast-setting proto-Portland cement for mortars and stucco that differs from modern Portland cement, which his son William and others developed later."
+ },
+ {
+  "chunk": "chunk-21",
+  "id": "04:212",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Friedrich Wöhler makes urea from inorganic chemicals, which undermines the idea that living things need a special \"vital force\".",
+  "suggested": "Friedrich Wöhler makes urea from inorganic chemicals, which later writers cite against the idea that living things need a special \"vital force\".",
+  "confidence": "low",
+  "reason": "The 1828 synthesis is confirmed (Memorial University; McGill OSS), but historians (McKie, Nature 1944; McGill OSS) say its role against vitalism is exaggerated and that it did not end vitalism at a stroke."
+ },
+ {
+  "chunk": "chunk-21",
+  "id": "04:214",
+  "severity": "unsure",
+  "field": "remove",
+  "current": "James Joule shows that work and heat are equivalent, a key step towards the law of conservation of energy.",
+  "suggested": "remove",
+  "confidence": "low",
+  "reason": "no second source found. The search budget ran out before this line was searched, and the Britannica, APS, MacTutor, Linda Hall and Science History Institute pages tried by WebFetch were unavailable."
+ },
+ {
+  "chunk": "chunk-22",
+  "id": "04:322",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The law explains why heat flows only from hot to cold bodies and limits the efficiency of all heat engines.",
+  "suggested": "The law explains why heat flows on its own only from hot to cold bodies and limits the efficiency of all heat engines.",
+  "confidence": "medium",
+  "reason": "Clausius's statement is that heat cannot of itself (without other change) pass from a colder to a hotter body; heat pumps move heat from cold to hot with work. St Andrews MacTutor and the 1911 Britannica text via Wikisource confirm the 1850 paper and the 'of itself' qualifier."
+ },
+ {
+  "chunk": "chunk-22",
+  "id": "04:315",
+  "severity": "imprecise",
+  "field": "end",
+  "current": "1960",
+  "suggested": "1959",
+  "confidence": "low",
+  "reason": "Accounts citing the World Health Organization say the pandemic was considered active until 1959, when worldwide deaths fell to about 200 a year; 1960 appears in Wikipedia's infobox. Only Wikipedia-derived pages were found for the end year, so the end date needs a second source either way."
+ },
+ {
+  "chunk": "chunk-22",
+  "id": "04:250",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "William Perkin makes the first synthetic dye by accident, which starts the chemical dye industry.",
+  "suggested": "William Perkin makes mauveine, the first commercially successful synthetic dye, by accident, which starts the chemical dye industry.",
+  "confidence": "medium",
+  "reason": "Science History Institute and Royal Society of Chemistry describe mauveine as the first commercial synthetic dye, made while Perkin tried to synthesise quinine; earlier synthetic colourants such as picric acid existed but were not commercial dyes."
+ },
+ {
+  "chunk": "chunk-22",
+  "id": "04:355",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "1858/7/30",
+  "suggested": "1858",
+  "confidence": "low",
+  "reason": "EBSCO Research Starters confirm Speke reached and named the lake in 1858 after leaving Tabora in late June, but no read source confirmed 30 July. Speke's own accounts give 30 July for a first sighting of a creek and 3 August 1858 for reaching the main lake at Mwanza; Britannica could not be fetched."
+ },
+ {
+  "chunk": "chunk-23",
+  "id": "04:347",
+  "severity": "imprecise",
+  "field": "end",
+  "current": "-",
+  "suggested": "1863/7/3",
+  "confidence": "medium",
+  "reason": "The battle lasted three days, 1-3 July 1863, per the National Park Service (Vicksburg and Gettysburg pages). A point date of 1 July shows only the first day."
+ },
+ {
+  "chunk": "chunk-23",
+  "id": "04:252",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "1864",
+  "suggested": "~1864",
+  "confidence": "low",
+  "reason": "The Institut Pasteur dates the wine study commission to 1863 and the heating patent to 11 April 1865. The heating experiments fall between these, so 1864 is approximate, not exact."
+ },
+ {
+  "chunk": "chunk-24",
+  "id": "04:336",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "John Kemp Starley's chain-driven Rover gives cheap personal transport to millions.",
+  "suggested": "John Kemp Starley's chain-driven Rover sets the pattern for the safety bicycle, which later gives cheap personal transport to millions.",
+  "confidence": "medium",
+  "reason": "The Science Museum Group confirms the 1885 Rover and its chain-driven diamond-frame design, but the mass, cheap transport came from the safety bicycle type in the 1890s, not from the Rover model itself."
+ },
+ {
+  "chunk": "chunk-25",
+  "id": "04:82",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Gustave Eiffel's iron tower opens for the Paris Exposition.",
+  "suggested": "Gustave Eiffel inaugurates his iron tower for the Paris Exposition; it opens to the public on 15 May 1889.",
+  "confidence": "medium",
+  "reason": "On 31 March 1889 Eiffel marked completion and raised a flag at the top; the official Tour Eiffel site and Google Arts and Culture give 15 May 1889 as the public opening."
+ },
+ {
+  "chunk": "chunk-25",
+  "id": "04:326",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Dmitri Ivanovsky and Martinus Beijerinck find an infectious agent that is smaller than any bacterium.",
+  "suggested": "Dmitri Ivanovsky shows that tobacco mosaic disease passes through bacteria-proof filters; in 1898 Martinus Beijerinck identifies a new non-bacterial agent.",
+  "confidence": "high",
+  "reason": "Ivanovsky's 1892 filter result was read as a tiny bacterium or toxin; Beijerinck's non-bacterial 'contagium vivum fluidum' work dates to 1898 (EBSCO; PMC review; University of Florida plant pathology notes)."
+ },
+ {
+  "chunk": "chunk-26",
+  "id": "04:99",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The first controlled, powered, heavier-than-air flight, at Kitty Hawk.",
+  "suggested": "The first controlled, powered, heavier-than-air flight, at Kill Devil Hills near Kitty Hawk, North Carolina.",
+  "confidence": "low",
+  "reason": "NASA and the Smithsonian confirm the date and the first claim, but NASA places the flight at Kill Devil Hills near Kitty Hawk, not in Kitty Hawk itself."
+ },
+ {
+  "chunk": "chunk-27",
+  "id": "04:121",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Great War kills about 10 million soldiers and reshapes Europe and the Middle East.",
+  "suggested": "The Great War kills an estimated 8.5 to 10 million soldiers and reshapes Europe and the Middle East.",
+  "confidence": "medium",
+  "reason": "USHMM Holocaust Encyclopedia gives more than 8.5 million soldiers dead; other sources give about 9 million or a range of 9 to 11 million. The single figure of 10 million is at the top of the range and needs a range or qualifier."
+ },
+ {
+  "chunk": "chunk-27",
+  "id": "04:123",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Ottoman government kills about 1 to 1.5 million Armenians.",
+  "suggested": "The Ottoman government kills an estimated 600,000 to 1.5 million Armenians.",
+  "confidence": "medium",
+  "reason": "USHMM states at least 664,000 and possibly as many as 1.2 million Armenians were killed; scholarly estimates span about 600,000 to 1.5 million. The line picks the high end without a qualifier."
+ },
+ {
+  "chunk": "chunk-28",
+  "id": "04:232",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Starlight bends around the Sun during a solar eclipse, as Einstein predicted, which makes him world famous.",
+  "suggested": "Eclipse photographs show starlight bending around the Sun as Einstein predicted, and the November 1919 announcement makes him world famous.",
+  "confidence": "medium",
+  "reason": "The eclipse was on 29 May 1919, but the results were announced at a Royal Society and RAS meeting on 6 November 1919, and the fame followed that announcement (Scientific American; ESA)."
+ },
+ {
+  "chunk": "chunk-28",
+  "id": "04:142",
+  "severity": "imprecise",
+  "field": "end",
+  "current": "~1930",
+  "suggested": "~1935",
+  "confidence": "low",
+  "reason": "Sources date the Harlem Renaissance from about 1918 to the mid-1930s, often ending with the 1935 Harlem riot (History.com; EBSCO); c. 1930 is early."
+ },
+ {
+  "chunk": "chunk-28",
+  "id": "04:319",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A magnitude 8 earthquake in northern China kills about 200,000 people.",
+  "suggested": "An earthquake of about magnitude 8 in northern China kills an estimated 200,000 people or more.",
+  "confidence": "medium",
+  "reason": "Magnitude estimates range from 7.8 (archived USGS) to 7.9 (2023 Oxford reassessment) and 8.5 (China Earthquake Administration); death tolls range from 200,000 (USGS) to about 273,000 (Chinese studies)."
+ },
+ {
+  "chunk": "chunk-28",
+  "id": "04:402",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Chaplin writes, directs and stars in The Kid, his first feature-length film, with the child actor Jackie Coogan.",
+  "suggested": "Chaplin writes, directs and stars in The Kid, the first feature-length film he directs, with the child actor Jackie Coogan.",
+  "confidence": "medium",
+  "reason": "Chaplin had already appeared in the feature Tillie's Punctured Romance (1914); The Kid is his first feature as director (BFI; AFI Catalog; IMDb)."
+ },
+ {
+  "chunk": "chunk-28",
+  "id": "04:141",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "It destroys Tokyo and Yokohama and kills more than 100,000 people.",
+  "suggested": "It devastates Tokyo and Yokohama and kills more than 100,000 people.",
+  "confidence": "low",
+  "reason": "Large parts of both cities burned, but neither city was wholly destroyed; nippon.com describes the quake as one which devastated Tokyo and Yokohama, with 105,385 dead or missing."
+ },
+ {
+  "chunk": "chunk-29",
+  "id": "04:147",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Belgian priest-physicist's idea becomes the Big Bang theory.",
+  "suggested": "The Belgian priest-physicist's expanding-universe idea later leads to the Big Bang theory.",
+  "confidence": "medium",
+  "reason": "Lemaître's 1927 paper gave an expanding-universe solution; his primeval atom idea came in 1931, and Gamow and others later developed the modern Big Bang theory (APS News; AMNH)."
+ },
+ {
+  "chunk": "chunk-29",
+  "id": "04:150",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The stock market collapse marks the start of the Great Depression; economists see it as one trigger among several.",
+  "suggested": "The stock market collapse is often seen as the start of the Great Depression; economists see it as one trigger among several.",
+  "confidence": "low",
+  "reason": "Romer's Britannica article says the US downturn began in summer 1929, before the crash, and Federal Reserve History treats the crash as one factor among several."
+ },
+ {
+  "chunk": "chunk-29",
+  "id": "04:152",
+  "severity": "imprecise",
+  "field": "end",
+  "current": "1936",
+  "suggested": "1939",
+  "confidence": "medium",
+  "reason": "The Encyclopedia of the Great Plains (University of Nebraska) says wind erosion began to diminish in 1938 and the southern Plains drought ended by 1940; dust storms increased from 1934 to 1938 (National Drought Mitigation Center)."
+ },
+ {
+  "chunk": "chunk-29",
+  "id": "04:361",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Soviet collectivisation and forced settlement of nomads cause a famine in Kazakhstan that kills an estimated 1.5 to 2.3 million people.",
+  "suggested": "Soviet collectivisation and forced settlement of nomads cause a famine in Kazakhstan that kills an estimated 1.5 million or more people.",
+  "confidence": "low",
+  "reason": "The Library of Congress Kluge Center and Maksudov give about 1.45 to 1.5 million deaths; the 2.3 million upper figure appears only in Wikipedia among sources found."
+ },
+ {
+  "chunk": "chunk-30",
+  "id": "04:161",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Chinese Red Army retreats across about 9,000 km.",
+  "suggested": "The Chinese Red Army retreats across a distance traditionally given as about 10,000 km, though estimates vary.",
+  "confidence": "medium",
+  "reason": "History.com and EBSCO give about 6,000 miles (about 9,650 km), the CMC Archive gives 12,500 km, and researchers Jocelyn and McEwen estimate about 6,000 km. The distance is contested and needs a qualifier."
+ },
+ {
+  "chunk": "chunk-30",
+  "id": "04:161",
+  "severity": "imprecise",
+  "field": "end",
+  "current": "1935/10/22",
+  "suggested": "1935/10/19",
+  "confidence": "medium",
+  "reason": "EBSCO and most sources date the arrival of the main column at Wuqi, Shaanxi, to 19 Oct 1935 (History.com gives 20 Oct). The 22 Oct date appears mainly in Wikipedia-derived sources as the union of the armies."
+ },
+ {
+  "chunk": "chunk-30",
+  "id": "04:173",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The deadliest conflict in history, with an estimated 70 to 85 million dead.",
+  "suggested": "The deadliest conflict in history, with estimates of the dead that vary widely, commonly from about 60 to 85 million.",
+  "confidence": "medium",
+  "reason": "The 70 to 85 million range comes mainly from Wikipedia and sites that copy it. The National WWII Museum gives about 60 million, and Britannica has given a lower range, so the figure needs a wider qualifier."
+ },
+ {
+  "chunk": "chunk-30",
+  "id": "04:286",
+  "severity": "imprecise",
+  "field": "end",
+  "current": "-",
+  "suggested": "1940/6/4",
+  "confidence": "medium",
+  "reason": "Historic England (Heritage Calling) and World History Encyclopedia state that Operation Dynamo ran from 26 May to 4 June 1940; the 338,226 total was reached only by 4 June, so a single-day point is misleading."
+ },
+ {
+  "chunk": "chunk-32",
+  "id": "05:21",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "1955/11/1",
+  "suggested": "~1955",
+  "confidence": "medium",
+  "reason": "The start date of the Vietnam War is debated: 1955, 1956 and 1959 are all cited, and History.com dates US involvement from 1954 (Lumen Learning; History.com). The exact day 1 November 1955 is a convention, so the line needs an approximate start."
+ },
+ {
+  "chunk": "chunk-33",
+  "id": "05:22",
+  "severity": "imprecise",
+  "field": "title",
+  "current": "First container ship voyage",
+  "suggested": "The Ideal X container voyage",
+  "confidence": "medium",
+  "reason": "The 26 April 1956 Newark-to-Houston voyage is confirmed (Port Authority of NY and NJ, Port Houston, TRB), but the White Pass and Yukon Route ship Clifford J. Rodgers carried containers in 1955, so a plain 'first' claim is contested."
+ },
+ {
+  "chunk": "chunk-34",
+  "id": "05:228",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Biafran secession leads to a war and a famine that kill an estimated 500,000 to 2 million people.",
+  "suggested": "The Biafran secession leads to a war and a famine that kill an estimated one million or more people, though estimates vary widely.",
+  "confidence": "medium",
+  "reason": "The 500,000 to 2 million range comes from Wikipedia for starvation deaths only. Tufts World Peace Foundation gives estimates from 500,000 to 6 million, Springer gives one to three million, and PMC and NEH cite about one million."
+ },
+ {
+  "chunk": "chunk-35",
+  "id": "05:302",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The earthquake and an avalanche kill about 70,000 people.",
+  "suggested": "The earthquake and an avalanche kill an estimated 66,000 to 70,000 people.",
+  "confidence": "low",
+  "reason": "EBSCO gives about 66,000 deaths and other catalogues give 66,794; a University of Colorado hazards poster notes 70,000 is the figure usually cited in English literature. A range is safer than one rounded number."
+ },
+ {
+  "chunk": "chunk-35",
+  "id": "05:196",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Stanley Cohen and Herbert Boyer splice genes from different species, which begins genetic engineering.",
+  "suggested": "Stanley Cohen and Herbert Boyer join DNA from different plasmids and put it into bacteria, which begins genetic engineering.",
+  "confidence": "medium",
+  "reason": "Cohen's own PNAS retrospective (2013) and the Science History Institute say the November 1973 report joined plasmid DNA in E. coli; the transfer of genes between different species (Staphylococcus, then frog DNA) followed in 1974."
+ },
+ {
+  "chunk": "chunk-36",
+  "id": "05:75",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Voyager 2 and Voyager 1 explore the outer planets and leave the heliosphere.",
+  "suggested": "Voyager 2 launches on 20 August and Voyager 1 on 5 September; both explore the outer planets and later leave the heliosphere.",
+  "confidence": "medium",
+  "reason": "NASA states that only Voyager 2 launched on 20 August 1977; Voyager 1 launched on 5 September 1977. The single date otherwise implies both probes launched that day."
+ },
+ {
+  "chunk": "chunk-37",
+  "id": "05:84",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A long war of attrition with about a million casualties.",
+  "suggested": "A long war of attrition in which estimates of total casualties range from about one to two million.",
+  "confidence": "medium",
+  "reason": "Casualty estimates vary widely: summaries cite 1 to 2 million total casualties and roughly 500,000 or more deaths (GlobalSecurity; Kurzman, University of North Carolina). A single figure of about a million needs a qualifier."
+ },
+ {
+  "chunk": "chunk-37",
+  "id": "05:304",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Drought and war cause a famine that kills hundreds of thousands of people and leads to Live Aid.",
+  "suggested": "Drought, war and government policy cause a famine that kills an estimated 300,000 to over a million people and leads to Live Aid.",
+  "confidence": "medium",
+  "reason": "Death estimates range from about 300,000 to 1.2 million, with a UN figure of one million often quoted. Human Rights Watch (Evil Days, 1991) attributes much of the mortality to government policy, not only drought and war (Environment & Society Portal, Rachel Carson Center)."
+ },
+ {
+  "chunk": "chunk-37",
+  "id": "05:416",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; a 2009 UN estimate puts total deaths at 80,000 to 100,000.",
+  "suggested": "Government forces fight the Liberation Tigers of Tamil Eelam for 26 years; estimates of total deaths range from at least 70,000 to 100,000.",
+  "confidence": "low",
+  "reason": "The Elders confirms 1983 to 2009 and gives at least 70,000 deaths. The 2009 UN estimate of 80,000 to 100,000 appears only in Wikipedia and its mirrors in my searches: no second source found for that specific figure."
+ },
+ {
+  "chunk": "chunk-39",
+  "id": "05:517",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Steven Spielberg's dinosaur film opens and becomes the highest-grossing film of all time until 1997.",
+  "suggested": "Steven Spielberg's dinosaur film opens and becomes the highest-grossing film of all time until Titanic overtakes it in 1998.",
+  "confidence": "medium",
+  "reason": "Titanic opened in December 1997 but passed Jurassic Park's worldwide total of about $914 million only in late February 1998, per Business Standard (26 Feb 1998) and SME/Reuters reports."
+ },
+ {
+  "chunk": "chunk-40",
+  "id": "05:284",
+  "severity": "imprecise",
+  "field": "title",
+  "current": "The Three Gorges Dam is completed",
+  "suggested": "The Three Gorges Dam wall is completed",
+  "confidence": "high",
+  "reason": "Structural work on the dam finished on 20 May 2006, but the power station became fully operational only in May or July 2012 (POWER magazine). The 2006 date fits the dam wall, not the whole project."
+ },
+ {
+  "chunk": "chunk-41",
+  "id": "05:238",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Obama wins the US presidency and becomes the first Black president of the United States.",
+  "suggested": "Obama wins the US presidential election and becomes the first Black person elected president of the United States.",
+  "confidence": "low",
+  "reason": "On 4 Nov 2008 Obama is elected; he becomes president only at his inauguration on 20 Jan 2009 (HISTORY.com, VOA)."
+ },
+ {
+  "chunk": "chunk-41",
+  "id": "05:139",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A quake kills well over 100,000 people.",
+  "suggested": "A quake kills a disputed number of people, with estimates from below 100,000 to more than 300,000.",
+  "confidence": "medium",
+  "reason": "The death toll is disputed: the Haitian government cites up to 316,000, USGS lists 222,570, but a Radio Netherlands study estimates about 92,000 (Britannica text, USGS, NHESS 2013 study)."
+ },
+ {
+  "chunk": "chunk-41",
+  "id": "05:484",
+  "severity": "unsure",
+  "field": "desc",
+  "current": "Mojang releases the full version of Minecraft, which later becomes the best-selling video game of all time.",
+  "suggested": "Mojang releases the full version of Minecraft at MineCon in Las Vegas.",
+  "confidence": "low",
+  "reason": "PC Gamer confirms the 18 Nov 2011 full release, but no second source found for the best-selling claim; only Wikipedia mirrors state it. The claim is widely reported, so a quick check with Microsoft or Guinness may restore it."
+ },
+ {
+  "chunk": "chunk-41",
+  "id": "05:146",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Doudna and Charpentier show how to use CRISPR-Cas9 to edit DNA.",
+  "suggested": "Doudna and Charpentier show that CRISPR-Cas9 can be programmed to cut chosen DNA sequences, the basis of gene editing.",
+  "confidence": "medium",
+  "reason": "The 2012 Science paper (Jinek et al.) shows programmable DNA cutting in test tubes; editing in living cells came in 2013 (UC Berkeley, Physics Today, Nobel Prize 2020 summary)."
+ },
+ {
+  "chunk": "chunk-41",
+  "id": "05:285",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A neural network wins the ImageNet contest by a wide margin and begins the modern era of AI.",
+  "suggested": "A neural network wins the ImageNet contest by a wide margin and helps start the modern deep-learning era of AI.",
+  "confidence": "low",
+  "reason": "AlexNet's 15.3% vs 26.2% error is confirmed (Communications of the ACM), but sources such as Pinecone note the deep-learning surge did not come from AlexNet alone."
+ },
+ {
+  "chunk": "chunk-41",
+  "id": "05:248",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Psy's video becomes the first on YouTube to pass a billion views and brings K-pop to the world.",
+  "suggested": "Psy's video becomes the first on YouTube to pass a billion views and brings K-pop to a much wider global audience.",
+  "confidence": "low",
+  "reason": "The 21 Dec 2012 milestone is confirmed (YouTube blog, Guinness World Records), but K-pop already had an international audience before 2012, so the claim is overstated."
+ },
+ {
+  "chunk": "chunk-42",
+  "id": "05:504",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The Swedish Academy gives the prize to Bob Dylan for new poetic expressions within the American song tradition, the first award to a songwriter.",
+  "suggested": "The Swedish Academy gives the prize to Bob Dylan for new poetic expressions within the American song tradition, widely described as the first award to a songwriter.",
+  "confidence": "medium",
+  "reason": "Nobel Prize site confirms date and citation; AP and CNBC describe it as the first award to a musician, but earlier laureates such as Tagore also wrote songs, so the 'first' needs a qualifier."
+ },
+ {
+  "chunk": "chunk-42",
+  "id": "05:271",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Huge bushfires burn about 18 million hectares of Australia.",
+  "suggested": "Huge bushfires burn an estimated 24 to 34 million hectares of Australia, though estimates vary by method.",
+  "confidence": "medium",
+  "reason": "The Australian Parliamentary Library reports that the Royal Commission found burnt-area estimates of 24.3 to 33.8 million hectares, and a federal dataset gave 39.8 million; 18 million is an early, lower figure."
+ },
+ {
+  "chunk": "chunk-42",
+  "id": "05:159",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The cathedral's roof and spire are destroyed.",
+  "suggested": "Most of the cathedral's roof and its spire are destroyed.",
+  "confidence": "low",
+  "reason": "The Paris fire brigade chief said the fire affected two-thirds of the roof, and NPR and UPI report that the spire collapsed while the stone towers survived (NPR, UPI)."
+ },
+ {
+  "chunk": "chunk-43",
+  "id": "05:511",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "The two films open on the same day, and the Barbenheimer trend helps them earn about 235 million US dollars in their first US weekend.",
+  "suggested": "The two films open on the same day, and the Barbenheimer trend helps them earn about 244 million US dollars in their first US weekend.",
+  "confidence": "medium",
+  "reason": "235.5 million dollars was the early studio estimate (NPR, Variety). Box Office Mojo lists final opening grosses of about 162.0 million (Barbie) and 82.5 million (Oppenheimer), about 244 million combined."
+ },
+ {
+  "chunk": "chunk-43",
+  "id": "05:308",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 600 people, including later disaster-related deaths.",
+  "suggested": "A magnitude 7.5 earthquake strikes Japan's Noto Peninsula and kills more than 500 people, including later disaster-related deaths.",
+  "confidence": "medium",
+  "reason": "Nippon.com gives 489 deaths (228 direct, 261 disaster-related) as of 24 December 2024, and the Cabinet Office 2025 Disaster Management White Paper gives 581 dead. No source found confirms more than 600. JMA magnitude is 7.6 (Mw 7.5), so 7.5 is acceptable."
+ },
+ {
+  "chunk": "chunk-43",
+  "id": "05:310",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Neuralink announces that its first human patient has received its wireless brain-computer interface implant.",
+  "suggested": "Elon Musk announces that Neuralink's first human patient has received its wireless brain-computer interface implant.",
+  "confidence": "medium",
+  "reason": "PBS NewsHour, Bloomberg and CBC report that Musk made the announcement in a post on X on 29 January 2024. Neuralink only reposted it and issued no statement of its own."
+ },
+ {
+  "chunk": "chunk-44",
+  "id": "05:349",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "Firefly Aerospace's Blue Ghost lander touches down in Mare Crisium, the first fully successful lunar landing by a private company.",
+  "suggested": "Firefly Aerospace's Blue Ghost lander touches down upright in Mare Crisium, a landing widely described as the first fully successful one by a private company.",
+  "confidence": "medium",
+  "reason": "NASA, Spaceflight Now and Scientific American confirm the 2 March landing in Mare Crisium but do not state the 'first fully successful private landing' claim; NASA calls it only Firefly's first Moon landing. The claim depends on how Intuitive Machines' tipped 2024 Odysseus landing is judged, so it needs a qualifier."
+ },
+ {
+  "chunk": "chunk-44",
+  "id": "05:361",
+  "severity": "unsure",
+  "field": "remove",
+  "current": "The Vera C. Rubin Observatory in Chile releases its first images before it starts a ten-year survey of the sky.",
+  "suggested": "remove",
+  "confidence": "low",
+  "reason": "no second source found. Search budget ran out, and fetches of Rubin Observatory, NSF and NOIRLab pages returned no date or survey length. The event is probably correct, so a re-check with a working source is advised before removal."
+ },
+ {
+  "chunk": "chunk-45",
+  "id": "05:378",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A fire spreads through seven residential towers at Wang Fuk Court in Tai Po and kills more than 160 people.",
+  "suggested": "A fire spreads through seven residential towers at Wang Fuk Court in Tai Po and kills 168 people.",
+  "confidence": "high",
+  "reason": "Hong Kong's Security Secretary gave the final death toll as 168 on 15 January 2026 (The Standard, SCMP, CTV News); 'more than 160' is true but less precise than the confirmed final figure."
+ },
+ {
+  "chunk": "chunk-45",
+  "id": "05:396",
+  "severity": "imprecise",
+  "field": "date",
+  "current": "2026/6/29",
+  "suggested": "2026/6/30",
+  "confidence": "low",
+  "reason": "NSF, DOE, Fermilab and Carnegie Mellon announce the official LSST start on 30 June 2026 ('Today, we begin...'); no source read gives 29 June as the start date."
+ },
+ {
+  "chunk": "chunk-46",
+  "id": "05:401",
+  "severity": "imprecise",
+  "field": "desc",
+  "current": "A rock and ice slide causes a flash flood on the Nepal-China border that kills at least 900 people.",
+  "suggested": "A suspected rock and ice slide causes a flash flood on the Nepal-China border that kills more than 1,400 people.",
+  "confidence": "medium",
+  "reason": "Onlinekhabar (9 Nov 2026) cites NDRRMA figures of 1,464 dead and 5,285 missing, so 'at least 900' understates the toll. ICIMOD says an ice and rock avalanche likely caused the flood, and scientists still investigate it."
+ }
+]

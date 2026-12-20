@@ -1,0 +1,35 @@
+01:235 | C | ~-1250 | - | c. 1,250 BCE | Shang oracle bone inscriptions | Shang diviners carve questions on bones and turtle shells, the earliest large body of Chinese writing.
+01:61 | P | ~-1200 | - | c. 1,200 BCE | Late Bronze Age collapse | Many Mediterranean and Near Eastern states fall within decades, amid invasions, drought and unrest.
+01:62 | T | ~-1200 | - | c. 1,200 BCE | The Iron Age begins | Ironworking spreads across the Near East and Mediterranean, replacing bronze for tools and weapons.
+01:63 | P | ~-1200 | ~-400 | c. 1,200 – c. 400 BCE | Olmec civilisation | Mesoamerica's earliest major culture, known for colossal stone heads.
+01:236 | R | ~-1157 | - | c. 1,157 BCE | Deir el-Medina strike | Royal tomb workers in Egypt stop work and protest when their grain rations do not arrive, the earliest recorded labour strike.
+01:64 | C | ~-1050 | - | c. 1,050 BCE | The Phoenician alphabet | Phoenician scribes use a 22-letter consonant alphabet, the ancestor of the Greek and Latin alphabets.
+01:68 | P | -1046 | -256 | 1,046 – 256 BCE | Zhou dynasty | China's longest-lasting dynasty; it develops the idea of the Mandate of Heaven.
+01:201 | F | ~-1000 | - | c. 1,000 BCE | Zoroaster | The Iranian prophet Zoroaster teaches a faith of one wise god, Ahura Mazda, and a struggle between truth and lie.
+01:216 | P | ~-1000 | - | c. 1,000 BCE | David and Solomon's kingdom | In biblical tradition, David and Solomon rule a kingdom from Jerusalem, which becomes a religious centre; archaeologists debate its size.
+01:69 | P | -911 | -609 | 911 – 609 BCE | Neo-Assyrian Empire | A militarised empire ruled from Assur, Nimrud and later Nineveh that dominates the Near East and briefly takes Egypt.
+01:176 | F | ~-900 | ~-200 | c. 900 – c. 200 BCE | Chavín de Huántar | A temple centre in the Peruvian Andes spreads a shared religious art style across much of ancient Peru.
+01:65 | X | ~-900 | - | c. 900 BCE | Polynesian ancestors reach Tonga and Samoa | Lapita seafarers, who reached Vanuatu and Fiji by about 1000 BCE, settle Tonga and Samoa.
+01:70 | P | -814 | - | 814 BCE | Carthage is founded | Phoenician settlers from Tyre found the city in North Africa (traditional date).
+01:195 | T | ~-800 | - | c. 800 BCE | Qanat irrigation | Engineers in Persia dig sloping tunnels called qanats that carry groundwater to dry farmland without pumps.
+01:71 | C | -776 | - | 776 BCE | First recorded Olympic Games | Held at Olympia in Greece; the traditional start of Greek chronology.
+01:95 | F | -770 | -221 | 770 – 221 BCE | Hundred Schools of Thought | Confucianism, Daoism, Legalism and Mohism emerge in China.
+01:72 | P | -753 | - | 753 BCE | Rome is founded | The traditional date for the founding of Rome by Romulus.
+01:73 | C | ~-750 | - | c. 750 BCE | Homer's Iliad and Odyssey | Epic poems of the Trojan War and Odysseus' voyage, composed or written down about the 8th century BCE.
+01:74 | P | ~-744 | -656 | c. 744 – 656 BCE | Kushite pharaohs rule Egypt | The Nubian 25th Dynasty rules Egypt; King Piye conquers the country about 727 BCE.
+01:202 | F | ~-700 | - | c. 700 BCE | The Upanishads | These Indian texts explore the self and ultimate reality, and shape later Hindu and Buddhist thought.
+01:75 | P | -626 | -539 | 626 – 539 BCE | Neo-Babylonian Empire | Nebuchadnezzar II rebuilds Babylon and conquers Jerusalem.
+01:76 | W | -612 | - | 612 BCE | Fall of Nineveh | Babylonians and Medes destroy the Assyrian capital, effectively ending the Neo-Assyrian Empire.
+01:257 | C | ~-600 | - | c. 600 BCE | Hanging Gardens of Babylon described | Ancient writers credit Nebuchadnezzar II with terraced gardens at Babylon, but archaeology has not confirmed them, and some scholars place them at Nineveh.
+01:77 | E | ~-600 | - | c. 600 BCE | First coins | Lydia in modern Turkey issues stamped electrum coins, the earliest known coinage.
+01:78 | X | ~-600 | - | c. 600 BCE | Phoenicians sail around Africa | Herodotus reports a voyage ordered by Pharaoh Necho II; historians debate whether it happened.
+01:83 | F | ~-599 | ~-527 | c. 599 – c. 527 BCE | Mahavira | The Jain tradition's 24th Tirthankara teaches non-violence (traditional dates).
+01:79 | F | ~-586 | - | c. 586 BCE | Babylonian exile of the Judeans | Nebuchadnezzar destroys Solomon's Temple and deports Jerusalem's elite to Babylon.
+01:80 | S | -585/5/28 | - | 28 May 585 BCE | Thales and the eclipse | The Greek philosopher is said to have predicted a solar eclipse and sought natural causes for events.
+01:81 | F | ~-563 | ~-483 | c. 563 – c. 483 BCE | The Buddha | Siddhartha Gautama founds Buddhism in northern India; these are traditional dates, and some scholars date him later.
+01:82 | F | -551 | -479 | 551 – 479 BCE | Confucius | The Chinese thinker's teachings on ethics and government shape East Asian society for 2,500 years.
+01:258 | C | ~-550 | -356 | c. 550 – 356 BCE | Temple of Artemis at Ephesus | Funded partly by Croesus of Lydia, the temple at Ephesus rises from about 550 BCE; Herostratus burns it in 356 BCE and it is rebuilt.
+01:85 | P | -550 | -330 | 550 – 330 BCE | Achaemenid Persian Empire | Cyrus the Great founds an empire that his successors extend from Egypt to the Indus, the largest yet seen.
+01:86 | W | -539 | - | 539 BCE | Persia takes Babylon | Cyrus the Great conquers Babylon and lets exiled peoples, including the Judeans, return home.
+01:84 | S | ~-530 | - | c. 530 BCE | Pythagoras and the Pythagoreans | Greek school that studies number, music and geometry, including the theorem named for him.
+01:87 | P | -509 | -27 | 509 – 27 BCE | Roman Republic | Rome overthrows its kings and is governed by elected magistrates and the Senate.

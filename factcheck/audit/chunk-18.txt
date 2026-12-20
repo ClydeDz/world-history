@@ -1,0 +1,35 @@
+03:140 | T | 1698 | - | 1698 | Savery's steam pump | Thomas Savery patents a steam-driven pump to drain mines, an early step towards the steam engine.
+03:161 | D | 1700/1/26 | - | 26 Jan 1700 | The Cascadia earthquake | A giant earthquake off the northwest coast of North America sends a tsunami across the Pacific to Japan.
+03:73 | W | 1700 | 1721 | 1700 – 1721 | Great Northern War | Russia displaces Sweden as the leading Baltic power.
+03:119 | P | ~1701 | - | c. 1701 | Asante Empire rises | Osei Tutu unites Akan chiefdoms around Kumasi under the Golden Stool and defeats Denkyira, making Asante a major West African power.
+03:74 | W | 1701 | 1714 | 1701 – 1714 | War of the Spanish Succession | Europe's powers fight over the Spanish crown.
+03:154 | P | 1703/5/27 | - | 27 May 1703 | Saint Petersburg is founded | Peter the Great founds a new city on the Baltic that later becomes Russia's capital.
+03:76 | S | ~1705 | - | c. 1705 | Halley predicts the return of a comet | Edmond Halley uses Newton's laws to predict the comet's return in 1758.
+03:75 | P | 1707/5/1 | - | 1 May 1707 | Acts of Union | England and Scotland unite as Great Britain.
+03:141 | T | 1709 | - | 1709 | Coke-smelted iron | Abraham Darby uses coke instead of charcoal to smelt iron at Coalbrookdale, which makes iron cheaper and more plentiful.
+03:150 | W | 1709/7/8 | - | 8 Jul 1709 | Battle of Poltava | Peter the Great defeats Charles XII of Sweden, and Russia replaces Sweden as the main Baltic power.
+03:77 | T | 1712 | - | 1712 | Newcomen's steam engine | The first practical steam engine pumps water out of mines.
+03:142 | T | 1714 | - | 1714 | Fahrenheit's mercury thermometer | Daniel Fahrenheit builds accurate mercury thermometers and later proposes a temperature scale.
+03:78 | E | 1720 | - | 1720 | South Sea and Mississippi bubbles | Speculative crashes hit Britain and France.
+03:79 | P | 1721 | 1917 | 1721 – 1917 | Russian Empire | Peter the Great takes the title of emperor; the empire grows across northern Eurasia.
+03:143 | T | 1733 | - | 1733 | The flying shuttle | John Kay patents a shuttle that speeds up weaving, one of the first inventions of the Industrial Revolution.
+03:80 | S | 1735 | - | 1735 | Linnaeus classifies life | The first Systema Naturae sets out a ranked classification of nature; consistent two-part names follow for plants in 1753 and animals in 1758.
+03:81 | T | 1735 | 1761 | 1735 – 1761 | Harrison's marine chronometers | John Harrison builds clocks that solve the problem of finding longitude at sea.
+03:171 | F | 1744 | - | 1744 | Wahhabism and the first Saudi alliance | A pact between the preacher al-Wahhab and Muhammad ibn Saud shapes Arabian Islam and the future Saudi state.
+03:131 | S | 1748 | - | 1748 | Euler transforms mathematics | Leonhard Euler's textbook on analysis gives mathematics much of its modern notation and form.
+03:85 | C | 1751 | 1772 | 1751 – 1772 | The Encyclopédie | Diderot and d'Alembert compile the Enlightenment's great reference work.
+03:104 | T | 1752 | - | 1752 | The lightning rod | Benjamin Franklin's experiments lead to the lightning conductor.
+03:132 | S | 1752 | - | 1752 | Lightning is shown to be electrical | Experiments in France and Philadelphia show that lightning is electricity, as Benjamin Franklin had proposed.
+03:82 | D | 1755/11/1 | - | 1 Nov 1755 | Lisbon earthquake | An earthquake and tsunami destroy the city and shake Enlightenment thought.
+03:83 | W | 1756 | 1763 | 1756 – 1763 | Seven Years' War | Fought across several continents; Britain gains Canada and becomes the leading European power in India.
+03:86 | C | 1756 | 1791 | 1756 – 1791 | Wolfgang Amadeus Mozart | The Austrian composer's lifetime is shown.
+03:84 | W | 1757/6/23 | - | 23 Jun 1757 | Battle of Plassey | The East India Company defeats the Nawab of Bengal, a step toward British rule in India.
+03:90 | E | 1760 | 1840 | 1760 – 1840 | The Industrial Revolution | Mechanised factories, coal and steam transform Britain and then the world.
+03:87 | F | 1762 | - | 1762 | Rousseau's The Social Contract | Argues that legitimate government rests on the will of the people.
+03:88 | T | 1764 | - | 1764 | The spinning jenny | James Hargreaves' machine multiplies the output of cotton spinners.
+03:133 | S | 1766 | - | 1766 | Cavendish discovers hydrogen | Henry Cavendish isolates a flammable gas and shows that it differs from other gases.
+03:92 | X | 1768 | 1779 | 1768 – 1779 | Cook's Pacific voyages | James Cook maps Pacific coasts, lands at Botany Bay in 1770 and is killed in Hawaii in 1779.
+03:89 | T | 1769 | - | 1769 | Watt's improved steam engine | A separate condenser makes steam engines efficient and drives the Industrial Revolution.
+03:91 | D | 1769 | 1770 | 1769 – 1770 | Great Bengal famine | Famine kills perhaps a third of Bengal's population.
+03:93 | P | 1772 | 1795 | 1772 – 1795 | Partitions of Poland | Russia, Prussia and Austria divide Poland between them until it vanishes from the map.
+03:94 | R | 1773/12/16 | - | 16 Dec 1773 | Boston Tea Party | Colonists dump British tea into Boston Harbor to protest taxes.

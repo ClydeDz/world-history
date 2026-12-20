@@ -1,0 +1,35 @@
+{
+  "chunk": "recheck-B",
+  "checked": 27,
+  "verified": [
+    {"id": "02:171", "source": "World History Encyclopedia (Unified Silla Kingdom); Korea Times"},
+    {"id": "02:20", "source": "World History Encyclopedia (Battle of Karbala); EBSCO Research Starters; New World Encyclopedia"},
+    {"id": "02:172", "source": "World History Encyclopedia (K'inich Janaab' Pakal)"},
+    {"id": "02:121", "source": "Origins (Ohio State University), Wu Zetian: The Only Woman Emperor in Chinese History"},
+    {"id": "02:151", "source": "Metropolitan Museum of Art (Byzantium and Islam blog); Encyclopedia.com"},
+    {"id": "02:13", "source": "Metropolitan Museum of Art, Heilbrunn Timeline (Tang Dynasty 618-907)"},
+    {"id": "02:175", "source": "EBSCO Research Starters (Zanj Revolt); JSTOR Daily"},
+    {"id": "02:176", "source": "Sugawara et al. 2012, Sedimentary Geology; Abe et al. 1990, Zisin; GSJ report"},
+    {"id": "02:40", "source": "World History Encyclopedia (Kievan Rus)"},
+    {"id": "02:130", "source": "US National Library of Medicine (Islamic Medical Manuscripts exhibition); PMC article on al-Razi"},
+    {"id": "02:55", "source": "English Heritage (1066 and the Norman Conquest); World History Encyclopedia"},
+    {"id": "02:56", "source": "EBSCO Research Starters (Battle of Manzikert); Princeton (The Seljuqs and Byzantium)"},
+    {"id": "02:60", "source": "World History Encyclopedia (The Capture of Jerusalem, 1099 CE); History Today"},
+    {"id": "02:43", "source": "EBSCO Research Starters (Science and technology of the Song dynasty); PBS NOVA"},
+    {"id": "02:132", "source": "PMC (West 2008, Journal of Applied Physiology); Qatar Digital Library"},
+    {"id": "02:163", "source": "Live Science; Binghamton University news"},
+    {"id": "02:195", "source": "Metropolitan Museum of Art (The Art of the Mamluk Period 1250-1517); History Today"},
+    {"id": "02:70", "source": "Lavigne et al. 2013, PNAS; Guillet et al. 2017, Nature Geoscience"},
+    {"id": "02:74", "source": "History Today (Baghdad Sacked by the Mongols)"},
+    {"id": "02:133", "source": "Biographical Encyclopedia of Astronomers via McGill (Tusi BEA); OER Project"},
+    {"id": "02:153", "source": "Poets.org (Jalal al-Din Rumi)"},
+    {"id": "02:125", "source": "EBSCO Research Starters (Battle of Ayn Jalut); Jordan Times"},
+    {"id": "02:75", "source": "EBSCO Research Starters (Summa Theologica); Stanford (Bartholomew of Lucca on 1265 Rome start)"},
+    {"id": "02:134", "source": "Stanford Encyclopedia of Philosophy (Roger Bacon)"},
+    {"id": "02:196", "source": "Encyclopedia.com (Yekuno Amlak); US Library of Congress Country Studies: Ethiopia"}
+  ],
+  "findings": [
+    {"id": "02:39", "severity": "imprecise", "field": "desc", "current": "The first permanent settlers arrive; the Althing, a national assembly, follows in 930.", "suggested": "According to tradition, the first permanent settlers arrive in 874; the Althing, a national assembly, follows in 930.", "confidence": "medium", "reason": "World History Encyclopedia and Thingvellir National Park give 874 as the traditional date; some estimates give 870, and archaeology at Hafnir suggests earlier presence, so the date needs a qualifier."},
+    {"id": "02:166", "severity": "imprecise", "field": "date", "current": "1095", "suggested": "~1095", "confidence": "low", "reason": "Stanford Encyclopedia of Philosophy says al-Ghazali published his critiques of falsafa around 1095 and that the Incoherence may have been long in the making; the exact year is not firmly fixed."}
+  ]
+}

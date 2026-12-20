@@ -18,16 +18,16 @@ X|~-21000||2|Last Glacial Maximum|Ice sheets reach their greatest extent about 2
 T|~-18000||2|Earliest pottery|Fired clay vessels from Xianrendong Cave in China are about 20,000 years old.
 C|~-15000||2|Lascaux cave paintings|A painted cave in France, about 17,000 years old, famed for its bulls and horses.
 X|~-16000||1|People settle the Americas|Humans spread into the Americas; footprints at White Sands, New Mexico, may be 21,000 to 23,000 years old.
-T|~-12000||3|Dogs are domesticated|The first domesticated animal; the oldest clear dog burials are about 14,000 years old, and genetics may point earlier.
+T|~-14000||3|Dogs are domesticated|The first domesticated animal; dog DNA from Pinarbasi in Turkiye is about 15,800 years old, and domestication may be earlier.
 X|~-9700||1|The Ice Age ends and the Holocene begins|The current warm epoch starts about 11,700 years ago; glaciers retreat and seas rise.
-F|~-9500||1|Göbekli Tepe is built|Hunter-gatherers raise carved stone pillar enclosures in southeast Turkey, the oldest known monumental architecture.
+F|~-9500||1|Göbekli Tepe is built|Hunter-gatherers raise carved stone pillar enclosures in southeast Turkey, among the oldest known monumental architecture.
 T|~-9500||1|Agriculture begins|Farming starts in the Fertile Crescent with wheat, barley and pulses, the start of the Neolithic Revolution.
-P|~-8000||3|Jericho becomes a walled town|One of the oldest continuously settled places on Earth, with a stone wall and tower.
+P|~-8000||3|Jericho becomes a walled town|One of the oldest settled places on Earth, with a stone wall and tower.
 T|~-7000||2|Maize is domesticated|Farmers in southern Mexico breed maize from the wild grass teosinte.
 T|~-7000||3|Rice is domesticated|Rice cultivation develops in the Yangtze River valley in China.
 P|~-7100|~-5700|3|Çatalhöyük|A large Neolithic town in Anatolia; its houses are entered by roof hatches and share walls.
 X|~-6200||3|Doggerland is drowned|Rising seas flood the land that linked Britain to Europe; the Storegga tsunami strikes about the same time.
-T|~-5000||2|Copper smelting begins|Metallurgy appears in the Balkans and the Near East.
+T|~-5000||2|Copper smelting begins|Smelting of copper from ore appears in the Balkans and the Near East; Belovode in Serbia has the earliest securely dated evidence.
 X|~-3500||2|The Green Sahara ends|The African Humid Period ends and grassland gives way to the world's largest hot desert.
 # --- Bronze Age and early civilisations ---
 T|~-3500||1|The wheel is invented|Wheeled vehicles appear around Mesopotamia, the Caucasus and Europe; the Ljubljana Marshes wheel dates to about 3150 BCE.
@@ -36,18 +36,18 @@ C|~-3300||1|Writing emerges in Sumer|Proto-cuneiform tablets from Uruk record go
 T|~-3300||1|The Bronze Age begins|Copper alloyed with arsenic and later tin makes bronze, which spreads widely in the Near East.
 P|~-3300|~-1300|1|Indus Valley Civilisation|Harappa and Mohenjo-daro: planned cities with drains; the mature phase is about 2600 to 1900 BCE.
 C|~-3200||2|Egyptian hieroglyphs|The earliest hieroglyphic writing appears in Egypt, for example on tomb labels at Abydos.
-P|~-3100||1|Egypt is unified|Narmer (Menes) joins Upper and Lower Egypt, starting the pharaonic state.
+P|~-3100||1|Egypt is unified|Narmer, often identified with the traditional founder Menes, is credited with joining Upper and Lower Egypt, starting the pharaonic state.
 T|~-3000||2|Stonehenge begins|The first earthwork enclosure is dug in England; the large sarsen stones are raised about 2500 BCE.
 P|~-3000|~-1800|2|Norte Chico (Caral) civilisation|A complex society on the coast of Peru with monumental platform mounds, among the oldest in the Americas.
-P|~-2700|~-1450|2|Minoan civilisation|A palace culture on Crete centred on Knossos; Europe's first advanced Bronze Age society.
+P|~-2700|~-1450|2|Minoan civilisation|A palace culture on Crete centred on Knossos, often regarded as Europe's first advanced Bronze Age society.
 P|-2686|-2181|2|Old Kingdom of Egypt|The age of the pyramid builders.
 T|~-2560||1|Great Pyramid of Giza|Pharaoh Khufu's tomb, built about 2600 to 2560 BCE, is the tallest human-made structure for some 3,800 years.
 D|~-2200||3|The 4.2 kiloyear drought|A severe, long drought across Africa and Asia coincides with the collapse of the Akkadian Empire and Egypt's Old Kingdom.
 T|~-2200||3|Modern domestic horses appear|The domestic horse lineage spreads from the Eurasian steppe, enabling chariots and later cavalry.
 P|-2334|-2154|1|Akkadian Empire|Sargon of Akkad unites the city-states of Mesopotamia, creating one of the first empires.
-C|~-2285||3|Enheduanna, the first named author|A priestess of Ur composes hymns to the goddess Inanna.
+C|~-2285||3|Enheduanna, often called the first named author|A priestess of Ur composes hymns to the goddess Inanna.
 P|~-2100||3|Code of Ur-Nammu|The oldest known surviving law code, from the Sumerian city of Ur.
-C|~-2100||2|Epic of Gilgamesh|Sumerian poems about the king of Uruk, the earliest great work of literature.
+C|~-2100||2|Epic of Gilgamesh|Sumerian poems about the king of Uruk, often regarded as the earliest surviving great work of literature.
 P|~-1754||1|Code of Hammurabi|The Babylonian king has 282 laws inscribed on a stone stele.
 D|~-1600||1|Minoan eruption of Thera|A huge volcanic eruption on Santorini devastates the Aegean; its date, about 1600 BCE, is debated.
 P|~-1600|-1046|1|Shang dynasty|China's first dynasty with written records: oracle bones, bronze casting and chariots.
@@ -84,12 +84,12 @@ F|~-599|~-527|3|Mahavira|The Jain tradition's 24th Tirthankara teaches non-viole
 S|~-530||3|Pythagoras and the Pythagoreans|Greek school that studies number, music and geometry, including the theorem named for him.
 P|-550|-330|1|Achaemenid Persian Empire|Cyrus the Great founds an empire that his successors extend from Egypt to the Indus, the largest yet seen.
 W|-539||2|Persia takes Babylon|Cyrus the Great conquers Babylon and lets exiled peoples, including the Judeans, return home.
-P|-509|-27|1|Roman Republic|Rome overthrows its kings and is governed by elected magistrates and the Senate.
+P|-509|-27|1|Roman Republic|By tradition in 509 BCE, Rome overthrows its kings and is governed by elected magistrates and the Senate.
 R|-508||1|Athenian democracy|Cleisthenes' reforms create one of the first democracies, with an assembly of citizens.
 W|-499|-449|1|Greco-Persian Wars|Greek city-states resist Persian invasion, including at Marathon, Thermopylae and Salamis.
 W|-490||3|Battle of Marathon|Athenians defeat the first Persian invasion force.
 W|-480||2|Thermopylae and Salamis|A Greek force holds Thermopylae against Persia; the Greek fleet wins at Salamis.
-C|~-500||2|Sun Tzu's The Art of War|The Chinese military treatise, traditionally credited to Sun Tzu, is still widely read.
+C|~-500||2|Sun Tzu's The Art of War|The Chinese military treatise, traditionally credited to Sun Tzu and dated variously to the 5th or 4th century BCE, is still widely read.
 C|-472||3|Aeschylus's The Persians|The oldest surviving Greek play, performed in 472 BCE.
 W|-475|-221|2|Warring States period|Seven Chinese states fight for supremacy until Qin unifies China.
 F|-770|-221|2|Hundred Schools of Thought|Confucianism, Daoism, Legalism and Mohism emerge in China.
@@ -140,10 +140,10 @@ F|~30||1|Crucifixion of Jesus|The Romans execute Jesus of Nazareth in Judea; his
 P|~30|~375|2|Kushan Empire|Rules Central Asia and northern India, promoting Buddhism and Silk Road trade.
 D|64/7/19||3|Great Fire of Rome|A fire destroys much of the city; Nero is blamed by rumour.
 W|70||2|Destruction of the Second Temple|Rome crushes the Jewish revolt and destroys the Temple in Jerusalem.
-D|79||1|Vesuvius buries Pompeii|The eruption covers Pompeii and Herculaneum in ash and preserves them.
+D|79||1|Vesuvius buries Pompeii|The eruption buries Pompeii and Herculaneum under ash, pumice and pyroclastic flows and preserves them.
 T|80||2|The Colosseum opens|A huge amphitheatre in Rome that holds tens of thousands of spectators.
 T|~60||3|Hero's steam device|Hero of Alexandria describes the aeolipile, a simple steam-driven device.
-P|~100|~940|2|Kingdom of Aksum|An Ethiopian trading empire on the Red Sea; it adopted Christianity in the 4th century.
+P|~100|~800|2|Kingdom of Aksum|An Ethiopian trading empire on the Red Sea; it adopted Christianity in the 4th century.
 T|105||1|Cai Lun and papermaking|A Han court official reports an improved paper made from bark, rags and fishnets.
 P|117||2|Roman Empire at its greatest extent|Under Trajan, Rome spans from Britain to Mesopotamia.
 T|132||3|Zhang Heng's seismoscope|The Chinese polymath builds a device to detect distant earthquakes.
@@ -163,19 +163,19 @@ F|325||2|Council of Nicaea|The first ecumenical Christian council defines core d
 P|330||1|Constantinople is founded|Constantine dedicates a new capital on the Bosphorus; it later becomes the Byzantine capital.
 W|378||2|Battle of Adrianople|Goths destroy a Roman army and kill Emperor Valens, a blow to Roman power.
 F|380||2|Christianity becomes the Roman state religion|Theodosius I's Edict of Thessalonica makes Nicene Christianity the empire's faith.
-P|395|1453|1|Byzantine Empire|The eastern Roman Empire outlives the West by nearly a thousand years.
+P|395|1453|1|Byzantine Empire|The eastern Roman Empire, conventionally dated from 330 or 395, outlives the West by nearly a thousand years.
 S|415||3|Hypatia is murdered|The Alexandrian mathematician and philosopher is killed by a mob.
 W|410||1|Visigoths sack Rome|Alaric's army enters the city, a shock to the ancient world.
 W|~434|453|2|Attila and the Huns|Attila leads the Huns, raiding the Eastern Empire, Gaul and Italy until he dies in 453.
 P|476/9/4||1|Fall of the Western Roman Empire|Odoacer deposes Romulus Augustulus; the traditional end of antiquity in the West.
-T|~-7000||3|Farming begins at Mehrgarh|Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle, in one of the earliest known farming villages in South Asia.
+T|~-7000||3|Farming begins at Mehrgarh|Early farmers in Balochistan, Pakistan, grow barley and wheat and herd cattle; the founding date is debated, from about 7000 to 5000 BCE.
 C|~-5000|~-3000|3|Yangshao culture|Neolithic millet farmers along China's Yellow River build villages and make painted pottery.
 X|~-3000||2|Austronesian expansion begins|Austronesian-speaking farmers leave Taiwan and start to spread across the Philippines, Indonesia and later the Pacific and Madagascar.
 P|~-2500|~-1500|3|Kingdom of Kerma|A powerful Nubian kingdom in Sudan, centred on Kerma, trades with and rivals Middle Kingdom Egypt.
 P|~-1900|~-1500|3|Erlitou culture|An early Bronze Age state in China's Yellow River valley with palaces and bronze casting, often linked to the Xia dynasty.
 F|~-900|~-200|3|Chavín de Huántar|A temple centre in the Peruvian Andes spreads a shared religious art style across much of ancient Peru.
-W|-53||3|Battle of Carrhae|Parthian horse archers and cataphracts destroy a Roman army under Crassus, who is killed at a parley after the battle; Roman expansion east of the Euphrates halts.
-P|~-300|~350|2|Kingdom of Kush at Meroe|The Nubian kingdom of Kush rules from Meroe, builds pyramids, smelts iron and develops the Meroitic script.
+W|-53||3|Battle of Carrhae|Parthian horse archers and cataphracts destroy a Roman army under Crassus, who dies at a parley after the battle; Roman expansion east stalls for generations.
+P|~-300|~350|2|Kingdom of Kush at Meroe|From about 300 BCE Kush buries its kings at Meroe, its capital since the 6th century BCE, smelts iron and develops the Meroitic script.
 W|208||3|Battle of Red Cliffs|Allied southern forces defeat Cao Cao on the Yangtze, preventing reunification and leading to the Three Kingdoms.
 P|9|23|2|Wang Mang's Xin dynasty|Wang Mang seizes the Han throne and attempts radical land reforms before rebels kill him and the Han restore power.
 P|~100|~800|3|Moche civilisation|On Peru's north coast, the Moche build adobe pyramids and irrigation canals and make fine ceramics and metalwork.
@@ -194,25 +194,25 @@ T|~-2500||3|Indus cities build drains and baths|Cities such as Mohenjo-daro have
 T|~-2000||3|The horse-drawn chariot|Light chariots with spoked wheels appear on the Eurasian steppe and spread across the Near East, China and Europe over the next centuries.
 T|~-800||3|Qanat irrigation|Engineers in Persia dig sloping tunnels called qanats that carry groundwater to dry farmland without pumps.
 T|~-270||3|Ctesibius and the water clock|Ctesibius of Alexandria is credited with an improved water clock and with the force pump.
-T|~-50||3|Glassblowing|Craftsmen in the Roman-ruled Levant invent glassblowing, which makes glass vessels cheap and common.
+T|~-50||3|Glassblowing|Craftsmen in the Syro-Palestinian region invent glassblowing in the 1st century BCE, which makes glass vessels cheap and common.
 T|~-100||3|Watermills|Watermills for grinding grain spread across the Mediterranean world and later power many other crafts.
 W|451||3|Battle of the Catalaunian Plains|A Roman and Visigothic army halts Attila's Huns in Gaul.
-D|365/7/21||3|The Crete earthquake and tsunami|A huge earthquake near Crete sends a tsunami across the eastern Mediterranean and devastates Alexandria.
-F|~-1000||3|Zoroaster|The Iranian prophet Zoroaster teaches a faith of one wise god, Ahura Mazda, and a struggle between truth and lie.
+D|365/7/21||3|The Crete earthquake and tsunami|A huge earthquake near Crete sends a tsunami across the eastern Mediterranean, and Ammianus reports heavy damage at Alexandria.
+F|~-1000||3|Zoroaster|The Iranian prophet Zoroaster, whose dates scholars debate, teaches a faith of one wise god, Ahura Mazda, and a struggle between truth and lie.
 F|~-700||3|The Upanishads|These Indian texts explore the self and ultimate reality, and shape later Hindu and Buddhist thought.
 F|~-350||3|The Daodejing|A short text, traditionally credited to Laozi, founds Daoism and teaches life in harmony with the Dao.
 F|~-200||3|The Bhagavad Gita|This dialogue between the prince Arjuna and the god Krishna becomes a central text of Hinduism.
 F|~50||3|Paul's missionary journeys|Paul of Tarsus carries Christianity across the eastern Roman world and writes letters later included in the New Testament.
 F|~200||3|The Mishnah is written down|Rabbi Judah the Prince records Jewish oral law in the Mishnah, a base for rabbinic Judaism.
-S|~-300||2|Sushruta Samhita describes surgery|An Indian medical text, with a core from the last centuries BCE, describes hundreds of surgical procedures and instruments, including early plastic surgery of the nose.
+S|~-300||2|Sushruta Samhita describes surgery|An Indian medical text, with a core from the last centuries BCE, describes many surgical procedures and instruments, including early plastic surgery of the nose.
 S|~-36||3|The Mesoamerican Long Count and zero|A place-value calendar called the Long Count is in use by 36 BCE, and later inscriptions use a zero, invented independently of the Old World.
 T|~-1760000||2|Acheulean hand axes|Early humans make the first shaped, symmetrical stone tools, a design used for over a million years.
-T|~-62000||3|The bow and arrow in southern Africa|Stone arrowheads at Sibudu Cave show early use of complex projectile weapons.
+T|~-62000||3|The bow and arrow in southern Africa|Small stone points at Sibudu Cave, about 64,000 years old, suggest early use of the bow and arrow.
 T|~-6000||3|The potato is domesticated|Farmers in the Andes domesticate the potato, a crop that later feeds much of the world.
-T|~-3000||3|Silk production begins in China|Farmers raise silkworms for thread, which gives China a luxury product that drives long-distance trade for thousands of years.
+T|~-3500||3|Silk production begins in China|Farmers raise silkworms for thread, which gives China a luxury product that drives long-distance trade for thousands of years.
 T|~-500||3|Iron smelting in sub-Saharan Africa|African smiths, as in the Nok culture, make iron tools that help farming and the spread of Bantu-speaking peoples.
 T|~-256||3|The Dujiangyan irrigation system|Li Bing's river-control works, built without a dam, still irrigate the Sichuan plain today.
-T|~350||3|Sugar is crystallised in India|Gupta-era India learns to make granulated sugar, which later reshapes world trade.
+T|~350||3|Sugar is crystallised in India|India learns to make crystallised sugar, traditionally dated to the Gupta era though some historians place it earlier, which later reshapes world trade.
 P|~-1000||3|David and Solomon's kingdom|In biblical tradition, David and Solomon rule a kingdom from Jerusalem, which becomes a religious centre; archaeologists debate its size.
 W|-202||2|Battle of Zama|Scipio defeats Hannibal in North Africa, and Rome becomes the leading power of the western Mediterranean.
 W|~-1457||3|Battle of Megiddo|Thutmose III defeats a Canaanite coalition in one of the earliest battles recorded in detail.
@@ -238,10 +238,10 @@ C|~8||3|Ovid's Metamorphoses|The Roman poet Ovid completes the Metamorphoses, a 
 D|11||3|The Yellow River changes course|The Yellow River breaks its banks and shifts course, causing floods and famine that weaken Wang Mang's Xin dynasty.
 R|40|43|3|Trưng sisters' revolt|The sisters Trưng Trắc and Trưng Nhị lead a revolt against Han rule in northern Vietnam until Han forces defeat them.
 S|~60||3|Dioscorides' De materia medica|The Greek physician Dioscorides describes about 600 medicinal plants, a work used as a standard reference for over 1,500 years.
-X|97||3|Gan Ying travels towards Rome|The Han envoy Gan Ying travels west towards the Roman Empire but turns back at a western sea, probably the Persian Gulf.
+X|97||3|Gan Ying travels towards Rome|The Han envoy Gan Ying travels west towards the Roman Empire but turns back at a western sea, possibly the Persian Gulf.
 W|132|136|2|Bar Kokhba revolt|A Jewish revolt in Judea led by Simon bar Kokhba ends in Roman victory, heavy losses and the expulsion of Jews from Jerusalem.
 X|166||3|Roman envoys reach Han China|Chinese records state that envoys from the Roman ruler Andun, probably Marcus Aurelius, reach the Han court by sea.
-R|184|205|2|Yellow Turban Rebellion|A peasant uprising led by the Daoist Zhang Jue spreads across Han China and greatly weakens the dynasty.
+R|184|205|2|Yellow Turban Rebellion|A peasant uprising led by the Daoist Zhang Jue spreads across Han China; crushed by 185, its remnants fight on and greatly weaken the dynasty.
 R|212||2|Roman citizenship for all free men|The Constitutio Antoniniana of Emperor Caracalla gives Roman citizenship to almost all free inhabitants of the empire.
 D|249|262|3|Plague of Cyprian|An epidemic of unknown cause spreads across the Roman Empire and kills large numbers of people during the Crisis of the Third Century.
 S|263||3|Liu Hui's commentary on mathematics|The Chinese mathematician Liu Hui writes a commentary on the Nine Chapters and calculates pi as about 3.1416 with polygons.
@@ -261,3 +261,30 @@ T|~-353|~1522|3|Mausoleum at Halicarnassus|The tomb of Mausolus, built about 350
 T|~-292|~-226|3|Colossus of Rhodes|Chares of Lindos builds a bronze statue of Helios at Rhodes about 292 to 280 BCE; an earthquake topples it about 226 BCE.
 T|~-300|~1323|2|Lighthouse of Alexandria|Begun under Ptolemy I and completed under Ptolemy II about 280 BCE, the lighthouse on Pharos stands until 14th-century earthquakes ruin it.
 C|~-140||3|Antipater of Sidon lists Seven Wonders|The Greek poet Antipater of Sidon names the Seven Wonders in an epigram, one of the earliest surviving lists of them.
+S|~-13800000000||1|The Big Bang|The universe begins in a hot, dense state and starts to expand, about 13.8 billion years ago.
+X|~-4540000000||1|The Solar System and the Earth form|The Sun and planets form from a cloud of gas and dust, and the Earth forms about 4.54 billion years ago.
+X|~-4500000000||3|A giant impact forms the Moon|A Mars-sized body, often called Theia, hits the young Earth, and the debris forms the Moon, according to the main theory.
+S|~-3450000000||1|Earliest widely accepted evidence of life|Stromatolites in Western Australia show that microbial life exists by about 3.4 to 3.5 billion years ago, though the oldest examples are debated.
+S|~-2400000000||3|The Great Oxidation Event|Oxygen from photosynthetic cyanobacteria starts to build up in the atmosphere for the first time, about 2.4 billion years ago.
+S|~-575000000||3|The Ediacaran biota appears|Large, complex multicellular organisms appear in the oceans for the first time, about 575 million years ago.
+S|~-539000000||2|The Cambrian explosion|Most major animal groups appear in the fossil record in a rapid burst of diversification, starting about 539 million years ago.
+S|~-470000000||3|Plants colonise the land|Fossil spores show that the first land plants, related to liverworts, grow on land by about 470 million years ago.
+D|~-445000000||3|The end-Ordovician mass extinction|Glaciation and falling sea levels kill an estimated 85 percent of marine species, about 445 million years ago.
+S|~-375000000||3|Tiktaalik and the move onto land|Tiktaalik, a fish with limb-like fins, shows the transition from fish to the first four-limbed land animals, about 375 million years ago.
+D|~-372000000||3|The Late Devonian mass extinction|A series of extinction pulses, with a main pulse about 372 million years ago, kills about half of all marine genera.
+D|~-252000000||2|The Great Dying|The Permian-Triassic extinction, linked to Siberian Traps eruptions, kills an estimated 81 to 96 percent of marine species.
+S|~-230000000||3|The first dinosaurs appear|Early dinosaurs such as Eoraptor and Herrerasaurus live in what is now Argentina, about 230 million years ago.
+S|~-230000000|~-66000000|2|The Age of Dinosaurs|Dinosaurs rise in the Late Triassic and dominate land ecosystems through the Jurassic and Cretaceous periods.
+D|~-201000000||3|The end-Triassic mass extinction|An estimated three quarters of species die out about 201 million years ago, which lets dinosaurs become dominant.
+X|~-200000000||3|Pangaea begins to break apart|The supercontinent Pangaea starts to split about 200 million years ago, and the Atlantic Ocean begins to open.
+S|~-150000000||3|Archaeopteryx|Archaeopteryx, a feathered dinosaur with wings and teeth, lives in what is now Germany, about 150 million years ago.
+S|~-135000000||3|The first flowering plants|The earliest widely accepted fossil pollen of flowering plants dates from about 135 to 130 million years ago, in the Early Cretaceous.
+D|~-66000000||1|The Chicxulub asteroid impact|An asteroid hits Mexico and causes a mass extinction that kills all non-bird dinosaurs and about three quarters of species.
+X|~-50000000||3|India collides with Asia|The Indian plate meets the Eurasian plate about 50 million years ago, though estimates vary, and the collision starts the rise of the Himalayas.
+X|~-34000000||3|The Antarctic ice sheet forms|The Earth cools and a large ice sheet forms on Antarctica, about 34 million years ago.
+S|~-7000000||2|Sahelanthropus, an early hominin|Sahelanthropus tchadensis lives in Chad about 7 million years ago, and it is a candidate for the earliest known human ancestor.
+S|~-66000000|~-56000000|2|Mammals diversify after the dinosaurs|After the non-bird dinosaurs die out, mammals fill the empty niches and diversify rapidly over about ten million years.
+D|~-56000000||2|The Paleocene-Eocene Thermal Maximum|A sudden global warming lasts about 200,000 years, and the earliest modern-type primates and hoofed mammals spread quickly across the northern continents.
+S|~-50000000|~-40000000|2|Whales evolve from land mammals|Land-living whale ancestors such as Pakicetus give rise, over about ten million years, to fully aquatic whales such as Basilosaurus.
+S|~-25000000||2|Apes and Old World monkeys diverge|Fossil jaws from Tanzania, about 25 million years old, suggest that the ape and Old World monkey lineages have already separated.
+S|~-20000000|~-5000000|3|Grasslands spread and grazing mammals rise|Over millions of years, grasslands spread as climates cool and dry, and many hoofed mammals, including horses, evolve high-crowned teeth suited to grazing.

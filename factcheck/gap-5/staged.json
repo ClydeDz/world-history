@@ -1,0 +1,342 @@
+[
+ {
+  "id": "G-I01",
+  "area": "I",
+  "lane": "S",
+  "date": "~-13800000000",
+  "end": "",
+  "imp": 2,
+  "title": "The Big Bang",
+  "desc": "The universe begins in a hot, dense state and starts to expand, about 13.8 billion years ago."
+ },
+ {
+  "id": "G-I02",
+  "area": "I",
+  "lane": "X",
+  "date": "~-4540000000",
+  "end": "",
+  "imp": 2,
+  "title": "The Solar System and the Earth form",
+  "desc": "The Sun and planets form from a cloud of gas and dust, and the Earth forms about 4.54 billion years ago."
+ },
+ {
+  "id": "G-I03",
+  "area": "I",
+  "lane": "X",
+  "date": "~-4500000000",
+  "end": "",
+  "imp": 3,
+  "title": "A giant impact forms the Moon",
+  "desc": "A Mars-sized body, often called Theia, hits the young Earth, and the debris forms the Moon, according to the main theory."
+ },
+ {
+  "id": "G-I04",
+  "area": "I",
+  "lane": "S",
+  "date": "~-3500000000",
+  "end": "",
+  "imp": 2,
+  "title": "Earliest evidence of life on Earth",
+  "desc": "Stromatolites in Western Australia show that microbial life exists at least about 3.5 billion years ago."
+ },
+ {
+  "id": "G-I05",
+  "area": "I",
+  "lane": "S",
+  "date": "~-2400000000",
+  "end": "",
+  "imp": 3,
+  "title": "The Great Oxidation Event",
+  "desc": "Oxygen from photosynthetic cyanobacteria starts to build up in the atmosphere for the first time, about 2.4 billion years ago."
+ },
+ {
+  "id": "G-I06",
+  "area": "I",
+  "lane": "S",
+  "date": "~-575000000",
+  "end": "",
+  "imp": 3,
+  "title": "The Ediacaran biota appears",
+  "desc": "Large, complex multicellular organisms appear in the oceans for the first time, about 575 million years ago."
+ },
+ {
+  "id": "G-I07",
+  "area": "I",
+  "lane": "S",
+  "date": "~-539000000",
+  "end": "",
+  "imp": 2,
+  "title": "The Cambrian explosion",
+  "desc": "Most major animal groups appear in the fossil record in a rapid burst of diversification, starting about 539 million years ago."
+ },
+ {
+  "id": "G-I08",
+  "area": "I",
+  "lane": "S",
+  "date": "~-470000000",
+  "end": "",
+  "imp": 3,
+  "title": "Plants colonise the land",
+  "desc": "Fossil spores show that the first land plants, related to liverworts, grow on land by about 470 million years ago."
+ },
+ {
+  "id": "G-I09",
+  "area": "I",
+  "lane": "D",
+  "date": "~-445000000",
+  "end": "",
+  "imp": 3,
+  "title": "The end-Ordovician mass extinction",
+  "desc": "Glaciation and falling sea levels kill an estimated 85 percent of marine species, about 445 million years ago."
+ },
+ {
+  "id": "G-I10",
+  "area": "I",
+  "lane": "S",
+  "date": "~-375000000",
+  "end": "",
+  "imp": 3,
+  "title": "Tiktaalik and the move onto land",
+  "desc": "Tiktaalik, a fish with limb-like fins, shows the transition from fish to the first four-limbed land animals, about 375 million years ago."
+ },
+ {
+  "id": "G-I11",
+  "area": "I",
+  "lane": "D",
+  "date": "~-372000000",
+  "end": "",
+  "imp": 3,
+  "title": "The Late Devonian mass extinction",
+  "desc": "A series of extinction pulses, with a main pulse about 372 million years ago, kills about half of all marine genera."
+ },
+ {
+  "id": "G-I12",
+  "area": "I",
+  "lane": "D",
+  "date": "~-252000000",
+  "end": "",
+  "imp": 2,
+  "title": "The Great Dying",
+  "desc": "The Permian-Triassic extinction, linked to Siberian Traps eruptions, kills an estimated 80 to 90 percent of marine species."
+ },
+ {
+  "id": "G-I13",
+  "area": "I",
+  "lane": "S",
+  "date": "~-230000000",
+  "end": "",
+  "imp": 3,
+  "title": "The first dinosaurs appear",
+  "desc": "Early dinosaurs such as Eoraptor and Herrerasaurus live in what is now Argentina, about 230 million years ago."
+ },
+ {
+  "id": "G-I14",
+  "area": "I",
+  "lane": "S",
+  "date": "~-230000000",
+  "end": "~-66000000",
+  "imp": 2,
+  "title": "The Age of Dinosaurs",
+  "desc": "Dinosaurs rise in the Late Triassic and dominate land ecosystems through the Jurassic and Cretaceous periods."
+ },
+ {
+  "id": "G-I15",
+  "area": "I",
+  "lane": "D",
+  "date": "~-201000000",
+  "end": "",
+  "imp": 3,
+  "title": "The end-Triassic mass extinction",
+  "desc": "An estimated three quarters of species die out about 201 million years ago, which lets dinosaurs become dominant."
+ },
+ {
+  "id": "G-I16",
+  "area": "I",
+  "lane": "X",
+  "date": "~-200000000",
+  "end": "",
+  "imp": 3,
+  "title": "Pangaea begins to break apart",
+  "desc": "The supercontinent Pangaea starts to split about 200 million years ago, and the Atlantic Ocean begins to open."
+ },
+ {
+  "id": "G-I17",
+  "area": "I",
+  "lane": "S",
+  "date": "~-150000000",
+  "end": "",
+  "imp": 3,
+  "title": "Archaeopteryx",
+  "desc": "Archaeopteryx, a feathered dinosaur with wings and teeth, lives in what is now Germany, about 150 million years ago."
+ },
+ {
+  "id": "G-I18",
+  "area": "I",
+  "lane": "S",
+  "date": "~-130000000",
+  "end": "",
+  "imp": 3,
+  "title": "The first flowering plants",
+  "desc": "The earliest known fossil pollen of flowering plants dates from about 130 million years ago, in the Early Cretaceous."
+ },
+ {
+  "id": "G-I19",
+  "area": "I",
+  "lane": "D",
+  "date": "~-66000000",
+  "end": "",
+  "imp": 2,
+  "title": "The Chicxulub asteroid impact",
+  "desc": "An asteroid hits Mexico and causes a mass extinction that kills all non-bird dinosaurs and about three quarters of species."
+ },
+ {
+  "id": "G-I20",
+  "area": "I",
+  "lane": "X",
+  "date": "~-50000000",
+  "end": "",
+  "imp": 3,
+  "title": "India collides with Asia",
+  "desc": "The Indian plate meets the Eurasian plate about 50 million years ago, and the collision starts the rise of the Himalayas."
+ },
+ {
+  "id": "G-I21",
+  "area": "I",
+  "lane": "X",
+  "date": "~-34000000",
+  "end": "",
+  "imp": 3,
+  "title": "The Antarctic ice sheet forms",
+  "desc": "The Earth cools and a large ice sheet forms on Antarctica, about 34 million years ago."
+ },
+ {
+  "id": "G-I22",
+  "area": "I",
+  "lane": "S",
+  "date": "~-7000000",
+  "end": "",
+  "imp": 2,
+  "title": "Sahelanthropus, an early hominin",
+  "desc": "Sahelanthropus tchadensis lives in Chad about 7 million years ago, and it is a candidate for the earliest known human ancestor."
+ },
+ {
+  "id": "G-J01",
+  "area": "J",
+  "lane": "S",
+  "date": "1824/2/20",
+  "end": "",
+  "imp": 2,
+  "title": "Buckland names Megalosaurus",
+  "desc": "William Buckland describes Megalosaurus to the Geological Society of London, the first scientific description of a dinosaur."
+ },
+ {
+  "id": "G-J02",
+  "area": "J",
+  "lane": "S",
+  "date": "1825/2/10",
+  "end": "",
+  "imp": 3,
+  "title": "Mantell describes Iguanodon",
+  "desc": "Gideon Mantell presents Iguanodon to the Royal Society, the second dinosaur to receive a scientific description."
+ },
+ {
+  "id": "G-J03",
+  "area": "J",
+  "lane": "S",
+  "date": "1842",
+  "end": "",
+  "imp": 2,
+  "title": "Richard Owen coins the word dinosaur",
+  "desc": "Richard Owen names the group Dinosauria, meaning \"terrible lizards\", in a report on British fossil reptiles."
+ },
+ {
+  "id": "G-J04",
+  "area": "J",
+  "lane": "C",
+  "date": "1854",
+  "end": "",
+  "imp": 3,
+  "title": "Crystal Palace dinosaur sculptures open",
+  "desc": "Life-size dinosaur models by Benjamin Waterhouse Hawkins open to the public in the Crystal Palace park in south London."
+ },
+ {
+  "id": "G-J05",
+  "area": "J",
+  "lane": "S",
+  "date": "1861",
+  "end": "",
+  "imp": 3,
+  "title": "First Archaeopteryx skeleton is found",
+  "desc": "Quarry workers in Bavaria find a feathered skeleton that becomes a key fossil link between dinosaurs and birds."
+ },
+ {
+  "id": "G-J06",
+  "area": "J",
+  "lane": "S",
+  "date": "1877",
+  "end": "1892",
+  "imp": 3,
+  "title": "The Bone Wars between Cope and Marsh",
+  "desc": "Edward Drinker Cope and Othniel Charles Marsh compete fiercely to find and name dinosaur fossils in the American West."
+ },
+ {
+  "id": "G-J07",
+  "area": "J",
+  "lane": "S",
+  "date": "1991",
+  "end": "",
+  "imp": 2,
+  "title": "Chicxulub crater linked to the extinction",
+  "desc": "Alan Hildebrand and colleagues identify the buried Chicxulub crater in Mexico as a possible impact site for the dinosaur extinction."
+ },
+ {
+  "id": "G-J08",
+  "area": "J",
+  "lane": "C",
+  "date": "1993/6/11",
+  "end": "",
+  "imp": 3,
+  "title": "Jurassic Park opens in cinemas",
+  "desc": "Steven Spielberg's dinosaur film opens and becomes the highest-grossing film of all time until 1997."
+ },
+ {
+  "id": "G-J09",
+  "area": "J",
+  "lane": "S",
+  "date": "1994/7/16",
+  "end": "1994/7/22",
+  "imp": 3,
+  "title": "Comet Shoemaker-Levy 9 hits Jupiter",
+  "desc": "More than 20 fragments of a comet strike Jupiter, the first observed collision of two bodies in the Solar System."
+ },
+ {
+  "id": "G-J10",
+  "area": "J",
+  "lane": "S",
+  "date": "1996",
+  "end": "",
+  "imp": 3,
+  "title": "Sinosauropteryx is found in China",
+  "desc": "Scientists describe Sinosauropteryx from Liaoning, the first non-bird dinosaur found with evidence of feathers."
+ },
+ {
+  "id": "G-J11",
+  "area": "J",
+  "lane": "D",
+  "date": "2013/2/15",
+  "end": "",
+  "imp": 3,
+  "title": "The Chelyabinsk meteor",
+  "desc": "An asteroid about 18 metres wide explodes over Chelyabinsk in Russia, and broken glass injures about 1,500 people."
+ },
+ {
+  "id": "G-J12",
+  "area": "J",
+  "lane": "T",
+  "date": "2022/9/26",
+  "end": "",
+  "imp": 2,
+  "title": "DART changes an asteroid's orbit",
+  "desc": "NASA's DART spacecraft hits the asteroid Dimorphos and shortens its orbit by about 33 minutes, the first test of planetary defence."
+ }
+]

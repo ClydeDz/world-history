@@ -1,0 +1,35 @@
+02:110 | P | ~1100 | ~1450 | c. 1100 – c. 1450 | Great Zimbabwe | The stone-walled capital of a Shona trading state in southern Africa.
+02:162 | X | ~1100 | - | c. 1100 | Polynesians reach Hawaii and Rapa Nui | Polynesian navigators settle Hawaii and, later, Rapa Nui (Easter Island), the far corners of the Pacific triangle.
+02:61 | C | ~1113 | - | c. 1113 | Angkor Wat | The Khmer king Suryavarman II begins the vast temple, the largest religious monument in the world.
+02:193 | X | 1154 | - | 1154 | Al-Idrisi's world map for Roger II | At the Norman court in Sicily, al-Idrisi completes a world geography and map, the Tabula Rogeriana, for King Roger II.
+02:62 | C | 1163 | 1345 | 1163 – 1345 | Notre-Dame de Paris is built | The Gothic cathedral is begun in 1163 and largely finished by 1345.
+02:167 | F | ~1175 | - | c. 1175 | Zhu Xi's Neo-Confucianism | His synthesis of Confucian thought becomes the state orthodoxy of China, and shapes Korea and Japan.
+02:194 | F | ~1180 | - | c. 1180 | Averroes's Incoherence of the Incoherence | Ibn Rushd (Averroes) defends Aristotelian philosophy against al-Ghazali; his Aristotle commentaries later shape European scholasticism.
+02:141 | T | ~1185 | - | c. 1185 | Windmills appear in Europe | Windmills for grinding grain are recorded in England and northern France, which adds a new source of power.
+02:63 | P | 1185 | - | 1185 | Kamakura shogunate begins | The Minamoto clan's victory starts the era of warrior rule in Japan, which lasts until 1868.
+02:64 | W | 1187/7/4 | - | 4 Jul 1187 | Battle of Hattin | Saladin crushes the Crusader army; Jerusalem falls to him in October 1187.
+02:168 | F | 1190 | - | 1190 | Maimonides's Guide for the Perplexed | Maimonides joins Aristotelian philosophy with Jewish faith.
+02:124 | C | ~1200 | - | c. 1200 | Rock-hewn churches of Lalibela | Under King Lalibela of the Zagwe dynasty, Ethiopians carve monolithic churches out of solid rock.
+02:150 | E | ~1200 | - | c. 1200 | Swahili city-states trade across the Indian Ocean | Kilwa, Mombasa and other East African ports trade gold, ivory and other goods with Arabia, India and China.
+02:65 | S | 1202 | - | 1202 | Fibonacci's Liber Abaci | Introduces Hindu-Arabic numerals to Europe's merchants.
+02:66 | W | 1204 | - | 1204 | Fourth Crusade sacks Constantinople | Crusaders loot the Christian city and set up a Latin Empire; Byzantium never fully recovers.
+02:142 | T | 1206 | - | 1206 | Al-Jazari's Book of Ingenious Devices | The engineer al-Jazari describes water-raising machines, clocks and automata, including crank mechanisms.
+02:67 | P | 1206 | 1368 | 1206 – 1368 | Mongol Empire | Genghis Khan unites the tribes in 1206; the empire becomes the largest contiguous land empire in history.
+02:68 | P | 1206 | 1526 | 1206 – 1526 | Delhi Sultanate | Successive Muslim dynasties rule much of northern India.
+02:69 | R | 1215/6/15 | - | 15 Jun 1215 | Magna Carta | English barons force King John to accept limits on royal power.
+02:181 | W | 1219 | 1221 | 1219 – 1221 | Mongol conquest of the Khwarazmian Empire | Genghis Khan's armies destroy the Khwarazmian Empire and sack Bukhara and Samarkand in 1220, with very heavy loss of life.
+02:71 | P | ~1235 | ~1670 | c. 1235 – c. 1670 | Mali Empire | A West African empire grown rich on gold and salt, founded by Sundiata Keita.
+02:73 | C | 1238 | - | 1238 | The Alhambra is begun | The Nasrid dynasty starts its palace and fortress complex at Granada.
+02:147 | W | 1241/4 | - | Apr 1241 | The Mongols invade Europe | Mongol armies crush Polish and Hungarian forces at Legnica and Mohi, then withdraw.
+02:72 | E | 1241 | - | 1241 | Hanseatic League takes shape | Lübeck and Hamburg ally to protect trade in 1241, a step toward the league that dominates Baltic and North Sea commerce.
+02:132 | S | ~1242 | - | c. 1242 | Ibn al-Nafis describes lung circulation | The physician Ibn al-Nafis writes that blood passes from the heart through the lungs, centuries before William Harvey.
+02:163 | C | ~1250 | - | c. 1250 | The moai of Rapa Nui | The islanders carve and move hundreds of large stone statues.
+02:195 | P | 1250 | - | 1250 | The Mamluk Sultanate in Egypt | Mamluk soldiers take power in Egypt and found a sultanate that rules Egypt and Syria until the Ottoman conquest.
+02:70 | D | 1257 | - | 1257 | Samalas eruption | A massive eruption of Mount Samalas on Lombok, Indonesia, cools the global climate.
+02:74 | W | 1258/2/10 | - | 10 Feb 1258 | Mongols sack Baghdad | Hulagu Khan destroys the Abbasid capital and ends the caliphate there.
+02:133 | S | ~1260 | - | c. 1260 | The Maragha observatory | Nasir al-Din al-Tusi builds a large observatory in Maragha, where astronomers refine models of planetary motion.
+02:153 | C | ~1260 | - | c. 1260 | Rumi's poetry | Rumi writes the Masnavi and thousands of lyric poems that make him one of the world's best-loved poets.
+02:125 | W | 1260/9/3 | - | 3 Sep 1260 | Battle of Ain Jalut | The Mamluks of Egypt defeat a Mongol army in Palestine and stop the Mongol advance into Egypt.
+02:75 | F | 1265 | 1274 | 1265 – 1274 | Aquinas's Summa Theologica | Thomas Aquinas blends Aristotle and Christian doctrine; the work stays unfinished at his death in 1274.
+02:134 | S | 1267 | - | 1267 | Roger Bacon champions experiment | The English friar Roger Bacon sends the Pope his Opus Majus, which urges experiment and mathematics as the basis of knowledge.
+02:196 | P | 1270 | - | 1270 | Solomonic dynasty takes the Ethiopian throne | Yekuno Amlak overthrows the Zagwe dynasty and founds the Solomonic line, which rules Ethiopia until 1974.

@@ -1,0 +1,35 @@
+04:338 | T | 1897 | - | 1897 | Aspirin is synthesised | Felix Hoffmann at Bayer makes a pure form of aspirin, which becomes one of the world's most used medicines.
+04:90 | S | 1897 | - | 1897 | J. J. Thomson discovers the electron | The first subatomic particle is identified.
+04:91 | F | 1897/8/29 | - | 29 Aug 1897 | First Zionist Congress | Held in Basel; it launches the political Zionist movement.
+04:281 | W | 1898/4 | - | Apr 1898 | The Spanish-American War | The United States defeats Spain, which gives up Cuba and cedes Puerto Rico, Guam and the Philippines.
+04:265 | T | 1898 | - | 1898 | Tesla's radio-controlled boat | Nikola Tesla shows a boat steered by radio signals at an electrical exhibition in New York.
+04:92 | S | 1898 | - | 1898 | The Curies discover polonium and radium | Marie and Pierre Curie research radioactivity.
+04:93 | S | 1899 | - | 1899 | Freud's The Interpretation of Dreams | Sigmund Freud's book becomes a founding work of psychoanalysis.
+04:94 | W | 1899 | 1902 | 1899 – 1902 | Second Boer War | Britain defeats the Boer republics in southern Africa.
+04:95 | W | 1899 | 1901 | 1899 – 1901 | Boxer Rebellion | An anti-foreign uprising in China is crushed by an eight-nation alliance.
+04:225 | S | 1900 | - | 1900 | Mendel's laws are rediscovered | Hugo de Vries and Carl Correns, and to a disputed degree Erich von Tschermak, rediscover Mendel's work, and modern genetics begins.
+04:266 | T | 1900/7/2 | - | 2 Jul 1900 | The first Zeppelin flight | Ferdinand von Zeppelin's rigid airship LZ 1 flies over Lake Constance.
+04:317 | D | 1900/9/8 | - | 8 Sep 1900 | The Galveston hurricane | A hurricane destroys Galveston, Texas, and kills thousands, the deadliest natural disaster in US history.
+04:96 | S | 1900/12/14 | - | 14 Dec 1900 | Planck's quantum hypothesis | Max Planck proposes that energy is emitted in discrete packets.
+04:292 | P | 1901/1/1 | - | 1 Jan 1901 | Australia becomes a federation | Six British colonies join to form the Commonwealth of Australia.
+04:226 | S | 1901 | - | 1901 | Landsteiner discovers blood groups | Karl Landsteiner identifies the A, B and O blood groups, which makes safe blood transfusion possible.
+04:267 | T | 1901 | 1906 | 1901 – 1906 | Tesla's Wardenclyffe Tower | Nikola Tesla builds a tower on Long Island to test wireless power and communication, but the money runs out.
+04:308 | C | 1901/12/10 | - | 10 Dec 1901 | The first Nobel Prizes | Prizes for physics, chemistry, medicine, literature and peace are awarded for the first time.
+04:97 | T | 1901/12/12 | - | 12 Dec 1901 | Marconi's transatlantic radio signal | Marconi reports receiving the first radio signal sent across the Atlantic; some historians doubt the claim.
+04:98 | D | 1902/5/8 | - | 8 May 1902 | Mount Pelée erupts | The eruption destroys the town of Saint-Pierre in Martinique and kills about 28,000 people.
+04:227 | S | ~1902 | - | c. 1902 | Pavlov's conditioned reflexes | Ivan Pavlov shows that dogs can learn to salivate at a signal, and founds the study of conditioned reflexes.
+04:339 | T | 1902 | - | 1902 | Carrier invents air conditioning | Willis Carrier's system changes where people can live and work in hot climates.
+04:408 | C | 1903/7/1 | 1903/7/19 | 1 Jul 1903 – 19 Jul 1903 | First Tour de France | The newspaper L'Auto starts a six-stage race of about 2,428 km around France, and Maurice Garin wins it.
+04:99 | T | 1903/12/17 | - | 17 Dec 1903 | The Wright brothers fly | The first controlled, powered, heavier-than-air flight, at Kitty Hawk.
+04:101 | W | 1904/2 | 1905/9 | Feb 1904 – Sep 1905 | Russo-Japanese War | Japan defeats Russia, the first modern victory of an Asian power over a European one.
+04:199 | W | 1904 | 1908 | 1904 – 1908 | Herero and Nama genocide | German colonial forces in South West Africa (Namibia) kill tens of thousands of Herero and Nama people.
+04:268 | T | 1904 | 1906 | 1904 – 1906 | Vacuum tubes begin electronics | John Ambrose Fleming's diode valve and Lee de Forest's triode let circuits control and amplify electric signals.
+04:100 | S | 1905 | - | 1905 | Einstein's miracle year | Papers on special relativity, E=mc², the photoelectric effect and Brownian motion.
+04:102 | R | 1905 | - | 1905 | Russian Revolution of 1905 | Strikes and uprisings force Tsar Nicholas II to concede a parliament.
+04:383 | W | 1905/7 | 1907 | Jul 1905 – 1907 | The Maji Maji rebellion | Peoples of German East Africa rise against colonial rule; an estimated 75,000 to 300,000 die, mostly from famine.
+04:303 | F | 1906/4 | - | Apr 1906 | The Azusa Street Revival | A revival in Los Angeles helps to start the worldwide Pentecostal movement.
+04:103 | D | 1906/4/18 | - | 18 Apr 1906 | San Francisco earthquake | The quake and fires destroy much of the city.
+04:393 | R | 1906/7/20 | - | 20 Jul 1906 | Finnish women get the vote | Finland's Parliament Act gives women the right to vote and to stand for election, and 19 women enter parliament in 1907.
+04:104 | C | 1907 | - | 1907 | Picasso's Les Demoiselles d'Avignon | The painting is a key step toward Cubism.
+04:269 | T | 1907 | - | 1907 | Bakelite | Leo Baekeland makes Bakelite, the first fully synthetic plastic.
+04:318 | D | 1908/6/30 | - | 30 Jun 1908 | The Tunguska event | An object explodes in the air over Siberia and flattens about 2,000 square kilometres of forest.

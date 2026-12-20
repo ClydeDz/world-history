@@ -1,0 +1,43 @@
+{
+  "chunk": "chunk-27",
+  "checked": 35,
+  "verified": [
+    {"id": "04:106", "source": "EBSCO Research Starters (Young Turks coup); Herodote.net"},
+    {"id": "04:105", "source": "The Henry Ford; History.com; IEEE Spectrum"},
+    {"id": "04:107", "source": "Italian Civil Protection Department (around 80,000 dead); USGS archived page"},
+    {"id": "04:108", "source": "BASF corporate history (Oppau plant, 9 Sep 1913; Bosch upscaling from 1909)"},
+    {"id": "04:109", "source": "Encyclopedia.com; History.com"},
+    {"id": "04:228", "source": "EBSCO Research Starters; Nature Reviews Drug Discovery; Smithsonian Magazine"},
+    {"id": "04:394", "source": "US National Archives (archives.gov); US Census Bureau"},
+    {"id": "04:344", "source": "US State Department FRUS 1910; EBSCO Research Starters"},
+    {"id": "04:112", "source": "APS News, This Month in Physics History (May 1911)"},
+    {"id": "04:395", "source": "LA Daily Mirror (Mary Mallory); themoviestudios.com; Silent Era"},
+    {"id": "04:110", "source": "EBSCO Research Starters; History Today; The China Project"},
+    {"id": "04:111", "source": "Royal Museums Greenwich; National Geographic; Library of Congress blog"},
+    {"id": "04:200", "source": "South African History Online (SAHO)"},
+    {"id": "04:113", "source": "Encyclopaedia Britannica (eb.com); Royal Museums Greenwich"},
+    {"id": "04:114", "source": "Alfred Wegener Institute (AWI); APS News"},
+    {"id": "04:115", "source": "1914-1918-online International Encyclopedia; Encyclopedia.com; NZHistory"},
+    {"id": "04:229", "source": "PBS A Science Odyssey; MacTutor St Andrews; EBSCO"},
+    {"id": "04:230", "source": "APS News (Hess balloon flight 1912); IceCube Wisconsin timeline"},
+    {"id": "04:328", "source": "MacTutor St Andrews biography; E. H. Neville account (IMSc)"},
+    {"id": "04:357", "source": "Public Domain Review; Scroll.in; WIPO and UNESCO UIS film production data"},
+    {"id": "04:309", "source": "History Today; NPR; National Arts Centre (Canada)"},
+    {"id": "04:116", "source": "APS News (Bohr model 1913); EBSCO Research Starters"},
+    {"id": "04:117", "source": "The Henry Ford (12.5 hours to 93 minutes); Assembly Magazine"},
+    {"id": "04:310", "source": "NobelPrize.org; Poets.org; Caravan Magazine"},
+    {"id": "04:118", "source": "Federal Reserve History; US Senate Art and History"},
+    {"id": "04:400", "source": "Public Domain Review; CBS News; Senses of Cinema"},
+    {"id": "04:120", "source": "NZHistory; Open University OpenLearn; University of Wisconsin library exhibit"},
+    {"id": "04:314", "source": "PBS NOVA; Australian National Maritime Museum; History Hit"},
+    {"id": "04:122", "source": "Panama Canal Authority (pancanal.com); PBS NewsHour"},
+    {"id": "04:282", "source": "Imperial War Museums; Australian War Memorial; DVA Anzac Portal"},
+    {"id": "04:124", "source": "Einstein Papers Project (Caltech); Princeton University Press"},
+    {"id": "04:283", "source": "Memorial de Verdun; History.com"},
+    {"id": "04:125", "source": "gov.ie (The 1916 Rising); National Library of Ireland; University College Cork"}
+  ],
+  "findings": [
+    {"id": "04:121", "severity": "imprecise", "field": "desc", "current": "The Great War kills about 10 million soldiers and reshapes Europe and the Middle East.", "suggested": "The Great War kills an estimated 8.5 to 10 million soldiers and reshapes Europe and the Middle East.", "confidence": "medium", "reason": "USHMM Holocaust Encyclopedia gives more than 8.5 million soldiers dead; other sources give about 9 million or a range of 9 to 11 million. The single figure of 10 million is at the top of the range and needs a range or qualifier."},
+    {"id": "04:123", "severity": "imprecise", "field": "desc", "current": "The Ottoman government kills about 1 to 1.5 million Armenians.", "suggested": "The Ottoman government kills an estimated 600,000 to 1.5 million Armenians.", "confidence": "medium", "reason": "USHMM states at least 664,000 and possibly as many as 1.2 million Armenians were killed; scholarly estimates span about 600,000 to 1.5 million. The line picks the high end without a qualifier."}
+  ]
+}
