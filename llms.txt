@@ -1,0 +1,19 @@
+# World History
+
+> A single-page, horizontally scrolling timeline of world history, from the Big Bang to 2026. It holds 1,589 events in ten colour-coded lanes. Each event has a date, a title and a one-sentence description.
+
+The page draws the events on a canvas, so a crawler that reads only HTML sees the 256 landmark events as a text list. The file llms-full.txt gives every event as plain text, in time order, grouped by period.
+
+## Pages
+
+- [World History timeline](index.html): the interactive timeline. Drag or use the arrow keys to move through time, zoom, search, and choose how much detail to show.
+- [All 1,589 events as plain text](llms-full.txt): every event, grouped by period, with its date, lane and description.
+
+## About the data
+
+- Lanes: Politics & Empires; Wars & Conflicts; Revolutions & Reform; Economy & Trade; Science & Discovery; Technology & Engineering; Exploration & Geography; Disasters & Pandemics; Culture & Arts; Religion & Philosophy.
+- Detail levels: 256 landmark events, 476 major events and 857 notable events.
+- Dates: BCE and CE. "c." marks an approximate date. Events older than one million years use "years ago". Dates for ancient and prehistoric events are scholarly estimates.
+- Scope: a curated overview, not a complete record. It holds no prediction and no future event.
+- Fact-check: Every event was checked in a final independent audit: separate Claude Opus agents searched the web for each date, name and number. About 110 lines needed a correction or a qualifier, and these fixes are applied. Earlier rounds had also reviewed the events. Dates for ancient and prehistoric events stay approximate. Not a guarantee.
+- Updated: 2026-12-23.
