@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildSeo, readSiteUrl } from './seo.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.join(root, 'data');
@@ -102,14 +103,16 @@ export function loadAll() {
   return events;
 }
 
-// Reads config.json (creditName, creditUrl). The page shows "Created by <name>" in the About dialog and at the end of the print list.
-// Leave creditName empty to hide the credit. creditUrl must start with http:// or https://.
-function readCredit() {
+// Reads config.json. Keys: creditName, creditUrl (the "Created by" line) and siteUrl (the public address, used by seo.mjs).
+function readConfig() {
   const cfgPath = path.join(root, 'config.json');
-  let cfg = {};
-  if (fs.existsSync(cfgPath)) {
-    try { cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8')); } catch (err) { errors.push(`config.json: ${err.message}`); }
-  } else warn.push('config.json not found: no credit line');
+  if (!fs.existsSync(cfgPath)) { warn.push('config.json not found: no credit line and no site address'); return {}; }
+  try { return JSON.parse(fs.readFileSync(cfgPath, 'utf8')); } catch (err) { errors.push(`config.json: ${err.message}`); return {}; }
+}
+
+// The page shows "Created by <name>" in the About dialog and at the end of the print list.
+// Leave creditName empty to hide the credit. creditUrl must start with http:// or https://.
+function readCredit(cfg) {
   const name = String(cfg.creditName || '').trim();
   const url = String(cfg.creditUrl || '').trim();
   if (url && !/^https?:\/\//i.test(url)) errors.push(`config.json: creditUrl must start with http:// or https:// (got "${url}")`);
@@ -156,7 +159,9 @@ function writeChunks(events, round, onlyIds) {
 function main() {
   const args = process.argv.slice(2);
   const events = loadAll();
-  const credit = readCredit();
+  const cfg = readConfig();
+  const credit = readCredit(cfg);
+  const siteUrl = readSiteUrl(cfg, errors);
   if (errors.length) {
     console.error('DATA ERRORS:\n' + errors.join('\n'));
     process.exit(1);
@@ -172,7 +177,18 @@ function main() {
   let html = fs.readFileSync(path.join(root, 'src', 'template.html'), 'utf8');
   html = html.replace('/*__EVENTS__*/[]', () => JSON.stringify(rows)).replace('/*__META__*/{}', () => JSON.stringify(meta));
   html = html.replace('/*__CREDIT__*/{}', () => JSON.stringify(credit).replace(/</g, '\\u003c'));
+  // SEO tags, the static text list and the crawler files (see seo.mjs).
+  const seo = buildSeo({ root, events, meta, siteUrl, laneNames: LANE_NAMES, laneOrder: 'PWRESTXDCF', lastYear: Math.floor(NOW_YEAR), warn });
+  for (const [tag, text] of [['<!--__SEO_HEAD__-->', seo.head], ['<!--__SEO_TEXT__-->', seo.bodyText]]) {
+    if (!html.includes(tag)) { console.error(`src/template.html is missing ${tag}`); process.exit(1); }
+    html = html.replace(tag, () => text);
+  }
   fs.writeFileSync(path.join(root, 'index.html'), html);
+  for (const [name, text] of Object.entries(seo.files)) fs.writeFileSync(path.join(root, name), text);
+  // A sitemap made for an old siteUrl must not stay behind when siteUrl is cleared.
+  if (!seo.files['sitemap.xml'] && fs.existsSync(path.join(root, 'sitemap.xml'))) { fs.unlinkSync(path.join(root, 'sitemap.xml')); console.log('Removed sitemap.xml (siteUrl is empty).'); }
+  if (!siteUrl) warn.push('config.json: siteUrl is empty, so canonical, og:url, share images and sitemap.xml are left out. Set it when the page is live.');
+  for (const w of warn) console.warn('WARNING: ' + w);
   console.log(`Built index.html with ${events.length} events (${(html.length / 1024).toFixed(0)} KB).`, JSON.stringify(counts));
 
   const ci = args.indexOf('--chunks');
